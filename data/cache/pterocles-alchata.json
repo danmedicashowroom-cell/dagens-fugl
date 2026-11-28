@@ -274,9 +274,27 @@
   "page": "https://xeno-canto.org/1153984",
   "type": "flight call, wings",
   "q": "A",
-  "via": "xeno-canto"
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1153984/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Esperanza Poveda",
+    "page": "https://xeno-canto.org/1153984",
+    "type": "flight call, wings",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
  },
- "soundVersion": 3,
+ "soundVersion": 4,
  "photoVersion": 3,
  "refetchedFor": null,
  "warnings": [],
