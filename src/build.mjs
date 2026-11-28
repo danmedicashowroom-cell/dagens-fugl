@@ -914,6 +914,54 @@ function main() {
   }));
   extraUrls.push({ loc: abs('maaned/'), freq: 'yearly' });
 
+  // --- fugle lige nu: glat kurve mellem månedsmidter, så siden skifter dag for dag ---
+  {
+    const tDay = new Date(`${today}T12:00:00Z`);
+    const doy = Math.floor((tDay - Date.UTC(tDay.getUTCFullYear(), 0, 1)) / 864e5) + 1;
+    const curve = (r, day) => {
+      const x = (day - 15) / 30.44; const i = Math.floor(x); const t = x - i;
+      const a = r[((i % 12) + 12) % 12]; const b = r[(((i + 1) % 12) + 12) % 12];
+      return a + (b - a) * t;
+    };
+    const monthOf = (day) => (((Math.floor((day - 1) / 30.44)) % 12) + 12) % 12;
+    const ind = []; const top = []; const ud = [];
+    for (const d of seasonal) {
+      if (d.gbif.dkTotal < 3000 || !DL_STATUS[d.key]?.h) continue;
+      const r = relMonths(d.gbif.dkMonths);
+      if (Math.min(...r) > 0.15) continue; // kun arter med tydelig sæson (ikke standfugle)
+      const now = curve(r, doy); const pre = curve(r, doy - 21); const post = curve(r, doy + 21);
+      const cnt = curve(d.gbif.dkMonths, doy);
+      if (post - pre > 0.3 && now >= 0.2 && now < 0.9) {
+        let day = doy; while (day < doy + 150 && curve(r, day + 7) > curve(r, day)) day += 7;
+        ind.push({ d, cnt, label: `Flest i ${MONTHS[monthOf(day)]}` });
+      }
+      else if (now >= 0.85) top.push({ d, cnt, label: '' });
+      else if (pre - post > 0.3 && now >= 0.2) {
+        let day = doy; while (day < doy + 49 && curve(r, day) >= 0.2) day += 7;
+        if (day < doy + 49) ud.push({ d, cnt, label: `Næsten væk i ${MONTHS[monthOf(day)]}` });
+      }
+    }
+    const byCnt = (a, b) => b.cnt - a.cnt;
+    [ind, top, ud].forEach((l) => l.sort(byCnt));
+    const sec = (h, p, l) => (l.length ? `<h2>${h} <span class="muted">(${l.length})</span></h2><p class="muted">${p}</p><ul class="cards">${l.map((x) => card(x.d, x.label)).join('')}</ul>` : '');
+    const datoTxt = new Intl.DateTimeFormat('da-DK', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(tDay);
+    write('lige-nu/index.html', page({
+      title: `Fugle lige nu – hvad kommer, topper og forsvinder i Danmark? | ${SITE_NAME}`,
+      description: clip(`Hvilke fugle er på vej til Danmark lige nu, hvilke topper, og hvilke er ved at forsvinde? Opdateres hver dag ud fra registreringer i GBIF.`, 158),
+      canonical: abs('lige-nu/'),
+      body: `<section class="listing">
+  <nav class="crumbs muted" aria-label="Brødkrumme"><a href="${url('')}">${esc(SITE_NAME)}</a> › Fugle lige nu</nav>
+  <h1>Fugle lige nu</h1>
+  <p class="lede">Hvad sker der i fuglelivet omkring ${esc(datoTxt)}? Her er de trækfugle og gæster, der er på vej ind, topper eller er ved at forsvinde fra Danmark – beregnet ud fra flere års registreringer i GBIF og korrigeret for, hvor mange der er ude at kigge efter fugle hen over året. Siden skifter lidt hver dag. Standfugle og sjældne fugle er ikke med.</p>
+  ${sec('På vej ind', 'Bliver mere almindelige de kommende uger.', ind)}
+  ${sec('Topper nu', 'Ses mest netop i denne tid af året.', top)}
+  ${sec('På vej væk', 'Bliver sjældnere de kommende uger.', ud)}
+  <p class="muted">Se også <a href="${url(`maaned/${MONTH_SLUGS[NOW_MONTH]}/`)}">alle fugle i ${MONTHS[NOW_MONTH]}</a>.</p>
+</section>`,
+    }));
+    extraUrls.push({ loc: abs('lige-nu/'), freq: 'daily' });
+  }
+
   // --- privatliv ---
   const who = OWNER_NAME ? esc(OWNER_NAME) : `ejeren af ${esc(new URL(SITE_URL).hostname)}`;
   write('privatliv/index.html', page({

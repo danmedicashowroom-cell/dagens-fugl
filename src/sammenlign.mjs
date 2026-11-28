@@ -39,19 +39,46 @@ export function sammenlignPages(pairs, h) {
     return `<ul class="cmp-dragter" aria-label="Dragter">${xs.map(({ ph, l }) => `<li><a href="${url(`fugle/${d.slug}/#fjerdragt`)}"><img src="${esc(size(ph, 'small'))}" alt="${esc(nm(d))}, ${esc(l.toLowerCase())}" loading="lazy" width="96" height="96" title="${esc(credit(ph).replace(/<[^>]+>/g, ''))}"><span>${esc(l)}</span></a></li>`).join('')}</ul>`;
   }
 
+  // Lydene for en art: sang og kald hver for sig, hvis vi har dem
+  const passer = (d) => d.taxon?.order === 'Passeriformes';
+  const kindLabel = (d, k) => (k === 'kald' ? 'Kald' : k === 'sang' ? (passer(d) ? 'Sang' : 'Stemme') : '');
+  const soundsOf = (d) => {
+    const so = d.sound?.src?.length ? d.sound : null;
+    if (!so) return [];
+    return (so.kinds?.length ? so.kinds : [so]).filter((x) => x.src?.length).map((x) => ({ ...x, label: kindLabel(d, x.kind) }));
+  };
+  const srcTags = (x) => x.src.map((y) => `<source src="${esc(y.u)}"${y.type && y.type !== 'application/ogg' ? ` type="${esc(y.type)}"` : ''}>`).join('');
+  const licOf = (x) => (x.licenseUrl ? `<a href="${esc(x.licenseUrl)}" rel="license noopener" target="_blank">${esc(x.license)}</a>` : esc(x.license));
+
   function bird(d, focal) {
     const ph = photoOf(d);
-    const so = d.sound?.src?.length ? d.sound : null;
-    const lic = so ? (so.licenseUrl ? `<a href="${esc(so.licenseUrl)}" rel="license noopener" target="_blank">${esc(so.license)}</a>` : esc(so.license)) : '';
+    const ss = soundsOf(d);
+    const many = ss.length > 1;
     return `<div class="cmp-bird${focal ? ' focal' : ''}">
     ${ph ? `<figure><img src="${esc(ph.medium)}" srcset="${esc(ph.medium)} 500w, ${esc(size(ph, 'large'))} 1024w" sizes="(min-width: 1100px) 540px, (min-width: 700px) 45vw, 100vw" alt="${esc(nm(d))}" loading="lazy" decoding="async"><figcaption>${credit(ph)}</figcaption></figure>` : '<div class="cmp-noimg" aria-hidden="true"></div>'}
     <p class="cmp-name"><a href="${url(`fugle/${d.slug}/`)}">${esc(nm(d))}</a> <i>${esc(d.names.accepted)}</i></p>
     ${dragtRow(d)}
-    ${so ? `<div class="player" data-player><button type="button" class="play" aria-label="Afspil lyden af ${esc(lc(nm(d)))}">${PLAY}</button><div class="track" aria-hidden="true"><span></span></div><span class="time" aria-live="off">0:00</span></div>
-    <audio controls preload="none" aria-label="Lyd: ${esc(nm(d))}">${so.src.map((x) => `<source src="${esc(x.u)}"${x.type && x.type !== 'application/ogg' ? ` type="${esc(x.type)}"` : ''}>`).join('')}</audio>
-    <p class="cmp-credit">Optaget af ${esc(so.artist || 'ukendt')}, ${lic}, via <a href="${esc(so.page)}" rel="noopener" target="_blank">${esc(so.via || 'xeno-canto')}</a>.</p>` : '<p class="cmp-credit">Ingen lydoptagelse.</p>'}
+    ${ss.length ? ss.map((x) => `<div class="cmp-snd">${many && x.label ? `<span class="cmp-kind">${esc(x.label)}</span>` : ''}<div class="player" data-player><button type="button" class="play" aria-label="Afspil ${esc(x.label ? x.label.toLowerCase() : 'lyden')} fra ${esc(lc(nm(d)))}">${PLAY}</button><div class="track" aria-hidden="true"><span></span></div><span class="time" aria-live="off">0:00</span></div>
+    <audio controls preload="none" aria-label="Lyd: ${esc(nm(d))}">${srcTags(x)}</audio>
+    <p class="cmp-credit">Optaget af ${esc(x.artist || 'ukendt')}, ${licOf(x)}, via <a href="${esc(x.page)}" rel="noopener" target="_blank">${esc(x.via || 'xeno-canto')}</a>.</p></div>`).join('') : '<p class="cmp-credit">Ingen lydoptagelse.</p>'}
     ${!focal && bySlug.has(d.slug) ? `<p class="cmp-more"><a href="${url(cmpUrl(d))}">Sammenlign ${esc(lc(nm(d)))} →</a></p>` : ''}
   </div>`;
+  }
+
+  // Lyttetest: afspil en tilfældig af optagelserne på siden og gæt arten
+  function lyttest(birds) {
+    const items = [];
+    for (const d of birds) for (const x of soundsOf(d)) items.push({ n: nm(d), k: x.label, s: x.src.map((y) => y.u) });
+    if (birds.filter((d) => soundsOf(d).length).length < 2) return '';
+    return `<div class="cmp-test" id="lyttest" data-items="${esc(JSON.stringify(items))}">
+      <h3>Test dig selv</h3>
+      <p>Hør en tilfældig af optagelserne ovenfor, og gæt hvilken fugl det er.</p>
+      <div class="player" data-player><button type="button" class="play" aria-label="Afspil">${PLAY}</button><div class="track" aria-hidden="true"><span></span></div><span class="time" aria-live="off">0:00</span></div>
+      <audio preload="none"></audio>
+      <div class="cmp-test-opts">${birds.filter((d) => soundsOf(d).length).map((d) => `<button type="button" class="btn" data-n="${esc(nm(d))}">${esc(nm(d))}</button>`).join('')}</div>
+      <p class="cmp-test-res" aria-live="polite"></p>
+      <button type="button" class="cmp-test-next btn" hidden>Ny lyd →</button>
+    </div>`;
   }
 
   // Tabel for ét par, set fra fokusartens side (fokusarten i første kolonne)
@@ -76,6 +103,7 @@ export function sammenlignPages(pairs, h) {
     const otherNames = andList(others.map((o) => lc(nm(o))));
     const lyd = ps.filter((p) => p.lyd);
     const se = ps.filter((p) => p.se);
+    const lt = lyttest([F, ...others]);
     const kilder = [];
     for (const p of ps) for (const k of p.kilder) if (!kilder.some((x) => x.u === k.u)) kilder.push(k);
     const body = `<div class="wrap cmp-page">
@@ -83,11 +111,11 @@ export function sammenlignPages(pairs, h) {
   <header class="cmp-intro">
     <p class="cmp-kicker">Sammenlign</p>
     <h1>${esc(nm(F))}</h1>
-    <p class="lead">Forveksles ofte med ${esc(otherNames)}. Hør optagelserne og se billederne side om side.</p>
+    <p class="lead">Forveksles ofte med ${esc(otherNames)}. Hør sang og kald, og se billederne side om side.</p>
   </header>
   <div class="cmp-birds n${others.length + 1}">${bird(F, true)}${others.map((o) => bird(o, false)).join('')}</div>
-  ${lyd.length ? `<section class="cmp-part"><h2><span>1</span> Hør forskellen</h2>${lyd.map((p) => table(p, 'lyd', F, lyd.length > 1)).join('')}</section>` : ''}
-  ${se.length ? `<section class="cmp-part"><h2><span>${lyd.length ? 2 : 1}</span> Se forskellen</h2>${se.map((p) => table(p, 'se', F, se.length > 1)).join('')}</section>` : ''}
+  ${lyd.length || lt ? `<section class="cmp-part"><h2><span>1</span> Hør forskellen</h2>${lyd.map((p) => table(p, 'lyd', F, lyd.length > 1)).join('')}${lt}</section>` : ''}
+  ${se.length ? `<section class="cmp-part"><h2><span>${lyd.length || lt ? 2 : 1}</span> Se forskellen</h2>${se.map((p) => table(p, 'se', F, se.length > 1)).join('')}</section>` : ''}
   <p class="cmp-src">Kilder: ${kilder.map((k) => `<a href="${esc(k.u)}" rel="noopener" target="_blank">${esc(k.n)}</a>`).join(' · ')}. Gengivet med egne ord. Kendetegnene gælder voksne fugle, medmindre andet står.</p>
   <p class="cmp-back"><a class="btn" href="${url(`fugle/${F.slug}/`)}">Læs mere om ${esc(lc(nm(F)))}</a></p>
   ${search(true)}

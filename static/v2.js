@@ -283,6 +283,37 @@ function confetti() {
   q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); go(); } });
   // Kun én lyd ad gangen
   document.addEventListener('play', function (e) {
-    document.querySelectorAll('.cmp-bird audio').forEach(function (a) { if (a !== e.target) a.pause(); });
+    document.querySelectorAll('.cmp-page audio').forEach(function (a) { if (a !== e.target) a.pause(); });
   }, true);
+
+  // Lyttetest: tilfældig optagelse fra siden – gæt arten
+  var box = document.getElementById('lyttest');
+  if (!box) return;
+  var items = JSON.parse(box.getAttribute('data-items') || '[]');
+  var audio = box.querySelector('audio');
+  var res = box.querySelector('.cmp-test-res');
+  var next = box.querySelector('.cmp-test-next');
+  var btns = box.querySelectorAll('.cmp-test-opts button');
+  var cur = null; var last = -1;
+  function nyLyd(play) {
+    var i; do { i = Math.floor(Math.random() * items.length); } while (items.length > 1 && i === last);
+    last = i; cur = items[i];
+    audio.pause(); audio.src = cur.s[0]; box.querySelector('.track span').style.width = '0'; box.querySelector('.time').textContent = '0:00';
+    res.textContent = ''; res.className = 'cmp-test-res'; next.hidden = true;
+    Array.prototype.forEach.call(btns, function (b) { b.disabled = false; b.classList.remove('ok', 'no'); });
+    if (play) audio.play().catch(function () {});
+  }
+  audio.addEventListener('error', function () { if (cur && cur.s.length > 1 && audio.src.indexOf(cur.s[1]) < 0) audio.src = cur.s[1]; });
+  Array.prototype.forEach.call(btns, function (b) {
+    b.addEventListener('click', function () {
+      var ok = b.getAttribute('data-n') === cur.n;
+      Array.prototype.forEach.call(btns, function (x) { x.disabled = true; if (x.getAttribute('data-n') === cur.n) x.classList.add('ok'); });
+      if (!ok) b.classList.add('no');
+      res.textContent = (ok ? 'Rigtigt! ' : 'Desværre. ') + 'Det var ' + cur.n.charAt(0).toLowerCase() + cur.n.slice(1) + (cur.k ? ' (' + cur.k.toLowerCase() + ')' : '') + '.';
+      res.className = 'cmp-test-res ' + (ok ? 'ok' : 'no');
+      next.hidden = false;
+    });
+  });
+  next.addEventListener('click', function () { nyLyd(true); });
+  nyLyd(false);
 })();

@@ -531,3 +531,15 @@ body.v2s .cmp-intro .lead { margin: 0; font-size: 1.1rem; max-width: 64ch; }
 .hs-list span { display: flex; flex-direction: column; gap: 4px; }
 .hs-kt { font-size: .88rem; color: var(--muted); line-height: 1.4; }
 .hs-why { font-size: .8rem; color: var(--accent); }
+.cmp-snd { margin-top: 10px; }
+.cmp-kind { display: block; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 4px; }
+.cmp-test { margin-top: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 18px 18px 20px; }
+.cmp-test h3 { margin: 0 0 4px; }
+.cmp-test p { margin: 0 0 12px; }
+.cmp-test audio { display: none; }
+.cmp-test-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.cmp-test-opts .btn.ok { opacity: 1; border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cmp-test-opts .btn.no { opacity: 1; border-color: #b4553f; box-shadow: inset 0 0 0 1px #b4553f; }
+.cmp-test-res { margin: 12px 0 0 !important; font-weight: 600; min-height: 1.4em; }
+.cmp-test-res.no { color: #b4553f; }
+.cmp-test-next { margin-top: 8px; }
