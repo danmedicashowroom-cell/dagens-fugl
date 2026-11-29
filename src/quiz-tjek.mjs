@@ -125,4 +125,30 @@ if (only.includes('tekst')) {
     if (i % 50 === 0) console.log(`tekst ${i}/${dk.length}`);
   }
 }
+// ---------- 4. Wikipedia: afsnittet om udseende (en + da) ----------
+if (only.includes('wiki')) {
+  const dk = species.filter((d) => d.region === 'dk' && d.wikidata?.id);
+  const ud = [];
+  for (const [i, d] of dk.entries()) {
+    const wd = await get(`https://www.wikidata.org/wiki/Special:EntityData/${d.wikidata.id}.json`);
+    const links = wd?.entities?.[d.wikidata.id]?.sitelinks || {};
+    const out = { key: d.key, da: d.names.da, sci: d.names.accepted };
+    for (const lang of ['da', 'en']) {
+      const title = links[`${lang}wiki`]?.title; if (!title) continue;
+      const api = `https://${lang}.wikipedia.org/w/api.php?format=json&formatversion=2&action=parse&page=${q(title)}`;
+      const secs = (await get(`${api}&prop=sections`))?.parse?.sections || [];
+      const want = lang === 'en' ? /^(description|identification|appearance|plumage|characteristics)/i : /^(kendetegn|udseende|beskrivelse|dragt|fjerdragt)/i;
+      const hits = secs.filter((x) => want.test(x.line.replace(/<[^>]+>/g, '')));
+      let tekst = '';
+      for (const h of hits.slice(0, 3)) {
+        const html = (await get(`${api}&prop=text&section=${h.index}`))?.parse?.text || '';
+        tekst += strip(html.replace(/<sup[\s\S]*?<\/sup>/g, '').replace(/<table[\s\S]*?<\/table>/g, '')) + '\n';
+      }
+      if (tekst.trim()) out[lang] = { url: `https://${lang}.wikipedia.org/wiki/${q(title.replace(/ /g, '_'))}`, titel: title, tekst: tekst.slice(0, 8000) };
+    }
+    ud.push(out);
+    if (i % 50 === 0) { console.log(`wiki ${i}/${dk.length}`); save('wiki.json', ud); }
+  }
+  save('wiki.json', ud);
+}
 console.log('Færdig.');
