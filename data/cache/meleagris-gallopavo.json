@@ -2,7 +2,8 @@
  "key": "meleagris-gallopavo",
  "name": "Meleagris gallopavo",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:04.604Z",
+ "fetchedAt": "2026-11-29T03:45:06.674Z",
+ "gbifAt": "2026-11-29T03:45:06.674Z",
  "names": {
   "da": "Kalkun",
   "en": "Wild Turkey",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 906,
-  "observations": 206351
+  "observations": 207372
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2026-02-07"
    },
    {
-    "id": 83684868,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/83684868/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/83684868/large.jpeg",
-    "attribution": "(c) yvesjean, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/52635603",
-    "place": "Greenville, SC, USA",
-    "date": "2016-09-05"
+    "id": 675683505,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/675683505/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/675683505/large.jpg",
+    "attribution": "(c) Bruce Bailey, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/369885932",
+    "place": "Fremont Older Preserve, Saratoga, CA, US",
+    "date": "2026-06-08"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2022-06-04"
    }
   ],
-  "hero": {
-   "id": 31353610,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/31353610/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31353610/large.jpg",
-   "attribution": "(c) Matt K, some rights reserved (CC BY-NC), uploaded by Matt K",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/31353610",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 31353610,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 31353610,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/31353610/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31353610/large.jpg",
+   "attribution": "(c) Matt K, some rights reserved (CC BY-NC), uploaded by Matt K",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/31353610",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9606290,
@@ -218,27 +219,27 @@
    30,
    0
   ],
-  "worldTotal": 2757388,
+  "worldTotal": 2757835,
   "topCountries": [
    {
     "code": "US",
-    "count": 2451540
+    "count": 2451927
    },
    {
     "code": "CA",
-    "count": 291492
+    "count": 291532
    },
    {
     "code": "NZ",
-    "count": 6768
+    "count": 6771
    },
    {
     "code": "MX",
-    "count": 2851
+    "count": 2856
    },
    {
     "code": "AU",
-    "count": 833
+    "count": 834
    },
    {
     "code": "NC",
@@ -254,11 +255,11 @@
    },
    {
     "code": "CO",
-    "count": 190
+    "count": 191
    },
    {
     "code": "BR",
-    "count": 110
+    "count": 111
    },
    {
     "code": "FR",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Phasianidae",
   "familyKey": 9331,
   "familyDa": "Fasanfugle",
   "order": "Galliformes"
- },
- "gbifAt": "2026-11-25T22:23:05.533Z"
+ }
 }

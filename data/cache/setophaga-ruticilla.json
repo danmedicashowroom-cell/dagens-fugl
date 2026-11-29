@@ -2,7 +2,8 @@
  "key": "setophaga-ruticilla",
  "name": "Setophaga ruticilla",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:18:05.405Z",
+ "fetchedAt": "2026-11-29T03:46:21.251Z",
+ "gbifAt": "2026-11-29T03:46:21.251Z",
  "names": {
   "da": "Amerikansk Ildstjert",
   "en": "American Redstart",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 10247,
-  "observations": 57733
+  "observations": 57847
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2022-09-19"
    },
    {
-    "id": 435988261,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/435988261/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/435988261/large.jpg",
-    "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/244423278",
-    "place": "River East, Winnipeg, MB R2G, Canada",
-    "date": "2024-09-07"
+    "id": 618896715,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/618896715/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/618896715/large.jpg",
+    "attribution": "(c) Grigory Heaton, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/340126795",
+    "place": "Mulegé Municipality, BCS, Mexico",
+    "date": "2026-02-10"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2026-08-09"
    }
   ],
-  "hero": {
-   "id": 509780593,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/509780593/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/509780593/large.jpg",
-   "attribution": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/509780593",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 509780593,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 509780593,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/509780593/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/509780593/large.jpg",
+   "attribution": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/509780593",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2489985,
@@ -228,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 3857966,
+  "worldTotal": 3858068,
   "topCountries": [
    {
     "code": "US",
-    "count": 2793853
+    "count": 2793921
    },
    {
     "code": "CA",
-    "count": 797182
+    "count": 797187
    },
    {
     "code": "MX",
-    "count": 51793
+    "count": 51807
    },
    {
     "code": "BZ",
@@ -248,11 +249,11 @@
    },
    {
     "code": "CO",
-    "count": 26206
+    "count": 26207
    },
    {
     "code": "CU",
-    "count": 23276
+    "count": 23277
    },
    {
     "code": "CR",
@@ -268,15 +269,15 @@
    },
    {
     "code": "HN",
-    "count": 11807
+    "count": 11808
    },
    {
     "code": "BS",
-    "count": 10633
+    "count": 10634
    },
    {
     "code": "JM",
-    "count": 10209
+    "count": 10210
    }
   ]
  },
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Parulidae",
   "familyKey": 5263,
   "familyDa": "Amerikanske sangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:13.151Z"
+ }
 }

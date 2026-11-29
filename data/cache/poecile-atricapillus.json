@@ -2,7 +2,8 @@
  "key": "poecile-atricapillus",
  "name": "Poecile atricapillus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:52.924Z",
+ "fetchedAt": "2026-11-29T03:46:09.476Z",
+ "gbifAt": "2026-11-29T03:46:09.476Z",
  "names": {
   "da": "Amerikansk Fyrremejse",
   "en": "Black-capped Chickadee",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 144815,
-  "observations": 172315
+  "observations": 173341
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 641177829,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/641177829/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/641177829/large.jpg",
-    "attribution": "(c) Mike Leveille, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/351359841",
-    "place": "District de Hull, Gatineau, QC, Canada",
-    "date": "2026-04-19"
-   },
-   {
     "id": 280780197,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/280780197/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/280780197/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/152857222",
     "place": "New York, US",
     "date": "2016-06-18"
+   },
+   {
+    "id": 110920623,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/110920623/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/110920623/large.jpeg",
+    "attribution": "(c) joe dziewa, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/68494001",
+    "place": "New York, US",
+    "date": "2018-05-19"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-08-05"
    }
   ],
-  "hero": {
-   "id": 178279576,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/178279576/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/178279576/large.jpg",
-   "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/178279576",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 178279576,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 178279576,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/178279576/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/178279576/large.jpg",
+   "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/178279576",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2487805,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 18604028,
+  "worldTotal": 18604661,
   "topCountries": [
    {
     "code": "US",
-    "count": 13179330
+    "count": 13179712
    },
    {
     "code": "CA",
-    "count": 5423422
+    "count": 5423675
    },
    {
     "code": "FR",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Paridae",
   "familyKey": 9327,
   "familyDa": "Mejser",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:11.801Z"
+ }
 }

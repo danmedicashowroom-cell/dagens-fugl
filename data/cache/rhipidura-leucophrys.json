@@ -2,7 +2,8 @@
  "key": "rhipidura-leucophrys",
  "name": "Rhipidura leucophrys",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:14:33.074Z",
+ "fetchedAt": "2026-11-29T03:41:31.198Z",
+ "gbifAt": "2026-11-29T03:41:31.198Z",
  "names": {
   "da": "Sorthvid Viftehale",
   "en": "Willie Wagtail",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 8143,
-  "observations": 30628
+  "observations": 30935
  },
  "photos": {
   "male": [
@@ -108,26 +109,16 @@
     "date": "2024-10-29"
    },
    {
-    "id": 759500066,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/759500066/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/759500066/large.jpg",
-    "attribution": "(c) Stevie, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/412729265",
-    "place": "Wonboyn NSW 2551, Australia",
-    "date": "2026-11-04"
+    "id": 169189342,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/169189342/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/169189342/large.jpeg",
+    "attribution": "(c) Matt B, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/101312662",
+    "place": "Smithfield QLD 4878, Australia",
+    "date": "2021-11-17"
    }
   ],
-  "hero": {
-   "id": 50151413,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/50151413/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50151413/large.jpg",
-   "attribution": "(c) Lip Kee, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/50151413",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 111406624,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 111406624,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/111406624/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111406624/large.jpg",
+   "attribution": "(c) Aaron Stevenson, some rights reserved (CC BY-NC), uploaded by Aaron Stevenson",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/111406624",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231722,
@@ -188,19 +189,19 @@
    0,
    0
   ],
-  "worldTotal": 1837753,
+  "worldTotal": 1837962,
   "topCountries": [
    {
     "code": "AU",
-    "count": 1821500
+    "count": 1821707
    },
    {
     "code": "PG",
-    "count": 7539
+    "count": 7540
    },
    {
     "code": "ID",
-    "count": 6885
+    "count": 6886
    },
    {
     "code": "SB",
@@ -282,13 +283,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Rhipiduridae",
   "familyKey": 5712,
   "familyDa": "Viftehaler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:43.273Z"
+ }
 }

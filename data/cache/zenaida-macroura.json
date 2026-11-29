@@ -1,8 +1,9 @@
 {
  "key": "zenaida-macroura",
  "name": "Zenaida macroura",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:16:59.052Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-29T03:45:01.037Z",
+ "gbifAt": "2026-11-29T03:45:01.037Z",
  "names": {
   "da": "Sørgedue",
   "en": "Mourning Dove",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3454,
-  "observations": 316830
+  "observations": 318017
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2025-12-29"
    },
    {
-    "id": 488854845,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/488854845/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/488854845/large.jpg",
-    "attribution": "(c) Timothy Lindsey, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/271762196",
-    "place": "Ohio, US",
-    "date": "2025-01-10"
-   },
-   {
     "id": 395806339,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/395806339/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/395806339/large.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/223389804",
     "place": "Bradenton Beach, FL 34217, USA",
     "date": "2024-06-16"
+   },
+   {
+    "id": 488854845,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/488854845/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/488854845/large.jpg",
+    "attribution": "(c) Timothy Lindsey, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/271762196",
+    "place": "Ohio, US",
+    "date": "2025-01-10"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2021-05-02"
    }
   ],
-  "hero": {
-   "id": 14015355,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/14015355/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/14015355/large.jpg",
-   "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/14015355",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 14015355,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 14015355,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/14015355/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/14015355/large.jpg",
+   "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/14015355",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2495347,
@@ -218,27 +219,27 @@
    0,
    0
   ],
-  "worldTotal": 28844269,
+  "worldTotal": 28844922,
   "topCountries": [
    {
     "code": "US",
-    "count": 26098079
+    "count": 26098654
    },
    {
     "code": "CA",
-    "count": 2564648
+    "count": 2564696
    },
    {
     "code": "MX",
-    "count": 89918
+    "count": 89932
    },
    {
     "code": "CU",
-    "count": 25788
+    "count": 25801
    },
    {
     "code": "BM",
-    "count": 15966
+    "count": 15967
    },
    {
     "code": "DO",
@@ -246,7 +247,7 @@
    },
    {
     "code": "PR",
-    "count": 11825
+    "count": 11826
    },
    {
     "code": "BS",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Columbidae",
   "familyKey": 5233,
   "familyDa": "Duer",
   "order": "Columbiformes"
- },
- "gbifAt": "2026-11-25T22:23:04.905Z"
+ }
 }

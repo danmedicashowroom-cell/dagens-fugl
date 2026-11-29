@@ -2,7 +2,8 @@
  "key": "archilochus-colubris",
  "name": "Archilochus colubris",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:16:42.884Z",
+ "fetchedAt": "2026-11-29T03:44:34.867Z",
+ "gbifAt": "2026-11-29T03:44:34.867Z",
  "names": {
   "da": "Rubinstrube",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6432,
-  "observations": 103794
+  "observations": 103984
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2021-08-08"
    }
   ],
-  "hero": {
-   "id": 221352761,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/221352761/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/221352761/large.jpg",
-   "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/221352761",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 221352761,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 221352761,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/221352761/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/221352761/large.jpg",
+   "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/221352761",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228514,
@@ -228,27 +229,27 @@
    0,
    0
   ],
-  "worldTotal": 4542139,
+  "worldTotal": 4542290,
   "topCountries": [
    {
     "code": "US",
-    "count": 3939646
+    "count": 3939765
    },
    {
     "code": "CA",
-    "count": 526208
+    "count": 526216
    },
    {
     "code": "MX",
-    "count": 30870
+    "count": 30883
    },
    {
     "code": "CR",
-    "count": 17292
+    "count": 17294
    },
    {
     "code": "GT",
-    "count": 10219
+    "count": 10223
    },
    {
     "code": "BZ",
@@ -256,15 +257,15 @@
    },
    {
     "code": "SV",
-    "count": 4571
+    "count": 4572
    },
    {
     "code": "HN",
-    "count": 3140
+    "count": 3141
    },
    {
     "code": "NI",
-    "count": 2788
+    "count": 2789
    },
    {
     "code": "PA",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Trochilidae",
   "familyKey": 5289,
   "familyDa": null,
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-25T22:23:01.772Z"
+ }
 }

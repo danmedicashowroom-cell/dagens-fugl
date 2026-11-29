@@ -2,7 +2,8 @@
  "key": "malurus-cyaneus",
  "name": "Malurus cyaneus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:13:54.175Z",
+ "fetchedAt": "2026-11-29T03:40:40.289Z",
+ "gbifAt": "2026-11-29T03:40:40.289Z",
  "names": {
   "da": "Sortstrubet alfesmutte",
   "en": "Superb fairywren",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12065,
-  "observations": 46553
+  "observations": 47063
  },
  "photos": {
   "male": [
@@ -56,6 +57,16 @@
   ],
   "female": [
    {
+    "id": 765304940,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/765304940/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/765304940/large.jpg",
+    "attribution": "(c) Chloe Calkins, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/415601775",
+    "place": "Kiama NSW 2533, Australia",
+    "date": "2026-11-19"
+   },
+   {
     "id": 311239611,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/311239611/medium.gif",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/311239611/large.gif",
@@ -74,16 +85,6 @@
     "source": "https://www.inaturalist.org/observations/87133727",
     "place": "Malua Bay NSW 2536, Australia",
     "date": "2021-07-03"
-   },
-   {
-    "id": 162831939,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/162831939/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/162831939/large.jpeg",
-    "attribution": "(c) Tim, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/97866503",
-    "place": "Tomahawk TAS 7262, Australia",
-    "date": "2021-09-17"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2022-08-02"
    }
   ],
-  "hero": {
-   "id": 413820293,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/413820293/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/413820293/large.jpeg",
-   "attribution": "(c) Emily Sonter, some rights reserved (CC BY-NC), uploaded by Emily Sonter",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/413820293",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 413820293,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 413820293,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/413820293/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/413820293/large.jpeg",
+   "attribution": "(c) Emily Sonter, some rights reserved (CC BY-NC), uploaded by Emily Sonter",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/413820293",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2487516,
@@ -198,11 +199,11 @@
    0,
    0
   ],
-  "worldTotal": 1594326,
+  "worldTotal": 1595503,
   "topCountries": [
    {
     "code": "AU",
-    "count": 1594058
+    "count": 1595235
    },
    {
     "code": "US",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Maluridae",
   "familyKey": 5251,
   "familyDa": "Alfesmutter",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:37.488Z"
+ }
 }

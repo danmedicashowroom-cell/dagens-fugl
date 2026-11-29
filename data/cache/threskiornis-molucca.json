@@ -2,11 +2,12 @@
  "key": "threskiornis-molucca",
  "name": "Threskiornis molucca",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:43.665Z",
+ "fetchedAt": "2026-11-29T03:43:06.433Z",
+ "gbifAt": "2026-11-29T03:43:06.433Z",
  "names": {
   "da": "Australsk Ibis",
   "en": "Australian White Ibis",
-  "accepted": "Threskiornis moluccus"
+  "accepted": "Threskiornis molucca"
  },
  "wikidata": {
   "id": "Q667540"
@@ -18,17 +19,188 @@
   "url": "https://da.wikipedia.org/wiki/Australsk_ibis"
  },
  "inat": {
-  "id": 201032,
-  "observations": 0
+  "id": 3740,
+  "observations": 36098
  },
  "photos": {
-  "male": [],
-  "female": [],
-  "juvenile": [],
-  "adult": [],
-  "general": [],
-  "hero": null,
-  "curated": []
+  "male": [
+   {
+    "id": 221234706,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/221234706/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/221234706/large.jpeg",
+    "attribution": "(c) A.J. Anderson, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/130120923",
+    "place": "Bibra Lake area, Perth WA, Australia",
+    "date": "2022-07-10"
+   },
+   {
+    "id": 337523491,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/337523491/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/337523491/large.jpeg",
+    "attribution": "(c) lynsh, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/192286545",
+    "place": "Wongawallan, Lanes Rd QLD 4210, Australia",
+    "date": "2023-11-25"
+   },
+   {
+    "id": 546286348,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/546286348/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/546286348/large.jpg",
+    "attribution": "(c) Jayden Ang, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/303098809",
+    "place": "Pyrmont NSW 2009, Australia",
+    "date": "2025-08-01"
+   }
+  ],
+  "female": [
+   {
+    "id": 600104148,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/600104148/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/600104148/large.jpg",
+    "attribution": "(c) Selah Nicholson, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/330878715",
+    "place": "Sydney NSW, Australia",
+    "date": "2022-06-15"
+   },
+   {
+    "id": 502304551,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/502304551/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/502304551/large.jpg",
+    "attribution": "(c) hanadi_21, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/279710315",
+    "place": "Western Sydney University - Campbelltown Campus, Campbelltown, NSW, AU",
+    "date": "2025-05-09"
+   },
+   {
+    "id": 615383560,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/615383560/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/615383560/large.jpg",
+    "attribution": "(c) Yōko Hashiguchi, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/338393349",
+    "place": "Maroubra Beach, Marine Pde, Maroubra NSW 2035 オーストラリア",
+    "date": "2026-02-11"
+   }
+  ],
+  "juvenile": [
+   {
+    "id": 150841302,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/150841302/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/150841302/large.jpeg",
+    "attribution": "(c) Natasha Taylor, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/91214096",
+    "place": "University of Queensland",
+    "date": "2021-08-14"
+   },
+   {
+    "id": 117928270,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/117928270/medium.gif",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/117928270/large.gif",
+    "attribution": "(c) Natasha Taylor, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/72340218",
+    "place": "Brisbane QLD, Australia",
+    "date": "2021-03-28"
+   },
+   {
+    "id": 581448765,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/581448765/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/581448765/large.jpg",
+    "attribution": "(c) Sylvia Felicity Ann Haworth, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/321503412",
+    "place": "Brisbane QLD, Australia",
+    "date": "2025-10-13"
+   }
+  ],
+  "curated": [
+   {
+    "id": 101675446,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101675446/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101675446/large.jpeg",
+    "attribution": "(c) Tim, some rights reserved (CC BY), uploaded by Tim",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/101675446",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 46281238,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/46281238/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/46281238/large.jpg",
+    "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC), uploaded by Rich Kostecke",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/46281238",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 119085931,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/119085931/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/119085931/large.jpg",
+    "attribution": "(c) Kym Nicolson, some rights reserved (CC BY), uploaded by Kym Nicolson",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/119085931",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 123146710,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/123146710/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/123146710/large.jpeg",
+    "attribution": "(c) Deb, some rights reserved (CC BY-NC), uploaded by Deb",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/123146710",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 150841415,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/150841415/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/150841415/large.jpeg",
+    "attribution": "(c) Natasha Taylor, some rights reserved (CC BY), uploaded by Natasha Taylor",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/150841415",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 89862064,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/89862064/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/89862064/large.jpg",
+    "attribution": "(c) leitchbird, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/89862064",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 116375953,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/116375953/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/116375953/large.jpeg",
+    "attribution": "(c) Natasha Taylor, some rights reserved (CC BY), uploaded by Natasha Taylor",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/116375953",
+    "place": null,
+    "date": null
+   }
+  ],
+  "hero": {
+   "id": 101675446,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101675446/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101675446/large.jpeg",
+   "attribution": "(c) Tim, some rights reserved (CC BY), uploaded by Tim",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/101675446",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480765,
@@ -47,11 +219,11 @@
    0,
    0
   ],
-  "worldTotal": 1049040,
+  "worldTotal": 1049241,
   "topCountries": [
    {
     "code": "AU",
-    "count": 1047774
+    "count": 1047972
    },
    {
     "code": "PG",
@@ -99,15 +271,47 @@
    }
   ]
  },
- "sound": null,
+ "sound": {
+  "src": [
+   {
+    "u": "https://xeno-canto.org/1062938/download",
+    "type": "audio/mpeg"
+   }
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Romuald Mikusek",
+  "page": "https://xeno-canto.org/1062938",
+  "type": "call, flight call, wing beats",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1062938/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Romuald Mikusek",
+    "page": "https://xeno-canto.org/1062938",
+    "type": "call, flight call, wing beats",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
+ },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Threskiornithidae",
   "familyKey": 5288,
   "familyDa": "Ibiser & skestorke",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:22:52.424Z"
+ }
 }

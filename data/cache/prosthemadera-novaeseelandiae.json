@@ -2,7 +2,8 @@
  "key": "prosthemadera-novaeseelandiae",
  "name": "Prosthemadera novaeseelandiae",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:35.261Z",
+ "fetchedAt": "2026-11-29T03:42:55.431Z",
+ "gbifAt": "2026-11-29T03:42:55.431Z",
  "names": {
   "da": "Præstefugl",
   "en": "Tūī",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12580,
-  "observations": 40353
+  "observations": 40460
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2024-09-15"
    },
    {
-    "id": 5473090,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5473090/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5473090/large.jpg",
-    "attribution": "(c) Vanessa, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/4520853",
-    "place": "Canterbury, NZ",
-    "date": "2016-11-07"
-   },
-   {
     "id": 333304195,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/333304195/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/333304195/large.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/190176051",
     "place": "Onslow Alms - Onslow Road (opposite), Khandallah, Wellington 6035, New Zealand",
     "date": "2023-11-06"
+   },
+   {
+    "id": 523786797,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/523786797/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/523786797/large.jpg",
+    "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/291130546",
+    "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+    "date": "2025-06-20"
    }
   ],
   "female": [
@@ -98,16 +99,6 @@
     "date": "2025-12-03"
    },
    {
-    "id": 453560021,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/453560021/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/453560021/large.jpeg",
-    "attribution": "(c) Chris Paulin, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/253322287",
-    "place": "Otaihanga Domain, Paraparaumu, Wellington, NZ",
-    "date": "2024-11-28"
-   },
-   {
     "id": 58513210,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/58513210/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58513210/large.jpeg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/36961703",
     "place": "Laingholm, Auckland 0604, New Zealand",
     "date": "2019-12-26"
+   },
+   {
+    "id": 349742874,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/349742874/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/349742874/large.jpeg",
+    "attribution": "(c) Simon, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/198432088",
+    "place": "Stewart Island / Rakiura 9818, New Zealand",
+    "date": "2024-01-30"
    }
   ],
-  "hero": {
-   "id": 235268397,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/235268397/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/235268397/large.jpeg",
-   "attribution": "(c) Nicola Baines, some rights reserved (CC BY-NC), uploaded by Nicola Baines",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/235268397",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 235268397,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 235268397,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/235268397/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/235268397/large.jpeg",
+   "attribution": "(c) Nicola Baines, some rights reserved (CC BY-NC), uploaded by Nicola Baines",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/235268397",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2487029,
@@ -228,11 +229,11 @@
    0,
    0
   ],
-  "worldTotal": 273451,
+  "worldTotal": 273488,
   "topCountries": [
    {
     "code": "NZ",
-    "count": 273364
+    "count": 273401
    },
    {
     "code": "ZZ",
@@ -294,13 +295,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Meliphagidae",
   "familyKey": 9319,
   "familyDa": "Honningædere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:51.982Z"
+ }
 }

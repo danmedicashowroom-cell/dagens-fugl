@@ -2,7 +2,8 @@
  "key": "cyanocitta-cristata",
  "name": "Cyanocitta cristata",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:16:21.393Z",
+ "fetchedAt": "2026-11-29T03:43:53.477Z",
+ "gbifAt": "2026-11-29T03:43:53.477Z",
  "names": {
   "da": "Blå Skovskade",
   "en": "Blue Jay",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 8229,
-  "observations": 212699
+  "observations": 213830
  },
  "photos": {
   "male": [
-   {
-    "id": 144436338,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/144436338/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/144436338/large.jpeg",
-    "attribution": "no rights reserved",
-    "license": "cc0",
-    "source": "https://www.inaturalist.org/observations/86195855",
-    "place": "Newton Highlands, Newton, MA, USA",
-    "date": "2021-07-08"
-   },
    {
     "id": 257131021,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/257131021/medium.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/30038333",
     "place": "915 Jungle Dr, Duncanville, TX, US",
     "date": "2019-08-01"
+   },
+   {
+    "id": 264821101,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/264821101/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/264821101/large.jpeg",
+    "attribution": "(c) Sandy Thomas, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/153336022",
+    "place": "Green Lane Reservoir, Walt Road, Montgomery County, PA, USA",
+    "date": "2023-03-29"
    }
   ],
   "female": [
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 208102398,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/208102398/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/208102398/large.jpeg",
-    "attribution": "(c) Rebecca Louise Goddammit, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/122880687",
-    "place": "Bouldin Creek, Austin, TX 78704, USA",
-    "date": "2021-04-07"
-   },
-   {
     "id": 40131272,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/40131272/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/40131272/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/287685988",
     "place": "Brooklyn, NY, USA",
     "date": "2025-06-07"
+   },
+   {
+    "id": 142724341,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/142724341/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/142724341/large.jpg",
+    "attribution": "(c) Patrick Coin, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/86618005",
+    "place": "North Carolina, US",
+    "date": "2021-07-09"
    }
   ],
-  "hero": {
-   "id": 530721418,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/large.jpg",
-   "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/530721418",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 530721418,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 530721418,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/large.jpg",
+   "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/530721418",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2482593,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 24108057,
+  "worldTotal": 24108647,
   "topCountries": [
    {
     "code": "US",
-    "count": 20731675
+    "count": 20732111
    },
    {
     "code": "CA",
-    "count": 3374220
+    "count": 3374372
    },
    {
     "code": "PM",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Corvidae",
   "familyKey": 5235,
   "familyDa": "Kragefugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:56.607Z"
+ }
 }

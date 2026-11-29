@@ -2,7 +2,8 @@
  "key": "setophaga-petechia",
  "name": "Setophaga petechia",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:59.079Z",
+ "fetchedAt": "2026-11-29T03:46:15.552Z",
+ "gbifAt": "2026-11-29T03:46:15.552Z",
  "names": {
   "da": "Gylden Sanger",
   "en": "Mangrove Warbler",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 145238,
-  "observations": 7994
+  "observations": 8075
  },
  "photos": {
   "male": [
@@ -66,16 +67,6 @@
     "date": "2025-07-21"
    },
    {
-    "id": 465439369,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/465439369/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/465439369/large.jpeg",
-    "attribution": "(c) Amy MacPherson, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/259302480",
-    "place": "Otrobanda, Willemstad, Curaçao",
-    "date": "2025-01-21"
-   },
-   {
     "id": 181280102,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/181280102/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181280102/large.jpg",
@@ -84,19 +75,19 @@
     "source": "https://www.inaturalist.org/observations/107747828",
     "place": "Cameron County, TX, USA",
     "date": "2022-03-01"
+   },
+   {
+    "id": 620817691,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/620817691/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/620817691/large.jpg",
+    "attribution": "(c) Martin Delesalle, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/341072306",
+    "place": "Grande-Terre, Port-Louis, GP",
+    "date": "2026-03-03"
    }
   ],
   "juvenile": [
-   {
-    "id": 14910974,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/14910974/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/14910974/large.jpeg",
-    "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/10680512",
-    "place": "San Andrés, San Andrés y Providencia, Colombia",
-    "date": "2018-03-13"
-   },
    {
     "id": 739032053,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/739032053/medium.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/67357020",
     "place": "P. N. Los Roques, Dependencias Federales, Venezuela",
     "date": "2006-10-21"
+   },
+   {
+    "id": 550022965,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/550022965/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/550022965/large.jpg",
+    "attribution": "(c) Matt and Kaysea Bruce, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/305073959",
+    "place": "Summerland Key, FL, US",
+    "date": "2025-08-07"
    }
   ],
-  "hero": {
-   "id": 548262924,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/548262924/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/548262924/large.jpg",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC), uploaded by leekelai",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/548262924",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 548262924,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 548262924,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/548262924/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/548262924/large.jpg",
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC), uploaded by leekelai",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/548262924",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 7341834,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 196426,
+  "worldTotal": 196439,
   "topCountries": [
    {
     "code": "US",
-    "count": 49575
+    "count": 49576
    },
    {
     "code": "EC",
-    "count": 29929
+    "count": 29940
    },
    {
     "code": "GP",
@@ -244,11 +245,11 @@
    },
    {
     "code": "MX",
-    "count": 19529
+    "count": 19531
    },
    {
     "code": "CO",
-    "count": 8394
+    "count": 8385
    },
    {
     "code": "KY",
@@ -260,11 +261,11 @@
    },
    {
     "code": "CR",
-    "count": 6619
+    "count": 6622
    },
    {
     "code": "BZ",
-    "count": 5435
+    "count": 5436
    },
    {
     "code": "BQ",
@@ -276,7 +277,7 @@
    },
    {
     "code": "PA",
-    "count": 3962
+    "count": 3963
    }
   ]
  },
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Parulidae",
   "familyKey": 5263,
   "familyDa": "Amerikanske sangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:12.670Z"
+ }
 }

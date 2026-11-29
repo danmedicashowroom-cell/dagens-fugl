@@ -2,7 +2,8 @@
  "key": "passerina-cyanea",
  "name": "Passerina cyanea",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:18:10.447Z",
+ "fetchedAt": "2026-11-29T03:46:27.168Z",
+ "gbifAt": "2026-11-29T03:46:27.168Z",
  "names": {
   "da": "Indigofinke",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 10227,
-  "observations": 61859
+  "observations": 61939
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2009-03-06"
    }
   ],
-  "hero": {
-   "id": 168808461,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/168808461/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168808461/large.jpeg",
-   "attribution": "(c) Gareth Rasberry, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/168808461",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 383704746,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 383704746,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/383704746/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/383704746/large.jpg",
+   "attribution": "(c) Andrew Murray, some rights reserved (CC BY), uploaded by Andrew Murray",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/383704746",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2490327,
@@ -228,19 +229,19 @@
    0,
    2
   ],
-  "worldTotal": 3806067,
+  "worldTotal": 3806129,
   "topCountries": [
    {
     "code": "US",
-    "count": 3508355
+    "count": 3508397
    },
    {
     "code": "CA",
-    "count": 216845
+    "count": 216851
    },
    {
     "code": "MX",
-    "count": 37703
+    "count": 37717
    },
    {
     "code": "BZ",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cardinalidae",
   "familyKey": 9285,
   "familyDa": "Kardinaler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:14.008Z"
+ }
 }

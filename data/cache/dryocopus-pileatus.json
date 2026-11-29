@@ -2,7 +2,8 @@
  "key": "dryocopus-pileatus",
  "name": "Dryocopus pileatus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:31.322Z",
+ "fetchedAt": "2026-11-29T03:45:42.221Z",
+ "gbifAt": "2026-11-29T03:45:42.221Z",
  "names": {
   "da": "Amerikansk sortspætte",
   "en": "Pileated woodpecker",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 17855,
-  "observations": 98927
+  "observations": 99487
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2023-02-08"
    },
    {
-    "id": 29633550,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29633550/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29633550/large.jpeg",
-    "attribution": "(c) cgbb2004, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/19280814",
-    "place": "Stowe, VT 05672, USA",
-    "date": "2018-12-26"
+    "id": 759641443,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/759641443/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/759641443/large.jpg",
+    "attribution": "(c) froggymum, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/412800975",
+    "place": "Clarksville",
+    "date": "2026-11-04"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2024-06-24"
    }
   ],
-  "hero": {
-   "id": 168915535,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/168915535/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168915535/large.jpg",
-   "attribution": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/168915535",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 4264024,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 4264024,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4264024/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4264024/large.jpg",
+   "attribution": "(c) liveinparadise, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/4264024",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228824,
@@ -218,15 +219,15 @@
    0,
    0
   ],
-  "worldTotal": 5236724,
+  "worldTotal": 5237068,
   "topCountries": [
    {
     "code": "US",
-    "count": 4542180
+    "count": 4542448
    },
    {
     "code": "CA",
-    "count": 694064
+    "count": 694140
    },
    {
     "code": "ZZ",
@@ -316,13 +317,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Picidae",
   "familyKey": 9333,
   "familyDa": "Spætter",
   "order": "Piciformes"
- },
- "gbifAt": "2026-11-25T22:23:08.827Z"
+ }
 }

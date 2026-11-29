@@ -2,7 +2,8 @@
  "key": "pygoscelis-papua",
  "name": "Pygoscelis papua",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:06.550Z",
+ "fetchedAt": "2026-11-29T03:42:20.401Z",
+ "gbifAt": "2026-11-29T03:42:20.401Z",
  "names": {
   "da": "Æselpingvin",
   "en": "Gentoo Penguin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3808,
-  "observations": 5866
+  "observations": 6057
  },
  "photos": {
   "male": [],
@@ -78,26 +79,16 @@
     "date": "2024-12-25"
    },
    {
-    "id": 601579802,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/601579802/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/601579802/large.jpg",
-    "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+    "id": 607079714,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/607079714/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/607079714/large.jpg",
+    "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/331598292",
-    "place": "Isthmus, Macquarie Island, Australia",
-    "date": "2025-12-11"
+    "source": "https://www.inaturalist.org/observations/334310562",
+    "place": "Half Moon Island",
+    "date": "2024-12-31"
    }
   ],
-  "hero": {
-   "id": 44210941,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/44210941/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/44210941/large.jpg",
-   "attribution": "(c) Sebastián Lescano, some rights reserved (CC BY-NC), uploaded by Sebastián Lescano",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/44210941",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 44210941,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 44210941,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/44210941/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/44210941/large.jpg",
+   "attribution": "(c) Sebastián Lescano, some rights reserved (CC BY-NC), uploaded by Sebastián Lescano",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/44210941",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481666,
@@ -188,19 +189,19 @@
    1,
    0
   ],
-  "worldTotal": 28984,
+  "worldTotal": 29065,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 16765
+    "count": 16796
    },
    {
     "code": "FK",
-    "count": 4805
+    "count": 4843
    },
    {
     "code": "GS",
-    "count": 4008
+    "count": 4019
    },
    {
     "code": "AR",
@@ -216,7 +217,7 @@
    },
    {
     "code": "CL",
-    "count": 402
+    "count": 403
    },
    {
     "code": "HM",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:22:46.699Z"
+ }
 }

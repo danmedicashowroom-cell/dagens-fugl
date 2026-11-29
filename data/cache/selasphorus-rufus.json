@@ -2,7 +2,8 @@
  "key": "selasphorus-rufus",
  "name": "Selasphorus rufus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:16:53.560Z",
+ "fetchedAt": "2026-11-29T03:44:53.965Z",
+ "gbifAt": "2026-11-29T03:44:53.965Z",
  "names": {
   "da": "Rød Dværgkolibri",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6363,
-  "observations": 23719
+  "observations": 23805
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2022-06-28"
    },
    {
-    "id": 221001198,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/221001198/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/221001198/large.jpg",
-    "attribution": "(c) Minette Layne-Worthey, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/297",
-    "place": "Nisqually, Washington",
-    "date": "2008-05-24"
+    "id": 60219757,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/60219757/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/60219757/large.jpeg",
+    "attribution": "(c) Lorraine Briddon, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/37606426",
+    "place": "Lafayette, IN, USA",
+    "date": "2002-11-09"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2017-11-25"
    }
   ],
-  "hero": {
-   "id": 85847664,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/85847664/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/85847664/large.jpg",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/85847664",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 85847664,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 85847664,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/85847664/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/85847664/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/85847664",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2476855,
@@ -198,19 +199,19 @@
    0,
    0
   ],
-  "worldTotal": 916855,
+  "worldTotal": 916897,
   "topCountries": [
    {
     "code": "US",
-    "count": 701586
+    "count": 701603
    },
    {
     "code": "CA",
-    "count": 206633
+    "count": 206652
    },
    {
     "code": "MX",
-    "count": 8365
+    "count": 8371
    },
    {
     "code": "CR",
@@ -288,13 +289,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Trochilidae",
   "familyKey": 5289,
   "familyDa": null,
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-25T22:23:03.933Z"
+ }
 }

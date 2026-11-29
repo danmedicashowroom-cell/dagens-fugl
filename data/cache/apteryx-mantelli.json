@@ -2,7 +2,8 @@
  "key": "apteryx-mantelli",
  "name": "Apteryx mantelli",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:13:05.569Z",
+ "fetchedAt": "2026-11-29T03:39:36.058Z",
+ "gbifAt": "2026-11-29T03:39:36.058Z",
  "names": {
   "da": "Nordlig Kiwi",
   "en": "North Island Brown Kiwi",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 20496,
-  "observations": 638
+  "observations": 645
  },
  "photos": {
   "male": [
@@ -78,36 +79,26 @@
     "date": "2020-11-19"
    },
    {
-    "id": 627956571,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/627956571/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/627956571/large.jpg",
-    "attribution": "(c) Joseph Knight, some rights reserved (CC BY-NC)",
+    "id": 345924976,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/345924976/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/345924976/large.jpg",
+    "attribution": "(c) corokid, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/344627533",
-    "place": "Northland, NZ",
-    "date": "2026-03-23"
+    "source": "https://www.inaturalist.org/observations/196476835",
+    "place": "Coromandel Forest Park, Coromandel Forest Park, Waikato, NZ",
+    "date": "2024-01-13"
    },
    {
-    "id": 4765811,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4765811/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4765811/large.jpg",
-    "attribution": "(c) Sara Smerdon, some rights reserved (CC BY-NC)",
+    "id": 767683674,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/767683674/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/767683674/large.jpg",
+    "attribution": "(c) Bee Forrest, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/4030878",
-    "place": "Project Kiwi, Kuaotunu",
-    "date": "2016-08-23"
+    "source": "https://www.inaturalist.org/observations/416812999",
+    "place": "JRJP+2J, Tāwharanui Peninsula 0986, New Zealand",
+    "date": "2026-11-19"
    }
   ],
-  "hero": {
-   "id": 534304980,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/534304980/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/534304980/large.jpg",
-   "attribution": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/534304980",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 534304980,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 534304980,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/534304980/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/534304980/large.jpg",
+   "attribution": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/534304980",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2495144,
@@ -208,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 3318,
+  "worldTotal": 3321,
   "topCountries": [
    {
     "code": "NZ",
-    "count": 3289
+    "count": 3291
    },
    {
     "code": "AU",
@@ -274,13 +275,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Apterygidae",
   "familyKey": 7258,
   "familyDa": null,
   "order": "Apterygiformes"
- },
- "gbifAt": "2026-11-25T22:22:31.794Z"
+ }
 }

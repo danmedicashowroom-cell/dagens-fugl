@@ -2,7 +2,8 @@
  "key": "alectura-lathami",
  "name": "Alectura lathami",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:16:05.628Z",
+ "fetchedAt": "2026-11-29T03:43:34.364Z",
+ "gbifAt": "2026-11-29T03:43:34.364Z",
  "names": {
   "da": "Kratkalkun",
   "en": "Australian Brushturkey",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 2038,
-  "observations": 24826
+  "observations": 25125
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2025-02-12"
    }
   ],
-  "hero": {
-   "id": 50152867,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/50152867/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50152867/large.jpg",
-   "attribution": "(c) JJ Harrison, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/50152867",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 50152867,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 50152867,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/50152867/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50152867/large.jpg",
+   "attribution": "(c) JJ Harrison, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/50152867",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229426,
@@ -228,11 +229,11 @@
    1,
    0
   ],
-  "worldTotal": 289799,
+  "worldTotal": 290597,
   "topCountries": [
    {
     "code": "AU",
-    "count": 289600
+    "count": 290398
    },
    {
     "code": "ZZ",
@@ -322,13 +323,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Megapodiidae",
   "familyKey": 9318,
   "familyDa": "Tallegallahøns",
   "order": "Galliformes"
- },
- "gbifAt": "2026-11-25T22:22:54.921Z"
+ }
 }

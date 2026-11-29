@@ -2,7 +2,8 @@
  "key": "diomedea-exulans",
  "name": "Diomedea exulans",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:23.132Z",
+ "fetchedAt": "2026-11-29T03:42:41.606Z",
+ "gbifAt": "2026-11-29T03:42:41.606Z",
  "names": {
   "da": "Vandrealbatros",
   "en": "Wandering Albatross",
@@ -19,21 +20,10 @@
  },
  "inat": {
   "id": 4117,
-  "observations": 1281
+  "observations": 1296
  },
  "photos": {
-  "male": [
-   {
-    "id": 266953846,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/266953846/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/266953846/large.jpg",
-    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/154494882",
-    "place": null,
-    "date": "2017-05-14"
-   }
-  ],
+  "male": [],
   "female": [
    {
     "id": 345257053,
@@ -58,16 +48,6 @@
     "date": "2016-11-30"
    },
    {
-    "id": 133657666,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/133657666/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/133657666/large.jpg",
-    "attribution": "(c) Alejandro Duvieilh, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/81484113",
-    "place": "Océano Atlántico, General Alvarado, Buenos Aires, AR",
-    "date": "2021-03-30"
-   },
-   {
     "id": 669367871,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/669367871/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/669367871/large.jpg",
@@ -76,18 +56,18 @@
     "source": "https://www.inaturalist.org/observations/363660115",
     "place": null,
     "date": "2025-06-14"
+   },
+   {
+    "id": 93652661,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/93652661/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/93652661/large.jpeg",
+    "attribution": "(c) Andrew Thompson, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/58651129",
+    "place": "Godthul SIQQ 1ZZ, South Georgia and the South Sandwich Islands",
+    "date": "2019-01-28"
    }
   ],
-  "hero": {
-   "id": 220485,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/220485/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/220485/large.jpg",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/220485",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 220485,
@@ -129,7 +109,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 220485,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/220485/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/220485/large.jpg",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/220485",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229302,
@@ -148,11 +138,11 @@
    0,
    0
   ],
-  "worldTotal": 172114,
+  "worldTotal": 172044,
   "topCountries": [
    {
     "code": "AU",
-    "count": 21139
+    "count": 21141
    },
    {
     "code": "AQ",
@@ -176,19 +166,19 @@
    },
    {
     "code": "CL",
-    "count": 5493
+    "count": 5494
    },
    {
     "code": "FK",
-    "count": 3105
-   },
-   {
-    "code": "AR",
-    "count": 2364
+    "count": 3106
    },
    {
     "code": "HM",
     "count": 2347
+   },
+   {
+    "code": "AR",
+    "count": 2290
    },
    {
     "code": "ZZ",
@@ -234,13 +224,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Diomedeidae",
   "familyKey": 5238,
   "familyDa": "Albatrosser",
   "order": "Procellariiformes"
- },
- "gbifAt": "2026-11-25T22:22:50.899Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "hydrophasianus-chirurgus",
  "name": "Hydrophasianus chirurgus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:12:49.781Z",
+ "fetchedAt": "2026-11-29T03:39:15.283Z",
+ "gbifAt": "2026-11-29T03:39:15.283Z",
  "names": {
   "da": "Fasanbladhøne",
   "en": "Pheasant-tailed Jacana",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4589,
-  "observations": 6296
+  "observations": 6335
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2022-04-18"
    },
    {
-    "id": 388674330,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/388674330/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/388674330/large.jpeg",
-    "attribution": "(c) pandiantensingh, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/219582756",
-    "place": "Sengarai, Tamil Nadu, India",
-    "date": "2000-01-01"
+    "id": 454841393,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/454841393/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/454841393/large.jpeg",
+    "attribution": "(c) 黑色大兔兔, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/253982730",
+    "place": "Taiwan",
+    "date": "2024-12-03"
    }
   ],
   "female": [
@@ -66,16 +67,6 @@
     "date": "2026-03-14"
    },
    {
-    "id": 555927894,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/555927894/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/555927894/large.jpg",
-    "attribution": "(c) metalquip, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/308156266",
-    "place": "Mandhar, Chhattisgarh 493111, India",
-    "date": "2017-10-15"
-   },
-   {
     "id": 58681970,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/58681970/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58681970/large.jpg",
@@ -84,19 +75,19 @@
     "source": "https://www.inaturalist.org/observations/37056695",
     "place": "斯里蘭卡漢班托特",
     "date": "2019-11-28"
+   },
+   {
+    "id": 555927894,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/555927894/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/555927894/large.jpg",
+    "attribution": "(c) metalquip, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/308156266",
+    "place": "Mandhar, Chhattisgarh 493111, India",
+    "date": "2017-10-15"
    }
   ],
   "juvenile": [
-   {
-    "id": 488714836,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/488714836/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/488714836/large.jpeg",
-    "attribution": "(c) Arpit_nature, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/271679789",
-    "place": "Pune Division, Maharashtra, India",
-    "date": "2025-03-23"
-   },
    {
     "id": 282372425,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/282372425/medium.jpg",
@@ -108,26 +99,26 @@
     "date": "2023-05-16"
    },
    {
-    "id": 517676994,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/517676994/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/517676994/large.jpg",
-    "attribution": "(c) kavinezhilanm, some rights reserved (CC BY-NC)",
+    "id": 488714836,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/488714836/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/488714836/large.jpeg",
+    "attribution": "(c) Arpit_nature, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/287892630",
-    "place": "Tamil Nadu, India",
-    "date": "2025-03-31"
+    "source": "https://www.inaturalist.org/observations/271679789",
+    "place": "Pune Division, Maharashtra, India",
+    "date": "2025-03-23"
+   },
+   {
+    "id": 336843607,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/336843607/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/336843607/large.jpeg",
+    "attribution": "(c) Linda, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/191940706",
+    "place": "Saul Kere, Kaikondrahalli, Bengaluru, Karnataka 560035",
+    "date": "2023-11-23"
    }
   ],
-  "hero": {
-   "id": 165350030,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/165350030/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/165350030/large.jpg",
-   "attribution": "(c) rupperrt78, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/165350030",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 165350030,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 165350030,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/165350030/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/165350030/large.jpg",
+   "attribution": "(c) rupperrt78, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/165350030",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481840,
@@ -188,27 +189,27 @@
    0,
    0
   ],
-  "worldTotal": 124879,
+  "worldTotal": 124896,
   "topCountries": [
    {
     "code": "IN",
-    "count": 70643
+    "count": 70649
    },
    {
     "code": "TW",
-    "count": 23587
+    "count": 23590
    },
    {
     "code": "LK",
-    "count": 10011
+    "count": 10012
    },
    {
     "code": "TH",
-    "count": 7613
+    "count": 7614
    },
    {
     "code": "CN",
-    "count": 3451
+    "count": 3456
    },
    {
     "code": "KH",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Jacanidae",
   "familyKey": 9314,
   "familyDa": "Jacanaer",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-25T22:22:30.013Z"
+ }
 }

@@ -1,8 +1,9 @@
 {
  "key": "cygnus-atratus",
  "name": "Cygnus atratus",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:14:12.475Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-29T03:41:02.382Z",
+ "gbifAt": "2026-11-29T03:41:02.382Z",
  "names": {
   "da": "Sortsvane",
   "en": "Black Swan",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6914,
-  "observations": 41637
+  "observations": 42072
  },
  "photos": {
   "male": [
@@ -66,6 +67,16 @@
     "date": "2023-07-30"
    },
    {
+    "id": 741688596,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/741688596/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/741688596/large.jpg",
+    "attribution": "(c) pb1000, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/403920498",
+    "place": "Aughtie Walk Carpark, Albert Park, VIC, AU",
+    "date": "2026-09-27"
+   },
+   {
     "id": 728723046,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/728723046/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/728723046/large.jpg",
@@ -74,39 +85,9 @@
     "source": "https://www.inaturalist.org/observations/397322100",
     "place": "Aughtie Dr, Albert Park, VIC, AU",
     "date": "2026-09-04"
-   },
-   {
-    "id": 159757330,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/159757330/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/159757330/large.jpeg",
-    "attribution": "(c) dudeldai, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/96182144",
-    "place": "Western Australia, AU",
-    "date": "2021-09-26"
    }
   ],
   "juvenile": [
-   {
-    "id": 156445107,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/156445107/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/156445107/large.jpg",
-    "attribution": "(c) deborod, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/94317710",
-    "place": "Stranger Pond Tuggeranong, ACT, Australia",
-    "date": "2021-09-10"
-   },
-   {
-    "id": 158316045,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/158316045/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/158316045/large.jpg",
-    "attribution": "(c) Ashley Anderson, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/95367668",
-    "place": "Melbourne VIC, Australia",
-    "date": "2021-09-19"
-   },
    {
     "id": 333214872,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/333214872/medium.jpeg",
@@ -116,18 +97,28 @@
     "source": "https://www.inaturalist.org/observations/190120369",
     "place": "280 Beach Road, Burwood, Christchurch 8083, New Zealand",
     "date": "2023-11-04"
+   },
+   {
+    "id": 582041141,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/582041141/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/582041141/large.jpg",
+    "attribution": "(c) Sylvan, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/321807945",
+    "place": "Ballarat VIC, Australia",
+    "date": "2025-10-18"
+   },
+   {
+    "id": 246927998,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/246927998/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/246927998/large.jpeg",
+    "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/143929633",
+    "place": "Melbourne VIC, Australia",
+    "date": "2022-11-26"
    }
   ],
-  "hero": {
-   "id": 464046604,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/large.jpg",
-   "attribution": "(c) Kevin Yonando, some rights reserved (CC BY-NC), uploaded by Kevin Yonando",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/464046604",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 464046604,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 464046604,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/large.jpg",
+   "attribution": "(c) Kevin Yonando, some rights reserved (CC BY-NC), uploaded by Kevin Yonando",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/464046604",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2498344,
@@ -228,19 +229,19 @@
    195,
    148
   ],
-  "worldTotal": 882521,
+  "worldTotal": 882734,
   "topCountries": [
    {
     "code": "AU",
-    "count": 678746
+    "count": 678901
    },
    {
     "code": "NZ",
-    "count": 81860
+    "count": 81883
    },
    {
     "code": "NL",
-    "count": 46274
+    "count": 46275
    },
    {
     "code": "BE",
@@ -248,11 +249,11 @@
    },
    {
     "code": "GB",
-    "count": 13049
+    "count": 13059
    },
    {
     "code": "FR",
-    "count": 12603
+    "count": 12606
    },
    {
     "code": "US",
@@ -260,11 +261,11 @@
    },
    {
     "code": "DE",
-    "count": 6118
+    "count": 6124
    },
    {
     "code": "CN",
-    "count": 3567
+    "count": 3575
    },
    {
     "code": "DK",
@@ -272,11 +273,11 @@
    },
    {
     "code": "SE",
-    "count": 3396
+    "count": 3398
    },
    {
     "code": "SG",
-    "count": 1877
+    "count": 1880
    }
   ]
  },
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anatidae",
   "familyKey": 2986,
   "familyDa": "Andefugle",
   "order": "Anseriformes"
- },
- "gbifAt": "2026-11-25T22:22:39.011Z"
+ }
 }

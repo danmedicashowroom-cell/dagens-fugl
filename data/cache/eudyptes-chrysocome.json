@@ -2,7 +2,8 @@
  "key": "eudyptes-chrysocome",
  "name": "Eudyptes chrysocome",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:18.239Z",
+ "fetchedAt": "2026-11-29T03:42:33.985Z",
+ "gbifAt": "2026-11-29T03:42:33.985Z",
  "names": {
   "da": "Springpingvin",
   "en": "Southern Rockhopper Penguin",
@@ -19,33 +20,12 @@
  },
  "inat": {
   "id": 3827,
-  "observations": 797
+  "observations": 838
  },
  "photos": {
-  "male": [
-   {
-    "id": 72559108,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/72559108/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/72559108/large.jpeg",
-    "attribution": "(c) gillbsydney, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/45750705",
-    "place": "Falkland Islands",
-    "date": "2016-11-26"
-   }
-  ],
+  "male": [],
   "female": [],
   "juvenile": [
-   {
-    "id": 251718203,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/251718203/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/251718203/large.jpg",
-    "attribution": "(c) Dan Harville, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/146415335",
-    "place": "Falkland Islands",
-    "date": "2016-01-16"
-   },
    {
     "id": 262304353,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/262304353/medium.jpeg",
@@ -65,18 +45,50 @@
     "source": "https://www.inaturalist.org/observations/150743532",
     "place": "Argentina",
     "date": "2023-03-04"
+   },
+   {
+    "id": 520671602,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/520671602/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/520671602/large.jpg",
+    "attribution": "(c) Annette Green, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/289479442",
+    "place": "FIQQ 1ZZ, Falkland Islands (Islas Malvinas)",
+    "date": "2025-01-20"
    }
   ],
-  "hero": {
-   "id": 112102893,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/112102893/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/112102893/large.jpg",
-   "attribution": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/112102893",
-   "place": null,
-   "date": null
-  },
+  "adult": [
+   {
+    "id": 73293397,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/73293397/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/73293397/large.jpg",
+    "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/46212703",
+    "place": "Cape Shirreff, Livingstone Island, Antarctica",
+    "date": "2008-12-16"
+   },
+   {
+    "id": 575773007,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/575773007/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/575773007/large.jpg",
+    "attribution": "(c) Chris, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/318568308",
+    "place": "Falkland Islands",
+    "date": "2023-02-26"
+   },
+   {
+    "id": 552867292,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/552867292/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/552867292/large.jpg",
+    "attribution": "(c) Hernán Tolosa, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/306566992",
+    "place": "Argentina",
+    "date": "2022-02-02"
+   }
+  ],
   "curated": [
    {
     "id": 112102893,
@@ -118,7 +130,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 112102893,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/112102893/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/112102893/large.jpg",
+   "attribution": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/112102893",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481635,
@@ -137,11 +159,11 @@
    0,
    0
   ],
-  "worldTotal": 5701,
+  "worldTotal": 5725,
   "topCountries": [
    {
     "code": "FK",
-    "count": 3241
+    "count": 3265
    },
    {
     "code": "AR",
@@ -239,13 +261,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:22:50.395Z"
+ }
 }

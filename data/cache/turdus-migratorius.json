@@ -1,8 +1,9 @@
 {
  "key": "turdus-migratorius",
  "name": "Turdus migratorius",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:16:32.867Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-29T03:44:10.414Z",
+ "gbifAt": "2026-11-29T03:44:10.414Z",
  "names": {
   "da": "Vandredrossel",
   "en": "American Robin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12727,
-  "observations": 477805
+  "observations": 479253
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2020-06-20"
    },
    {
-    "id": 81805698,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/81805698/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/81805698/large.jpeg",
-    "attribution": "(c) Ty Sharrow, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/70937610",
-    "place": "Carbon County, PA, USA",
-    "date": "2020-06-30"
-   },
-   {
     "id": 18805738,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/18805738/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/18805738/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/12940657",
     "place": "Old North End, Burlington, VT, USA",
     "date": "2018-05-29"
+   },
+   {
+    "id": 154025853,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/154025853/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/154025853/large.jpg",
+    "attribution": "(c) caroline12421, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/92976401",
+    "place": "Henderson Mill Rd NE, Atlanta, GA, US",
+    "date": "2021-05-12"
    }
   ],
-  "hero": {
-   "id": 34859026,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34859026/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34859026/large.jpg",
-   "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/34859026",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 34859026,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 34859026,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34859026/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34859026/large.jpg",
+   "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/34859026",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9510564,
@@ -228,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 29077889,
+  "worldTotal": 29078813,
   "topCountries": [
    {
     "code": "US",
-    "count": 24044998
+    "count": 24045762
    },
    {
     "code": "CA",
-    "count": 4978712
+    "count": 4978868
    },
    {
     "code": "MX",
-    "count": 49078
+    "count": 49082
    },
    {
     "code": "PM",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Turdidae",
   "familyKey": 5290,
   "familyDa": "Drosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:00.125Z"
+ }
 }

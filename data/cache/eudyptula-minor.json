@@ -2,7 +2,8 @@
  "key": "eudyptula-minor",
  "name": "Eudyptula minor",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:14:43.371Z",
+ "fetchedAt": "2026-11-29T03:41:43.270Z",
+ "gbifAt": "2026-11-29T03:41:43.270Z",
  "names": {
   "da": "Dværgpingvin",
   "en": "Little Penguin",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 3817,
-  "observations": 8278
+  "observations": 8358
  },
  "photos": {
   "male": [
-   {
-    "id": 397590481,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/397590481/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/397590481/large.jpeg",
-    "attribution": "(c) Places for Penguins, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/224334122",
-    "place": "Lyall Bay, Wellington 6022, New Zealand",
-    "date": "2024-06-20"
-   },
    {
     "id": 27234510,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/27234510/medium.jpg",
@@ -42,29 +33,9 @@
     "source": "https://www.inaturalist.org/observations/17842019",
     "place": "St Kilda Breakwater, Victoria, Australia",
     "date": "2014-03-17"
-   },
-   {
-    "id": 308645919,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/308645919/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/308645919/large.jpg",
-    "attribution": "(c) Places for Penguins, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/177458939",
-    "place": "Seatoun, Wellington 6022, New Zealand",
-    "date": "2023-08-09"
    }
   ],
   "female": [
-   {
-    "id": 397591795,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/397591795/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/397591795/large.jpeg",
-    "attribution": "(c) Places for Penguins, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/224334751",
-    "place": "Lyall Bay, Wellington 6022, New Zealand",
-    "date": "2024-06-20"
-   },
    {
     "id": 343061296,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/343061296/medium.jpeg",
@@ -76,58 +47,58 @@
     "date": "2023-10-04"
    },
    {
-    "id": 446162183,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/446162183/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/446162183/large.jpg",
+    "id": 599662569,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/599662569/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599662569/large.jpg",
     "attribution": "(c) Places for Penguins, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/249574000",
+    "source": "https://www.inaturalist.org/observations/330662825",
     "place": "Maupuia, Wellington 6022, New Zealand",
-    "date": "2024-10-27"
+    "date": "2025-11-03"
+   },
+   {
+    "id": 585601998,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/585601998/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/585601998/large.jpg",
+    "attribution": "(c) Vincent BROHA, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/323620108",
+    "place": "Akaroa, Nouvelle-Zélande",
+    "date": "2025-10-28"
    }
   ],
   "juvenile": [
    {
-    "id": 184593275,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/184593275/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184593275/large.jpeg",
-    "attribution": "(c) Bryce van der Heide, some rights reserved (CC BY-NC)",
+    "id": 378202611,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/378202611/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/378202611/large.jpeg",
+    "attribution": "(c) Ina, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/109514990",
-    "place": "Albany, AU-WA, AU",
-    "date": "2022-01-22"
+    "source": "https://www.inaturalist.org/observations/213992879",
+    "place": "Phillip Island, Victoria, Australien",
+    "date": "2011-01-25"
    },
    {
-    "id": 136659050,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/136659050/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/136659050/large.jpeg",
-    "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/83219881",
-    "place": "Summerlands VIC 3922, Australia",
-    "date": "2021-06-15"
+    "id": 171060024,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/171060024/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/171060024/large.jpg",
+    "attribution": "(c) Maddy Gibson, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/102346051",
+    "place": "Mercer Bay, Auckland, NZ",
+    "date": "2021-12-02"
    },
    {
-    "id": 167330512,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/167330512/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/167330512/large.jpg",
-    "attribution": "(c) highlands, some rights reserved (CC BY-NC)",
+    "id": 679701494,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/679701494/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/679701494/large.jpg",
+    "attribution": "(c) xiatao, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/100269663",
-    "place": "Ocean View Parade, Port Taranaki, Taranaki, NZ",
-    "date": "2021-10-29"
+    "source": "https://www.inaturalist.org/observations/371989165",
+    "place": "Saint Helens Rd, Summerlands, VIC, AU",
+    "date": "2024-02-22"
    }
   ],
-  "hero": {
-   "id": 141899752,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/141899752/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/141899752/large.jpg",
-   "attribution": "(c) Alexandre Roux, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/141899752",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 59883080,
@@ -179,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 59883080,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/59883080/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/59883080/large.jpeg",
+   "attribution": "(c) Euan Moore, some rights reserved (CC BY-NC), uploaded by Euan Moore",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/59883080",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481646,
@@ -198,15 +179,15 @@
    0,
    0
   ],
-  "worldTotal": 564687,
+  "worldTotal": 564742,
   "topCountries": [
    {
     "code": "AU",
-    "count": 545501
+    "count": 545522
    },
    {
     "code": "NZ",
-    "count": 18505
+    "count": 18537
    },
    {
     "code": "US",
@@ -300,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:22:44.322Z"
+ }
 }

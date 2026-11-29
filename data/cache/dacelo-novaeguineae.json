@@ -2,7 +2,8 @@
  "key": "dacelo-novaeguineae",
  "name": "Dacelo novaeguineae",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:13:37.795Z",
+ "fetchedAt": "2026-11-29T03:40:23.894Z",
+ "gbifAt": "2026-11-29T03:40:23.894Z",
  "names": {
   "da": "Latterfugl",
   "en": "Laughing Kookaburra",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 2413,
-  "observations": 52561
+  "observations": 53115
  },
  "photos": {
   "male": [
-   {
-    "id": 83556099,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/83556099/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/83556099/large.jpeg",
-    "attribution": "(c) Reiner Richter, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/52556441",
-    "place": "Sherbrooke Forest, Kallista VIC, Australia",
-    "date": "2020-07-09"
-   },
    {
     "id": 426639454,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/426639454/medium.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/389936701",
     "place": "William St near Mons Rd, Buderim QLD 4556, Australia",
     "date": "2026-08-10"
+   },
+   {
+    "id": 597627366,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/597627366/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/597627366/large.jpg",
+    "attribution": "(c) Brian Hughes, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/329666906",
+    "place": "Coolangatta NSW 2535, Australia",
+    "date": "2025-12-05"
    }
   ],
   "female": [
@@ -66,24 +67,24 @@
     "date": "2024-01-25"
    },
    {
-    "id": 652039914,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/652039914/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/652039914/large.jpg",
-    "attribution": "(c) Sum_Mer, some rights reserved (CC BY-NC)",
+    "id": 277718646,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/277718646/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/277718646/large.jpg",
+    "attribution": "(c) Nick, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/357491226",
-    "place": "New South Wales, AU",
-    "date": "2026-04-27"
+    "source": "https://www.inaturalist.org/observations/160702877",
+    "place": "Bottle Tree Cr, Mount Cotton, QLD, AU",
+    "date": "2023-03-25"
    },
    {
-    "id": 281622357,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/281622357/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/281622357/large.jpg",
-    "attribution": "(c) jimchurches, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/162853969",
-    "place": "Paddys River ACT 2620, Australia",
-    "date": "2023-05-21"
+    "id": 361223355,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/361223355/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/361223355/large.jpeg",
+    "attribution": "(c) Siobhan, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/204366330",
+    "place": "Vaucluse NSW 2030, Australia",
+    "date": "2024-03-29"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2023-12-01"
    }
   ],
-  "hero": {
-   "id": 533737970,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/533737970/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/533737970/large.jpg",
-   "attribution": "(c) Elliot Blythman, some rights reserved (CC BY-NC), uploaded by Elliot Blythman",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/533737970",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 533737970,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 533737970,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/533737970/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/533737970/large.jpg",
+   "attribution": "(c) Elliot Blythman, some rights reserved (CC BY-NC), uploaded by Elliot Blythman",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/533737970",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475648,
@@ -218,15 +219,15 @@
    0,
    1
   ],
-  "worldTotal": 1369994,
+  "worldTotal": 1370650,
   "topCountries": [
    {
     "code": "AU",
-    "count": 1368484
+    "count": 1369136
    },
    {
     "code": "NZ",
-    "count": 621
+    "count": 622
    },
    {
     "code": "BE",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Alcedinidae",
   "familyKey": 2984,
   "familyDa": "Isfugle",
   "order": "Coraciiformes"
- },
- "gbifAt": "2026-11-25T22:22:35.163Z"
+ }
 }

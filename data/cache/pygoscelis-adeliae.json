@@ -2,7 +2,8 @@
  "key": "pygoscelis-adeliae",
  "name": "Pygoscelis adeliae",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:00.019Z",
+ "fetchedAt": "2026-11-29T03:42:11.448Z",
+ "gbifAt": "2026-11-29T03:42:11.448Z",
  "names": {
   "da": "Adeliepingvin",
   "en": "Adelie penguin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3810,
-  "observations": 2372
+  "observations": 2426
  },
  "photos": {
   "male": [
@@ -78,16 +79,6 @@
     "date": "2023-02-01"
    }
   ],
-  "hero": {
-   "id": 49209619,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/49209619/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/49209619/large.jpg",
-   "attribution": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/49209619",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 49209619,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 49209619,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/49209619/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/49209619/large.jpg",
+   "attribution": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/49209619",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481663,
@@ -178,11 +179,11 @@
    0,
    0
   ],
-  "worldTotal": 196990,
+  "worldTotal": 196999,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 196015
+    "count": 196023
    },
    {
     "code": "AU",
@@ -194,7 +195,7 @@
    },
    {
     "code": "GS",
-    "count": 47
+    "count": 48
    },
    {
     "code": "AR",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:22:46.190Z"
+ }
 }

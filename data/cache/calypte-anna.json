@@ -2,7 +2,8 @@
  "key": "calypte-anna",
  "name": "Calypte anna",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:16:48.526Z",
+ "fetchedAt": "2026-11-29T03:44:43.350Z",
+ "gbifAt": "2026-11-29T03:44:43.350Z",
  "names": {
   "da": "Annas Kolibri",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6317,
-  "observations": 133194
+  "observations": 133869
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2019-02-09"
    },
    {
-    "id": 266157397,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/266157397/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/266157397/large.jpg",
-    "attribution": "(c) MinewsZelda, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/154058188",
-    "place": "Union Bay Natural Area, Seattle, WA, US",
-    "date": "2023-04-04"
+    "id": 45383186,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/45383186/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/45383186/large.jpeg",
+    "attribution": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/29090289",
+    "place": "Sierra Azul Open Space Preserve, CA, USA",
+    "date": "2019-05-25"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2025-05-02"
    },
    {
-    "id": 260099769,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260099769/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260099769/large.jpeg",
-    "attribution": "(c) Ethan, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/150801403",
-    "place": "Oakland",
-    "date": "2023-03-07"
+    "id": 365387928,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/365387928/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/365387928/large.jpg",
+    "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/206620840",
+    "place": "West Side, Vancouver, BC, Canada",
+    "date": "2024-04-10"
    }
   ],
-  "hero": {
-   "id": 85724236,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/85724236/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/85724236/large.jpeg",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/85724236",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 85724236,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 85724236,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/85724236/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/85724236/large.jpeg",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/85724236",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2476674,
@@ -228,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 4622047,
+  "worldTotal": 4622336,
   "topCountries": [
    {
     "code": "US",
-    "count": 4144988
+    "count": 4145238
    },
    {
     "code": "CA",
-    "count": 460285
+    "count": 460323
    },
    {
     "code": "MX",
-    "count": 16492
+    "count": 16493
    },
    {
     "code": "ZZ",
@@ -302,13 +303,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Trochilidae",
   "familyKey": 5289,
   "familyDa": null,
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-25T22:23:02.882Z"
+ }
 }

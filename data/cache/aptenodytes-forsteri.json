@@ -2,7 +2,8 @@
  "key": "aptenodytes-forsteri",
  "name": "Aptenodytes forsteri",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:14:48.346Z",
+ "fetchedAt": "2026-11-29T03:41:51.020Z",
+ "gbifAt": "2026-11-29T03:41:51.020Z",
  "names": {
   "da": "Kejserpingvin",
   "en": "Emperor Penguin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3820,
-  "observations": 653
+  "observations": 672
  },
  "photos": {
   "male": [
@@ -37,11 +38,11 @@
   "female": [],
   "juvenile": [
    {
-    "id": 251293817,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/251293817/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/251293817/large.jpg",
-    "attribution": "(c) mattward, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
+    "id": 251293867,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/251293867/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/251293867/large.jpg",
+    "attribution": "(c) mattward, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/observations/146195342",
     "place": "New Zealand",
     "date": "2011-06-22"
@@ -67,16 +68,6 @@
     "date": "2019-05-25"
    }
   ],
-  "hero": {
-   "id": 66287203,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/66287203/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/66287203/large.jpeg",
-   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC), uploaded by M. A. Naturalist",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/66287203",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 66287203,
@@ -128,7 +119,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 66287203,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/66287203/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/66287203/large.jpeg",
+   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC), uploaded by M. A. Naturalist",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/66287203",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481661,
@@ -147,11 +148,11 @@
    0,
    0
   ],
-  "worldTotal": 132280,
+  "worldTotal": 132306,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 108660
+    "count": 108685
    },
    {
     "code": "HM",
@@ -249,13 +250,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:22:45.182Z"
+ }
 }

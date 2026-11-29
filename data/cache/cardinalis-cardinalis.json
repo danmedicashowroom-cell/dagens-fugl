@@ -2,7 +2,8 @@
  "key": "cardinalis-cardinalis",
  "name": "Cardinalis cardinalis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:16:16.073Z",
+ "fetchedAt": "2026-11-29T03:43:47.827Z",
+ "gbifAt": "2026-11-29T03:43:47.827Z",
  "names": {
   "da": "Rød Kardinal",
   "en": "Northern Cardinal",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9083,
-  "observations": 397713
+  "observations": 399409
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 14829351,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/14829351/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/14829351/large.jpg",
-    "attribution": "(c) John Beetham, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/10629909",
-    "place": "Highland Park, NJ",
-    "date": "2014-08-27"
-   },
-   {
     "id": 241472283,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/241472283/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/241472283/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/43802874",
     "place": "Chattahoochee-Oconee National Forests, Blairsville, GA, US",
     "date": "2020-04-03"
+   },
+   {
+    "id": 458576931,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/458576931/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/458576931/large.jpg",
+    "attribution": "(c) Stella Tea, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/255840938",
+    "place": "Font Hill Park, Ellicott City, MD 21042, USA",
+    "date": "2024-12-21"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2026-06-03"
    }
   ],
-  "hero": {
-   "id": 189434971,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/189434971/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/189434971/large.jpg",
-   "attribution": "(c) Laura Keene, some rights reserved (CC BY-NC), uploaded by Laura Keene",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/189434971",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 189434971,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 189434971,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/189434971/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/189434971/large.jpg",
+   "attribution": "(c) Laura Keene, some rights reserved (CC BY-NC), uploaded by Laura Keene",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/189434971",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2490384,
@@ -198,19 +199,19 @@
    0,
    1
   ],
-  "worldTotal": 27402016,
+  "worldTotal": 27402880,
   "topCountries": [
    {
     "code": "US",
-    "count": 25076193
+    "count": 25076943
    },
    {
     "code": "CA",
-    "count": 2246129
+    "count": 2246224
    },
    {
     "code": "MX",
-    "count": 60720
+    "count": 60735
    },
    {
     "code": "BM",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cardinalidae",
   "familyKey": 9285,
   "familyDa": "Kardinaler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:56.066Z"
+ }
 }

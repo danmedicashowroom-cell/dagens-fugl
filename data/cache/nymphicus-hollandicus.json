@@ -2,7 +2,8 @@
  "key": "nymphicus-hollandicus",
  "name": "Nymphicus hollandicus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:13:21.484Z",
+ "fetchedAt": "2026-11-29T03:39:55.406Z",
+ "gbifAt": "2026-11-29T03:39:55.406Z",
  "names": {
   "da": "Nymfeparakit",
   "en": "Cockatiel",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 116993,
-  "observations": 6787
+  "observations": 6882
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2025-01-07"
    }
   ],
-  "hero": {
-   "id": 260517157,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260517157/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260517157/large.jpg",
-   "attribution": "(c) Steve Murray, some rights reserved (CC BY-NC), uploaded by Steve Murray",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/260517157",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 260517157,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 260517157,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260517157/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260517157/large.jpg",
+   "attribution": "(c) Steve Murray, some rights reserved (CC BY-NC), uploaded by Steve Murray",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/260517157",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2479977,
@@ -218,15 +219,15 @@
    6,
    1
   ],
-  "worldTotal": 116422,
+  "worldTotal": 116442,
   "topCountries": [
    {
     "code": "AU",
-    "count": 109836
+    "count": 109852
    },
    {
     "code": "US",
-    "count": 1179
+    "count": 1180
    },
    {
     "code": "BE",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Psittacidae",
   "familyKey": 9340,
   "familyDa": "Kakaduer & papegøjer",
   "order": "Psittaciformes"
- },
- "gbifAt": "2026-11-25T22:22:33.554Z"
+ }
 }

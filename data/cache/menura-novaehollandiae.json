@@ -2,7 +2,8 @@
  "key": "menura-novaehollandiae",
  "name": "Menura novaehollandiae",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:13:43.401Z",
+ "fetchedAt": "2026-11-29T03:40:29.477Z",
+ "gbifAt": "2026-11-29T03:40:29.477Z",
  "names": {
   "da": "Pragtlyrehale",
   "en": "Superb Lyrebird",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12700,
-  "observations": 6758
+  "observations": 6814
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 559260433,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/559260433/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/559260433/large.jpg",
-    "attribution": "(c) matthewlh, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/309892579",
-    "place": "Bega Valley, AU-NS, AU",
-    "date": "2025-08-24"
-   },
-   {
     "id": 479209407,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/479209407/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/479209407/large.jpeg",
@@ -84,18 +75,28 @@
     "source": "https://www.inaturalist.org/observations/172950005",
     "place": "Morton National Park, Bundanoon, NSW, AU",
     "date": "2023-07-14"
+   },
+   {
+    "id": 77591670,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/77591670/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/77591670/large.jpg",
+    "attribution": "(c) Brett Vercoe, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/48887831",
+    "place": "Fernbrook NSW 2453, Australia",
+    "date": "2020-06-05"
    }
   ],
   "juvenile": [
    {
-    "id": 38321009,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/38321009/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/38321009/large.jpeg",
-    "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/24778424",
-    "place": "Gaffneys Creek VIC 3723, Australia",
-    "date": "2010-09-18"
+    "id": 603848426,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/603848426/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/603848426/large.jpg",
+    "attribution": "(c) Roseanna, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/332699674",
+    "place": "Hornsby NSW 2077, Australia",
+    "date": "2025-12-30"
    },
    {
     "id": 463464045,
@@ -108,26 +109,16 @@
     "date": "2025-01-13"
    },
    {
-    "id": 603848426,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/603848426/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/603848426/large.jpg",
-    "attribution": "(c) Roseanna, some rights reserved (CC BY-NC)",
+    "id": 458032123,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/458032123/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/458032123/large.jpeg",
+    "attribution": "(c) Nathanael Green, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/332699674",
-    "place": "Hornsby NSW 2077, Australia",
-    "date": "2025-12-30"
+    "source": "https://www.inaturalist.org/observations/255574059",
+    "place": "Gibraltar Range NSW 2370, Australia",
+    "date": "2024-12-18"
    }
   ],
-  "hero": {
-   "id": 204606779,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/204606779/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/204606779/large.jpeg",
-   "attribution": "(c) pdubbin, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/204606779",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 204606779,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 204606779,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/204606779/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/204606779/large.jpeg",
+   "attribution": "(c) pdubbin, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/204606779",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2488980,
@@ -228,11 +229,11 @@
    0,
    0
   ],
-  "worldTotal": 150675,
+  "worldTotal": 153257,
   "topCountries": [
    {
     "code": "AU",
-    "count": 150548
+    "count": 153131
    },
    {
     "code": "ZZ",
@@ -302,13 +303,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Menuridae",
   "familyKey": 5253,
   "familyDa": "Lyrehaler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:36.171Z"
+ }
 }

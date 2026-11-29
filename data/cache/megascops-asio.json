@@ -2,7 +2,8 @@
  "key": "megascops-asio",
  "name": "Megascops asio",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:25.723Z",
+ "fetchedAt": "2026-11-29T03:45:36.409Z",
+ "gbifAt": "2026-11-29T03:45:36.409Z",
  "names": {
   "da": "Østamerikansk Dværghornugle",
   "en": "Eastern Screech Owl",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 19765,
-  "observations": 27132
+  "observations": 27298
  },
  "photos": {
   "male": [
@@ -34,24 +35,24 @@
     "date": "2026-06-13"
    },
    {
-    "id": 255603642,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/255603642/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/255603642/large.jpeg",
-    "attribution": "(c) Carol Mackey Shaffer, some rights reserved (CC BY-NC)",
+    "id": 60074981,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/60074981/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/60074981/large.jpg",
+    "attribution": "(c) Andy Jones, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/148428808",
-    "place": "North Central, Carrollton, TX, USA",
-    "date": "2023-02-09"
+    "source": "https://www.inaturalist.org/observations/37845149",
+    "place": "Ohio, US",
+    "date": "2020-01-22"
    },
    {
-    "id": 657047211,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/657047211/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/657047211/large.jpg",
-    "attribution": "(c) jrsweet, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/360088208",
-    "place": "Mustoe, VA 24465, USA",
-    "date": "2026-05-02"
+    "id": 367979045,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/367979045/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/367979045/large.jpeg",
+    "attribution": "(c) Debra Hendricks, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/208003038",
+    "place": "Dripping Springs, TX, USA",
+    "date": "2024-04-16"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2021-05-20"
    }
   ],
-  "hero": {
-   "id": 5651,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5651/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5651/large.jpg",
-   "attribution": "(c) Michael Hodge, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/5651",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 62853099,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 62853099,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/62853099/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/62853099/large.jpg",
+   "attribution": "(c) Joanne Muis Redwood, some rights reserved (CC BY-NC), uploaded by Joanne Muis Redwood",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/62853099",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2497415,
@@ -198,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 471539,
+  "worldTotal": 471611,
   "topCountries": [
    {
     "code": "US",
-    "count": 418638
+    "count": 418694
    },
    {
     "code": "CA",
-    "count": 51251
+    "count": 51267
    },
    {
     "code": "MX",
@@ -296,13 +297,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Strigidae",
   "familyKey": 9348,
   "familyDa": "Egentlige ugler",
   "order": "Strigiformes"
- },
- "gbifAt": "2026-11-25T22:23:08.104Z"
+ }
 }

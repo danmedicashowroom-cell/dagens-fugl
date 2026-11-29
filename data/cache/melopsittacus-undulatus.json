@@ -2,7 +2,8 @@
  "key": "melopsittacus-undulatus",
  "name": "Melopsittacus undulatus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:13:26.960Z",
+ "fetchedAt": "2026-11-29T03:40:04.754Z",
+ "gbifAt": "2026-11-29T03:40:04.754Z",
  "names": {
   "da": "Undulat",
   "en": "Budgerigar",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 19339,
-  "observations": 12379
+  "observations": 12591
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 111818989,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/111818989/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111818989/large.jpeg",
-    "attribution": "(c) isobar, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/68975495",
-    "place": "08250 San Juan de Torruella, Barcelona, España",
-    "date": "2021-01-31"
-   },
-   {
     "id": 722980970,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/722980970/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/722980970/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/81916825",
     "place": "Wireless Rd",
     "date": "2021-06-06"
+   },
+   {
+    "id": 223128481,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/223128481/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/223128481/large.jpeg",
+    "attribution": "(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/131142290",
+    "place": "Kasetsart University",
+    "date": "2020-08-18"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2024-07-09"
    }
   ],
-  "hero": {
-   "id": 66388650,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/66388650/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/66388650/large.jpg",
-   "attribution": "(c) Joseph j7uy5, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/66388650",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 250803004,
@@ -199,11 +190,21 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 250803004,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/250803004/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/250803004/large.jpg",
+   "attribution": "(c) Sandy Horne, some rights reserved (CC BY-NC), uploaded by Sandy Horne",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/250803004",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2479798,
-  "dkTotal": 403,
+  "dkTotal": 404,
   "dkMonths": [
    9,
    11,
@@ -212,21 +213,21 @@
    22,
    41,
    73,
-   83,
+   84,
    52,
    50,
    9,
    4
   ],
-  "worldTotal": 115081,
+  "worldTotal": 115091,
   "topCountries": [
    {
     "code": "AU",
-    "count": 101899
+    "count": 101915
    },
    {
     "code": "US",
-    "count": 5287
+    "count": 5288
    },
    {
     "code": "BE",
@@ -234,7 +235,7 @@
    },
    {
     "code": "TW",
-    "count": 498
+    "count": 499
    },
    {
     "code": "CA",
@@ -246,7 +247,7 @@
    },
    {
     "code": "DK",
-    "count": 403
+    "count": 404
    },
    {
     "code": "NL",
@@ -258,11 +259,11 @@
    },
    {
     "code": "DE",
-    "count": 335
+    "count": 312
    },
    {
     "code": "MX",
-    "count": 285
+    "count": 291
    },
    {
     "code": "PT",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Psittacidae",
   "familyKey": 9340,
   "familyDa": "Kakaduer & papegøjer",
   "order": "Psittaciformes"
- },
- "gbifAt": "2026-11-25T22:22:34.214Z"
+ }
 }

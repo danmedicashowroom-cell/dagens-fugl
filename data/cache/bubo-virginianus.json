@@ -2,7 +2,8 @@
  "key": "bubo-virginianus",
  "name": "Bubo virginianus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:20.768Z",
+ "fetchedAt": "2026-11-29T03:45:30.582Z",
+ "gbifAt": "2026-11-29T03:45:30.582Z",
  "names": {
   "da": "Amerikansk Stor Hornugle",
   "en": "Great Horned Owl",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 20044,
-  "observations": 95736
+  "observations": 96206
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2019-07-09"
    }
   ],
-  "hero": {
-   "id": 14549085,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/14549085/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/14549085/large.jpg",
-   "attribution": "(c) Paul G. Johnson, some rights reserved (CC BY-NC-SA), uploaded by Paul G. Johnson",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/14549085",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 34757142,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 34757142,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34757142/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34757142/large.jpg",
+   "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/34757142",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5959118,
@@ -188,23 +189,23 @@
    0,
    0
   ],
-  "worldTotal": 1553714,
+  "worldTotal": 1553954,
   "topCountries": [
    {
     "code": "US",
-    "count": 1366376
+    "count": 1366608
    },
    {
     "code": "CA",
-    "count": 159784
+    "count": 159815
    },
    {
     "code": "MX",
-    "count": 10067
+    "count": 10072
    },
    {
     "code": "BR",
-    "count": 4859
+    "count": 4855
    },
    {
     "code": "AR",
@@ -216,11 +217,11 @@
    },
    {
     "code": "CO",
-    "count": 1028
+    "count": 1018
    },
    {
     "code": "EC",
-    "count": 981
+    "count": 967
    },
    {
     "code": "UY",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Strigidae",
   "familyKey": 9348,
   "familyDa": "Egentlige ugler",
   "order": "Strigiformes"
- },
- "gbifAt": "2026-11-25T22:23:07.449Z"
+ }
 }

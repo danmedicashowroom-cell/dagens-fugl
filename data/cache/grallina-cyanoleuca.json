@@ -2,7 +2,8 @@
  "key": "grallina-cyanoleuca",
  "name": "Grallina cyanoleuca",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:49.164Z",
+ "fetchedAt": "2026-11-29T03:43:17.331Z",
+ "gbifAt": "2026-11-29T03:43:17.331Z",
  "names": {
   "da": "Skadelærke",
   "en": "Magpie-lark",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 8583,
-  "observations": 31808
+  "observations": 32148
  },
  "photos": {
   "male": [
@@ -34,6 +35,16 @@
     "date": "2020-02-19"
    },
    {
+    "id": 760872330,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/760872330/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/760872330/large.jpg",
+    "attribution": "(c) pat_jones, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/413411758",
+    "place": "Sydney St, Mackay, QLD, AU",
+    "date": "2026-11-07"
+   },
+   {
     "id": 111470277,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/111470277/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111470277/large.jpeg",
@@ -42,16 +53,6 @@
     "source": "https://www.inaturalist.org/observations/68788050",
     "place": "South Bank, South Brisbane QLD, Australia",
     "date": "2021-01-29"
-   },
-   {
-    "id": 265232952,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/265232952/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/265232952/large.jpg",
-    "attribution": "(c) David C. Simon, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/153557214",
-    "place": "Pitt Town Nature Reserve NSW 2756, Australia",
-    "date": "2023-04-05"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2025-02-01"
    }
   ],
-  "hero": {
-   "id": 327577276,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/327577276/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/327577276/large.jpg",
-   "attribution": "(c) Thomas Jaeger, some rights reserved (CC BY), uploaded by Thomas Jaeger",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/327577276",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 327577276,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 327577276,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/327577276/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/327577276/large.jpg",
+   "attribution": "(c) Thomas Jaeger, some rights reserved (CC BY), uploaded by Thomas Jaeger",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/327577276",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2486655,
@@ -218,11 +219,11 @@
    0,
    0
   ],
-  "worldTotal": 2129177,
+  "worldTotal": 2129410,
   "topCountries": [
    {
     "code": "AU",
-    "count": 2128848
+    "count": 2129081
    },
    {
     "code": "PG",
@@ -308,13 +309,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Monarchidae",
   "familyKey": 5256,
   "familyDa": "Monarkfluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:53.163Z"
+ }
 }

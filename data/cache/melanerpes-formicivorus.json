@@ -2,7 +2,8 @@
  "key": "melanerpes-formicivorus",
  "name": "Melanerpes formicivorus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:42.500Z",
+ "fetchedAt": "2026-11-29T03:45:56.804Z",
+ "gbifAt": "2026-11-29T03:45:56.804Z",
  "names": {
   "da": "Agernspætte",
   "en": "Acorn Woodpecker",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 18209,
-  "observations": 71872
+  "observations": 72257
  },
  "photos": {
   "male": [
-   {
-    "id": 91135327,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/91135327/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/91135327/large.jpeg",
-    "attribution": "(c) Jess, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/57150356",
-    "place": "Mira Monte, CA, USA",
-    "date": "2020-08-21"
-   },
    {
     "id": 67528556,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/67528556/medium.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/251753148",
     "place": "San Diego County, CA, USA",
     "date": "2024-11-03"
+   },
+   {
+    "id": 723281194,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/723281194/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/723281194/large.jpg",
+    "attribution": "(c) Steve Kaye, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/394526110",
+    "place": "Felicita Cnty Pk, 742 Clarence Ln, Escondido, CA 92029, USA",
+    "date": "2026-08-24"
    }
   ],
   "female": [
@@ -76,14 +77,14 @@
     "date": "2024-04-12"
    },
    {
-    "id": 469239993,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/469239993/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/469239993/large.jpeg",
-    "attribution": "(c) Lauren Glevanik, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/261214571",
-    "place": "Santa Barbara County, CA, USA",
-    "date": "2025-02-09"
+    "id": 468471697,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/468471697/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/468471697/large.jpg",
+    "attribution": "(c) Derek Spencer, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/260827450",
+    "place": "Salento, Quindio, Colombia",
+    "date": "2025-01-21"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-08-03"
    }
   ],
-  "hero": {
-   "id": 3085,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3085/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3085/large.jpg",
-   "attribution": "(c) Dmitry Mozzherin, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/3085",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 3085,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 3085,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3085/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3085/large.jpg",
+   "attribution": "(c) Dmitry Mozzherin, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/3085",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2478133,
@@ -208,27 +209,27 @@
    0,
    0
   ],
-  "worldTotal": 1665126,
+  "worldTotal": 1665344,
   "topCountries": [
    {
     "code": "US",
-    "count": 1493568
+    "count": 1493748
    },
    {
     "code": "MX",
-    "count": 50290
+    "count": 50311
    },
    {
     "code": "CO",
-    "count": 45276
+    "count": 45281
    },
    {
     "code": "CR",
-    "count": 27270
+    "count": 27280
    },
    {
     "code": "GT",
-    "count": 19348
+    "count": 19350
    },
    {
     "code": "BZ",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Picidae",
   "familyKey": 9333,
   "familyDa": "Spætter",
   "order": "Piciformes"
- },
- "gbifAt": "2026-11-25T22:23:10.614Z"
+ }
 }

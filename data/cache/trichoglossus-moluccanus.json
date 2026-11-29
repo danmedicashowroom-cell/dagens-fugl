@@ -2,7 +2,8 @@
  "key": "trichoglossus-moluccanus",
  "name": "Trichoglossus moluccanus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:13:32.550Z",
+ "fetchedAt": "2026-11-29T03:40:16.681Z",
+ "gbifAt": "2026-11-29T03:40:16.681Z",
  "names": {
   "da": "Regnbuelori",
   "en": "Rainbow Lorikeet",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 980095,
-  "observations": 44611
+  "observations": 45008
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2017-01-28"
    }
   ],
-  "hero": {
-   "id": 49571056,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/49571056/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/49571056/large.jpg",
-   "attribution": "(c) Andrew Allen, some rights reserved (CC BY), uploaded by Andrew Allen",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/49571056",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 49571056,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 49571056,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/49571056/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/49571056/large.jpg",
+   "attribution": "(c) Andrew Allen, some rights reserved (CC BY), uploaded by Andrew Allen",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/49571056",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 6170530,
@@ -228,11 +229,11 @@
    0,
    0
   ],
-  "worldTotal": 1684536,
+  "worldTotal": 1684843,
   "topCountries": [
    {
     "code": "AU",
-    "count": 1683575
+    "count": 1683879
    },
    {
     "code": "PG",
@@ -240,7 +241,7 @@
    },
    {
     "code": "NZ",
-    "count": 117
+    "count": 118
    },
    {
     "code": "US",
@@ -282,13 +283,13 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Psittacidae",
   "familyKey": 9340,
   "familyDa": "Kakaduer & papegøjer",
   "order": "Psittaciformes"
- },
- "gbifAt": "2026-11-25T22:22:34.658Z"
+ }
 }

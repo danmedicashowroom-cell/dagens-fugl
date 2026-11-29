@@ -2,7 +2,8 @@
  "key": "podargus-strigoides",
  "name": "Podargus strigoides",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:14:22.484Z",
+ "fetchedAt": "2026-11-29T03:41:19.052Z",
+ "gbifAt": "2026-11-29T03:41:19.052Z",
  "names": {
   "da": "Australsk Frømund",
   "en": "Tawny Frogmouth",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 19721,
-  "observations": 30937
+  "observations": 31308
  },
  "photos": {
   "male": [
@@ -66,24 +67,24 @@
     "date": "2023-06-24"
    },
    {
-    "id": 266776804,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/266776804/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/266776804/large.jpg",
-    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/154396854",
-    "place": "Pinkerton Plains SA 5400, Australia",
-    "date": "2020-03-01"
+    "id": 489646770,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/489646770/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/489646770/large.jpg",
+    "attribution": "(c) Jasmine Zeleny, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/272170588",
+    "place": "Brisbane QLD, Australia",
+    "date": "2025-04-20"
    },
    {
-    "id": 270906558,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/270906558/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/270906558/large.jpg",
-    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/156654691",
-    "place": "Lyons Rd, Hope Valley, SA, AU",
-    "date": "2023-04-26"
+    "id": 456686450,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/456686450/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/456686450/large.jpeg",
+    "attribution": "(c) A.J. Anderson, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/254902559",
+    "place": "North Lake bushland, Perth WA, Australia",
+    "date": "2020-04-23"
    }
   ],
   "juvenile": [
@@ -98,16 +99,6 @@
     "date": "2020-11-21"
    },
    {
-    "id": 102845792,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/102845792/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/102845792/large.jpeg",
-    "attribution": "(c) caliologist, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/64017682",
-    "place": "Bombah Point NSW 2423, Australia",
-    "date": "2020-10-31"
-   },
-   {
     "id": 54139413,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/54139413/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/54139413/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/34401865",
     "place": "Hyslop Street, Moorooka, QLD, AU",
     "date": "2019-10-05"
+   },
+   {
+    "id": 56155316,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/56155316/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/56155316/large.jpeg",
+    "attribution": "(c) Jack Morgan, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/35601833",
+    "place": "New South Wales, AU",
+    "date": "2019-11-12"
    }
   ],
-  "hero": {
-   "id": 29852544,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29852544/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29852544/large.jpeg",
-   "attribution": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/29852544",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 29852544,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 29852544,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29852544/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29852544/large.jpeg",
+   "attribution": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/29852544",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2497109,
@@ -198,11 +199,11 @@
    0,
    0
   ],
-  "worldTotal": 231982,
+  "worldTotal": 232229,
   "topCountries": [
    {
     "code": "AU",
-    "count": 231525
+    "count": 231774
    },
    {
     "code": "US",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Podargidae",
   "familyKey": 9337,
   "familyDa": "Frømunde",
   "order": "Caprimulgiformes"
- },
- "gbifAt": "2026-11-25T22:22:42.242Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "pygoscelis-antarcticus",
  "name": "Pygoscelis antarcticus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:15:13.437Z",
+ "fetchedAt": "2026-11-29T03:42:27.892Z",
+ "gbifAt": "2026-11-29T03:42:27.892Z",
  "names": {
   "da": "Rempingvin",
   "en": "Chinstrap Penguin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 54549,
-  "observations": 2148
+  "observations": 2199
  },
  "photos": {
   "male": [],
@@ -88,16 +89,6 @@
     "date": "2019-02-23"
    }
   ],
-  "hero": {
-   "id": 67003315,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/67003315/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/67003315/large.jpg",
-   "attribution": "(c) Paddy Kemner, some rights reserved (CC BY-NC), uploaded by Paddy Kemner",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/67003315",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 67003315,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 67003315,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/67003315/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/67003315/large.jpg",
+   "attribution": "(c) Paddy Kemner, some rights reserved (CC BY-NC), uploaded by Paddy Kemner",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/67003315",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481664,
@@ -198,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 15420,
+  "worldTotal": 15441,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 13759
+    "count": 13770
    },
    {
     "code": "GS",
-    "count": 1106
+    "count": 1110
    },
    {
     "code": "ZZ",
@@ -237,12 +238,12 @@
     "count": 17
    },
    {
-    "code": "NO",
-    "count": 10
+    "code": "JP",
+    "count": 14
    },
    {
-    "code": "JP",
-    "count": 8
+    "code": "NO",
+    "count": 10
    },
    {
     "code": "CA",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:22:49.630Z"
+ }
 }

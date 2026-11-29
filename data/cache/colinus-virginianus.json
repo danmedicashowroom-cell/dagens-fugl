@@ -2,7 +2,8 @@
  "key": "colinus-virginianus",
  "name": "Colinus virginianus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:17:10.378Z",
+ "fetchedAt": "2026-11-29T03:45:15.092Z",
+ "gbifAt": "2026-11-29T03:45:15.092Z",
  "names": {
   "da": "Bobwhite",
   "en": "Northern Bobwhite",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1280,
-  "observations": 11566
+  "observations": 11607
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2023-08-30"
    }
   ],
-  "hero": {
-   "id": 188718574,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/188718574/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/188718574/large.jpg",
-   "attribution": "(c) Andrej Chudý, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/188718574",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 27586648,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 27586648,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/27586648/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/27586648/large.jpeg",
+   "attribution": "(c) El Chivizcoyo, some rights reserved (CC BY-NC), uploaded by El Chivizcoyo",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/27586648",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9791464,
@@ -178,19 +179,19 @@
    0,
    0
   ],
-  "worldTotal": 476030,
+  "worldTotal": 476068,
   "topCountries": [
    {
     "code": "US",
-    "count": 458989
+    "count": 459017
    },
    {
     "code": "MX",
-    "count": 10075
+    "count": 10076
    },
    {
     "code": "CU",
-    "count": 1997
+    "count": 1998
    },
    {
     "code": "CA",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Odontophoridae",
   "familyKey": 9325,
   "familyDa": "Tandvagtler",
   "order": "Galliformes"
- },
- "gbifAt": "2026-11-25T22:23:05.968Z"
+ }
 }
