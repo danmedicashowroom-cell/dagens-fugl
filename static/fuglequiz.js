@@ -89,7 +89,6 @@
     if (!kind || kind === 'begge') return all;
     return all.filter(function (x) { return x.kind === kind; });
   }
-  function kindLabel(sp, x) { return x.kind === 'kald' ? 'Kald' : x.kind === 'sang' ? (sp.pas ? 'Sang' : 'Stemme') : ''; }
   function photoOf(sp, lv) {
     var ok = sp.p.filter(function (p) { return lv >= 3 || !p.j; });
     return pick(ok.length ? ok : sp.p);
@@ -166,12 +165,15 @@
     var h = $('fq-q');
     if (q.t === 'foto') {
       h.textContent = 'Hvilken fugl er det?';
+      if (q.photo.dr && DRAGT[q.photo.dr]) media.appendChild(el('p', 'fq-kind', DRAGT[q.photo.dr]));
       if (q.lydFejl) media.appendChild(el('p', 'fq-note', 'Lyden kunne ikke hentes, så her er et billede i stedet. Fejlen er meldt.'));
       var fr = el('div', 'fq-photo'); var img = el('img'); img.src = q.photo.u; img.alt = 'Fuglen du skal gætte'; fr.appendChild(img);
       media.appendChild(fr); media.appendChild(credit(q.photo, false));
     } else if (q.t === 'lyd') {
-      h.textContent = q.snd.kind === 'kald' ? 'Hvilken fugl kalder?' : q.snd.kind === 'sang' && q.sp.pas ? 'Hvilken fugl synger?' : 'Hvilken fugl er det, du hører?';
-      var kl = kindLabel(q.sp, q.snd); if (kl) media.appendChild(el('p', 'fq-kind', kl));
+      // Overskrift og mærkat ud fra xeno-cantos egen lydtype (oversat til dansk)
+      var ty = q.snd.ty || '';
+      h.textContent = /sang/.test(ty) && !/kald/.test(ty) ? 'Hvilken fugl synger?' : /kald/.test(ty) && !/sang/.test(ty) ? 'Hvilken fugl kalder?' : 'Hvilken fugl er det, du hører?';
+      if (ty) media.appendChild(el('p', 'fq-kind', ty.charAt(0).toUpperCase() + ty.slice(1)));
       var box = el('div', 'fq-sound');
       var pl = el('div', 'player'); pl.setAttribute('data-player', '');
       var pb = el('button', 'play'); pb.type = 'button'; pb.setAttribute('aria-label', 'Afspil lyden');
@@ -203,6 +205,7 @@
         var im = el('img'); im.src = q.photos[i].u; im.alt = 'Svarmulighed ' + (i + 1); im.loading = 'lazy';
         b.appendChild(im);
         var cap = el('span', 'fq-imgcap', q.photos[i].c.replace(/ · vist som udsnit$/, ''));
+        if (q.photos[i].dr && DRAGT[q.photos[i].dr]) b.dataset.dr = DRAGT[q.photos[i].dr];
         b.appendChild(cap);
         b.addEventListener('click', function () { choose(o, b, grid); });
         b.dataset.k = o.k;
@@ -273,37 +276,51 @@
 
   // Efter svaret: artens kendetegn og – hvis der findes en sammenligning – hvordan den kendes fra den anden art
   function pairOf(a, b) { for (var i = 0; i < PAIRS.length; i++) { var p = PAIRS[i]; if ((p.a === a && p.b === b) || (p.a === b && p.b === a)) return p; } return null; }
+  var DRAGT = { han: 'Han', hun: 'Hun', ungfugl: 'Ungfugl', sommer: 'Sommerdragt', vinter: 'Vinterdragt' };
+  // Teksten efter svaret skal passe til det, man lige har hørt eller set:
+  // lyd → kun om stemmen (og kun om kald, når det var et kald); billede → kun kendetegn for netop den dragt,
+  // og kun når teksten har en kilde. Sammenligninger: lyd-delen ved lyd, udseende-delen ved billeder.
   function learn(q, ok, picked) {
     var sp = q.sp;
     var box = el('div', 'fq-learn');
     var lyd = q.t === 'lyd';
-    var main = lyd ? (sp.st || sp.kt) : (sp.kt || sp.st);
-    if (main) { var p1 = el('p'); p1.appendChild(el('b', null, (lyd && sp.st ? 'Stemme: ' : 'Kendetegn: '))); p1.appendChild(document.createTextNode(main)); box.appendChild(p1); }
+    if (lyd) {
+      var ty = q.snd.ty || '';
+      var kald = /kald/.test(ty) && !/sang/.test(ty), sang = /sang/.test(ty) && !/kald/.test(ty);
+      var sent = (sp.st || '').split(/(?<=[.!?»])\s+(?=[A-ZÆØÅ»])/).filter(function (x) {
+        return kald ? /kald/i.test(x) : sang ? !/kald/i.test(x) : true;
+      });
+      if (sent.length) { var p1 = el('p'); p1.appendChild(el('b', null, kald ? 'Kaldet: ' : sang ? 'Sangen: ' : 'Stemme: ')); p1.appendChild(document.createTextNode(sent.join(' '))); box.appendChild(p1); }
+    } else {
+      var ph = q.t === 'foto' ? q.photo : null;
+      if (q.t === 'navn' && q.opts) for (var n = 0; n < q.opts.length; n++) if (q.opts[n].k === sp.k) ph = q.photos[n];
+      var dk = ph && ph.dr && sp.dk && sp.dk[ph.dr];
+      if (dk) {
+        var p2 = el('p'); p2.appendChild(el('b', null, 'Sådan kendes ' + { han: 'hannen', hun: 'hunnen', ungfugl: 'ungfuglen', sommer: 'sommerdragten', vinter: 'vinterdragten' }[ph.dr] + ': '));
+        p2.appendChild(document.createTextNode(dk.t + ' '));
+        var src = el('a', 'fq-src', 'Kilde: ' + dk.n); src.href = dk.u; src.target = '_blank'; src.rel = 'noopener';
+        p2.appendChild(src); box.appendChild(p2);
+      }
+    }
     var other = picked && picked.k !== sp.k ? picked : null;
+    var part = function (pr) { return pr && (lyd ? pr.lyd : pr.se); };
     var pair = other ? pairOf(sp.k, other.k) : null;
-    if (!pair && q.opts) for (var i = 0; i < q.opts.length && !pair; i++) if (q.opts[i].k !== sp.k && pairOf(sp.k, q.opts[i].k)) { other = q.opts[i]; pair = pairOf(sp.k, other.k); }
+    if (!part(pair)) { pair = null; other = null; }
+    if (!pair && q.opts) for (var i = 0; i < q.opts.length && !pair; i++) if (q.opts[i].k !== sp.k && part(pairOf(sp.k, q.opts[i].k))) { other = q.opts[i]; pair = pairOf(sp.k, other.k); }
     if (pair) {
-      var part = (lyd && pair.lyd) || pair.se || pair.lyd;
+      var pt = part(pair);
       var flip = pair.a !== sp.k;
-      var h = el('p'); h.appendChild(el('b', null, 'Sådan kender du ' + sp.n.toLowerCase() + ' fra ' + other.n.toLowerCase() + ':'));
+      var h = el('p'); h.appendChild(el('b', null, 'Sådan kender du ' + sp.n.toLowerCase() + ' fra ' + other.n.toLowerCase() + (lyd ? ' på lyden:' : ' på udseendet:')));
       box.appendChild(h);
-      if (part.intro) box.appendChild(el('p', null, part.intro));
-      if (part.rows && part.rows.length) {
+      if (pt.intro) box.appendChild(el('p', null, pt.intro));
+      if (pt.rows && pt.rows.length) {
         var tb = el('table', 'fq-cmp'); var hr = el('tr');
         ['', sp.n, other.n].forEach(function (t) { hr.appendChild(el('th', null, t)); }); tb.appendChild(hr);
-        part.rows.forEach(function (r) { var tr = el('tr'); [r[0], flip ? r[2] : r[1], flip ? r[1] : r[2]].forEach(function (t, j) { tr.appendChild(el(j ? 'td' : 'th', null, t)); }); tb.appendChild(tr); });
+        pt.rows.forEach(function (r) { var tr = el('tr'); [r[0], flip ? r[2] : r[1], flip ? r[1] : r[2]].forEach(function (t, j) { tr.appendChild(el(j ? 'td' : 'th', null, t)); }); tb.appendChild(tr); });
         box.appendChild(tb);
       }
       var a = el('a', null, 'Se og hør dem side om side'); a.href = pair.u; a.target = '_blank'; a.rel = 'noopener';
       var pa = el('p'); pa.appendChild(a); box.appendChild(pa);
-    } else {
-      // Artens egen tekst om forveksling: den valgte art først, ellers en af de andre svarmuligheder
-      var fvOf = function (o) { return (sp.fv || []).filter(function (f) { return f.art === o.k; })[0]; };
-      var cand = (picked && picked.k !== sp.k ? [picked] : []).concat((q.opts || []).filter(function (o) { return o.k !== sp.k; }));
-      for (var j = 0; j < cand.length; j++) {
-        var f = fvOf(cand[j]);
-        if (f) { var pf = el('p'); pf.appendChild(el('b', null, 'Forskel fra ' + cand[j].n.toLowerCase() + ': ')); pf.appendChild(document.createTextNode(f.tekst)); box.appendChild(pf); break; }
-      }
     }
     return box.childNodes.length ? box : null;
   }
@@ -339,7 +356,7 @@
       if (b.classList.contains('fq-imgopt')) {
         var sp = byKey(b.dataset.k);
         var lab = el('span', 'fq-imgname');
-        lab.appendChild(el('b', null, sp.n)); lab.appendChild(el('i', null, ' ' + sp.sci));
+        lab.appendChild(el('b', null, sp.n + (b.dataset.dr ? ', ' + b.dataset.dr.toLowerCase() : ''))); lab.appendChild(el('i', null, ' ' + sp.sci));
         b.insertBefore(lab, b.querySelector('.fq-imgcap'));
         b.title = sp.n;
       }

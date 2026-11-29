@@ -1040,11 +1040,27 @@ ${CF_BEACON ? `<li><strong>Cloudflare Web Analytics</strong> (Cloudflare Inc., U
   // Quizzen bruger iNaturalists udvalgte artsfotos (skarpe, hele fuglen); ellers fotos fra artssiden
   function quizPhotos(d) {
     const cur = (homeDD(d).photos?.curated || []).map((ph) => ({ ph, k: 'curated', l: 'Quiz' }));
-    if (cur.length >= 2) return cur.slice(0, 6);
     const seen = new Set(cur.map((x) => x.ph.id));
-    return [...cur, ...shownPhotos(d).filter((x) => x.k !== 'general' && !seen.has(x.ph.id))].slice(0, 4);
+    // Billeder med kendt dragt (iNaturalist-annotation eller Commons-beskrivelse): ét af hver slags
+    const dragt = [];
+    for (const k of ['male', 'female', 'juvenile', 'sommer', 'vinter']) {
+      const x = shownPhotos(d).find((y) => y.k === k && !seen.has(y.ph.id));
+      if (x) { seen.add(x.ph.id); dragt.push(x); }
+    }
+    if (cur.length >= 2) return [...cur.slice(0, 4), ...dragt];
+    return [...cur, ...dragt, ...shownPhotos(d).filter((x) => x.k !== 'general' && !seen.has(x.ph.id))].slice(0, 6);
   }
   const licLabel = (l) => LICENSES[l]?.label || String(l).toUpperCase();
+  // Dragt på quizfotos – kun når en kilde siger det: iNaturalists annotationer (køn/livsstadie) på observationen,
+  // eller Commons-billeder, der i beskrivelsen er angivet som sommer- eller vinterdragt.
+  const QUIZ_FOTOS = readJson(path.join(ROOT, 'data', 'quiz-fotos.json'), {});
+  const DRAGT_AF = { male: 'han', female: 'hun', juvenile: 'ungfugl', sommer: 'sommer', vinter: 'vinter' };
+  const dragtAf = (ph, k) => DRAGT_AF[k] || QUIZ_FOTOS[ph.id] || null;
+  // Kildebaserede kendetegn pr. dragt (data/dragt-kendetegn.json: { art: { han: { t, n, u }, … } })
+  const DRAGT_KT = readJson(path.join(ROOT, 'data', 'dragt-kendetegn.json'), {});
+  // xeno-cantos lydtyper oversat til dansk (ukendte typer udelades hellere end at gætte)
+  const XC_TYPE = readJson(path.join(ROOT, 'data', 'xc-lydtyper.json'), {});
+  const xcType = (t) => String(t || '').split(/,\s*/).map((x) => XC_TYPE[x.trim().toLowerCase()]).filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).join(', ');
   const whoShort = (ph) => (photographer(ph) ? `${ph.license === 'cc0' ? '' : '© '}${photographer(ph)}` : 'Fotograf ikke angivet');
 
   // --- Fuglequiz med sværhedsgrader (kun arter på Den danske liste) ---
@@ -1061,11 +1077,12 @@ ${CF_BEACON ? `<li><strong>Cloudflare Web Analytics</strong> (Cloudflare Inc., U
     };
     const qdata = dk.map((d) => {
       const photos = quizPhotos(d)
-        .map(({ ph, k }) => ({ u: ph.medium, c: `${whoShort(ph)} · ${licLabel(ph.license)} · iNaturalist · vist som udsnit`, s: ph.source, i: ph.id, ...(k === 'juvenile' ? { j: 1 } : {}) }));
-      const sx = (x) => ({ u: x.src[0].u, c: `${x.artist || 'ukendt'} · ${x.license} · ${x.via || 'Wikimedia Commons'}`, s: x.page, ...(x.kind ? { kind: x.kind } : {}) });
+        .map(({ ph, k }) => { const dr = dragtAf(ph, k); return { u: ph.medium, c: `${whoShort(ph)} · ${licLabel(ph.license)} · ${ph.via || 'iNaturalist'} · vist som udsnit`, s: ph.source, i: ph.id, ...(k === 'juvenile' || dr === 'ungfugl' ? { j: 1 } : {}), ...(dr ? { dr } : {}) }; });
+      const sx = (x) => { const ty = x.via === 'xeno-canto' ? xcType(x.type) : ''; return { u: x.src[0].u, c: `${x.artist || 'ukendt'} · ${x.license} · ${x.via || 'Wikimedia Commons'}`, s: x.page, ...(x.kind ? { kind: x.kind } : {}), ...(ty ? { ty } : {}) }; };
+      const dkt = DRAGT_KT[d.key] && Object.fromEntries(Object.entries(DRAGT_KT[d.key]).filter(([, v]) => v?.t && v?.u && v?.n));
       const s = d.sound?.src?.[0]?.u ? sx(d.sound) : null;
       const snds = (d.sound?.kinds || []).filter((x) => x.src?.[0]?.u).map(sx);
-      return { k: d.key, n: displayName(d), a: akaNames(d), sci: d.names.accepted, l: level(d), f: d.taxon?.family || d.names.accepted.split(' ')[0], g: d.names.accepted.split(' ')[0], u: url(speciesUrl(d)), p: photos, ...(s ? { snd: s } : {}), ...(snds.length ? { snds } : {}), ...(d.taxon?.order === 'Passeriformes' ? { pas: 1 } : {}), ...(d.tekst?.kendetegn ? { kt: d.tekst.kendetegn } : {}), ...(d.tekst?.stemme ? { st: d.tekst.stemme } : {}), ...(d.tekst?.forveksling ? { fv: d.tekst.forveksling } : {}) };
+      return { k: d.key, n: displayName(d), a: akaNames(d), sci: d.names.accepted, l: level(d), f: d.taxon?.family || d.names.accepted.split(' ')[0], g: d.names.accepted.split(' ')[0], u: url(speciesUrl(d)), p: photos, ...(s ? { snd: s } : {}), ...(snds.length ? { snds } : {}), ...(d.taxon?.order === 'Passeriformes' ? { pas: 1 } : {}), ...(d.tekst?.stemme ? { st: d.tekst.stemme } : {}), ...(dkt && Object.keys(dkt).length ? { dk: dkt } : {}) };
     }).filter((x) => x.p.length);
     // Forvekslingspar (fra sammenligningssiderne) – vises efter svaret: »sådan kender du dem fra hinanden«
     const inQuiz = new Set(qdata.map((x) => x.k));
