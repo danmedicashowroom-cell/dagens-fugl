@@ -264,15 +264,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1156443/download",
+    "u": "https://xeno-canto.org/1017973/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "artist": "SWIFT Olivier",
-  "page": "https://xeno-canto.org/1156443",
-  "type": "song",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "Jordi Calvet",
+  "page": "https://xeno-canto.org/1017973",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -295,15 +295,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1071632/download",
+      "u": "https://xeno-canto.org/1017973/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "AUDEVARD Aurélien",
-    "page": "https://xeno-canto.org/1071632",
-    "type": "alarm call, call",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Jordi Calvet",
+    "page": "https://xeno-canto.org/1017973",
+    "type": "call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"
