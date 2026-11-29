@@ -102,8 +102,20 @@ if (only.includes('tekst')) {
   for (const [i, d] of dk.entries()) {
     const da = d.names.da;
     const out = { key: d.key, da, sci: d.names.accepted };
-    const lx = await get(`https://lex.dk/${q(da.toLowerCase().replace(/ /g, '_'))}.json`);
-    if (lx?.xhtml_body) out.lex = { url: lx.url || `https://lex.dk/${da.toLowerCase().replace(/ /g, '_')}`, titel: lx.title, tekst: strip(lx.xhtml_body).slice(0, 6000) };
+    // Lex (Den Store Danske) og Store norske leksikon: søg på det videnskabelige navn, og brug kun en artikel,
+    // der selv nævner navnet (så vi ikke får en slægts- eller familieartikel)
+    for (const [k, host] of [['lex', 'lex.dk'], ['snl', 'snl.no']]) {
+      const hits = (await get(`https://${host}/api/v1/search?query=${q(d.names.accepted)}&limit=5`)) || [];
+      for (const h of hits) {
+        const a = h.article_url_json ? await get(h.article_url_json) : null;
+        const tekst = strip(a?.xhtml_body);
+        if (a && tekst.includes(d.names.accepted)) { out[k] = { url: a.url || h.article_url, titel: a.title, tekst: tekst.slice(0, 6000) }; break; }
+      }
+      if (!out[k]) {
+        const a = await get(`https://${host}/${q(da.toLowerCase().replace(/ /g, '_'))}.json`);
+        if (a?.xhtml_body && k === 'lex') out[k] = { url: a.url, titel: a.title, tekst: strip(a.xhtml_body).slice(0, 6000) };
+      }
+    }
     for (const s of [...new Set([slug(da), da.toLowerCase().replace(/ /g, '-')])]) {
       const u = `https://naturhistoriskmuseum.dk/viden-forskning/naturlex/fugle/${s}`;
       const h = await get(u, 'text');
