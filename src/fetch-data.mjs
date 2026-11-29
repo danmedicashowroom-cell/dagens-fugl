@@ -451,7 +451,7 @@ async function main() {
 
   // Hent lyd til arter, der endnu ikke har været tjekket (let – kun ét kald pr. art).
   const SOUND_FETCH = Number(process.env.SOUND_FETCH || 700);
-  const noSound = list.map((sp) => ({ sp, d: readCache(sp.key) })).filter(({ d }) => d && ((d.soundVersion || 0) < SOUND_VERSION || lydFravalgt(d.sound) || lydValgtMangler(sp.key, d.sound))).slice(0, SOUND_FETCH);
+  const noSound = list.map((sp) => ({ sp, d: readCache(sp.key) })).filter(({ sp, d }) => d && ((d.soundVersion || 0) < SOUND_VERSION || lydFravalgt(d.sound) || lydValgtMangler(sp.key, d.sound))).slice(0, SOUND_FETCH);
   if (!XC_KEY) console.log('Ingen XC_KEY – bruger kun Wikimedia Commons til lyd.');
   let found = 0;
   for (const { sp, d } of noSound) {
