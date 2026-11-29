@@ -13,7 +13,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let lastXc = 0;
 async function xc(url, bin) {
   for (let a = 1; a <= 4; a++) {
-    const w = lastXc + 1100 - Date.now(); if (w > 0) await sleep(w); lastXc = Date.now();
+    const next = Math.max(lastXc + 700, Date.now()); lastXc = next; const w = next - Date.now(); if (w > 0) await sleep(w);
     try {
       const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60000) });
       if (r.status === 404) return null;
@@ -29,7 +29,7 @@ async function analyse(id) {
   if (!buf) return null;
   const f = `/tmp/xc-${id}`; fs.writeFileSync(f, buf);
   try {
-    const pcm = execFileSync('ffmpeg', ['-v', 'quiet', '-i', f, '-ac', '1', '-ar', '16000', '-af', 'highpass=f=1000', '-f', 's16le', '-'], { maxBuffer: 1 << 28 });
+    const pcm = execFileSync('ffmpeg', ['-v', 'quiet', '-t', '90', '-i', f, '-ac', '1', '-ar', '16000', '-af', 'highpass=f=1000', '-f', 's16le', '-'], { maxBuffer: 1 << 28 });
     const n = 800; const db = [];
     for (let i = 0; i + n * 2 <= pcm.length; i += n * 2) {
       let s = 0; for (let j = 0; j < n; j++) { const v = pcm.readInt16LE(i + j * 2) / 32768; s += v * v; }
@@ -43,23 +43,32 @@ async function analyse(id) {
   } catch (e) { return null; } finally { fs.rmSync(f, { force: true }); }
 }
 
-const L = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const L = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))
+  .sort((a, b) => (a.key === 'leucophaeus-atricilla' ? -1 : b.key === 'leucophaeus-atricilla' ? 1 : 0));
 const res = [];
 const weak = (a) => a && (a.aktiv < 3 || a.snr < 18);
-for (const [i, s] of L.entries()) {
+async function one(s) {
   const row = { key: s.key, da: s.da, sci: s.sci, region: s.region, cur: [] };
   for (const c of s.cur) row.cur.push({ ...c, ...(await analyse(c.id)) });
-  if (row.cur.some(weak)) {
+  if (row.cur.some(weak) || s.key === 'leucophaeus-atricilla') {
     row.alt = [];
-    for (const c of row.cur.filter(weak)) {
+    for (const c of (s.key === 'leucophaeus-atricilla' ? row.cur : row.cur.filter(weak))) {
       const call = /call/i.test(c.type || '') && !/song/i.test(c.type || '');
       const cands = (s.cand || []).filter((r) => String(r.id) !== String(c.id) && r.also <= 1 && secs(r.length) >= 8 && secs(r.length) <= 90
         && (call ? /call/i.test(r.type) && !/song/i.test(r.type) : /song/i.test(r.type))).slice(0, 8);
       for (const r of cands) row.alt.push({ for: c.id, ...r, ...(await analyse(r.id)) });
     }
   }
-  res.push(row);
-  if (i % 25 === 0) { console.log(`${i}/${L.length}`); fs.writeFileSync(path.join(OUT, 'lyd-analyse.json'), JSON.stringify(res, null, 1)); }
+  return row;
 }
+let next = 0; let done = 0;
+async function worker() {
+  while (next < L.length) {
+    const s = L[next++];
+    res.push(await one(s));
+    if (++done % 50 === 0) { console.log(`${done}/${L.length}`); fs.writeFileSync(path.join(OUT, 'lyd-analyse.json'), JSON.stringify(res, null, 1)); }
+  }
+}
+await Promise.all([1, 2, 3, 4].map(worker));
 fs.writeFileSync(path.join(OUT, 'lyd-analyse.json'), JSON.stringify(res, null, 1));
 console.log('Færdig.');
