@@ -2,7 +2,8 @@
  "key": "ephippiorhynchus-senegalensis",
  "name": "Ephippiorhynchus senegalensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:08:16.604Z",
+ "fetchedAt": "2026-11-29T02:59:47.276Z",
+ "gbifAt": "2026-11-29T02:59:47.276Z",
  "names": {
   "da": "Saddelnæb",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4754,
-  "observations": 4596
+  "observations": 4628
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2018-02-25"
    },
    {
-    "id": 445409425,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/445409425/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/445409425/large.jpg",
-    "attribution": "(c) vince929, some rights reserved (CC BY-NC)",
+    "id": 365908262,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/365908262/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/365908262/large.jpg",
+    "attribution": "(c) Larry Martin, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/249196016",
-    "place": "Ehlanzeni District Municipality, South Africa",
-    "date": "2024-09-18"
+    "source": "https://www.inaturalist.org/observations/206896419",
+    "place": "Kruger National Park, South Africa",
+    "date": "2023-10-02"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2017-07-10"
    },
    {
-    "id": 343239449,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/343239449/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/343239449/large.jpg",
-    "attribution": "(c) Jeanette Zitzer, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/195150266",
-    "place": "Kruger-Nationalpark, MP, ZA",
-    "date": "2023-11-14"
+    "id": 76339655,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/76339655/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76339655/large.jpg",
+    "attribution": "(c) Elaine Bester, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/48122202",
+    "place": "Kruger National Park, South Africa",
+    "date": "2014-10-15"
    }
   ],
-  "hero": {
-   "id": 394701847,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/394701847/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/394701847/large.jpg",
-   "attribution": "(c) Tristan Scholze, some rights reserved (CC BY-NC), uploaded by Tristan Scholze",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/394701847",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 394701847,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 394701847,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/394701847/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/394701847/large.jpg",
+   "attribution": "(c) Tristan Scholze, some rights reserved (CC BY-NC), uploaded by Tristan Scholze",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/394701847",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481904,
@@ -228,35 +229,35 @@
    0,
    0
   ],
-  "worldTotal": 49642,
+  "worldTotal": 49664,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 24283
+    "count": 24294
    },
    {
     "code": "BW",
-    "count": 4942
+    "count": 4943
    },
    {
     "code": "KE",
-    "count": 4569
+    "count": 4570
    },
    {
     "code": "TZ",
-    "count": 3742
+    "count": 3745
    },
    {
     "code": "ZM",
-    "count": 3106
+    "count": 3107
    },
    {
     "code": "UG",
-    "count": 2882
+    "count": 2883
    },
    {
     "code": "ZW",
-    "count": 2483
+    "count": 2486
    },
    {
     "code": "NA",
@@ -282,13 +283,13 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Ciconiidae",
   "familyKey": 9289,
   "familyDa": "Storke",
   "order": "Ciconiiformes"
- },
- "gbifAt": "2026-11-25T22:21:52.472Z"
+ }
 }

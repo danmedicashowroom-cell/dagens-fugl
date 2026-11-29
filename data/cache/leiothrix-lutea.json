@@ -2,7 +2,8 @@
  "key": "leiothrix-lutea",
  "name": "Leiothrix lutea",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:38.979Z",
+ "fetchedAt": "2026-11-29T03:04:03.492Z",
+ "gbifAt": "2026-11-29T03:04:03.492Z",
  "names": {
   "da": "Kinesisk nattergal",
   "en": "Red-billed Leiothrix",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 15560,
-  "observations": 4129
+  "observations": 4156
  },
  "photos": {
   "male": [
@@ -87,16 +88,6 @@
     "date": "2022-01-24"
    }
   ],
-  "hero": {
-   "id": 242875080,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/242875080/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/242875080/large.jpg",
-   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC), uploaded by Stephen John Davies",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/242875080",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 242875080,
@@ -118,7 +109,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 242875080,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/242875080/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/242875080/large.jpg",
+   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC), uploaded by Stephen John Davies",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/242875080",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231398,
@@ -137,11 +138,11 @@
    1,
    0
   ],
-  "worldTotal": 83617,
+  "worldTotal": 83631,
   "topCountries": [
    {
     "code": "US",
-    "count": 29115
+    "count": 29116
    },
    {
     "code": "IN",
@@ -149,7 +150,7 @@
    },
    {
     "code": "CN",
-    "count": 8818
+    "count": 8821
    },
    {
     "code": "ES",
@@ -157,15 +158,15 @@
    },
    {
     "code": "FR",
-    "count": 5579
+    "count": 5580
    },
    {
     "code": "JP",
-    "count": 4568
+    "count": 4571
    },
    {
     "code": "IT",
-    "count": 1890
+    "count": 1896
    },
    {
     "code": "NP",
@@ -191,13 +192,13 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Leiothrichidae",
   "familyKey": 6101112,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:19.046Z"
+ }
 }

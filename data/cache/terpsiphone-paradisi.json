@@ -2,7 +2,8 @@
  "key": "terpsiphone-paradisi",
  "name": "Terpsiphone paradisi",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:10:56.846Z",
+ "fetchedAt": "2026-11-29T03:03:05.352Z",
+ "gbifAt": "2026-11-29T03:03:05.352Z",
  "names": {
   "da": "Asiatisk Paradismonark",
   "en": "Indian paradise flycatcher",
@@ -18,47 +19,158 @@
   "url": "https://en.wikipedia.org/wiki/Indian_paradise_flycatcher"
  },
  "inat": {
-  "id": 8352,
-  "observations": 2
+  "id": 549464,
+  "observations": 5041
  },
  "photos": {
-  "male": [],
-  "female": [],
-  "juvenile": [],
-  "adult": [],
-  "general": [],
-  "hero": {
-   "id": 48478,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/48478/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/48478/large.jpg",
-   "attribution": "(c) Steve Garvie, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/48478",
-   "place": null,
-   "date": null
-  },
+  "male": [
+   {
+    "id": 302375999,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/302375999/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/302375999/large.jpeg",
+    "attribution": "(c) atharvkshatriya, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/174073534",
+    "place": "Raipur",
+    "date": "2023-07-19"
+   },
+   {
+    "id": 605284145,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/605284145/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/605284145/large.jpg",
+    "attribution": "(c) Ajay, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/333402521",
+    "place": "Makali, Karnataka 561203, India",
+    "date": "2026-01-03"
+   },
+   {
+    "id": 64810802,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/64810802/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/64810802/large.jpg",
+    "attribution": "(c) Kabir Singh Waraich, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/40879492",
+    "place": "Sector 29",
+    "date": "2020-03-28"
+   }
+  ],
+  "female": [
+   {
+    "id": 58372554,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/58372554/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58372554/large.jpg",
+    "attribution": "(c) P Attanayake, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/36880070",
+    "place": "Yala National Park",
+    "date": "2019-08-24"
+   },
+   {
+    "id": 761070115,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/761070115/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/761070115/large.jpg",
+    "attribution": "(c) Sunny Joseph, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/413506240",
+    "place": "49X9+XH9 Suvarnodyanam Biological Park, Kaprassery-Moozhiyal Rd, Opp. Golf View Hotel, Nedumbassery, Kerala 683102, India",
+    "date": "2026-11-03"
+   },
+   {
+    "id": 461900218,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/461900218/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/461900218/large.jpg",
+    "attribution": "(c) Anil Kumar Verma, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/257480564",
+    "place": "Sanjay Gandhi National Park, Yeoor Range, Thane , Maharashtra",
+    "date": "2025-01-05"
+   }
+  ],
+  "juvenile": [
+   {
+    "id": 641876832,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/641876832/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/641876832/large.jpg",
+    "attribution": "(c) GURSEWAK SINGH, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/351714310",
+    "place": "Punjab Agricultural University, 535, Haibowal Khurd, Ludhiana, Punjab 141001, India",
+    "date": "2026-04-21"
+   },
+   {
+    "id": 255947724,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/255947724/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/255947724/large.jpg",
+    "attribution": "(c) Sudheera Y S, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/148608298",
+    "place": "Chitrashila Ashrama , Krishnagiri",
+    "date": "2022-03-16"
+   },
+   {
+    "id": 64931764,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/64931764/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/64931764/large.jpg",
+    "attribution": "(c) vlad50, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/40952302",
+    "place": "Унаватуна, Шри-Ланка",
+    "date": "2020-03-18"
+   }
+  ],
   "curated": [
    {
-    "id": 48481,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/48481/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/48481/large.jpg",
-    "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
+    "id": 101188972,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101188972/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101188972/large.jpeg",
+    "attribution": "(c) Rohith Srinivasan, some rights reserved (CC BY-NC), uploaded by Rohith Srinivasan",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/48481",
+    "source": "https://www.inaturalist.org/photos/101188972",
     "place": null,
     "date": null
    },
    {
-    "id": 48482,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/48482/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/48482/large.jpg",
-    "attribution": "(c) Arno Meintjes, some rights reserved (CC BY-NC)",
+    "id": 6208318,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/6208318/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/6208318/large.jpg",
+    "attribution": "(c) melianie_max_and_asker, some rights reserved (CC BY), uploaded by melianie_max_and_asker",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/6208318",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 1901277,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1901277/medium.JPG",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1901277/large.JPG",
+    "attribution": "(c) dhanapal, some rights reserved (CC BY-NC), uploaded by dhanapal",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/48482",
+    "source": "https://www.inaturalist.org/photos/1901277",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 13730389,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13730389/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13730389/large.jpeg",
+    "attribution": "(c) Jemuel Stanley, some rights reserved (CC BY-NC), uploaded by Jemuel Stanley",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/13730389",
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 101188972,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101188972/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101188972/large.jpeg",
+   "attribution": "(c) Rohith Srinivasan, some rights reserved (CC BY-NC), uploaded by Rohith Srinivasan",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/101188972",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2486687,
@@ -77,23 +189,23 @@
    0,
    0
   ],
-  "worldTotal": 196940,
+  "worldTotal": 196977,
   "topCountries": [
    {
     "code": "IN",
-    "count": 152531
+    "count": 152560
    },
    {
     "code": "LK",
-    "count": 16901
+    "count": 16904
    },
    {
     "code": "TH",
-    "count": 7065
+    "count": 7067
    },
    {
     "code": "MY",
-    "count": 5966
+    "count": 5968
    },
    {
     "code": "CN",
@@ -101,7 +213,7 @@
    },
    {
     "code": "SG",
-    "count": 2884
+    "count": 2885
    },
    {
     "code": "NP",
@@ -179,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Monarchidae",
   "familyKey": 5256,
   "familyDa": "Monarkfluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:13.752Z"
+ }
 }

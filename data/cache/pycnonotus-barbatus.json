@@ -2,7 +2,8 @@
  "key": "pycnonotus-barbatus",
  "name": "Pycnonotus barbatus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:08:59.069Z",
+ "fetchedAt": "2026-11-29T03:00:43.855Z",
+ "gbifAt": "2026-11-29T03:00:43.855Z",
  "names": {
   "da": "Berberbulbul",
   "en": "Common Bulbul",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14588,
-  "observations": 17257
+  "observations": 17424
  },
  "photos": {
   "male": [
@@ -87,16 +88,6 @@
     "date": "2020-11-10"
    }
   ],
-  "hero": {
-   "id": 1447665,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1447665/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1447665/large.jpg",
-   "attribution": "(c) Lip Kee, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/1447665",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 337411056,
@@ -148,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 337411056,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/337411056/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/337411056/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/337411056",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2486147,
@@ -167,31 +168,31 @@
    0,
    0
   ],
-  "worldTotal": 389513,
+  "worldTotal": 389593,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 115847
+    "count": 115873
    },
    {
     "code": "KE",
-    "count": 50812
+    "count": 50823
    },
    {
     "code": "UG",
-    "count": 32228
+    "count": 32230
    },
    {
     "code": "TZ",
-    "count": 26543
+    "count": 26550
    },
    {
     "code": "MA",
-    "count": 23150
+    "count": 23160
    },
    {
     "code": "ZM",
-    "count": 17876
+    "count": 17878
    },
    {
     "code": "ZW",
@@ -199,15 +200,15 @@
    },
    {
     "code": "GM",
-    "count": 11085
+    "count": 11090
    },
    {
     "code": "GH",
-    "count": 11044
+    "count": 11046
    },
    {
     "code": "RW",
-    "count": 8576
+    "count": 8578
    },
    {
     "code": "ET",
@@ -215,7 +216,7 @@
    },
    {
     "code": "SN",
-    "count": 7015
+    "count": 7016
    }
   ]
  },
@@ -269,13 +270,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Pycnonotidae",
   "familyKey": 5277,
   "familyDa": "Bulbuler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:21:56.839Z"
+ }
 }

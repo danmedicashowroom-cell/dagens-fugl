@@ -2,7 +2,8 @@
  "key": "spheniscus-demersus",
  "name": "Spheniscus demersus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:08:21.577Z",
+ "fetchedAt": "2026-11-29T02:59:52.704Z",
+ "gbifAt": "2026-11-29T02:59:52.704Z",
  "names": {
   "da": "Brillepingvin",
   "en": "African Penguin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3813,
-  "observations": 6923
+  "observations": 6957
  },
  "photos": {
   "male": [],
@@ -47,46 +48,36 @@
   ],
   "juvenile": [
    {
-    "id": 92671730,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/92671730/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/92671730/large.jpeg",
-    "attribution": "(c) ChristianRM, some rights reserved (CC BY-NC)",
+    "id": 583358833,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/583358833/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/583358833/large.jpg",
+    "attribution": "(c) AlpineHijinx, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/58066662",
-    "place": "South Africa",
-    "date": "2020-08-08"
+    "source": "https://www.inaturalist.org/observations/322467370",
+    "place": "Penguin Viewing Path, Simon's Town, Western Cape, ZA",
+    "date": "2025-10-06"
    },
    {
-    "id": 152161153,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/152161153/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/152161153/large.jpg",
-    "attribution": "(c) concalvinator, some rights reserved (CC BY-NC)",
+    "id": 425156009,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/425156009/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/425156009/large.jpg",
+    "attribution": "(c) cati, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/91943688",
-    "place": "Farms Port Elizabeth, Gqeberha, 6018, South Africa",
-    "date": "2021-08-21"
+    "source": "https://www.inaturalist.org/observations/238777512",
+    "place": "Boulders Boardwalk, Cape Town, 7975, South Africa",
+    "date": "2024-07-25"
    },
    {
-    "id": 259478059,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/259478059/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/259478059/large.jpg",
-    "attribution": "(c) Penelope Lind, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/150475407",
-    "place": "Betty's Bay, 7141, South Africa",
-    "date": "2023-02-26"
+    "id": 553631072,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/553631072/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/553631072/large.jpg",
+    "attribution": "(c) Eugenio, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/306969306",
+    "place": "Simon's Town, Città del Capo, 7975, Sudafrica",
+    "date": "2023-08-20"
    }
   ],
-  "hero": {
-   "id": 88160952,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/88160952/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/88160952/large.jpeg",
-   "attribution": "(c) gillbsydney, some rights reserved (CC BY-NC), uploaded by gillbsydney",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/88160952",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 88160952,
@@ -148,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 88160952,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/88160952/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/88160952/large.jpeg",
+   "attribution": "(c) gillbsydney, some rights reserved (CC BY-NC), uploaded by gillbsydney",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/88160952",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229384,
@@ -167,15 +168,15 @@
    1,
    0
   ],
-  "worldTotal": 16366,
+  "worldTotal": 16417,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 15479
+    "count": 15525
    },
    {
     "code": "NA",
-    "count": 462
+    "count": 467
    },
    {
     "code": "ZZ",
@@ -269,13 +270,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:21:52.894Z"
+ }
 }

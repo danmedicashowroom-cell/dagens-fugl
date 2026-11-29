@@ -213,7 +213,7 @@
    0,
    0
   ],
-  "worldTotal": 61414,
+  "worldTotal": 61415,
   "topCountries": [
    {
     "code": "FR",
@@ -233,7 +233,7 @@
    },
    {
     "code": "DE",
-    "count": 1559
+    "count": 1560
    },
    {
     "code": "UA",
@@ -275,5 +275,6 @@
   "familyKey": 3685,
   "familyDa": "Hejre",
   "order": "Pelecaniformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:40.445Z"
 }

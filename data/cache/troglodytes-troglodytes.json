@@ -183,58 +183,58 @@
  },
  "gbif": {
   "key": 5231438,
-  "dkTotal": 463915,
+  "dkTotal": 464317,
   "dkMonths": [
-   36847,
-   29890,
-   53599,
-   68060,
-   55425,
-   39327,
-   30468,
-   19424,
+   36853,
+   29893,
+   53602,
+   68063,
+   55429,
+   39334,
+   30470,
+   19427,
    22758,
-   44076,
-   35737,
-   28224
+   44082,
+   36106,
+   28227
   ],
-  "worldTotal": 6515722,
+  "worldTotal": 6525539,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1314660
+    "count": 1314712
    },
    {
     "code": "SE",
-    "count": 900458
+    "count": 901486
    },
    {
     "code": "FR",
-    "count": 790076
+    "count": 790160
    },
    {
     "code": "NL",
-    "count": 688875
+    "count": 689778
    },
    {
     "code": "DK",
-    "count": 463915
+    "count": 464317
    },
    {
     "code": "DE",
-    "count": 378906
+    "count": 385339
    },
    {
     "code": "ES",
-    "count": 329241
+    "count": 329253
    },
    {
     "code": "BE",
-    "count": 322414
+    "count": 322415
    },
    {
     "code": "NO",
-    "count": 303934
+    "count": 304439
    },
    {
     "code": "CH",
@@ -242,11 +242,11 @@
    },
    {
     "code": "PT",
-    "count": 153844
+    "count": 153848
    },
    {
     "code": "IT",
-    "count": 76737
+    "count": 76749
    }
   ]
  },
@@ -260,5 +260,6 @@
   "familyKey": 9355,
   "familyDa": "Smutter",
   "order": "Passeriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:44.425Z"
 }

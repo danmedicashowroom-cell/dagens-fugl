@@ -208,23 +208,23 @@
    81,
    33
   ],
-  "worldTotal": 517201,
+  "worldTotal": 517514,
   "topCountries": [
    {
     "code": "TW",
-    "count": 121861
+    "count": 121870
    },
    {
     "code": "ES",
-    "count": 98475
+    "count": 98498
    },
    {
     "code": "FR",
-    "count": 50393
+    "count": 50402
    },
    {
     "code": "PT",
-    "count": 37349
+    "count": 37372
    },
    {
     "code": "IN",
@@ -232,11 +232,11 @@
    },
    {
     "code": "AE",
-    "count": 20055
+    "count": 20059
    },
    {
     "code": "CN",
-    "count": 14664
+    "count": 14686
    },
    {
     "code": "JP",
@@ -244,19 +244,19 @@
    },
    {
     "code": "IL",
-    "count": 10648
+    "count": 10650
    },
    {
     "code": "GR",
-    "count": 8547
+    "count": 8549
    },
    {
     "code": "SE",
-    "count": 8423
+    "count": 8422
    },
    {
     "code": "NL",
-    "count": 8012
+    "count": 8015
    }
   ]
  },
@@ -270,5 +270,6 @@
   "familyKey": 2480210,
   "familyDa": "Brokfugle",
   "order": "Charadriiformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:42.403Z"
 }

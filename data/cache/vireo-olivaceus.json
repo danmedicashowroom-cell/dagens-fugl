@@ -228,31 +228,31 @@
    0,
    0
   ],
-  "worldTotal": 5716206,
+  "worldTotal": 5716261,
   "topCountries": [
    {
     "code": "US",
-    "count": 4361836
+    "count": 4361866
    },
    {
     "code": "CA",
-    "count": 1091474
+    "count": 1091480
    },
    {
     "code": "BR",
-    "count": 74576
+    "count": 74581
    },
    {
     "code": "CO",
-    "count": 42092
+    "count": 42095
    },
    {
     "code": "CR",
-    "count": 28507
+    "count": 28511
    },
    {
     "code": "AR",
-    "count": 25666
+    "count": 25669
    },
    {
     "code": "EC",
@@ -276,7 +276,7 @@
    },
    {
     "code": "MX",
-    "count": 5806
+    "count": 5807
    }
   ]
  },
@@ -338,5 +338,6 @@
   "familyKey": 9358,
   "familyDa": "Vireoer",
   "order": "Passeriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:51.819Z"
 }

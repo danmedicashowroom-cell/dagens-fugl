@@ -2,7 +2,8 @@
  "key": "aethopyga-siparaja",
  "name": "Aethopyga siparaja",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:43.976Z",
+ "fetchedAt": "2026-11-29T03:04:08.997Z",
+ "gbifAt": "2026-11-29T03:04:08.997Z",
  "names": {
   "da": "Karminsolfugl",
   "en": "Crimson sunbird",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 204458,
-  "observations": 4734
+  "observations": 4773
  },
  "photos": {
   "male": [
@@ -34,24 +35,24 @@
     "date": "2025-09-23"
    },
    {
-    "id": 220624282,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/220624282/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/220624282/large.jpeg",
-    "attribution": "(c) Soh Kam Yung, some rights reserved (CC BY-NC)",
+    "id": 127108132,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/127108132/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/127108132/large.jpg",
+    "attribution": "(c) e0202587sam21, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/129796919",
-    "place": "Central Water Catchment, Singapore",
-    "date": "2022-08-07"
+    "source": "https://www.inaturalist.org/observations/77707025",
+    "place": "Westlake Avenue, Thomson, Singapore, SG",
+    "date": "2021-02-14"
    },
    {
-    "id": 653433763,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/653433763/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/653433763/large.jpg",
-    "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/358208027",
-    "place": "ตำบล บางวัน อำเภอ คุระบุรี พังงา ประเทศไทย",
-    "date": "2026-05-01"
+    "id": 186495973,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/186495973/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/186495973/large.jpeg",
+    "attribution": "(c) Samuel Lee, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/110544446",
+    "place": "Central Water Catchment, Singapore",
+    "date": "2022-04-06"
    }
   ],
   "female": [
@@ -66,16 +67,6 @@
     "date": "2020-12-13"
    },
    {
-    "id": 357100426,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/357100426/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/357100426/large.jpeg",
-    "attribution": "(c) Seno Nur Rohman, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/202217144",
-    "place": "X6QG+GHQ, Lanjak Deras, Kec. Batang Lupar, Kabupaten Kapuas Hulu, Kalimantan Barat, Indonesia",
-    "date": "2024-03-05"
-   },
-   {
     "id": 410486482,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/410486482/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/410486482/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/231139672",
     "place": "Kalauta, Uttarakhand, India",
     "date": "2024-07-16"
+   },
+   {
+    "id": 684605368,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/684605368/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/684605368/large.jpg",
+    "attribution": "(c) carsoro, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/374541190",
+    "place": "Kompleks Pentadbiran,Bangunan Pavilion, Jalan Kebun Bunga, 10350 George Town, Pulau Pinang, Malaysia",
+    "date": "2026-06-22"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2022-05-29"
    }
   ],
-  "hero": {
-   "id": 12107384,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/12107384/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/12107384/large.jpeg",
-   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC), uploaded by Tan Kok Hui",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/12107384",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 12107384,
@@ -149,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 12107384,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/12107384/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/12107384/large.jpeg",
+   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC), uploaded by Tan Kok Hui",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/12107384",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2484677,
@@ -168,27 +169,27 @@
    0,
    0
   ],
-  "worldTotal": 73122,
+  "worldTotal": 73141,
   "topCountries": [
    {
     "code": "IN",
-    "count": 28559
+    "count": 28562
    },
    {
     "code": "SG",
-    "count": 13886
+    "count": 13894
    },
    {
     "code": "MY",
-    "count": 9084
+    "count": 9085
    },
    {
     "code": "TH",
-    "count": 5065
+    "count": 5066
    },
    {
     "code": "NP",
-    "count": 5024
+    "count": 5025
    },
    {
     "code": "VN",
@@ -200,11 +201,11 @@
    },
    {
     "code": "CN",
-    "count": 1885
+    "count": 1887
    },
    {
     "code": "BT",
-    "count": 1470
+    "count": 1471
    },
    {
     "code": "KH",
@@ -270,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Nectariniidae",
   "familyKey": 5259,
   "familyDa": "Solfugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:19.650Z"
+ }
 }

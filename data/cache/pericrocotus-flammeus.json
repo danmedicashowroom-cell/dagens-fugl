@@ -2,7 +2,8 @@
  "key": "pericrocotus-flammeus",
  "name": "Pericrocotus flammeus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:12:25.834Z",
+ "fetchedAt": "2026-11-29T03:04:55.547Z",
+ "gbifAt": "2026-11-29T03:04:55.547Z",
  "names": {
   "da": "Skarlagenminivet",
   "en": "Orange Minivet",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 717333,
-  "observations": 1965
+  "observations": 1980
  },
  "photos": {
   "male": [
@@ -87,16 +88,6 @@
    }
   ],
   "juvenile": [],
-  "hero": {
-   "id": 65476530,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65476530/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65476530/large.jpg",
-   "attribution": "(c) makarandsaraf, some rights reserved (CC BY-NC), uploaded by makarandsaraf",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/65476530",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 65476530,
@@ -108,7 +99,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 65476530,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65476530/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65476530/large.jpg",
+   "attribution": "(c) makarandsaraf, some rights reserved (CC BY-NC), uploaded by makarandsaraf",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/65476530",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2486819,
@@ -127,7 +128,7 @@
    2,
    0
   ],
-  "worldTotal": 72858,
+  "worldTotal": 72861,
   "topCountries": [
    {
     "code": "IN",
@@ -135,7 +136,7 @@
    },
    {
     "code": "LK",
-    "count": 9997
+    "count": 9999
    },
    {
     "code": "TH",
@@ -143,7 +144,7 @@
    },
    {
     "code": "ID",
-    "count": 338
+    "count": 339
    },
    {
     "code": "PH",
@@ -229,13 +230,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Campephagidae",
   "familyKey": 9284,
   "familyDa": "Larveædere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:26.987Z"
+ }
 }

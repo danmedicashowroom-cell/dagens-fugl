@@ -2,7 +2,8 @@
  "key": "numida-meleagris",
  "name": "Numida meleagris",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:07:16.509Z",
+ "fetchedAt": "2026-11-29T02:58:43.936Z",
+ "gbifAt": "2026-11-29T02:58:43.936Z",
  "names": {
   "da": "Perlehøne",
   "en": "Helmeted Guineafowl",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1428,
-  "observations": 28370
+  "observations": 28614
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2022-07-26"
    },
    {
-    "id": 260174722,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260174722/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260174722/large.jpg",
-    "attribution": "(c) Jan Pérez, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/150842382",
-    "place": "Yopal, Casanare, Colombia",
-    "date": "2023-03-11"
+    "id": 220507548,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/220507548/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/220507548/large.jpg",
+    "attribution": "(c) B. Phalan, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/129732495",
+    "place": "Foz do Iguaçu, State of Paraná, Brazil",
+    "date": "2022-07-30"
    }
   ],
   "female": [
@@ -66,16 +67,6 @@
     "date": "2010-08-13"
    },
    {
-    "id": 324381244,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/324381244/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/324381244/large.jpeg",
-    "attribution": "(c) Chané Claassen, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/185707240",
-    "place": "Protea Hoogte, Cape Town, 7560, South Africa",
-    "date": "2023-10-01"
-   },
-   {
     "id": 527930539,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/527930539/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/527930539/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/293325250",
     "place": "Gorah Loop, Addo, Sarah Baartman District Municipality, South Africa",
     "date": "2025-06-06"
+   },
+   {
+    "id": 286037885,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/286037885/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/286037885/large.jpg",
+    "attribution": "(c) Neal Evenhuis, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/165252305",
+    "place": "Wailoa River State Recreation Area, Hilo, HI, US",
+    "date": "2023-06-02"
    }
   ],
   "juvenile": [
@@ -98,16 +99,6 @@
     "date": "2017-12-15"
    },
    {
-    "id": 65994199,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65994199/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65994199/large.jpeg",
-    "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/41597479",
-    "place": "Brassie St, Lakeside, Cape Town, Western Cape, South Africa",
-    "date": "2020-01-24"
-   },
-   {
     "id": 471956155,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/471956155/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/471956155/large.jpeg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/262781712",
     "place": "Atlantis, South Africa",
     "date": "2025-02-23"
+   },
+   {
+    "id": 176146049,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176146049/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176146049/large.jpg",
+    "attribution": "(c) fayne, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/105039764",
+    "place": "The Greater Woodmead Estate",
+    "date": "2022-01-06"
    }
   ],
-  "hero": {
-   "id": 563684147,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/563684147/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/563684147/large.jpg",
-   "attribution": "(c) Darren Obbard, some rights reserved (CC BY), uploaded by Darren Obbard",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/563684147",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 563684147,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 563684147,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/563684147/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/563684147/large.jpg",
+   "attribution": "(c) Darren Obbard, some rights reserved (CC BY), uploaded by Darren Obbard",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/563684147",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2473341,
@@ -218,47 +219,47 @@
    0,
    0
   ],
-  "worldTotal": 505675,
+  "worldTotal": 505769,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 358676
+    "count": 358709
    },
    {
     "code": "KE",
-    "count": 26238
+    "count": 26244
    },
    {
     "code": "NA",
-    "count": 20018
+    "count": 20029
    },
    {
     "code": "TZ",
-    "count": 15227
+    "count": 15232
    },
    {
     "code": "ZW",
-    "count": 12481
+    "count": 12482
    },
    {
     "code": "BW",
-    "count": 10326
+    "count": 10330
    },
    {
     "code": "UG",
-    "count": 8458
+    "count": 8459
    },
    {
     "code": "AU",
-    "count": 8183
+    "count": 8187
    },
    {
     "code": "ZM",
-    "count": 8079
+    "count": 8081
    },
    {
     "code": "US",
-    "count": 7491
+    "count": 7502
    },
    {
     "code": "SZ",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Numididae",
   "familyKey": 5260,
   "familyDa": "Perlehøns",
   "order": "Galliformes"
- },
- "gbifAt": "2026-11-25T22:21:42.361Z"
+ }
 }

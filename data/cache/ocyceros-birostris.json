@@ -2,7 +2,8 @@
  "key": "ocyceros-birostris",
  "name": "Ocyceros birostris",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:58.768Z",
+ "fetchedAt": "2026-11-29T03:04:24.742Z",
+ "gbifAt": "2026-11-29T03:04:24.742Z",
  "names": {
   "da": "Indisk Gråtoko",
   "en": "Indian Grey Hornbill",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 5540,
-  "observations": 4088
+  "observations": 4153
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2025-06-28"
    },
    {
-    "id": 430271195,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/430271195/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/430271195/large.jpeg",
-    "attribution": "(c) Chayant Gonsalves, some rights reserved (CC BY-NC)",
+    "id": 607078490,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/607078490/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/607078490/large.jpg",
+    "attribution": "(c) Terry Savidis, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/203744512",
-    "place": "Karnataka, IN",
-    "date": "2024-03-16"
+    "source": "https://www.inaturalist.org/observations/334309604",
+    "place": "H6WW+CJG Inderpat Estate, Sunder Nursery, Nizamuddin, National Zoological Park, Sundar Nagar, New Delhi, Delhi 110013, India",
+    "date": "2026-01-11"
    }
   ],
   "female": [
@@ -88,6 +89,16 @@
   ],
   "juvenile": [
    {
+    "id": 767447288,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/767447288/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/767447288/large.jpg",
+    "attribution": "(c) shubhankarp, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/416692282",
+    "place": "empress botanical garden, pune, 411001",
+    "date": "2026-11-23"
+   },
+   {
     "id": 691952241,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/691952241/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/691952241/large.jpg",
@@ -106,28 +117,8 @@
     "source": "https://www.inaturalist.org/observations/328220554",
     "place": "Q3F9+WPJ, Kurangan Wali, Haryana 125201, India",
     "date": "2025-11-18"
-   },
-   {
-    "id": 284504563,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/284504563/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/284504563/large.jpeg",
-    "attribution": "(c) Kabir Chatterjee, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/164431925",
-    "place": "Jolly Grant, Dehradun, Uttarakhand, India",
-    "date": "2016-02-09"
    }
   ],
-  "hero": {
-   "id": 310601654,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/310601654/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/310601654/large.jpg",
-   "attribution": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/310601654",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 310601654,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 310601654,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/310601654/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/310601654/large.jpg",
+   "attribution": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/310601654",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475923,
@@ -208,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 198324,
+  "worldTotal": 198354,
   "topCountries": [
    {
     "code": "IN",
-    "count": 196720
+    "count": 196749
    },
    {
     "code": "NP",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Bucerotidae",
   "familyKey": 9720,
   "familyDa": "Næsehornsfugle",
   "order": "Bucerotiformes"
- },
- "gbifAt": "2026-11-25T22:22:21.405Z"
+ }
 }

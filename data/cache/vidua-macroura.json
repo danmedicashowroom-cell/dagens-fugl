@@ -2,7 +2,8 @@
  "key": "vidua-macroura",
  "name": "Vidua macroura",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:09:25.528Z",
+ "fetchedAt": "2026-11-29T03:01:11.344Z",
+ "gbifAt": "2026-11-29T03:01:11.344Z",
  "names": {
   "da": "Dominikanerenke",
   "en": "Pin-tailed Whydah",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14011,
-  "observations": 9111
+  "observations": 9171
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2019-10-08"
    },
    {
-    "id": 314099879,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/314099879/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/314099879/large.jpeg",
-    "attribution": "(c) Saint Guillaume K. ODOUKPE, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/180332360",
-    "place": "Yamoussoukro, Côte d'Ivoire",
-    "date": "2021-09-23"
-   },
-   {
     "id": 568407128,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/568407128/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/568407128/large.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/314695620",
     "place": "Huntington Beach Central Park East, 18002 Goldenwest St, Huntington Beach, CA 92647, USA",
     "date": "2025-09-17"
+   },
+   {
+    "id": 314099879,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/314099879/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/314099879/large.jpeg",
+    "attribution": "(c) Saint Guillaume K. ODOUKPE, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/180332360",
+    "place": "Yamoussoukro, Côte d'Ivoire",
+    "date": "2021-09-23"
    }
   ],
   "female": [
@@ -76,14 +77,14 @@
     "date": "2024-04-14"
    },
    {
-    "id": 400926994,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/400926994/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/400926994/large.jpg",
-    "attribution": "(c) Doralis Rivera Rivera, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/226088409",
-    "place": null,
-    "date": "2024-06-23"
+    "id": 515886994,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/515886994/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/515886994/large.jpg",
+    "attribution": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/286951614",
+    "place": "Fullerton, CA, USA",
+    "date": "2024-05-08"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2026-09-04"
    }
   ],
-  "hero": {
-   "id": 129793503,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/129793503/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/129793503/large.jpg",
-   "attribution": "(c) James M. Maley, some rights reserved (CC BY), uploaded by James M. Maley",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/129793503",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 129793503,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 129793503,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/129793503/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/129793503/large.jpg",
+   "attribution": "(c) James M. Maley, some rights reserved (CC BY), uploaded by James M. Maley",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/129793503",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2484628,
@@ -208,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 274489,
+  "worldTotal": 274508,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 171185
+    "count": 171194
    },
    {
     "code": "US",
-    "count": 34707
+    "count": 34712
    },
    {
     "code": "KE",
-    "count": 15426
+    "count": 15427
    },
    {
     "code": "UG",
@@ -228,7 +229,7 @@
    },
    {
     "code": "TZ",
-    "count": 5426
+    "count": 5427
    },
    {
     "code": "ZW",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Viduidae",
   "familyKey": 5295,
   "familyDa": "Enker",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:02.083Z"
+ }
 }

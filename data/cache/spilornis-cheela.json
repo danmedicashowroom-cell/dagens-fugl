@@ -2,7 +2,8 @@
  "key": "spilornis-cheela",
  "name": "Spilornis cheela",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:12:04.029Z",
+ "fetchedAt": "2026-11-29T03:04:29.915Z",
+ "gbifAt": "2026-11-29T03:04:29.915Z",
  "names": {
   "da": "Toppet Slangeørn",
   "en": "Crested Serpent Eagle",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 5158,
-  "observations": 16684
+  "observations": 16894
  },
  "photos": {
   "male": [
@@ -32,40 +33,9 @@
     "source": "https://www.inaturalist.org/observations/326431566",
     "place": "Sariska Tiger Reserve",
     "date": "2025-11-14"
-   },
-   {
-    "id": 527390463,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/527390463/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/527390463/large.jpg",
-    "attribution": "(c) Navneel Neeraj, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/293031598",
-    "place": "FJRW+JHH, Palia Kalan, Uttar Pradesh 262902, India",
-    "date": "2024-01-05"
    }
   ],
-  "female": [
-   {
-    "id": 632748466,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/632748466/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/632748466/large.jpg",
-    "attribution": "(c) Manu, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/347065599",
-    "place": "Parsili, Madhya Pradesh 486666, India",
-    "date": "2026-04-03"
-   },
-   {
-    "id": 59895241,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/59895241/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/59895241/large.jpg",
-    "attribution": "(c) 尹若宇, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/37742755",
-    "place": "台灣彰化縣",
-    "date": "2020-01-18"
-   }
-  ],
+  "female": [],
   "juvenile": [
    {
     "id": 153859725,
@@ -98,16 +68,6 @@
     "date": "2023-08-18"
    }
   ],
-  "hero": {
-   "id": 10099169,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/10099169/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/10099169/large.jpg",
-   "attribution": "(c) Saurabh Agrawal, some rights reserved (CC BY-NC), uploaded by Saurabh Agrawal",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/10099169",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 10099169,
@@ -159,7 +119,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 10099169,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/10099169/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/10099169/large.jpg",
+   "attribution": "(c) Saurabh Agrawal, some rights reserved (CC BY-NC), uploaded by Saurabh Agrawal",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/10099169",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480433,
@@ -178,27 +148,27 @@
    0,
    0
   ],
-  "worldTotal": 313885,
+  "worldTotal": 313956,
   "topCountries": [
    {
     "code": "TW",
-    "count": 120479
+    "count": 120509
    },
    {
     "code": "IN",
-    "count": 113504
+    "count": 113515
    },
    {
     "code": "MY",
-    "count": 21832
+    "count": 21838
    },
    {
     "code": "LK",
-    "count": 13566
+    "count": 13568
    },
    {
     "code": "TH",
-    "count": 12555
+    "count": 12558
    },
    {
     "code": "HK",
@@ -206,11 +176,11 @@
    },
    {
     "code": "ID",
-    "count": 5029
+    "count": 5032
    },
    {
     "code": "NP",
-    "count": 4957
+    "count": 4961
    },
    {
     "code": "CN",
@@ -226,7 +196,7 @@
    },
    {
     "code": "BT",
-    "count": 1611
+    "count": 1612
    }
   ]
  },
@@ -280,13 +250,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Accipitridae",
   "familyKey": 2877,
   "familyDa": "Glenter, ørne & høge",
   "order": "Accipitriformes"
- },
- "gbifAt": "2026-11-25T22:22:21.929Z"
+ }
 }

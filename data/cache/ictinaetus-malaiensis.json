@@ -2,7 +2,8 @@
  "key": "ictinaetus-malaiensis",
  "name": "Ictinaetus malaiensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:12:09.328Z",
+ "fetchedAt": "2026-11-29T03:04:37.179Z",
+ "gbifAt": "2026-11-29T03:04:37.179Z",
  "names": {
   "da": "Indisk Sortørn",
   "en": "Black Eagle",
@@ -19,21 +20,10 @@
  },
  "inat": {
   "id": 367472,
-  "observations": 3491
+  "observations": 3521
  },
  "photos": {
-  "male": [
-   {
-    "id": 4383908,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4383908/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4383908/large.jpg",
-    "attribution": "(c) Arun Urs, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/3763181",
-    "place": "Biligirirangana Hills, Karnataka, India",
-    "date": "2011-08-20"
-   }
-  ],
+  "male": [],
   "female": [],
   "juvenile": [
    {
@@ -67,16 +57,38 @@
     "date": "2022-09-13"
    }
   ],
-  "hero": {
-   "id": 30653128,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/30653128/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/30653128/large.jpg",
-   "attribution": "(c) 尹若宇, some rights reserved (CC BY-SA), uploaded by 尹若宇",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/30653128",
-   "place": null,
-   "date": null
-  },
+  "adult": [
+   {
+    "id": 263998995,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/263998995/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/263998995/large.jpeg",
+    "attribution": "(c) 小铖/Smalltown, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/152898681",
+    "place": "中国浙江省杭州市淳安县羡山半岛穿越线",
+    "date": "2023-03-26"
+   },
+   {
+    "id": 601412311,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/601412311/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/601412311/large.jpg",
+    "attribution": "(c) Shree Dave, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/331511920",
+    "place": "Varoti Kh., Maharashtra 412212, India",
+    "date": "2025-12-20"
+   },
+   {
+    "id": 699334480,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/699334480/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/699334480/large.jpg",
+    "attribution": "(c) Amaël Borzée, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/382158593",
+    "place": "Laharepauwa, Nepal",
+    "date": "2026-06-01"
+   }
+  ],
   "curated": [
    {
     "id": 227323165,
@@ -118,7 +130,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 227323165,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/227323165/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/227323165/large.jpeg",
+   "attribution": "(c) awayk3n, some rights reserved (CC BY), uploaded by awayk3n",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/227323165",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229198,
@@ -137,19 +159,19 @@
    0,
    0
   ],
-  "worldTotal": 59089,
+  "worldTotal": 59115,
   "topCountries": [
    {
     "code": "IN",
-    "count": 24857
+    "count": 24860
    },
    {
     "code": "TW",
-    "count": 14108
+    "count": 14122
    },
    {
     "code": "CN",
-    "count": 3974
+    "count": 3981
    },
    {
     "code": "LK",
@@ -157,7 +179,7 @@
    },
    {
     "code": "ID",
-    "count": 3215
+    "count": 3216
    },
    {
     "code": "MY",
@@ -165,7 +187,7 @@
    },
    {
     "code": "BT",
-    "count": 1839
+    "count": 1840
    },
    {
     "code": "NP",
@@ -239,13 +261,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Accipitridae",
   "familyKey": 2877,
   "familyDa": "Glenter, ørne & høge",
   "order": "Accipitriformes"
- },
- "gbifAt": "2026-11-25T22:22:22.442Z"
+ }
 }

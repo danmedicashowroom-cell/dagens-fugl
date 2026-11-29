@@ -2,7 +2,8 @@
  "key": "gallus-gallus",
  "name": "Gallus gallus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:09:36.662Z",
+ "fetchedAt": "2026-11-29T03:01:26.779Z",
+ "gbifAt": "2026-11-29T03:01:26.779Z",
  "names": {
   "da": "Røde junglehøns",
   "en": "Red Junglefowl",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 882,
-  "observations": 82543
+  "observations": 83671
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2022-04-23"
    },
    {
-    "id": 345703920,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/345703920/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/345703920/large.jpeg",
-    "attribution": "(c) Batriti Lamare, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/196369386",
-    "place": "Nongjrong",
-    "date": "2024-01-03"
-   },
-   {
     "id": 190041331,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/190041331/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/190041331/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/112510697",
     "place": "Bang Kruai, Bang Kruai District, Nonthaburi 11130, Thailand",
     "date": "2022-04-23"
+   },
+   {
+    "id": 526162815,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/526162815/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/526162815/large.jpg",
+    "attribution": "(c) Arpit_nature, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/292387855",
+    "place": "2HRX+J8, Tokavade, Maharashtra 410509, India",
+    "date": "2025-06-24"
    }
   ],
-  "hero": {
-   "id": 3784873,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3784873/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3784873/large.jpg",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/3784873",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 3784873,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 3784873,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3784873/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3784873/large.jpg",
+   "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/3784873",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9326020,
@@ -208,39 +209,39 @@
    93,
    3
   ],
-  "worldTotal": 298859,
+  "worldTotal": 299174,
   "topCountries": [
    {
     "code": "US",
-    "count": 83617
+    "count": 83683
    },
    {
     "code": "IN",
-    "count": 55110
+    "count": 55131
    },
    {
     "code": "SG",
-    "count": 35332
+    "count": 35379
    },
    {
     "code": "TH",
-    "count": 19447
+    "count": 19454
    },
    {
     "code": "CO",
-    "count": 17900
+    "count": 17903
    },
    {
     "code": "PR",
-    "count": 6980
+    "count": 6996
    },
    {
     "code": "MY",
-    "count": 6502
+    "count": 6504
    },
    {
     "code": "PH",
-    "count": 5580
+    "count": 5595
    },
    {
     "code": "NP",
@@ -252,11 +253,11 @@
    },
    {
     "code": "ID",
-    "count": 3121
+    "count": 3166
    },
    {
     "code": "NL",
-    "count": 2945
+    "count": 2944
    }
   ]
  },
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Phasianidae",
   "familyKey": 9331,
   "familyDa": "Fasanfugle",
   "order": "Galliformes"
- },
- "gbifAt": "2026-11-25T22:22:03.094Z"
+ }
 }

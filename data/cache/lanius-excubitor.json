@@ -173,58 +173,58 @@
  },
  "gbif": {
   "key": 9444556,
-  "dkTotal": 58746,
+  "dkTotal": 58876,
   "dkMonths": [
-   7424,
+   7425,
    7034,
-   9359,
-   5963,
+   9362,
+   5967,
    165,
    105,
    316,
    77,
-   1433,
-   13523,
-   7799,
-   5507
+   1434,
+   13531,
+   7915,
+   5508
   ],
-  "worldTotal": 810772,
+  "worldTotal": 812059,
   "topCountries": [
    {
     "code": "SE",
-    "count": 287058
+    "count": 287613
    },
    {
     "code": "NL",
-    "count": 98881
+    "count": 99157
    },
    {
     "code": "DK",
-    "count": 58746
+    "count": 58876
    },
    {
     "code": "NO",
-    "count": 42592
+    "count": 42678
    },
    {
     "code": "ES",
-    "count": 31222
+    "count": 31249
    },
    {
     "code": "FR",
-    "count": 24690
+    "count": 24695
    },
    {
     "code": "IL",
-    "count": 23638
+    "count": 23653
    },
    {
     "code": "FI",
-    "count": 23262
+    "count": 23266
    },
    {
     "code": "PL",
-    "count": 19184
+    "count": 19191
    },
    {
     "code": "EE",
@@ -236,7 +236,7 @@
    },
    {
     "code": "IN",
-    "count": 18731
+    "count": 18732
    }
   ]
  },
@@ -262,5 +262,6 @@
   "familyKey": 9315,
   "familyDa": "Tornskader",
   "order": "Passeriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:43.441Z"
 }

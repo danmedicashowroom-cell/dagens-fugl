@@ -178,7 +178,7 @@
    0,
    0
   ],
-  "worldTotal": 45401,
+  "worldTotal": 45404,
   "topCountries": [
    {
     "code": "TR",
@@ -218,7 +218,7 @@
    },
    {
     "code": "SE",
-    "count": 685
+    "count": 688
    },
    {
     "code": "CY",
@@ -240,5 +240,6 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:53.472Z"
 }

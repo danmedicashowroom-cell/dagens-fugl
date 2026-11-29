@@ -2,7 +2,8 @@
  "key": "tauraco-persa",
  "name": "Tauraco persa",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:08:37.840Z",
+ "fetchedAt": "2026-11-29T03:00:11.038Z",
+ "gbifAt": "2026-11-29T03:00:11.038Z",
  "names": {
   "da": "Grøntoppet Turako",
   "en": "Guinea Turaco",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 7200,
-  "observations": 342
+  "observations": 345
  },
  "photos": {
   "male": [],
@@ -57,16 +58,6 @@
     "date": "2023-05-15"
    }
   ],
-  "hero": {
-   "id": 620993139,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/620993139/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/620993139/large.jpg",
-   "attribution": "(c) Ricardo Rodero Henández, some rights reserved (CC BY-NC), uploaded by Ricardo Rodero Henández",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/620993139",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 620993139,
@@ -138,7 +129,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 620993139,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/620993139/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/620993139/large.jpg",
+   "attribution": "(c) Ricardo Rodero Henández, some rights reserved (CC BY-NC), uploaded by Ricardo Rodero Henández",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/620993139",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475243,
@@ -157,11 +158,11 @@
    0,
    0
   ],
-  "worldTotal": 7785,
+  "worldTotal": 7789,
   "topCountries": [
    {
     "code": "GH",
-    "count": 1717
+    "count": 1720
    },
    {
     "code": "NG",
@@ -259,13 +260,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Musophagidae",
   "familyKey": 5258,
   "familyDa": "Turakoer",
   "order": "Musophagiformes"
- },
- "gbifAt": "2026-11-25T22:21:54.451Z"
+ }
 }

@@ -168,11 +168,11 @@
    0,
    0
   ],
-  "worldTotal": 50990,
+  "worldTotal": 51004,
   "topCountries": [
    {
     "code": "AU",
-    "count": 24031
+    "count": 24036
    },
    {
     "code": "IN",
@@ -180,11 +180,11 @@
    },
    {
     "code": "NL",
-    "count": 5679
+    "count": 5680
    },
    {
     "code": "SE",
-    "count": 1062
+    "count": 1064
    },
    {
     "code": "ZA",
@@ -208,7 +208,7 @@
    },
    {
     "code": "FR",
-    "count": 805
+    "count": 806
    },
    {
     "code": "AE",
@@ -278,5 +278,6 @@
   "familyKey": 9342,
   "familyDa": "Vandhøns",
   "order": "Gruiformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:50.850Z"
 }

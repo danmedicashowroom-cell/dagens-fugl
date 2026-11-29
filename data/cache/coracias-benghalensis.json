@@ -2,7 +2,8 @@
  "key": "coracias-benghalensis",
  "name": "Coracias benghalensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:54.083Z",
+ "fetchedAt": "2026-11-29T03:04:20.006Z",
+ "gbifAt": "2026-11-29T03:04:20.006Z",
  "names": {
   "da": "Blåkronet Ellekrage",
   "en": "Indian Roller",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 979665,
-  "observations": 6181
+  "observations": 6266
  },
  "photos": {
   "male": [
-   {
-    "id": 166393426,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/166393426/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/166393426/large.jpeg",
-    "attribution": "(c) IYYAPPAN KRISHNAN, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/99770974",
-    "place": "W426+R3W, Umbilikampatti, Tamil Nadu 636351, India",
-    "date": "2021-10-30"
-   },
    {
     "id": 80431860,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/80431860/medium.jpg",
@@ -42,6 +33,16 @@
     "source": "https://www.inaturalist.org/observations/50646912",
     "place": "Kondsar Bk., Maharashtra, India",
     "date": "2013-05-16"
+   },
+   {
+    "id": 166393426,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/166393426/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/166393426/large.jpeg",
+    "attribution": "(c) IYYAPPAN KRISHNAN, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/99770974",
+    "place": "W426+R3W, Umbilikampatti, Tamil Nadu 636351, India",
+    "date": "2021-10-30"
    },
    {
     "id": 737458760,
@@ -88,16 +89,6 @@
     "date": "2026-04-19"
    }
   ],
-  "hero": {
-   "id": 208845148,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/208845148/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/208845148/large.jpg",
-   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC), uploaded by Cheryl Rosenfeld",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/208845148",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 208845148,
@@ -139,7 +130,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 208845148,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/208845148/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/208845148/large.jpg",
+   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC), uploaded by Cheryl Rosenfeld",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/208845148",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475379,
@@ -158,19 +159,19 @@
    0,
    0
   ],
-  "worldTotal": 271530,
+  "worldTotal": 271592,
   "topCountries": [
    {
     "code": "IN",
-    "count": 230116
+    "count": 230154
    },
    {
     "code": "AE",
-    "count": 23524
+    "count": 23538
    },
    {
     "code": "LK",
-    "count": 5700
+    "count": 5701
    },
    {
     "code": "NP",
@@ -186,7 +187,7 @@
    },
    {
     "code": "PK",
-    "count": 1243
+    "count": 1245
    },
    {
     "code": "BT",
@@ -260,13 +261,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Coraciidae",
   "familyKey": 9307,
   "familyDa": "Ellekrager",
   "order": "Coraciiformes"
- },
- "gbifAt": "2026-11-25T22:22:20.960Z"
+ }
 }

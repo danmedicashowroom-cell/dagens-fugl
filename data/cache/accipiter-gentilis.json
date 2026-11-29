@@ -223,11 +223,11 @@
    51,
    37
   ],
-  "worldTotal": 274554,
+  "worldTotal": 274686,
   "topCountries": [
    {
     "code": "NO",
-    "count": 67448
+    "count": 67445
    },
    {
     "code": "US",
@@ -243,7 +243,7 @@
    },
    {
     "code": "DE",
-    "count": 24738
+    "count": 24870
    },
    {
     "code": "SE",
@@ -263,7 +263,7 @@
    },
    {
     "code": "RU",
-    "count": 5603
+    "count": 5606
    },
    {
     "code": "GB",
@@ -285,5 +285,6 @@
   "familyKey": 2877,
   "familyDa": "Glenter, ørne & høge",
   "order": "Accipitriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:40.853Z"
 }

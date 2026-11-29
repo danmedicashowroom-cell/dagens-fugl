@@ -2,7 +2,8 @@
  "key": "garrulax-canorus",
  "name": "Garrulax canorus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:33.791Z",
+ "fetchedAt": "2026-11-29T03:03:54.441Z",
+ "gbifAt": "2026-11-29T03:03:54.441Z",
  "names": {
   "da": "Sangskadedrossel",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 15156,
-  "observations": 3104
+  "observations": 3123
  },
  "photos": {
   "male": [
@@ -67,16 +68,6 @@
     "date": "2026-08-21"
    }
   ],
-  "hero": {
-   "id": 26597643,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/26597643/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/26597643/large.jpg",
-   "attribution": "(c) John Clough, some rights reserved (CC BY-NC), uploaded by John Clough",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/26597643",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 26597643,
@@ -158,7 +149,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 26597643,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/26597643/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/26597643/large.jpg",
+   "attribution": "(c) John Clough, some rights reserved (CC BY-NC), uploaded by John Clough",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/26597643",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493479,
@@ -177,11 +178,11 @@
    0,
    0
   ],
-  "worldTotal": 50991,
+  "worldTotal": 51021,
   "topCountries": [
    {
     "code": "JP",
-    "count": 16613
+    "count": 16634
    },
    {
     "code": "TW",
@@ -189,19 +190,19 @@
    },
    {
     "code": "US",
-    "count": 11612
+    "count": 11616
    },
    {
     "code": "HK",
-    "count": 5934
+    "count": 5935
    },
    {
     "code": "CN",
-    "count": 766
+    "count": 768
    },
    {
     "code": "MO",
-    "count": 730
+    "count": 731
    },
    {
     "code": "SG",
@@ -231,13 +232,13 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Leiothrichidae",
   "familyKey": 6101112,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:18.555Z"
+ }
 }

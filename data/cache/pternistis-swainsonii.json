@@ -2,7 +2,8 @@
  "key": "pternistis-swainsonii",
  "name": "Pternistis swainsonii",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:08:53.147Z",
+ "fetchedAt": "2026-11-29T03:00:37.855Z",
+ "gbifAt": "2026-11-29T03:00:37.855Z",
  "names": {
   "da": "Gråbrun Sporehøne",
   "en": null,
@@ -14,30 +15,10 @@
  "wiki": null,
  "inat": {
   "id": 495984,
-  "observations": 2412
+  "observations": 2440
  },
  "photos": {
   "male": [
-   {
-    "id": 635147821,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/635147821/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/635147821/large.jpg",
-    "attribution": "(c) Rudolph Steenkamp, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/348272865",
-    "place": "Spitskop Small Holdings, Bloemfontein, 9301, South Africa",
-    "date": "2026-04-05"
-   },
-   {
-    "id": 740281857,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/740281857/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/740281857/large.jpg",
-    "attribution": "(c) Rudolph Steenkamp, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/403205510",
-    "place": "Spitskop Small Holdings, Bloemfontein, 9301, South Africa",
-    "date": "2026-09-23"
-   },
    {
     "id": 22345666,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/22345666/medium.jpg",
@@ -73,16 +54,6 @@
   ],
   "juvenile": [
    {
-    "id": 478941556,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/478941556/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/478941556/large.jpg",
-    "attribution": "(c) Jeanette Zitzer, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/266552176",
-    "place": "Kruger-Nationalpark, Bushbuckridge, Mpumalanga, ZA",
-    "date": "2025-03-23"
-   },
-   {
     "id": 43686366,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/43686366/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/43686366/large.jpeg",
@@ -101,19 +72,29 @@
     "source": "https://www.inaturalist.org/observations/243176186",
     "place": "Ehlanzeni District Municipality, Afrique du Sud",
     "date": "2023-07-31"
+   },
+   {
+    "id": 39809245,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/39809245/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/39809245/large.jpg",
+    "attribution": "(c) Jaunne-Marelize Van Tonder, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/25686203",
+    "place": "Rietvallei 377-Jr, Pretoria, 0181, South Africa",
+    "date": "2019-05-23"
    }
   ],
+  "curated": [],
   "hero": {
-   "id": 5635667,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5635667/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5635667/large.jpg",
-   "attribution": "(c) Bernard DUPONT, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/5635667",
-   "place": null,
-   "date": null
-  },
-  "curated": []
+   "id": 22345666,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/22345666/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/22345666/large.jpg",
+   "attribution": "(c) Joseph Heymans, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/observations/14980540",
+   "place": "KNP, Ehlanzeni, South Africa",
+   "date": "2018-07-29"
+  }
  },
  "gbif": {
   "key": 2473944,
@@ -132,11 +113,11 @@
    0,
    0
   ],
-  "worldTotal": 174035,
+  "worldTotal": 174039,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 150083
+    "count": 150087
    },
    {
     "code": "ZW",
@@ -234,13 +215,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Phasianidae",
   "familyKey": 9331,
   "familyDa": "Fasanfugle",
   "order": "Galliformes"
- },
- "gbifAt": "2026-11-25T22:21:56.110Z"
+ }
 }

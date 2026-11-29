@@ -2,7 +2,8 @@
  "key": "urocissa-erythroryncha",
  "name": "Urocissa erythroryncha",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:12:31.136Z",
+ "fetchedAt": "2026-11-29T03:05:03.650Z",
+ "gbifAt": "2026-11-29T03:05:03.650Z",
  "names": {
   "da": "Rødnæbbet Kitta",
   "en": "Red-billed Blue Magpie",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 495200,
-  "observations": 7882
+  "observations": 7959
  },
  "photos": {
   "male": [
@@ -35,16 +36,6 @@
    }
   ],
   "female": [
-   {
-    "id": 459813957,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/459813957/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/459813957/large.jpeg",
-    "attribution": "(c) olamgnowk, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/256453822",
-    "place": "香港太平山樂古道10號地上層A鋪",
-    "date": "2024-12-28"
-   },
    {
     "id": 679658933,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/679658933/medium.jpg",
@@ -88,16 +79,6 @@
     "date": "2025-04-21"
    }
   ],
-  "hero": {
-   "id": 251164920,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/251164920/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/251164920/large.jpeg",
-   "attribution": "(c) 小铖/Smalltown, some rights reserved (CC BY-NC), uploaded by 小铖/Smalltown",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/251164920",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 251164920,
@@ -159,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 251164920,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/251164920/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/251164920/large.jpeg",
+   "attribution": "(c) 小铖/Smalltown, some rights reserved (CC BY-NC), uploaded by 小铖/Smalltown",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/251164920",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 6100962,
@@ -178,11 +169,11 @@
    0,
    0
   ],
-  "worldTotal": 94206,
+  "worldTotal": 94233,
   "topCountries": [
    {
     "code": "CN",
-    "count": 35295
+    "count": 35313
    },
    {
     "code": "IN",
@@ -190,7 +181,7 @@
    },
    {
     "code": "HK",
-    "count": 19215
+    "count": 19221
    },
    {
     "code": "NP",
@@ -198,7 +189,7 @@
    },
    {
     "code": "TH",
-    "count": 4849
+    "count": 4851
    },
    {
     "code": "KH",
@@ -280,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Corvidae",
   "familyKey": 5235,
   "familyDa": "Kragefugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:27.453Z"
+ }
 }

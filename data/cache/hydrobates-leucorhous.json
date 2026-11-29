@@ -163,7 +163,7 @@
  },
  "gbif": {
   "key": 2482012,
-  "dkTotal": 2179,
+  "dkTotal": 2183,
   "dkMonths": [
    21,
    3,
@@ -174,19 +174,19 @@
    5,
    6,
    959,
-   890,
-   205,
+   892,
+   207,
    75
   ],
-  "worldTotal": 86726,
+  "worldTotal": 86794,
   "topCountries": [
    {
     "code": "US",
-    "count": 37590
+    "count": 37592
    },
    {
     "code": "CA",
-    "count": 17777
+    "count": 17779
    },
    {
     "code": "GB",
@@ -194,7 +194,7 @@
    },
    {
     "code": "SE",
-    "count": 4752
+    "count": 4754
    },
    {
     "code": "MX",
@@ -202,11 +202,11 @@
    },
    {
     "code": "DK",
-    "count": 2179
+    "count": 2183
    },
    {
     "code": "ES",
-    "count": 1766
+    "count": 1809
    },
    {
     "code": "BE",
@@ -214,11 +214,11 @@
    },
    {
     "code": "NL",
-    "count": 1393
+    "count": 1394
    },
    {
     "code": "FR",
-    "count": 1124
+    "count": 1125
    },
    {
     "code": "ZZ",
@@ -226,7 +226,7 @@
    },
    {
     "code": "PT",
-    "count": 1019
+    "count": 1029
    }
   ]
  },
@@ -288,5 +288,6 @@
   "familyKey": 5249,
   "familyDa": "Stormsvaler",
   "order": "Procellariiformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:39.074Z"
 }

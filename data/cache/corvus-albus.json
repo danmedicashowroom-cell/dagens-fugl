@@ -2,7 +2,8 @@
  "key": "corvus-albus",
  "name": "Corvus albus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:09:04.675Z",
+ "fetchedAt": "2026-11-29T03:00:48.934Z",
+ "gbifAt": "2026-11-29T03:00:48.934Z",
  "names": {
   "da": "Broget Krage",
   "en": "Pied Crow",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 8038,
-  "observations": 10595
+  "observations": 10709
  },
  "photos": {
   "male": [
-   {
-    "id": 172035484,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172035484/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172035484/large.jpg",
-    "attribution": "no rights reserved",
-    "license": "cc0",
-    "source": "https://www.inaturalist.org/observations/102860794",
-    "place": "Western District, South Africa",
-    "date": "2021-12-02"
-   },
    {
     "id": 172561632,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172561632/medium.jpeg",
@@ -44,14 +35,24 @@
     "date": "2021-12-16"
    },
    {
-    "id": 167821442,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/167821442/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/167821442/large.jpeg",
-    "attribution": "(c) lmartinezinigo, some rights reserved (CC BY-NC)",
+    "id": 175134159,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/175134159/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175134159/large.jpg",
+    "attribution": "(c) stio, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/100541967",
-    "place": "Labe, Guinea",
-    "date": "2021-11-07"
+    "source": "https://www.inaturalist.org/observations/104511023",
+    "place": "Serekunda, Western Division, GM",
+    "date": "2022-01-07"
+   },
+   {
+    "id": 172074176,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172074176/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172074176/large.jpg",
+    "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/102882241",
+    "place": "Menabe, MG-TL, MG",
+    "date": "2012-07-27"
    }
   ],
   "female": [],
@@ -87,16 +88,6 @@
     "date": "2022-10-21"
    }
   ],
-  "hero": {
-   "id": 104475058,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/104475058/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104475058/large.jpg",
-   "attribution": "no rights reserved, uploaded by Dave Brown",
-   "license": "cc0",
-   "source": "https://www.inaturalist.org/photos/104475058",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 104475058,
@@ -178,7 +169,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 104475058,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/104475058/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104475058/large.jpg",
+   "attribution": "no rights reserved, uploaded by Dave Brown",
+   "license": "cc0",
+   "source": "https://www.inaturalist.org/photos/104475058",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2482519,
@@ -197,15 +198,15 @@
    0,
    0
   ],
-  "worldTotal": 508518,
+  "worldTotal": 508589,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 317205
+    "count": 317226
    },
    {
     "code": "KE",
-    "count": 39729
+    "count": 39731
    },
    {
     "code": "UG",
@@ -213,23 +214,23 @@
    },
    {
     "code": "TZ",
-    "count": 13912
+    "count": 13915
    },
    {
     "code": "ZW",
-    "count": 13509
+    "count": 13511
    },
    {
     "code": "NA",
-    "count": 12510
+    "count": 12512
    },
    {
     "code": "GH",
-    "count": 10989
+    "count": 10992
    },
    {
     "code": "GM",
-    "count": 10179
+    "count": 10182
    },
    {
     "code": "NG",
@@ -237,15 +238,15 @@
    },
    {
     "code": "MG",
-    "count": 8785
+    "count": 8791
    },
    {
     "code": "ZM",
-    "count": 6894
+    "count": 6895
    },
    {
     "code": "ET",
-    "count": 6861
+    "count": 6864
    }
   ]
  },
@@ -299,13 +300,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Corvidae",
   "familyKey": 5235,
   "familyDa": "Kragefugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:21:57.405Z"
+ }
 }

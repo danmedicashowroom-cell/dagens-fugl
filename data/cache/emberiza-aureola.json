@@ -218,23 +218,23 @@
    0,
    0
   ],
-  "worldTotal": 16853,
+  "worldTotal": 16889,
   "topCountries": [
    {
     "code": "RU",
-    "count": 3029
+    "count": 3030
    },
    {
     "code": "HK",
-    "count": 2687
+    "count": 2708
    },
    {
     "code": "TW",
-    "count": 2130
+    "count": 2131
    },
    {
     "code": "TH",
-    "count": 1844
+    "count": 1846
    },
    {
     "code": "FI",
@@ -250,7 +250,7 @@
    },
    {
     "code": "CN",
-    "count": 809
+    "count": 814
    },
    {
     "code": "MN",
@@ -258,7 +258,7 @@
    },
    {
     "code": "SE",
-    "count": 415
+    "count": 419
    },
    {
     "code": "KH",
@@ -280,5 +280,6 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:52.922Z"
 }

@@ -2,11 +2,12 @@
  "key": "corythaixoides-concolor",
  "name": "Corythaixoides concolor",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:07:24.692Z",
+ "fetchedAt": "2026-11-29T02:58:50.945Z",
+ "gbifAt": "2026-11-29T02:58:50.945Z",
  "names": {
   "da": "Grå Larmfugl",
   "en": "Grey Go-away-bird",
-  "accepted": "Corythaixoides concolor"
+  "accepted": "Crinifer concolor"
  },
  "wikidata": {
   "id": "Q790622"
@@ -18,67 +19,137 @@
   "url": "https://en.wikipedia.org/wiki/Grey_go-away-bird"
  },
  "inat": {
-  "id": 7238,
-  "observations": 0
+  "id": 1506034,
+  "observations": 5083
  },
  "photos": {
-  "male": [],
+  "male": [
+   {
+    "id": 62737299,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/62737299/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/62737299/large.jpeg",
+    "attribution": "(c) datadan, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/39537992",
+    "place": "Palapye, Botswana",
+    "date": "2020-02-29"
+   }
+  ],
   "female": [],
-  "juvenile": [],
-  "adult": [],
-  "general": [],
-  "hero": {
-   "id": 131054992,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/131054992/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/131054992/large.jpg",
-   "attribution": "(c) meikec, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/131054992",
-   "place": null,
-   "date": null
-  },
+  "juvenile": [
+   {
+    "id": 175995077,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/175995077/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175995077/large.jpeg",
+    "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/104961178",
+    "place": "Mkhuze Game Reserve",
+    "date": "2021-12-04"
+   },
+   {
+    "id": 299420699,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/299420699/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/299420699/large.jpeg",
+    "attribution": "(c) Joseph Heymans, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/172474320",
+    "place": "Olienhoutstreet 47, Modimolle, 0510, South Africa",
+    "date": "2023-07-12"
+   }
+  ],
   "curated": [
    {
-    "id": 131054992,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/131054992/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/131054992/large.jpg",
-    "attribution": "(c) meikec, some rights reserved (CC BY-NC)",
+    "id": 756546676,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/756546676/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/756546676/large.jpg",
+    "attribution": "(c) alanvannorman, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/131054992",
+    "source": "https://www.inaturalist.org/photos/756546676",
     "place": null,
     "date": null
    },
    {
-    "id": 3820236,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3820236/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3820236/large.jpg",
-    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/3820236",
+    "id": 463430914,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/463430914/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/463430914/large.jpg",
+    "attribution": "(c) Dan Vickers, some rights reserved (CC BY), uploaded by Dan Vickers",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/463430914",
     "place": null,
     "date": null
    },
    {
-    "id": 71973536,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/71973536/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/71973536/large.jpg",
-    "attribution": "no rights reserved, uploaded by Klaus Wehrlin",
-    "license": "cc0",
-    "source": "https://www.inaturalist.org/photos/71973536",
+    "id": 590098931,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/590098931/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/590098931/large.jpg",
+    "attribution": "(c) Maryse, some rights reserved (CC BY-NC), uploaded by Maryse",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/590098931",
     "place": null,
     "date": null
    },
    {
-    "id": 65735605,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65735605/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65735605/large.jpg",
-    "attribution": "(c) Alex Dreyer, some rights reserved (CC BY-NC), uploaded by Alex Dreyer",
+    "id": 379735953,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/379735953/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/379735953/large.jpg",
+    "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/65735605",
+    "source": "https://www.inaturalist.org/photos/379735953",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 56397768,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/56397768/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/56397768/large.jpg",
+    "attribution": "(c) uzima_de, some rights reserved (CC BY-NC), uploaded by uzima_de",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/56397768",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 567466788,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/567466788/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/567466788/large.jpg",
+    "attribution": "(c) Darren Obbard, some rights reserved (CC BY), uploaded by Darren Obbard",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/567466788",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 602525616,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/602525616/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/602525616/large.jpg",
+    "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC), uploaded by Gigi Laidler",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/602525616",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 13230166,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13230166/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13230166/large.jpg",
+    "attribution": "(c) maritzasouthafrica, some rights reserved (CC BY-NC), uploaded by maritzasouthafrica",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/13230166",
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 756546676,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/756546676/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/756546676/large.jpg",
+   "attribution": "(c) alanvannorman, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/756546676",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475259,
@@ -97,19 +168,19 @@
    0,
    0
   ],
-  "worldTotal": 251847,
+  "worldTotal": 251872,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 190115
+    "count": 190132
    },
    {
     "code": "NA",
-    "count": 26165
+    "count": 26171
    },
    {
     "code": "ZW",
-    "count": 14202
+    "count": 14201
    },
    {
     "code": "BW",
@@ -117,7 +188,7 @@
    },
    {
     "code": "ZM",
-    "count": 4929
+    "count": 4930
    },
    {
     "code": "MZ",
@@ -152,24 +223,60 @@
  "sound": {
   "src": [
    {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Corythaixoides_concolor_bechuanae%2C_b%2C_roep_09_34_nm_uit_rusplek%2C_Pta.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "u": "https://xeno-canto.org/444902/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "JMK",
-  "page": "https://commons.wikimedia.org/wiki/File:Corythaixoides_concolor_bechuanae,_b,_roep_09_34_nm_uit_rusplek,_Pta.mp3",
-  "via": "Wikimedia Commons"
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "Antonio Xeira",
+  "page": "https://xeno-canto.org/444902",
+  "type": "call, song",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/444902/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Antonio Xeira",
+    "page": "https://xeno-canto.org/444902",
+    "type": "call, song",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "sang"
+   },
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1195188/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Dries Van de Loock",
+    "page": "https://xeno-canto.org/1195188",
+    "type": "call",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Musophagidae",
   "familyKey": 5258,
   "familyDa": "Turakoer",
   "order": "Musophagiformes"
- },
- "gbifAt": "2026-11-25T22:21:44.968Z"
+ }
 }

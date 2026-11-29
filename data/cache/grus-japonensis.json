@@ -2,7 +2,8 @@
  "key": "grus-japonensis",
  "name": "Grus japonensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:09:51.768Z",
+ "fetchedAt": "2026-11-29T03:01:46.933Z",
+ "gbifAt": "2026-11-29T03:01:46.933Z",
  "names": {
   "da": "Japansk Trane",
   "en": "Red-crowned Crane",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 39,
-  "observations": 1821
+  "observations": 1837
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2025-03-10"
    }
   ],
-  "hero": {
-   "id": 122932380,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/122932380/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/122932380/large.jpg",
-   "attribution": "(c) naturepower2021, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/122932380",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 122932380,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 122932380,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/122932380/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/122932380/large.jpg",
+   "attribution": "(c) naturepower2021, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/122932380",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2474944,
@@ -188,23 +189,23 @@
    12,
    20
   ],
-  "worldTotal": 8164,
+  "worldTotal": 8217,
   "topCountries": [
    {
     "code": "JP",
-    "count": 3572
+    "count": 3610
    },
    {
     "code": "KR",
-    "count": 1559
+    "count": 1560
    },
    {
     "code": "CN",
-    "count": 1179
+    "count": 1181
    },
    {
     "code": "RU",
-    "count": 660
+    "count": 670
    },
    {
     "code": "TW",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Gruidae",
   "familyKey": 9313,
   "familyDa": "Traner",
   "order": "Gruiformes"
- },
- "gbifAt": "2026-11-25T22:22:04.833Z"
+ }
 }

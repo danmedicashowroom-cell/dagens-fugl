@@ -2,7 +2,8 @@
  "key": "ceryle-rudis",
  "name": "Ceryle rudis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:09:20.388Z",
+ "fetchedAt": "2026-11-29T03:01:06.107Z",
+ "gbifAt": "2026-11-29T03:01:06.107Z",
  "names": {
   "da": "Gråfisker",
   "en": "Pied Kingfisher",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 2662,
-  "observations": 15982
+  "observations": 16177
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2010-07-23"
    },
    {
-    "id": 234385389,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/234385389/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/234385389/large.jpg",
-    "attribution": "(c) François Libert, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/137256257",
-    "place": "Mkuze, Kwazulu Natal, South Africa",
-    "date": "2007-05-18"
-   },
-   {
     "id": 181771963,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/181771963/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181771963/large.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/108011461",
     "place": "Musicadze, Gorongosa National Park, Mozambique",
     "date": "2021-08-07"
+   },
+   {
+    "id": 52040865,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/52040865/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/52040865/large.jpeg",
+    "attribution": "(c) Alan Horstmann, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/33150116",
+    "place": "Robertson, South Africa",
+    "date": "2019-09-21"
    }
   ],
   "female": [
@@ -76,27 +77,17 @@
     "date": "2020-02-13"
    },
    {
-    "id": 110671580,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/110671580/medium.gif",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/110671580/large.gif",
-    "attribution": "(c) Olli Laasanen, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/68361496",
-    "place": "Ngamiland East, Botswana",
-    "date": "2017-07-23"
+    "id": 205336796,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/205336796/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/205336796/large.jpeg",
+    "attribution": "(c) Luke Downey, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/121350320",
+    "place": "Far North, South Africa",
+    "date": "2019-07-04"
    }
   ],
   "juvenile": [
-   {
-    "id": 404954911,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/404954911/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/404954911/large.jpg",
-    "attribution": "(c) 哈基人, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/228215444",
-    "place": "Shanghai, Shanghai, CN",
-    "date": "2024-07-09"
-   },
    {
     "id": 657181396,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/657181396/medium.jpg",
@@ -106,28 +97,8 @@
     "source": "https://www.inaturalist.org/observations/360159753",
     "place": "54/1, Village: Dehane, Shahapur, Maharashtra 421601, India",
     "date": "2026-05-10"
-   },
-   {
-    "id": 596012738,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/596012738/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/596012738/large.jpg",
-    "attribution": "(c) Dr.Khushal Shah, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/328862534",
-    "place": "Villa-A3, Suryam Repose, Jesangpura, Gujarat 384445, India",
-    "date": "2025-11-30"
    }
   ],
-  "hero": {
-   "id": 442581673,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/442581673/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/442581673/large.jpeg",
-   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC), uploaded by Heinrich Human",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/442581673",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 442581673,
@@ -209,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 442581673,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/442581673/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/442581673/large.jpeg",
+   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC), uploaded by Heinrich Human",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/442581673",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475679,
@@ -228,35 +209,35 @@
    0,
    0
   ],
-  "worldTotal": 509792,
+  "worldTotal": 509899,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 149124
+    "count": 149133
    },
    {
     "code": "IN",
-    "count": 146763
+    "count": 146780
    },
    {
     "code": "IL",
-    "count": 41270
+    "count": 41274
    },
    {
     "code": "KE",
-    "count": 21121
+    "count": 21123
    },
    {
     "code": "UG",
-    "count": 14428
+    "count": 14450
    },
    {
     "code": "BW",
-    "count": 10879
+    "count": 10882
    },
    {
     "code": "GM",
-    "count": 8841
+    "count": 8846
    },
    {
     "code": "LK",
@@ -264,7 +245,7 @@
    },
    {
     "code": "ZM",
-    "count": 7844
+    "count": 7846
    },
    {
     "code": "HK",
@@ -276,7 +257,7 @@
    },
    {
     "code": "TW",
-    "count": 7320
+    "count": 7322
    }
   ]
  },
@@ -330,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Alcedinidae",
   "familyKey": 2984,
   "familyDa": "Isfugle",
   "order": "Coraciiformes"
- },
- "gbifAt": "2026-11-25T22:22:01.091Z"
+ }
 }

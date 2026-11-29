@@ -2,7 +2,8 @@
  "key": "corvus-splendens",
  "name": "Corvus splendens",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:22.399Z",
+ "fetchedAt": "2026-11-29T03:03:34.844Z",
+ "gbifAt": "2026-11-29T03:03:34.845Z",
  "names": {
   "da": "Huskrage",
   "en": "House Crow",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 8031,
-  "observations": 22756
+  "observations": 22958
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2025-06-01"
    },
    {
-    "id": 691870670,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/691870670/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/691870670/large.jpg",
-    "attribution": "(c) nurul ashikin, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/378297644",
-    "place": "SA241 Kolej PTPL, Seksyen 13, 40100 Shah Alam, Selangor, Malaysia",
-    "date": "2026-07-05"
-   },
-   {
     "id": 515579758,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/515579758/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/515579758/large.jpg",
@@ -56,47 +47,17 @@
   ],
   "female": [
    {
-    "id": 568993183,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/568993183/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/568993183/large.jpg",
-    "attribution": "(c) Tarunika R, some rights reserved (CC BY-NC)",
+    "id": 476664767,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/476664767/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/476664767/large.jpeg",
+    "attribution": "(c) Alexandra Laking, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/315007643",
-    "place": "Neelankarai, Chennai, Tamil Nadu, India",
-    "date": "2025-09-18"
-   },
-   {
-    "id": 370658248,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/370658248/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/370658248/large.jpeg",
-    "attribution": "(c) Gaurav S. Soman., some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/209455960",
-    "place": "XRGH+2R2, Municipal Colony, Byculla West, Byculla, Mumbai, Maharashtra 400011, India",
-    "date": "2024-04-26"
-   },
-   {
-    "id": 705085732,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/705085732/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/705085732/large.jpg",
-    "attribution": "(c) ilan123456789, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/385145129",
-    "place": "Dabc Soundarayam Block-B, Dabc Soundarayam, Golden George Nagar, Mogappair East, Chennai, Tamil Nadu 600037, India",
-    "date": "2026-07-26"
+    "source": "https://www.inaturalist.org/observations/265377805",
+    "place": "port zone، SOUTH OF SINAI، SHARM EL SHEIKH، South Sinai Governorate 8761002, Egypt",
+    "date": "2025-03-11"
    }
   ],
   "juvenile": [
-   {
-    "id": 440244259,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/440244259/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/440244259/large.jpeg",
-    "attribution": "(c) ahsrav, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/246586118",
-    "place": "Chennai",
-    "date": "2024-09-12"
-   },
    {
     "id": 678229969,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/678229969/medium.jpg",
@@ -116,18 +77,18 @@
     "source": "https://www.inaturalist.org/observations/147711753",
     "place": "Presint 13, 62000 Putrajaya, Malaisie",
     "date": "2022-11-16"
+   },
+   {
+    "id": 688889837,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/688889837/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/688889837/large.jpg",
+    "attribution": "(c) Geo Barik, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/376754120",
+    "place": "53,54, 56, & 57, Hadapsar Industrial Estate, Hadapsar, Pune, Maharashtra 411013, India",
+    "date": "2026-06-30"
    }
   ],
-  "hero": {
-   "id": 362786695,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/362786695/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/362786695/large.jpg",
-   "attribution": "(c) Phakawat Kittikhunodom, some rights reserved (CC BY-NC), uploaded by Phakawat Kittikhunodom",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/362786695",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 362786695,
@@ -209,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 362786695,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/362786695/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/362786695/large.jpg",
+   "attribution": "(c) Phakawat Kittikhunodom, some rights reserved (CC BY-NC), uploaded by Phakawat Kittikhunodom",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/362786695",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2482499,
@@ -228,31 +199,31 @@
    0,
    0
   ],
-  "worldTotal": 1418109,
+  "worldTotal": 1418238,
   "topCountries": [
    {
     "code": "IN",
-    "count": 1138586
+    "count": 1138645
    },
    {
     "code": "LK",
-    "count": 48451
+    "count": 48453
    },
    {
     "code": "NP",
-    "count": 44726
+    "count": 44731
    },
    {
     "code": "SG",
-    "count": 39762
+    "count": 39783
    },
    {
     "code": "AE",
-    "count": 30785
+    "count": 30793
    },
    {
     "code": "MY",
-    "count": 18998
+    "count": 19002
    },
    {
     "code": "BD",
@@ -260,23 +231,23 @@
    },
    {
     "code": "IL",
-    "count": 14149
+    "count": 14150
    },
    {
     "code": "KE",
-    "count": 11613
+    "count": 11614
    },
    {
     "code": "PK",
-    "count": 9472
+    "count": 9473
    },
    {
     "code": "TZ",
-    "count": 7706
+    "count": 7710
    },
    {
     "code": "OM",
-    "count": 6470
+    "count": 6471
    }
   ]
  },
@@ -330,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Corvidae",
   "familyKey": 5235,
   "familyDa": "Kragefugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:17.336Z"
+ }
 }

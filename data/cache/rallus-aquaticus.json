@@ -193,66 +193,66 @@
  },
  "gbif": {
   "key": 2474831,
-  "dkTotal": 119807,
+  "dkTotal": 119853,
   "dkMonths": [
    6923,
    5740,
    11272,
-   19596,
+   19598,
    17402,
    8749,
-   7352,
+   7353,
    10770,
-   10245,
-   9744,
-   6680,
+   10246,
+   9745,
+   6721,
    5264
   ],
-  "worldTotal": 1113042,
+  "worldTotal": 1113631,
   "topCountries": [
    {
     "code": "SE",
-    "count": 226562
+    "count": 226675
    },
    {
     "code": "NL",
-    "count": 152458
+    "count": 152676
    },
    {
     "code": "GB",
-    "count": 129448
+    "count": 129456
    },
    {
     "code": "DK",
-    "count": 119807
+    "count": 119853
    },
    {
     "code": "FR",
-    "count": 105318
+    "count": 105340
    },
    {
     "code": "ES",
-    "count": 88063
+    "count": 88074
    },
    {
     "code": "BE",
-    "count": 60847
+    "count": 60848
    },
    {
     "code": "CH",
-    "count": 36843
+    "count": 36844
    },
    {
     "code": "DE",
-    "count": 34655
+    "count": 34748
    },
    {
     "code": "NO",
-    "count": 33480
+    "count": 33541
    },
    {
     "code": "IT",
-    "count": 19628
+    "count": 19633
    },
    {
     "code": "PT",
@@ -318,5 +318,6 @@
   "familyKey": 9342,
   "familyDa": "Vandhøns",
   "order": "Gruiformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:41.323Z"
 }

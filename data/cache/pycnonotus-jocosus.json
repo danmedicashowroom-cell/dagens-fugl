@@ -2,7 +2,8 @@
  "key": "pycnonotus-jocosus",
  "name": "Pycnonotus jocosus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:10:38.995Z",
+ "fetchedAt": "2026-11-29T03:02:45.072Z",
+ "gbifAt": "2026-11-29T03:02:45.072Z",
  "names": {
   "da": "Rødøret Bulbul",
   "en": "Red-whiskered Bulbul",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14591,
-  "observations": 28620
+  "observations": 28881
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2018-04-24"
    }
   ],
-  "hero": {
-   "id": 721207271,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/721207271/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/721207271/large.jpg",
-   "attribution": "(c) Dhruva Punde, some rights reserved (CC BY-NC), uploaded by Dhruva Punde",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/721207271",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 721207271,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 721207271,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/721207271/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/721207271/large.jpg",
+   "attribution": "(c) Dhruva Punde, some rights reserved (CC BY-NC), uploaded by Dhruva Punde",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/721207271",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2486151,
@@ -188,11 +189,11 @@
    0,
    0
   ],
-  "worldTotal": 863394,
+  "worldTotal": 863485,
   "topCountries": [
    {
     "code": "IN",
-    "count": 608589
+    "count": 608615
    },
    {
     "code": "AU",
@@ -200,31 +201,31 @@
    },
    {
     "code": "HK",
-    "count": 59245
+    "count": 59269
    },
    {
     "code": "US",
-    "count": 57290
+    "count": 57296
    },
    {
     "code": "CN",
-    "count": 21609
+    "count": 21621
    },
    {
     "code": "RE",
-    "count": 9592
+    "count": 9594
    },
    {
     "code": "NP",
-    "count": 6973
+    "count": 6975
    },
    {
     "code": "SG",
-    "count": 6023
+    "count": 6024
    },
    {
     "code": "MU",
-    "count": 3857
+    "count": 3865
    },
    {
     "code": "BD",
@@ -232,7 +233,7 @@
    },
    {
     "code": "ES",
-    "count": 2547
+    "count": 2548
    },
    {
     "code": "MM",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Pycnonotidae",
   "familyKey": 5277,
   "familyDa": "Bulbuler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:11.735Z"
+ }
 }

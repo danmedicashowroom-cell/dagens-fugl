@@ -2,7 +2,8 @@
  "key": "threskiornis-aethiopicus",
  "name": "Threskiornis aethiopicus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:08:48.219Z",
+ "fetchedAt": "2026-11-29T03:00:32.026Z",
+ "gbifAt": "2026-11-29T03:00:32.026Z",
  "names": {
   "da": "Hellig ibis",
   "en": "African Sacred Ibis",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3739,
-  "observations": 17365
+  "observations": 17505
  },
  "photos": {
   "male": [
@@ -32,26 +33,6 @@
     "source": "https://www.inaturalist.org/observations/182339607",
     "place": "Kajiado Central, Kajiado, Kajiado, KE",
     "date": "2023-08-25"
-   },
-   {
-    "id": 644807841,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/644807841/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/644807841/large.jpg",
-    "attribution": "(c) Keith, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/353384670",
-    "place": "Parow, Cape Town, 7499, South Africa",
-    "date": "2026-04-25"
-   },
-   {
-    "id": 146787175,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/146787175/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/146787175/large.jpg",
-    "attribution": "(c) David Morris, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/88924525",
-    "place": "Grassy Park, Cape Town, 7941, South Africa",
-    "date": "2017-09-20"
    }
   ],
   "female": [],
@@ -77,44 +58,24 @@
     "date": "2026-08-19"
    },
    {
-    "id": 559343254,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/559343254/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/559343254/large.jpg",
-    "attribution": "(c) MSTour, some rights reserved (CC BY-NC)",
+    "id": 742104354,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/742104354/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/742104354/large.jpg",
+    "attribution": "(c) Marion Maclean, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/309948876",
-    "place": "Waterval 211-Iq, Randburg, South Africa",
-    "date": "2025-08-29"
+    "source": "https://www.inaturalist.org/observations/404131562",
+    "place": "Garden Route District Municipality, South Africa",
+    "date": "2026-04-08"
    }
   ],
-  "hero": {
-   "id": 385585788,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/385585788/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/385585788/large.jpeg",
-   "attribution": "(c) CI Jay, some rights reserved (CC BY-NC), uploaded by CI Jay",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/385585788",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
-    "id": 385585788,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/385585788/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/385585788/large.jpeg",
-    "attribution": "(c) CI Jay, some rights reserved (CC BY-NC), uploaded by CI Jay",
+    "id": 358607580,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/358607580/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358607580/large.jpg",
+    "attribution": "(c) Federico Moroni, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/385585788",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 543809646,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/543809646/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/543809646/large.jpg",
-    "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/543809646",
+    "source": "https://www.inaturalist.org/photos/358607580",
     "place": null,
     "date": null
    },
@@ -129,12 +90,42 @@
     "date": null
    },
    {
-    "id": 358607580,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/358607580/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358607580/large.jpg",
-    "attribution": "(c) Federico Moroni, some rights reserved (CC BY-NC)",
+    "id": 265225411,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/265225411/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/265225411/large.jpeg",
+    "attribution": "(c) jandutoit, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/358607580",
+    "source": "https://www.inaturalist.org/photos/265225411",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 572149090,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/572149090/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/572149090/large.jpg",
+    "attribution": "(c) Davide Diana, some rights reserved (CC BY-NC), uploaded by Davide Diana",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/572149090",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 109403386,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/109403386/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/109403386/large.jpg",
+    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/109403386",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 543809646,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/543809646/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/543809646/large.jpg",
+    "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/543809646",
     "place": null,
     "date": null
    },
@@ -147,18 +138,18 @@
     "source": "https://www.inaturalist.org/photos/25974750",
     "place": null,
     "date": null
-   },
-   {
-    "id": 26722393,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/26722393/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/26722393/large.jpeg",
-    "attribution": "(c) copper, some rights reserved (CC BY-NC), uploaded by copper",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/26722393",
-    "place": null,
-    "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 358607580,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/358607580/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358607580/large.jpg",
+   "attribution": "(c) Federico Moroni, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/358607580",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480764,
@@ -177,43 +168,43 @@
    5,
    66
   ],
-  "worldTotal": 439259,
+  "worldTotal": 439323,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 267122
+    "count": 267141
    },
    {
     "code": "TW",
-    "count": 39965
+    "count": 39966
    },
    {
     "code": "KE",
-    "count": 34291
+    "count": 34300
    },
    {
     "code": "IT",
-    "count": 24079
+    "count": 24099
    },
    {
     "code": "TZ",
-    "count": 9425
+    "count": 9426
    },
    {
     "code": "FR",
-    "count": 7367
+    "count": 7368
    },
    {
     "code": "BW",
-    "count": 7306
+    "count": 7307
    },
    {
     "code": "ZW",
-    "count": 7058
+    "count": 7059
    },
    {
     "code": "UG",
-    "count": 5700
+    "count": 5704
    },
    {
     "code": "ET",
@@ -279,13 +270,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Threskiornithidae",
   "familyKey": 5288,
   "familyDa": "Ibiser & skestorke",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:21:55.680Z"
+ }
 }

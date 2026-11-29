@@ -2,7 +2,8 @@
  "key": "psittacula-krameri",
  "name": "Psittacula krameri",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:10:28.685Z",
+ "fetchedAt": "2026-11-29T03:02:34.520Z",
+ "gbifAt": "2026-11-29T03:02:34.520Z",
  "names": {
   "da": "Alexanderparakit",
   "en": "Rose-ringed Parakeet",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 18911,
-  "observations": 49970
+  "observations": 50438
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2019-08-28"
    },
    {
-    "id": 354342267,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/354342267/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/354342267/large.jpeg",
-    "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC)",
+    "id": 150218537,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/150218537/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/150218537/large.jpeg",
+    "attribution": "(c) gowildindia, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/200800782",
-    "place": "Nissankamallapura, Sri Lanka",
-    "date": "2024-01-24"
+    "source": "https://www.inaturalist.org/observations/90865202",
+    "place": "Purbachal Kalitala, Kalikapur, Haltu, Kolkata, West Bengal, India",
+    "date": "2021-08-12"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2023-06-10"
    }
   ],
-  "hero": {
-   "id": 2035460,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2035460/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2035460/large.jpg",
-   "attribution": "(c) Mousam Ray, some rights reserved (CC BY-NC), uploaded by Mousam Ray",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/2035460",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 2035460,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 2035460,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2035460/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2035460/large.jpg",
+   "attribution": "(c) Mousam Ray, some rights reserved (CC BY-NC), uploaded by Mousam Ray",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/2035460",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2479226,
@@ -218,47 +219,47 @@
    6,
    4
   ],
-  "worldTotal": 1961579,
+  "worldTotal": 1961865,
   "topCountries": [
    {
     "code": "IN",
-    "count": 943223
+    "count": 943273
    },
    {
     "code": "GB",
-    "count": 192767
+    "count": 192811
    },
    {
     "code": "BE",
-    "count": 128513
+    "count": 128521
    },
    {
     "code": "NL",
-    "count": 123160
+    "count": 123168
    },
    {
     "code": "IL",
-    "count": 91721
+    "count": 91728
    },
    {
     "code": "FR",
-    "count": 89090
+    "count": 89120
    },
    {
     "code": "ES",
-    "count": 59860
+    "count": 59871
    },
    {
     "code": "LK",
-    "count": 50936
+    "count": 50939
    },
    {
     "code": "DE",
-    "count": 35307
+    "count": 35359
    },
    {
     "code": "PT",
-    "count": 28771
+    "count": 28776
    },
    {
     "code": "ZA",
@@ -266,7 +267,7 @@
    },
    {
     "code": "IT",
-    "count": 23993
+    "count": 24012
    }
   ]
  },
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Psittacidae",
   "familyKey": 9340,
   "familyDa": "Kakaduer & papegøjer",
   "order": "Psittaciformes"
- },
- "gbifAt": "2026-11-25T22:22:10.635Z"
+ }
 }

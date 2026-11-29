@@ -1,8 +1,9 @@
 {
  "key": "grus-virgo",
  "name": "Grus virgo",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:09:59.311Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-29T03:01:57.485Z",
+ "gbifAt": "2026-11-29T03:01:57.485Z",
  "names": {
   "da": "Jomfrutrane",
   "en": "Demoiselle Crane",
@@ -14,7 +15,7 @@
  "wiki": null,
  "inat": {
   "id": 48,
-  "observations": 4114
+  "observations": 4143
  },
  "photos": {
   "male": [],
@@ -83,16 +84,6 @@
     "date": "2026-04-26"
    }
   ],
-  "hero": {
-   "id": 170977267,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/170977267/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/170977267/large.jpg",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/170977267",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 170977267,
@@ -154,7 +145,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 170977267,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/170977267/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/170977267/large.jpg",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/170977267",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2474936,
@@ -173,23 +174,23 @@
    0,
    0
   ],
-  "worldTotal": 23065,
+  "worldTotal": 23072,
   "topCountries": [
    {
     "code": "IN",
-    "count": 7318
+    "count": 7319
    },
    {
     "code": "MN",
-    "count": 4592
+    "count": 4593
    },
    {
     "code": "RU",
-    "count": 2868
+    "count": 2871
    },
    {
     "code": "KZ",
-    "count": 1575
+    "count": 1576
    },
    {
     "code": "NL",
@@ -259,13 +260,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Gruidae",
   "familyKey": 9313,
   "familyDa": "Traner",
   "order": "Gruiformes"
- },
- "gbifAt": "2026-11-25T22:22:05.659Z"
+ }
 }

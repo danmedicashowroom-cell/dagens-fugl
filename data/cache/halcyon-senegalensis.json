@@ -2,7 +2,8 @@
  "key": "halcyon-senegalensis",
  "name": "Halcyon senegalensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:09:14.782Z",
+ "fetchedAt": "2026-11-29T03:01:00.673Z",
+ "gbifAt": "2026-11-29T03:01:00.673Z",
  "names": {
   "da": "Skovisfugl",
   "en": "Woodland Kingfisher",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 2337,
-  "observations": 3824
+  "observations": 3865
  },
  "photos": {
   "male": [
@@ -67,26 +68,16 @@
     "date": "2025-11-16"
    },
    {
-    "id": 479876815,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/479876815/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/479876815/large.jpg",
-    "attribution": "(c) Jeanette Zitzer, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/267055479",
-    "place": "Kruger-Nationalpark, Nkomazi, Mpumalanga, ZA",
-    "date": "2025-03-26"
+    "id": 454145821,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/454145821/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/454145821/large.jpeg",
+    "attribution": "(c) Rhianna Wren, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/253613579",
+    "place": "36VQ+H93, Kartong, The Gambia",
+    "date": "2024-11-21"
    }
   ],
-  "hero": {
-   "id": 9906575,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/9906575/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/9906575/large.jpg",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/9906575",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 9906575,
@@ -128,7 +119,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 9906575,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/9906575/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/9906575/large.jpg",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/9906575",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228340,
@@ -147,11 +148,11 @@
    0,
    0
   ],
-  "worldTotal": 112668,
+  "worldTotal": 112684,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 58149
+    "count": 58147
    },
    {
     "code": "UG",
@@ -159,7 +160,7 @@
    },
    {
     "code": "GH",
-    "count": 4414
+    "count": 4420
    },
    {
     "code": "BW",
@@ -167,7 +168,7 @@
    },
    {
     "code": "KE",
-    "count": 3835
+    "count": 3836
    },
    {
     "code": "NG",
@@ -175,7 +176,7 @@
    },
    {
     "code": "TZ",
-    "count": 3262
+    "count": 3264
    },
    {
     "code": "NA",
@@ -249,13 +250,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Alcedinidae",
   "familyKey": 2984,
   "familyDa": "Isfugle",
   "order": "Coraciiformes"
- },
- "gbifAt": "2026-11-25T22:22:00.659Z"
+ }
 }

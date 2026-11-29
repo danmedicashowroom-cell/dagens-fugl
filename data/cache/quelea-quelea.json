@@ -2,7 +2,8 @@
  "key": "quelea-quelea",
  "name": "Quelea quelea",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:07:39.982Z",
+ "fetchedAt": "2026-11-29T02:59:07.790Z",
+ "gbifAt": "2026-11-29T02:59:07.790Z",
  "names": {
   "da": "Blodnæbsvæver",
   "en": "Red-billed Quelea",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14005,
-  "observations": 4422
+  "observations": 4463
  },
  "photos": {
   "male": [
@@ -56,14 +57,14 @@
   ],
   "female": [
    {
-    "id": 15391462,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/15391462/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/15391462/large.jpg",
-    "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/10944939",
-    "place": "Driehoek - camping site",
-    "date": "2013-11-24"
+    "id": 715072107,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/715072107/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/715072107/large.jpg",
+    "attribution": "(c) Marion Maclean, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/390327263",
+    "place": "Buffelsdrift, Ladismith, Western Cape",
+    "date": "2025-03-12"
    },
    {
     "id": 21595286,
@@ -76,14 +77,14 @@
     "date": "2018-05-26"
    },
    {
-    "id": 715072107,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/715072107/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/715072107/large.jpg",
-    "attribution": "(c) Marion Maclean, some rights reserved (CC BY-NC)",
+    "id": 472019103,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/472019103/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/472019103/large.jpg",
+    "attribution": "(c) magdastlucia, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/390327263",
-    "place": "Buffelsdrift, Ladismith, Western Cape",
-    "date": "2025-03-12"
+    "source": "https://www.inaturalist.org/observations/262827494",
+    "place": "Rietvallei, Pretoria, ",
+    "date": "2025-01-02"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2018-01-31"
    }
   ],
-  "hero": {
-   "id": 782446,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/782446/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/782446/large.jpg",
-   "attribution": "(c) Lip Kee, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/782446",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 126230595,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 126230595,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/126230595/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/126230595/large.jpg",
+   "attribution": "(c) Grant Reed, some rights reserved (CC BY-NC), uploaded by Grant Reed",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/126230595",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493987,
@@ -188,15 +189,15 @@
    0,
    0
   ],
-  "worldTotal": 422693,
+  "worldTotal": 422711,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 332412
+    "count": 332420
    },
    {
     "code": "NA",
-    "count": 21582
+    "count": 21583
    },
    {
     "code": "ZW",
@@ -204,11 +205,11 @@
    },
    {
     "code": "KE",
-    "count": 11645
+    "count": 11646
    },
    {
     "code": "BW",
-    "count": 9506
+    "count": 9509
    },
    {
     "code": "TZ",
@@ -220,7 +221,7 @@
    },
    {
     "code": "SN",
-    "count": 3166
+    "count": 3168
    },
    {
     "code": "UG",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Ploceidae",
   "familyKey": 9336,
   "familyDa": "Væverfugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:21:46.844Z"
+ }
 }

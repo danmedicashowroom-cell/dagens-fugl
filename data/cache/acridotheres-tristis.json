@@ -2,7 +2,8 @@
  "key": "acridotheres-tristis",
  "name": "Acridotheres tristis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:10:33.854Z",
+ "fetchedAt": "2026-11-29T03:02:40.015Z",
+ "gbifAt": "2026-11-29T03:02:40.015Z",
  "names": {
   "da": "Maina",
   "en": "Common myna",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 204454,
-  "observations": 73954
+  "observations": 74688
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2024-10-20"
    },
    {
-    "id": 475538469,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/475538469/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/475538469/large.jpeg",
-    "attribution": "(c) Hady Milhem, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/264802623",
-    "place": "الرينة، إسرائيل",
-    "date": "2025-03-10"
-   },
-   {
     "id": 98057979,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/98057979/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/98057979/large.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/61288014",
     "place": "Sydney New South Wales, Australien",
     "date": "2005-01-01"
+   },
+   {
+    "id": 183986884,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/183986884/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/183986884/large.jpeg",
+    "attribution": "(c) Ted Weber, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/109190851",
+    "place": "Nuwara Eliya, Sri Lanka",
+    "date": "2022-03-12"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2026-08-29"
    }
   ],
-  "hero": {
-   "id": 347665088,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/347665088/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/347665088/large.jpg",
-   "attribution": "(c) Ken Butler, some rights reserved (CC BY-NC), uploaded by Ken Butler",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/347665088",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 347665088,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 347665088,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/347665088/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/347665088/large.jpg",
+   "attribution": "(c) Ken Butler, some rights reserved (CC BY-NC), uploaded by Ken Butler",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/347665088",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2489005,
@@ -218,55 +219,55 @@
    0,
    0
   ],
-  "worldTotal": 3497787,
+  "worldTotal": 3498146,
   "topCountries": [
    {
     "code": "IN",
-    "count": 1232477
+    "count": 1232546
    },
    {
     "code": "AU",
-    "count": 886583
+    "count": 886679
    },
    {
     "code": "TW",
-    "count": 253422
+    "count": 253437
    },
    {
     "code": "ZA",
-    "count": 213895
+    "count": 213907
    },
    {
     "code": "US",
-    "count": 185263
+    "count": 185292
    },
    {
     "code": "IL",
-    "count": 117712
+    "count": 117719
    },
    {
     "code": "TH",
-    "count": 116364
+    "count": 116406
    },
    {
     "code": "NZ",
-    "count": 110679
+    "count": 110681
    },
    {
     "code": "LK",
-    "count": 58198
+    "count": 58201
    },
    {
     "code": "AE",
-    "count": 51003
+    "count": 51020
    },
    {
     "code": "NP",
-    "count": 36834
+    "count": 36836
    },
    {
     "code": "KH",
-    "count": 21246
+    "count": 21250
    }
   ]
  },
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Sturnidae",
   "familyKey": 9350,
   "familyDa": "Stære",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:11.147Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "mycteria-leucocephala",
  "name": "Mycteria leucocephala",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:12:35.941Z",
+ "fetchedAt": "2026-11-29T03:05:09.587Z",
+ "gbifAt": "2026-11-29T03:05:09.587Z",
  "names": {
   "da": "Indisk Skovstork",
   "en": "Painted Stork",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4743,
-  "observations": 10705
+  "observations": 10821
  },
  "photos": {
   "male": [
@@ -57,16 +58,6 @@
     "date": "2018-03-14"
    },
    {
-    "id": 609913481,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/609913481/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/609913481/large.jpg",
-    "attribution": "(c) Karthik, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/335707698",
-    "place": "Bharatpur, Rajasthan, India",
-    "date": "2025-11-04"
-   },
-   {
     "id": 273111662,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/273111662/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/273111662/large.jpeg",
@@ -75,18 +66,18 @@
     "source": "https://www.inaturalist.org/observations/157996035",
     "place": "สวนจิตรลดา",
     "date": "2023-04-29"
+   },
+   {
+    "id": 368109925,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/368109925/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/368109925/large.jpg",
+    "attribution": "(c) Татьяна Химера, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/208071490",
+    "place": "Phanang Tung, Khuan Khanun District, Phatthalung, Таиланд",
+    "date": "2024-03-26"
    }
   ],
-  "hero": {
-   "id": 84838910,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/84838910/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/84838910/large.jpeg",
-   "attribution": "(c) Rujuta Vinod, some rights reserved (CC BY-NC), uploaded by Rujuta Vinod",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/84838910",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 84838910,
@@ -138,7 +129,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 84838910,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/84838910/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/84838910/large.jpeg",
+   "attribution": "(c) Rujuta Vinod, some rights reserved (CC BY-NC), uploaded by Rujuta Vinod",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/84838910",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481938,
@@ -157,19 +158,19 @@
    0,
    0
   ],
-  "worldTotal": 204565,
+  "worldTotal": 204619,
   "topCountries": [
    {
     "code": "IN",
-    "count": 163743
+    "count": 163781
    },
    {
     "code": "TH",
-    "count": 15568
+    "count": 15575
    },
    {
     "code": "LK",
-    "count": 14896
+    "count": 14900
    },
    {
     "code": "KH",
@@ -177,7 +178,7 @@
    },
    {
     "code": "MY",
-    "count": 2823
+    "count": 2828
    },
    {
     "code": "SG",
@@ -259,13 +260,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Ciconiidae",
   "familyKey": 9289,
   "familyDa": "Storke",
   "order": "Ciconiiformes"
- },
- "gbifAt": "2026-11-25T22:22:27.947Z"
+ }
 }

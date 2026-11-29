@@ -2,7 +2,8 @@
  "key": "eurystomus-orientalis",
  "name": "Eurystomus orientalis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:10:44.736Z",
+ "fetchedAt": "2026-11-29T03:02:51.287Z",
+ "gbifAt": "2026-11-29T03:02:51.287Z",
  "names": {
   "da": "Grøn Ellekrage",
   "en": "Oriental Dollarbird",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 2293,
-  "observations": 8828
+  "observations": 8931
  },
  "photos": {
   "male": [
@@ -48,16 +49,6 @@
   ],
   "juvenile": [
    {
-    "id": 40111691,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/40111691/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/40111691/large.jpg",
-    "attribution": "(c) David Tan, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/25865288",
-    "place": null,
-    "date": "2019-05-27"
-   },
-   {
     "id": 53102831,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/53102831/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/53102831/large.jpeg",
@@ -66,6 +57,16 @@
     "source": "https://www.inaturalist.org/observations/33787347",
     "place": "Nambucca Heads NSW 2448, Australia",
     "date": "2019-01-27"
+   },
+   {
+    "id": 65838902,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65838902/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65838902/large.jpeg",
+    "attribution": "(c) Damon Tighe, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/41503312",
+    "place": "Speewah QLD 4881, Australia",
+    "date": "2020-03-14"
    },
    {
     "id": 171294006,
@@ -78,16 +79,6 @@
     "date": "2021-12-04"
    }
   ],
-  "hero": {
-   "id": 5624590,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5624590/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5624590/large.jpeg",
-   "attribution": "(c) Victor W Fazio III, some rights reserved (CC BY-NC), uploaded by Victor W Fazio III",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/5624590",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 5624590,
@@ -149,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 5624590,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5624590/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5624590/large.jpeg",
+   "attribution": "(c) Victor W Fazio III, some rights reserved (CC BY-NC), uploaded by Victor W Fazio III",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/5624590",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228280,
@@ -168,23 +169,23 @@
    0,
    0
   ],
-  "worldTotal": 276544,
+  "worldTotal": 276604,
   "topCountries": [
    {
     "code": "AU",
-    "count": 183789
+    "count": 183829
    },
    {
     "code": "KR",
-    "count": 17180
+    "count": 17181
    },
    {
     "code": "SG",
-    "count": 15578
+    "count": 15585
    },
    {
     "code": "MY",
-    "count": 14075
+    "count": 14077
    },
    {
     "code": "IN",
@@ -192,23 +193,23 @@
    },
    {
     "code": "TH",
-    "count": 7860
+    "count": 7862
    },
    {
     "code": "ID",
-    "count": 5741
+    "count": 5743
    },
    {
     "code": "CN",
-    "count": 4562
+    "count": 4564
    },
    {
     "code": "PH",
-    "count": 3282
+    "count": 3285
    },
    {
     "code": "TW",
-    "count": 3078
+    "count": 3079
    },
    {
     "code": "PG",
@@ -216,7 +217,7 @@
    },
    {
     "code": "VN",
-    "count": 2512
+    "count": 2511
    }
   ]
  },
@@ -270,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Coraciidae",
   "familyKey": 9307,
   "familyDa": "Ellekrager",
   "order": "Coraciiformes"
- },
- "gbifAt": "2026-11-25T22:22:12.161Z"
+ }
 }

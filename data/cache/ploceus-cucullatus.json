@@ -2,7 +2,8 @@
  "key": "ploceus-cucullatus",
  "name": "Ploceus cucullatus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:07:30.182Z",
+ "fetchedAt": "2026-11-29T02:58:56.482Z",
+ "gbifAt": "2026-11-29T02:58:56.482Z",
  "names": {
   "da": "Stor Maskevæver",
   "en": "Village Weaver",
@@ -19,30 +20,10 @@
  },
  "inat": {
   "id": 13796,
-  "observations": 9725
+  "observations": 9814
  },
  "photos": {
   "male": [
-   {
-    "id": 426864121,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/426864121/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/426864121/large.jpeg",
-    "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/239663955",
-    "place": "Saint-André 97440, La Réunion",
-    "date": "2024-08-31"
-   },
-   {
-    "id": 438903302,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/438903302/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/438903302/large.jpeg",
-    "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/245912210",
-    "place": "Scottburgh, 4180, South Africa",
-    "date": "2024-10-06"
-   },
    {
     "id": 169465500,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/169465500/medium.jpeg",
@@ -52,6 +33,26 @@
     "source": "https://www.inaturalist.org/observations/101468615",
     "place": "Sea Park, Port Shepstone, 4241, South Africa",
     "date": "2021-11-19"
+   },
+   {
+    "id": 599780362,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/599780362/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599780362/large.jpg",
+    "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/330724451",
+    "place": "Scottburgh, 4180, South Africa",
+    "date": "2025-12-14"
+   },
+   {
+    "id": 24993880,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/24993880/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/24993880/large.jpg",
+    "attribution": "(c) Jaunne-Marelize Van Tonder, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/16597743",
+    "place": "Pretoria, South Africa",
+    "date": "2018-09-11"
    }
   ],
   "female": [
@@ -66,6 +67,16 @@
     "date": "2024-10-25"
    },
    {
+    "id": 649312870,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/649312870/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/649312870/large.jpg",
+    "attribution": "(c) Ulrich Oberprieler, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/356060045",
+    "place": "Wakkerstroom, 2480, South Africa",
+    "date": "2026-04-27"
+   },
+   {
     "id": 654174890,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/654174890/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/654174890/large.jpg",
@@ -74,16 +85,6 @@
     "source": "https://www.inaturalist.org/observations/358589501",
     "place": "Musgrave, Berea, 4001, South Africa",
     "date": "2026-05-03"
-   },
-   {
-    "id": 702714155,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/702714155/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/702714155/large.jpg",
-    "attribution": "(c) Peter Small, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/383915538",
-    "place": "Ugu District Municipality, South Africa",
-    "date": "2026-07-18"
    }
   ],
   "juvenile": [
@@ -98,36 +99,26 @@
     "date": "2023-10-25"
    },
    {
-    "id": 105743710,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/105743710/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/105743710/large.jpg",
-    "attribution": "(c) Geoff Nichols, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/65674950",
-    "place": "Southport, Port Shepstone, 4230, South Africa",
-    "date": "2020-11-24"
-   },
-   {
-    "id": 455635730,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/455635730/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/455635730/large.jpeg",
+    "id": 164549341,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/164549341/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/164549341/large.jpeg",
     "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/254385840",
-    "place": "Scottburgh, 4180, South Africa",
-    "date": "2024-11-30"
+    "source": "https://www.inaturalist.org/observations/98786898",
+    "place": "Ugu District Municipality, South Africa",
+    "date": "2021-10-18"
+   },
+   {
+    "id": 168013930,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/168013930/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168013930/large.jpeg",
+    "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/100649019",
+    "place": "Sea Park, Port Shepstone, 4241, South Africa",
+    "date": "2021-11-07"
    }
   ],
-  "hero": {
-   "id": 64914742,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/64914742/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/64914742/large.jpg",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/64914742",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 64914742,
@@ -150,42 +141,42 @@
     "date": null
    },
    {
-    "id": 13231321,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13231321/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13231321/large.jpg",
-    "attribution": "(c) maritzasouthafrica, some rights reserved (CC BY-NC), uploaded by maritzasouthafrica",
+    "id": 185315875,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/185315875/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/185315875/large.jpeg",
+    "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/13231321",
+    "source": "https://www.inaturalist.org/photos/185315875",
     "place": null,
     "date": null
    },
    {
-    "id": 11262679,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11262679/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11262679/large.jpeg",
-    "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC), uploaded by Peter Vos",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/11262679",
+    "id": 442060210,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/442060210/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/442060210/large.jpeg",
+    "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY), uploaded by Tommy Andriollo",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/442060210",
     "place": null,
     "date": null
    },
    {
-    "id": 24993880,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/24993880/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/24993880/large.jpg",
-    "attribution": "(c) Jaunne-Marelize Van Tonder, some rights reserved (CC BY-NC), uploaded by Jaunne-Marelize Van Tonder",
+    "id": 166335229,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/166335229/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/166335229/large.jpg",
+    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/24993880",
+    "source": "https://www.inaturalist.org/photos/166335229",
     "place": null,
     "date": null
    },
    {
-    "id": 13231359,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13231359/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13231359/large.jpg",
-    "attribution": "(c) maritzasouthafrica, some rights reserved (CC BY-NC), uploaded by maritzasouthafrica",
+    "id": 332092649,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/332092649/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/332092649/large.jpeg",
+    "attribution": "(c) janet_taylor, some rights reserved (CC BY-NC), uploaded by janet_taylor",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/13231359",
+    "source": "https://www.inaturalist.org/photos/332092649",
     "place": null,
     "date": null
    },
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 64914742,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/64914742/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/64914742/large.jpg",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/64914742",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2494058,
@@ -218,27 +219,27 @@
    0,
    0
   ],
-  "worldTotal": 236359,
+  "worldTotal": 236393,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 115789
+    "count": 115802
    },
    {
     "code": "KE",
-    "count": 20263
+    "count": 20268
    },
    {
     "code": "NG",
-    "count": 12985
+    "count": 12986
    },
    {
     "code": "UG",
-    "count": 12563
+    "count": 12562
    },
    {
     "code": "GM",
-    "count": 9260
+    "count": 9264
    },
    {
     "code": "ZW",
@@ -246,7 +247,7 @@
    },
    {
     "code": "GH",
-    "count": 5425
+    "count": 5430
    },
    {
     "code": "DO",
@@ -254,11 +255,11 @@
    },
    {
     "code": "SN",
-    "count": 4067
+    "count": 4068
    },
    {
     "code": "TZ",
-    "count": 3865
+    "count": 3866
    },
    {
     "code": "ZM",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Ploceidae",
   "familyKey": 9336,
   "familyDa": "Væverfugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:21:45.464Z"
+ }
 }

@@ -193,50 +193,50 @@
  },
  "gbif": {
   "key": 2490669,
-  "dkTotal": 4411,
+  "dkTotal": 4413,
   "dkMonths": [
    396,
    269,
    283,
    626,
-   1125,
+   1126,
    367,
    602,
    165,
    116,
    140,
-   162,
+   163,
    132
   ],
-  "worldTotal": 982768,
+  "worldTotal": 983154,
   "topCountries": [
    {
     "code": "ES",
-    "count": 395804
+    "count": 395899
    },
    {
     "code": "PT",
-    "count": 118703
+    "count": 118883
    },
    {
     "code": "IL",
-    "count": 83378
+    "count": 83390
    },
    {
     "code": "FR",
-    "count": 64370
+    "count": 64383
    },
    {
     "code": "TR",
-    "count": 42053
+    "count": 42062
    },
    {
     "code": "GR",
-    "count": 36872
+    "count": 36875
    },
    {
     "code": "AE",
-    "count": 27814
+    "count": 27818
    },
    {
     "code": "IN",
@@ -244,11 +244,11 @@
    },
    {
     "code": "IT",
-    "count": 16219
+    "count": 16222
    },
    {
     "code": "CY",
-    "count": 12313
+    "count": 12314
    },
    {
     "code": "BG",
@@ -256,7 +256,7 @@
    },
    {
     "code": "MA",
-    "count": 10601
+    "count": 10610
    }
   ]
  },
@@ -270,5 +270,6 @@
   "familyKey": 7211,
   "familyDa": "Lærker",
   "order": "Passeriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:43.999Z"
 }

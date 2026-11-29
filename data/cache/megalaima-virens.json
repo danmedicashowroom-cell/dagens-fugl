@@ -2,7 +2,8 @@
  "key": "megalaima-virens",
  "name": "Megalaima virens",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:12:15.718Z",
+ "fetchedAt": "2026-11-29T03:04:43.112Z",
+ "gbifAt": "2026-11-29T03:04:43.112Z",
  "names": {
   "da": null,
   "en": null,
@@ -14,7 +15,7 @@
  "wiki": null,
  "inat": {
   "id": 367525,
-  "observations": 2255
+  "observations": 2272
  },
  "photos": {
   "male": [
@@ -62,16 +63,6 @@
     "date": "2026-05-07"
    }
   ],
-  "hero": {
-   "id": 297079553,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/297079553/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/297079553/large.jpg",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/297079553",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 297079553,
@@ -103,7 +94,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 297079553,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/297079553/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/297079553/large.jpg",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/297079553",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 7982358,
@@ -122,11 +123,11 @@
    0,
    0
   ],
-  "worldTotal": 105199,
+  "worldTotal": 105204,
   "topCountries": [
    {
     "code": "IN",
-    "count": 64715
+    "count": 64717
    },
    {
     "code": "NP",
@@ -134,11 +135,11 @@
    },
    {
     "code": "CN",
-    "count": 8532
+    "count": 8533
    },
    {
     "code": "TH",
-    "count": 7441
+    "count": 7442
    },
    {
     "code": "BT",
@@ -146,7 +147,7 @@
    },
    {
     "code": "HK",
-    "count": 4777
+    "count": 4778
    },
    {
     "code": "MM",
@@ -224,13 +225,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Megalaimidae",
   "familyKey": 3242200,
   "familyDa": null,
   "order": "Piciformes"
- },
- "gbifAt": "2026-11-25T22:22:25.693Z"
+ }
 }

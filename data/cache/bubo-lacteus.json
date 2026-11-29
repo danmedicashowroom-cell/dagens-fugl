@@ -2,11 +2,12 @@
  "key": "bubo-lacteus",
  "name": "Bubo lacteus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:07:58.525Z",
+ "fetchedAt": "2026-11-29T02:59:26.900Z",
+ "gbifAt": "2026-11-29T02:59:26.900Z",
  "names": {
   "da": "Savannehornugle",
   "en": "Verreaux's Eagle-Owl",
-  "accepted": "Bubo lacteus"
+  "accepted": "Ketupa lactea"
  },
  "wikidata": {
   "id": "Q675783"
@@ -18,26 +19,117 @@
   "url": "https://en.wikipedia.org/wiki/Verreaux's_eagle-owl"
  },
  "inat": {
-  "id": 20077,
-  "observations": 0
+  "id": 1441745,
+  "observations": 2231
  },
  "photos": {
-  "male": [],
-  "female": [],
-  "juvenile": [],
-  "adult": [],
-  "general": [],
-  "hero": {
-   "id": 195370000,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/195370000/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/195370000/large.jpg",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/195370000",
-   "place": null,
-   "date": null
-  },
+  "male": [
+   {
+    "id": 44695719,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/44695719/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/44695719/large.jpeg",
+    "attribution": "(c) Dewald du Plessis, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/28662094",
+    "place": "Phase V-4, Francistown, Botswana",
+    "date": "2019-07-12"
+   }
+  ],
+  "female": [
+   {
+    "id": 625500724,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/625500724/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/625500724/large.jpg",
+    "attribution": "(c) Rhys, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/343386806",
+    "place": "England, GB",
+    "date": "2026-03-16"
+   },
+   {
+    "id": 606076332,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/606076332/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/606076332/large.jpg",
+    "attribution": "(c) boats007, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/333817929",
+    "place": "Phalaborwa, 1389, South Africa",
+    "date": "2025-12-21"
+   },
+   {
+    "id": 116163910,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/116163910/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/116163910/large.jpg",
+    "attribution": "(c) djhird, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/71354669",
+    "place": "Ngamiland East, Botswana",
+    "date": "2010-05-24"
+   }
+  ],
+  "juvenile": [
+   {
+    "id": 235331807,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/235331807/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/235331807/large.jpg",
+    "attribution": "(c) maritzasouthafrica, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/137756644",
+    "place": "KNP, South Africa",
+    "date": "2022-06-10"
+   },
+   {
+    "id": 462600823,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/462600823/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/462600823/large.jpg",
+    "attribution": "(c) prairieboy, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/257875542",
+    "place": "Ngorongoro, Tanzania",
+    "date": "2024-11-14"
+   },
+   {
+    "id": 341616675,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/341616675/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/341616675/large.jpeg",
+    "attribution": "(c) marajua, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/194356122",
+    "place": "Mopani District Municipality, South Africa",
+    "date": "2023-12-12"
+   }
+  ],
   "curated": [
+   {
+    "id": 695311960,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/695311960/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/695311960/large.jpg",
+    "attribution": "(c) toulao63, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/695311960",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 328157246,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/328157246/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/328157246/large.jpg",
+    "attribution": "(c) Vaughan Jessnitz, some rights reserved (CC BY-NC), uploaded by Vaughan Jessnitz",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/328157246",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 28397448,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/28397448/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/28397448/large.jpg",
+    "attribution": "(c) clicque, some rights reserved (CC BY-NC), uploaded by clicque",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/28397448",
+    "place": null,
+    "date": null
+   },
    {
     "id": 195370000,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/195370000/medium.jpg",
@@ -59,46 +151,36 @@
     "date": null
    },
    {
-    "id": 13605553,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13605553/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13605553/large.jpeg",
-    "attribution": "(c) copper, some rights reserved (CC BY-NC), uploaded by copper",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/13605553",
+    "id": 205755062,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/205755062/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/205755062/large.jpg",
+    "attribution": "(c) Peter Archdale, some rights reserved (CC BY), uploaded by Peter Archdale",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/205755062",
     "place": null,
     "date": null
    },
    {
-    "id": 28397448,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/28397448/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/28397448/large.jpg",
-    "attribution": "(c) clicque, some rights reserved (CC BY-NC), uploaded by clicque",
+    "id": 246739860,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/246739860/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/246739860/large.jpg",
+    "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC), uploaded by Stephen John Davies",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/28397448",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 80229091,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/80229091/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/80229091/large.jpg",
-    "attribution": "(c) dmnqblnc, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/80229091",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 14765030,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/14765030/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/14765030/large.jpeg",
-    "attribution": "(c) Gawie Malan, some rights reserved (CC BY-NC), uploaded by Gawie Malan",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/14765030",
+    "source": "https://www.inaturalist.org/photos/246739860",
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 695311960,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/695311960/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/695311960/large.jpg",
+   "attribution": "(c) toulao63, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/695311960",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5959139,
@@ -117,11 +199,11 @@
    0,
    0
   ],
-  "worldTotal": 29946,
+  "worldTotal": 29960,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 12282
+    "count": 12289
    },
    {
     "code": "KE",
@@ -129,7 +211,7 @@
    },
    {
     "code": "TZ",
-    "count": 2748
+    "count": 2749
    },
    {
     "code": "BW",
@@ -141,7 +223,7 @@
    },
    {
     "code": "UG",
-    "count": 1229
+    "count": 1230
    },
    {
     "code": "GM",
@@ -149,7 +231,7 @@
    },
    {
     "code": "NA",
-    "count": 1063
+    "count": 1066
    },
    {
     "code": "ZM",
@@ -157,7 +239,7 @@
    },
    {
     "code": "ET",
-    "count": 353
+    "count": 354
    },
    {
     "code": "BJ",
@@ -165,67 +247,19 @@
    },
    {
     "code": "SN",
-    "count": 291
+    "count": 292
    }
   ]
  },
- "sound": {
-  "src": [
-   {
-    "u": "https://xeno-canto.org/811860/download",
-    "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "isaac kilusu",
-  "page": "https://xeno-canto.org/811860",
-  "type": "song",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/811860/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "isaac kilusu",
-    "page": "https://xeno-canto.org/811860",
-    "type": "song",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/58651/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-ND 2.5",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
-    "artist": "Charles Hesse",
-    "page": "https://xeno-canto.org/58651",
-    "type": "call, calls of juvenile",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
- },
+ "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Strigidae",
   "familyKey": 9348,
   "familyDa": "Egentlige ugler",
   "order": "Strigiformes"
- },
- "gbifAt": "2026-11-25T22:21:48.337Z"
+ }
 }

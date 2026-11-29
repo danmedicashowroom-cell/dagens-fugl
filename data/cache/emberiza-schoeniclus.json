@@ -203,70 +203,70 @@
  },
  "gbif": {
   "key": 2491557,
-  "dkTotal": 290874,
+  "dkTotal": 290965,
   "dkMonths": [
-   4229,
+   4231,
    4240,
-   36900,
-   57575,
-   55991,
-   36927,
-   23563,
-   12902,
-   21702,
-   27743,
-   6005,
+   36907,
+   57583,
+   55992,
+   36932,
+   23567,
+   12909,
+   21714,
+   27752,
+   6045,
    3015
   ],
-  "worldTotal": 3825558,
+  "worldTotal": 3831219,
   "topCountries": [
    {
     "code": "SE",
-    "count": 825748
+    "count": 825980
    },
    {
     "code": "NL",
-    "count": 558859
+    "count": 559123
    },
    {
     "code": "GB",
-    "count": 471125
+    "count": 471154
    },
    {
     "code": "ES",
-    "count": 318048
+    "count": 318056
    },
    {
     "code": "DK",
-    "count": 290874
+    "count": 290965
    },
    {
     "code": "FI",
-    "count": 276947
+    "count": 277227
    },
    {
     "code": "FR",
-    "count": 258030
+    "count": 258056
    },
    {
     "code": "NO",
-    "count": 240723
+    "count": 240863
    },
    {
     "code": "BE",
-    "count": 115226
+    "count": 115227
    },
    {
     "code": "DE",
-    "count": 95718
+    "count": 100263
    },
    {
     "code": "CH",
-    "count": 68082
+    "count": 68084
    },
    {
     "code": "PL",
-    "count": 53582
+    "count": 53585
    }
   ]
  },
@@ -280,5 +280,6 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- }
+ },
+ "gbifAt": "2026-11-29T03:05:47.559Z"
 }

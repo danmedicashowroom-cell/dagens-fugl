@@ -2,7 +2,8 @@
  "key": "calidris-pygmaea",
  "name": "Calidris pygmaea",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:02.055Z",
+ "fetchedAt": "2026-11-29T03:03:10.023Z",
+ "gbifAt": "2026-11-29T03:03:10.023Z",
  "names": {
   "da": "Skeryle",
   "en": "Spoon-billed Sandpiper",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 979640,
-  "observations": 677
+  "observations": 688
  },
  "photos": {
   "male": [
@@ -47,16 +48,6 @@
     "date": "2021-09-08"
    }
   ],
-  "hero": {
-   "id": 246421543,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/246421543/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/246421543/large.jpg",
-   "attribution": "(c) Alexander Yakovlev, some rights reserved (CC BY-NC), uploaded by Alexander Yakovlev",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/246421543",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 246421543,
@@ -108,7 +99,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 246421543,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/246421543/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/246421543/large.jpg",
+   "attribution": "(c) Alexander Yakovlev, some rights reserved (CC BY-NC), uploaded by Alexander Yakovlev",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/246421543",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 10658506,
@@ -127,7 +128,7 @@
    0,
    0
   ],
-  "worldTotal": 6430,
+  "worldTotal": 6431,
   "topCountries": [
    {
     "code": "TH",
@@ -135,7 +136,7 @@
    },
    {
     "code": "CN",
-    "count": 1446
+    "count": 1447
    },
    {
     "code": "TW",
@@ -229,13 +230,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-25T22:22:14.788Z"
+ }
 }

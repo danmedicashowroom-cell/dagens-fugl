@@ -2,7 +2,8 @@
  "key": "copsychus-saularis",
  "name": "Copsychus saularis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:11:28.713Z",
+ "fetchedAt": "2026-11-29T03:03:45.044Z",
+ "gbifAt": "2026-11-29T03:03:45.044Z",
  "names": {
   "da": "Dayal",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 204491,
-  "observations": 44850
+  "observations": 45339
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2025-07-05"
    }
   ],
-  "hero": {
-   "id": 192125281,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/192125281/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/192125281/large.jpg",
-   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC), uploaded by Sam Hambly",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/192125281",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 192125281,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 192125281,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/192125281/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/192125281/large.jpg",
+   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC), uploaded by Sam Hambly",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/192125281",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492680,
@@ -208,39 +209,39 @@
    0,
    0
   ],
-  "worldTotal": 1149907,
+  "worldTotal": 1150172,
   "topCountries": [
    {
     "code": "IN",
-    "count": 706083
+    "count": 706151
    },
    {
     "code": "TH",
-    "count": 105239
+    "count": 105273
    },
    {
     "code": "TW",
-    "count": 81816
+    "count": 81838
    },
    {
     "code": "CN",
-    "count": 60661
+    "count": 60716
    },
    {
     "code": "HK",
-    "count": 45939
+    "count": 45952
    },
    {
     "code": "LK",
-    "count": 41661
+    "count": 41669
    },
    {
     "code": "NP",
-    "count": 29093
+    "count": 29094
    },
    {
     "code": "SG",
-    "count": 25892
+    "count": 25905
    },
    {
     "code": "BD",
@@ -248,11 +249,11 @@
    },
    {
     "code": "KH",
-    "count": 12389
+    "count": 12390
    },
    {
     "code": "VN",
-    "count": 5732
+    "count": 5733
    },
    {
     "code": "BT",
@@ -278,13 +279,13 @@
   "via": "Wikimedia Commons"
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:17.780Z"
+ }
 }

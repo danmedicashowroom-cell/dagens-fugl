@@ -2,7 +2,8 @@
  "key": "dicrurus-macrocercus",
  "name": "Dicrurus macrocercus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:10:49.602Z",
+ "fetchedAt": "2026-11-29T03:02:57.303Z",
+ "gbifAt": "2026-11-29T03:02:57.303Z",
  "names": {
   "da": "Sort Drongo",
   "en": "Black Drongo",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 8277,
-  "observations": 25675
+  "observations": 25989
  },
  "photos": {
   "male": [
-   {
-    "id": 527037590,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/527037590/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/527037590/large.jpg",
-    "attribution": "(c) Navneel Neeraj, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/292845055",
-    "place": "FJFW+7Q7, Mukteshwar, Darima, Uttarakhand 263138, India",
-    "date": "2025-05-21"
-   },
    {
     "id": 61954183,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/61954183/medium.jpeg",
@@ -78,16 +69,6 @@
     "date": "2021-12-18"
    },
    {
-    "id": 293191681,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/293191681/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/293191681/large.jpeg",
-    "attribution": "(c) 金翼白眉, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/169136785",
-    "place": "台灣宜蘭縣",
-    "date": "2023-06-24"
-   },
-   {
     "id": 550686109,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/550686109/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/550686109/large.jpg",
@@ -96,18 +77,18 @@
     "source": "https://www.inaturalist.org/observations/305421875",
     "place": "香港長洲",
     "date": "2025-08-10"
+   },
+   {
+    "id": 93717855,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/93717855/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/93717855/large.jpg",
+    "attribution": "(c) Srushti, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/58689209",
+    "place": "Kaikondrahalli Lake, Valliyamma Layout, Haralur, Karnataka 560103",
+    "date": "2020-09-06"
    }
   ],
-  "hero": {
-   "id": 252101114,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/252101114/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/252101114/large.jpeg",
-   "attribution": "(c) Sunny Joseph, some rights reserved (CC BY), uploaded by Sunny Joseph",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/252101114",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 252101114,
@@ -169,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 252101114,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/252101114/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/252101114/large.jpeg",
+   "attribution": "(c) Sunny Joseph, some rights reserved (CC BY), uploaded by Sunny Joseph",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/252101114",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493970,
@@ -188,19 +179,19 @@
    0,
    0
   ],
-  "worldTotal": 1352719,
+  "worldTotal": 1352819,
   "topCountries": [
    {
     "code": "IN",
-    "count": 885532
+    "count": 885574
    },
    {
     "code": "TW",
-    "count": 311708
+    "count": 311738
    },
    {
     "code": "TH",
-    "count": 54150
+    "count": 54162
    },
    {
     "code": "NP",
@@ -208,19 +199,19 @@
    },
    {
     "code": "CN",
-    "count": 18186
+    "count": 18191
    },
    {
     "code": "BD",
-    "count": 14372
+    "count": 14373
    },
    {
     "code": "HK",
-    "count": 10531
+    "count": 10534
    },
    {
     "code": "KH",
-    "count": 9302
+    "count": 9305
    },
    {
     "code": "MM",
@@ -232,7 +223,7 @@
    },
    {
     "code": "VN",
-    "count": 3793
+    "count": 3795
    },
    {
     "code": "LK",
@@ -290,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Dicruridae",
   "familyKey": 9310,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:22:12.775Z"
+ }
 }
