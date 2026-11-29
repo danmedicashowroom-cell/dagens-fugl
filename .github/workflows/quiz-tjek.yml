@@ -1,0 +1,41 @@
+name: Tjek quizdata (lydlængder, fotoannotationer, kilder)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dele:
+        description: 'Hvilke dele (lyd,foto,tekst)'
+        default: 'lyd,foto,tekst'
+
+permissions:
+  contents: write
+
+jobs:
+  tjek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        del: [lyd, foto, tekst]
+    steps:
+      - uses: actions/checkout@v4
+        if: contains(github.event.inputs.dele, matrix.del)
+      - uses: actions/setup-node@v4
+        if: contains(github.event.inputs.dele, matrix.del)
+        with:
+          node-version: 22
+      - run: node src/quiz-tjek.mjs
+        if: contains(github.event.inputs.dele, matrix.del)
+        env:
+          XC_KEY: ${{ secrets.XC_KEY }}
+          DELE: ${{ matrix.del }}
+      - name: Læg resultatet på grenen quiz-tjek-${{ matrix.del }}
+        if: always() && contains(github.event.inputs.dele, matrix.del)
+        run: |
+          cd tjek
+          git init -q -b quiz-tjek-${{ matrix.del }}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898338+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Quiz-tjek: ${{ matrix.del }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" quiz-tjek-${{ matrix.del }}
