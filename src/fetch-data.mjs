@@ -247,6 +247,12 @@ async function xenoCantoSound(sciName, region, key) {
   // Xeno-cantos egen kvalitetsvurdering (A er bedst, E dårligst) vejer tungest: kun optagelser i den
   // bedste klasse, der findes, kommer i betragtning. Derefter: få baggrundsarter, passende længde, nærhed.
   const valgt = new Set(LYDE_VALGT.get(key) || []);
+  // Håndplukkede optagelser, der ikke var blandt de hentede (fx fordi arten har over 100 A-optagelser), hentes direkte
+  for (const id of valgt) {
+    if (ok.some((r) => String(r.id) === id)) continue;
+    const r = usable(await getJson(`https://xeno-canto.org/api/3/recordings?query=${q(`nr:${id}`)}&key=${q(XC_KEY)}`, { allow404: true }))[0];
+    if (r) ok.push(r);
+  }
   const pickBest = (list, preferSong) => {
     const pin = list.find((r) => valgt.has(String(r.id)));
     if (pin) return pin;
