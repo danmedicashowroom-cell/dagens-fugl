@@ -1,0 +1,28 @@
+name: Undersøg kildesider (Naturbasen, DOF)
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Adresser adskilt af mellemrum'
+        required: true
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node src/kilde-probe.mjs ${{ github.event.inputs.urls }}
+      - name: Læg resultatet på grenen kilde-probe
+        if: always()
+        run: |
+          cd tjek
+          git init -q -b kilde-probe
+          git config user.name "github-actions[bot]"
+          git config user.email "41898338+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Kilde-probe"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" kilde-probe
