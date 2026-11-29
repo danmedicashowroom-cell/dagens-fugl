@@ -224,9 +224,14 @@ const secs = (t) => { const p = String(t || '').split(':').map(Number); return p
 
 const LYDE_FRAVALGT = new Set(fs.existsSync(path.join(ROOT, 'data', 'lyde-fravalgt.txt'))
   ? fs.readFileSync(path.join(ROOT, 'data', 'lyde-fravalgt.txt'), 'utf8').split('\n').map((l) => l.replace(/#.*/, '').trim()).filter(Boolean) : []);
-const lydFravalgt = (snd) => !!snd?.page && LYDE_FRAVALGT.has(String(snd.page).match(/(\d+)\/?$/)?.[1]);
+const xcNr = (snd) => String(snd?.page || '').match(/(\d+)\/?$/)?.[1];
+const lydFravalgt = (snd) => !!snd && [snd, ...(snd.kinds || [])].some((x) => LYDE_FRAVALGT.has(xcNr(x)));
+// Håndplukkede optagelser (data/lyde-valgt.txt: »art XC-nummer«) – bruges frem for den automatisk valgte
+const LYDE_VALGT = new Map(fs.existsSync(path.join(ROOT, 'data', 'lyde-valgt.txt'))
+  ? fs.readFileSync(path.join(ROOT, 'data', 'lyde-valgt.txt'), 'utf8').split('\n').map((l) => l.replace(/#.*/, '').trim().split(/\s+/)).filter((a) => a.length === 2).reduce((m, [k, id]) => m.set(k, [...(m.get(k) || []), id]), new Map()) : []);
+const lydValgtMangler = (key, snd) => (LYDE_VALGT.get(key) || []).some((id) => ![snd, ...(snd?.kinds || [])].some((x) => xcNr(x) === id));
 
-async function xenoCantoSound(sciName, region) {
+async function xenoCantoSound(sciName, region, key) {
   if (!XC_KEY) return undefined; // ingen nøgle → spring over
   const GRADE = { A: 5, B: 4, C: 3, D: 2, E: 1 };
   const usable = (d) => (d?.recordings || []).filter((r) => r.file && xcLicense(r.lic) && GRADE[r.q] && !LYDE_FRAVALGT.has(String(r.id)));
@@ -241,7 +246,10 @@ async function xenoCantoSound(sciName, region) {
   }
   // Xeno-cantos egen kvalitetsvurdering (A er bedst, E dårligst) vejer tungest: kun optagelser i den
   // bedste klasse, der findes, kommer i betragtning. Derefter: få baggrundsarter, passende længde, nærhed.
+  const valgt = new Set(LYDE_VALGT.get(key) || []);
   const pickBest = (list, preferSong) => {
+    const pin = list.find((r) => valgt.has(String(r.id)));
+    if (pin) return pin;
     const top = Math.max(0, ...list.map((r) => GRADE[r.q]));
     return list
       .filter((r) => GRADE[r.q] === top)
@@ -281,9 +289,9 @@ async function xenoCantoSound(sciName, region) {
   return main;
 }
 
-async function findSound(sciName, region) {
+async function findSound(sciName, region, key) {
   let s;
-  try { s = await xenoCantoSound(sciName, region); } catch (e) { s = undefined; console.log(`    xeno-canto ${sciName}: ${e.message}`); }
+  try { s = await xenoCantoSound(sciName, region, key); } catch (e) { s = undefined; console.log(`    xeno-canto ${sciName}: ${e.message}`); }
   if (s) return s;
   const c = await commonsSound(sciName);
   return c ? { ...c, via: 'Wikimedia Commons' } : null;
@@ -373,7 +381,7 @@ async function fetchSpecies(sp, old) {
   }
 
   const gbif = gKey ? await step('gbif statistik', () => gbifStats(gKey)) : undefined;
-  const sound = await step('lyd', () => findSound(taxon?.name || sp.name, sp.region));
+  const sound = await step('lyd', () => findSound(taxon?.name || sp.name, sp.region, sp.key));
 
   // Hvis et trin fejlede, behold de gamle data for netop det felt.
   const keep = (val, oldVal) => (val === undefined ? (oldVal ?? null) : val);
@@ -443,12 +451,12 @@ async function main() {
 
   // Hent lyd til arter, der endnu ikke har været tjekket (let – kun ét kald pr. art).
   const SOUND_FETCH = Number(process.env.SOUND_FETCH || 700);
-  const noSound = list.map((sp) => ({ sp, d: readCache(sp.key) })).filter(({ d }) => d && ((d.soundVersion || 0) < SOUND_VERSION || lydFravalgt(d.sound))).slice(0, SOUND_FETCH);
+  const noSound = list.map((sp) => ({ sp, d: readCache(sp.key) })).filter(({ d }) => d && ((d.soundVersion || 0) < SOUND_VERSION || lydFravalgt(d.sound) || lydValgtMangler(sp.key, d.sound))).slice(0, SOUND_FETCH);
   if (!XC_KEY) console.log('Ingen XC_KEY – bruger kun Wikimedia Commons til lyd.');
   let found = 0;
   for (const { sp, d } of noSound) {
     try {
-      d.sound = await findSound(d.names?.accepted || sp.name, sp.region);
+      d.sound = await findSound(d.names?.accepted || sp.name, sp.region, sp.key);
       d.soundVersion = SOUND_VERSION;
       if (d.sound) found++;
       writeJson(cachePath(sp.key), d);
