@@ -171,15 +171,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1178080/download",
+    "u": "https://xeno-canto.org/1135004/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "András Schmidt",
-  "page": "https://xeno-canto.org/1178080",
-  "type": "song",
+  "artist": "Stanislas Wroza",
+  "page": "https://xeno-canto.org/1135004",
+  "type": "alarm call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -202,15 +202,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1135012/download",
+      "u": "https://xeno-canto.org/1135004/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "artist": "Stanislas Wroza",
-    "page": "https://xeno-canto.org/1135012",
-    "type": "call, flight call",
+    "page": "https://xeno-canto.org/1135004",
+    "type": "alarm call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

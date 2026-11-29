@@ -254,15 +254,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1167984/download",
+    "u": "https://xeno-canto.org/1167918/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "artist": "Stanislas Wroza",
-  "page": "https://xeno-canto.org/1167984",
-  "type": "song",
+  "page": "https://xeno-canto.org/1167918",
+  "type": "alarm call, flight call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -285,15 +285,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1167960/download",
+      "u": "https://xeno-canto.org/1167918/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "artist": "Stanislas Wroza",
-    "page": "https://xeno-canto.org/1167960",
-    "type": "flight call",
+    "page": "https://xeno-canto.org/1167918",
+    "type": "alarm call, flight call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

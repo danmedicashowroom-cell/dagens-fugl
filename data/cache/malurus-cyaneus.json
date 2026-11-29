@@ -234,15 +234,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1173642/download",
+    "u": "https://xeno-canto.org/1173655/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "artist": "Romuald Mikusek",
-  "page": "https://xeno-canto.org/1173642",
-  "type": "song",
+  "page": "https://xeno-canto.org/1173655",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -265,14 +265,14 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1187837/download",
+      "u": "https://xeno-canto.org/1173655/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-ND 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "artist": "Marc Anderson",
-    "page": "https://xeno-canto.org/1187837",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Romuald Mikusek",
+    "page": "https://xeno-canto.org/1173655",
     "type": "call",
     "q": "A",
     "via": "xeno-canto",

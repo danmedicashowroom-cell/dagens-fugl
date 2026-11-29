@@ -192,15 +192,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/26651/download",
+    "u": "https://xeno-canto.org/853706/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "artist": "Patrik Åberg",
-  "page": "https://xeno-canto.org/26651",
-  "type": "song",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Sam Hambly",
+  "page": "https://xeno-canto.org/853706",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -223,14 +223,14 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1196571/download",
+      "u": "https://xeno-canto.org/853706/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-ND 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "artist": "Lim Ying Hien 林勇贤",
-    "page": "https://xeno-canto.org/1196571",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Sam Hambly",
+    "page": "https://xeno-canto.org/853706",
     "type": "call",
     "q": "A",
     "via": "xeno-canto",

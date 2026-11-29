@@ -274,15 +274,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/246942/download",
+    "u": "https://xeno-canto.org/467505/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Antony Schubert",
-  "page": "https://xeno-canto.org/246942",
-  "type": "song",
+  "artist": "Jarek Matusiak",
+  "page": "https://xeno-canto.org/467505",
+  "type": "alarm call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -305,15 +305,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1168871/download",
+      "u": "https://xeno-canto.org/467505/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Stanislas Wroza",
-    "page": "https://xeno-canto.org/1168871",
-    "type": "flight call",
+    "artist": "Jarek Matusiak",
+    "page": "https://xeno-canto.org/467505",
+    "type": "alarm call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

@@ -254,15 +254,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/744199/download",
+    "u": "https://xeno-canto.org/747099/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Romuald Mikusek",
-  "page": "https://xeno-canto.org/744199",
-  "type": "song",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "Simon Elliott",
+  "page": "https://xeno-canto.org/747099",
+  "type": "begging call, hatchling or nestling",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -285,15 +285,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1092367/download",
+      "u": "https://xeno-canto.org/747099/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Romuald Mikusek",
-    "page": "https://xeno-canto.org/1092367",
-    "type": "call",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Simon Elliott",
+    "page": "https://xeno-canto.org/747099",
+    "type": "begging call, hatchling or nestling",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

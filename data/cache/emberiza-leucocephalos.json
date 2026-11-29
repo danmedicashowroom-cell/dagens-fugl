@@ -263,15 +263,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1029181/download",
+    "u": "https://xeno-canto.org/832472/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Shuangqi Liu",
-  "page": "https://xeno-canto.org/1029181",
-  "type": "song",
+  "artist": "Martin Billard",
+  "page": "https://xeno-canto.org/832472",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -294,14 +294,14 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/813376/download",
+      "u": "https://xeno-canto.org/832472/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-ND 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "artist": "Peter Boesman",
-    "page": "https://xeno-canto.org/813376",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Martin Billard",
+    "page": "https://xeno-canto.org/832472",
     "type": "call",
     "q": "A",
     "via": "xeno-canto",

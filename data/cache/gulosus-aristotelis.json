@@ -284,15 +284,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/908645/download",
+    "u": "https://xeno-canto.org/519735/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Stanislas Wroza",
-  "page": "https://xeno-canto.org/908645",
-  "type": "call, song, Male arriving at the nest, pairing",
+  "artist": "Leif Arvidsson",
+  "page": "https://xeno-canto.org/519735",
+  "type": "alarm call, begging call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -315,15 +315,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1087305/download",
+      "u": "https://xeno-canto.org/519735/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Roland Arnison",
-    "page": "https://xeno-canto.org/1087305",
-    "type": "alarm call, call",
+    "artist": "Leif Arvidsson",
+    "page": "https://xeno-canto.org/519735",
+    "type": "alarm call, begging call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

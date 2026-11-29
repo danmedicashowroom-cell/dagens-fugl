@@ -264,15 +264,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1192839/download",
+    "u": "https://xeno-canto.org/393880/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Christian Bøggild",
-  "page": "https://xeno-canto.org/1192839",
-  "type": "song",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "Livon",
+  "page": "https://xeno-canto.org/393880",
+  "type": "alarm call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -295,15 +295,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1191974/download",
+      "u": "https://xeno-canto.org/393880/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Astrid Cervantes",
-    "page": "https://xeno-canto.org/1191974",
-    "type": "nocturnal flight call",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Livon",
+    "page": "https://xeno-canto.org/393880",
+    "type": "alarm call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

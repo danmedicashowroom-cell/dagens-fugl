@@ -244,15 +244,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1167431/download",
+    "u": "https://xeno-canto.org/592489/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Stanislas Wroza",
-  "page": "https://xeno-canto.org/1167431",
-  "type": "call, song",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "Simon Elliott",
+  "page": "https://xeno-canto.org/592489",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -275,14 +275,14 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1173212/download",
+      "u": "https://xeno-canto.org/592489/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Mats Rellmar",
-    "page": "https://xeno-canto.org/1173212",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Simon Elliott",
+    "page": "https://xeno-canto.org/592489",
     "type": "call",
     "q": "A",
     "via": "xeno-canto",

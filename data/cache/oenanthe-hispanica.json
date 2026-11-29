@@ -284,15 +284,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/804410/download",
+    "u": "https://xeno-canto.org/141600/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Jerome Fischer",
-  "page": "https://xeno-canto.org/804410",
-  "type": "song",
+  "license": "CC BY-NC-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "artist": "Jordi Calvet",
+  "page": "https://xeno-canto.org/141600",
+  "type": "alarm call, call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -315,15 +315,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1145075/download",
+      "u": "https://xeno-canto.org/141600/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Xavier Riera",
-    "page": "https://xeno-canto.org/1145075",
-    "type": "call",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "artist": "Jordi Calvet",
+    "page": "https://xeno-canto.org/141600",
+    "type": "alarm call, call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

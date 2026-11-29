@@ -224,15 +224,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/988172/download",
+    "u": "https://xeno-canto.org/1165263/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-ND 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-  "artist": "Elias A. Ryberg",
-  "page": "https://xeno-canto.org/988172",
-  "type": "duet, song",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Lars Edenius",
+  "page": "https://xeno-canto.org/1165263",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -255,15 +255,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1195151/download",
+      "u": "https://xeno-canto.org/1165263/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Thierry THOMAS",
-    "page": "https://xeno-canto.org/1195151",
-    "type": "call, flight call, nocturnal flight call",
+    "artist": "Lars Edenius",
+    "page": "https://xeno-canto.org/1165263",
+    "type": "call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

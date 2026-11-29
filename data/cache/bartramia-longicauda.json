@@ -212,15 +212,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/861197/download",
+    "u": "https://xeno-canto.org/143966/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Stanislas Wroza",
-  "page": "https://xeno-canto.org/861197",
-  "type": "song",
+  "license": "CC BY-NC-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "artist": "Laura Gooch",
+  "page": "https://xeno-canto.org/143966",
+  "type": "alarm call, call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -243,15 +243,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1186700/download",
+      "u": "https://xeno-canto.org/143966/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Carlos Delgado JUMABITA",
-    "page": "https://xeno-canto.org/1186700",
-    "type": "call",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "artist": "Laura Gooch",
+    "page": "https://xeno-canto.org/143966",
+    "type": "alarm call, call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

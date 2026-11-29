@@ -202,15 +202,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1046345/download",
+    "u": "https://xeno-canto.org/754791/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "AUDEVARD Aurélien",
-  "page": "https://xeno-canto.org/1046345",
-  "type": "song",
+  "artist": "Paul Marvin",
+  "page": "https://xeno-canto.org/754791",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -233,15 +233,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/761084/download",
+      "u": "https://xeno-canto.org/754791/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Tom Gale",
-    "page": "https://xeno-canto.org/761084",
-    "type": "call, flight call",
+    "artist": "Paul Marvin",
+    "page": "https://xeno-canto.org/754791",
+    "type": "call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

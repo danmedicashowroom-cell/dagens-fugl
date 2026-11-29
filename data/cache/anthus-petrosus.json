@@ -193,15 +193,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1186343/download",
+    "u": "https://xeno-canto.org/1186340/download",
     "type": "audio/mpeg"
    }
   ],
   "license": "CC BY-NC-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "artist": "Nicolas Martinez",
-  "page": "https://xeno-canto.org/1186343",
-  "type": "call, song",
+  "page": "https://xeno-canto.org/1186340",
+  "type": "alarm call, begging call, call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -224,15 +224,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1190106/download",
+      "u": "https://xeno-canto.org/1186340/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "David Darrell-Lambert",
-    "page": "https://xeno-canto.org/1190106",
-    "type": "flight call",
+    "artist": "Nicolas Martinez",
+    "page": "https://xeno-canto.org/1186340",
+    "type": "alarm call, begging call, call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

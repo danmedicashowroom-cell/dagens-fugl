@@ -263,15 +263,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1169370/download",
+    "u": "https://xeno-canto.org/764681/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Manuel Grosselet",
-  "page": "https://xeno-canto.org/1169370",
-  "type": "dawn song",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "William Whitehead",
+  "page": "https://xeno-canto.org/764681",
+  "type": "call, Hiss",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -294,15 +294,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/822629/download",
+      "u": "https://xeno-canto.org/764681/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Nikhil Patwardhan",
-    "page": "https://xeno-canto.org/822629",
-    "type": "call",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "William Whitehead",
+    "page": "https://xeno-canto.org/764681",
+    "type": "call, Hiss",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

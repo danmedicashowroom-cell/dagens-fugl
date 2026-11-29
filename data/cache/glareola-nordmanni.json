@@ -182,15 +182,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/37415/download",
+    "u": "https://xeno-canto.org/813412/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "artist": "David Farrow",
-  "page": "https://xeno-canto.org/37415",
-  "type": "song",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "Peter Boesman",
+  "page": "https://xeno-canto.org/813412",
+  "type": "call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -213,15 +213,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1031152/download",
+      "u": "https://xeno-canto.org/813412/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-ND 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "artist": "Frank Lambert",
-    "page": "https://xeno-canto.org/1031152",
-    "type": "flight call",
+    "artist": "Peter Boesman",
+    "page": "https://xeno-canto.org/813412",
+    "type": "call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"

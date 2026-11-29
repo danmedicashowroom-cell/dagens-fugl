@@ -274,15 +274,15 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1143658/download",
+    "u": "https://xeno-canto.org/283441/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-ND 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-  "artist": "Ding Li Yong",
-  "page": "https://xeno-canto.org/1143658",
-  "type": "song",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Antony Schubert",
+  "page": "https://xeno-canto.org/283441",
+  "type": "alarm call",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
@@ -305,15 +305,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/992728/download",
+      "u": "https://xeno-canto.org/283441/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Feather V",
-    "page": "https://xeno-canto.org/992728",
-    "type": "call",
+    "artist": "Antony Schubert",
+    "page": "https://xeno-canto.org/283441",
+    "type": "alarm call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"
