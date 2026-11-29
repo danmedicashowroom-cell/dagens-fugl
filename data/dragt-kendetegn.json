@@ -2495,5 +2495,741 @@
    "n": "Wikipedia (CC BY-SA 4.0)",
    "u": "https://da.wikipedia.org/wiki/Pirol"
   }
+ },
+ "picus-viridis": {
+  "han": {
+   "t": "Grøn overside, lys gulgrøn underside, gul overgump og rød isse og nakke. Skægstriben har rød midte.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eurasian_green_woodpecker"
+  },
+  "hun": {
+   "t": "Grøn overside, lys gulgrøn underside, gul overgump og rød isse og nakke. Skægstriben er helt sort.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eurasian_green_woodpecker"
+  }
+ },
+ "platalea-leucorodia": {
+  "han": {
+   "t": "I yngletiden helt hvid bortset fra mørke ben, sort næb med gul spids og en gul plet på brystet. Har nakketop i yngletiden.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eurasian_spoonbill"
+  },
+  "ungfugl": {
+   "t": "Lyst næb og sorte spidser på håndsvingfjerene.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eurasian_spoonbill"
+  }
+ },
+ "podiceps-auritus": {
+  "han": {
+   "t": "Hannen er lidt større og mere farvestærk end hunnen, men de kan som regel ikke skelnes.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Horned_grebe"
+  },
+  "hun": {
+   "t": "Hunnen er lidt mindre og mindre farvestærk end hannen, men de kan som regel ikke skelnes.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Horned_grebe"
+  },
+  "sommer": {
+   "t": "Klare gule »horn«, der kan rejses, sorte vifteformede kindfjer og overordnet rød og sort farve.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Horned_grebe"
+  },
+  "vinter": {
+   "t": "Sort og hvid uden »horn«.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Horned_grebe"
+  },
+  "ungfugl": {
+   "t": "Ligner de voksne i vinterdragt, men det hvide er lidt mere mat, og ryggen har et brunt skær.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Horned_grebe"
+  }
+ },
+ "podiceps-nigricollis": {
+  "han": {
+   "t": "Han og hun ligner hinanden. I yngledragt sort til sortbrunt hoved, hals, bryst og overside med en okkerfarvet vifte af fjer bag øjet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black-necked_grebe"
+  },
+  "hun": {
+   "t": "Han og hun ligner hinanden. I yngledragt sort til sortbrunt hoved, hals, bryst og overside med en okkerfarvet vifte af fjer bag øjet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black-necked_grebe"
+  }
+ },
+ "poecile-montanus": {
+  "han": {
+   "t": "Han og hun ligner hinanden.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Willow_tit"
+  },
+  "hun": {
+   "t": "Han og hun ligner hinanden.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Willow_tit"
+  }
+ },
+ "regulus-ignicapilla": {
+  "han": {
+   "t": "Bortset fra farven på issen er han og hun meget ens.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Common_firecrest"
+  },
+  "ungfugl": {
+   "t": "Gråt skær på den mere matte overside og ingen farvet isse. De øvrige hovedtegninger er der, men mere matte end hos de voksne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Common_firecrest"
+  }
+ },
+ "saxicola-rubicola": {
+  "hun": {
+   "t": "Brun overside og brunt hoved uden hvide halspletter, overgump eller bug. Det eneste hvide er skulderpletten på vingen, der ofte er lysebrun-hvid.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/European_stonechat"
+  }
+ },
+ "serinus-serinus": {
+  "han": {
+   "t": "Kraftigt gul pande, bryst og øjenbrynsstribe.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/Gulirisk"
+  },
+  "hun": {
+   "t": "Blegere farvet end hannen.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/Gulirisk"
+  },
+  "ungfugl": {
+   "t": "Kraftigere stribet end de voksne og brungrøn uden gult.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/Gulirisk"
+  }
+ },
+ "spatula-querquedula": {
+  "han": {
+   "t": "I pragtdragt markant hvid øjenbrynsstribe og rødbrunt hoved.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/Atlingand"
+  },
+  "hun": {
+   "t": "Ligner en krikandhun til forveksling, men er lidt større og mangler krikandens grønne vingespejl.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/Atlingand"
+  }
+ },
+ "tyto-alba": {
+  "han": {
+   "t": "Han og hun vejer omtrent det samme; hunnen er i gennemsnit ca. 10 % tungere.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Western_barn_owl"
+  },
+  "hun": {
+   "t": "Han og hun vejer omtrent det samme; hunnen er i gennemsnit ca. 10 % tungere.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Western_barn_owl"
+  }
+ },
+ "acrocephalus-arundinaceus": {
+  "han": {
+   "t": "Han og hun ser ens ud.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Great_reed_warbler"
+  },
+  "ungfugl": {
+   "t": "Mere varmt lysebrun på undersiden end de voksne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Great_reed_warbler"
+  }
+ },
+ "aegolius-funereus": {
+  "han": {
+   "t": "Han og hun ligner hinanden, men hannen er mindre.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Boreal_owl"
+  },
+  "hun": {
+   "t": "Han og hun ligner hinanden, men hunnen er større.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Boreal_owl"
+  }
+ },
+ "anarhynchus-asiaticus": {
+  "ungfugl": {
+   "t": "Gråbrunt brystbånd.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Caspian_plover"
+  }
+ },
+ "anarhynchus-atrifrons": {
+  "hun": {
+   "t": "I vinterdragt lysebrun overside og hvid underside med varierende mængde hvidt på pande og ryg.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Tibetan_sand_plover"
+  }
+ },
+ "anarhynchus-leschenaultii": {
+  "han": {
+   "t": "Hanner i yngledragt har sandfarvet ryg og hvid underside.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Greater_sand_plover"
+  },
+  "hun": {
+   "t": "Mere mat og grå end hannen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Greater_sand_plover"
+  },
+  "ungfugl": {
+   "t": "Brunere end de voksne, bortset fra et svagt rødbrunt skær på hovedet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Greater_sand_plover"
+  }
+ },
+ "anarhynchus-mongolus": {
+  "han": {
+   "t": "Hanner i yngledragt har grå ryg og hvid underside.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Siberian_sand_plover"
+  },
+  "ungfugl": {
+   "t": "Mangler det kastanjebrune bortset fra et svagt rødbrunt skær på hovedet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Siberian_sand_plover"
+  }
+ },
+ "anser-rossii": {
+  "han": {
+   "t": "Hannen er i gennemsnit 6 % større end hunnen. Voksne har helt hvide armsvingfjer.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Ross's_goose"
+  },
+  "ungfugl": {
+   "t": "Armsvingfjerene har mørk midte, hvor de voksnes er helt hvide.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Ross's_goose"
+  }
+ },
+ "aquila-chrysaetos": {
+  "han": {
+   "t": "Hannen er mindre end hunnen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Golden_eagle"
+  },
+  "hun": {
+   "t": "Hunnen er større end hannen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Golden_eagle"
+  }
+ },
+ "aquila-fasciata": {
+  "han": {
+   "t": "Hannen er mindre end hunnen – i gennemsnit ca. 10 %.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Bonelli's_eagle"
+  },
+  "hun": {
+   "t": "Hunnen er større end hannen – i gennemsnit ca. 10 %.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Bonelli's_eagle"
+  },
+  "ungfugl": {
+   "t": "Rødbrun dragt med tydelige mørke vingespidser.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/H%C3%B8ge%C3%B8rn"
+  }
+ },
+ "aquila-heliaca": {
+  "han": {
+   "t": "Han og hun ligner hinanden, men hannen er mindre.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eastern_imperial_eagle"
+  },
+  "hun": {
+   "t": "Han og hun ligner hinanden, men hunnen er op til 10 % større og kan være op til 40 % tungere.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eastern_imperial_eagle"
+  }
+ },
+ "athene-noctua": {
+  "ungfugl": {
+   "t": "Mere mat end de voksne og uden de hvide pletter på issen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Little_owl"
+  }
+ },
+ "aythya-collaris": {
+  "hun": {
+   "t": "Gråbrunt, kantet hoved og gråbrun krop.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Ring-necked_duck"
+  }
+ },
+ "aythya-nyroca": {
+  "han": {
+   "t": "I yngledragt dybt kastanjebrunt hoved, bryst og flanker, kontrasterende rent hvide underhaledækfjer og gule øjne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Ferruginous_duck"
+  },
+  "hun": {
+   "t": "Mere mat og brun end hannen og med mørke øjne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Ferruginous_duck"
+  }
+ },
+ "botaurus-lentiginosus": {
+  "han": {
+   "t": "En aflang blåsort plet på siden af halsen, større end hos hunnen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/American_bittern"
+  },
+  "hun": {
+   "t": "En aflang blåsort plet på siden af halsen, mindre end hos hannen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/American_bittern"
+  },
+  "ungfugl": {
+   "t": "Ligner de voksne, men halssiderne er mindre olivenfarvede.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/American_bittern"
+  }
+ },
+ "bubo-scandiacus": {
+  "han": {
+   "t": "Næsten helt hvid med enkelte brune aftegninger.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/Sneugle"
+  },
+  "hun": {
+   "t": "Brunsorte pletter i den hvide fjerdragt. Hunnen er lidt større end hannen.",
+   "n": "Wikipedia (CC BY-SA 4.0)",
+   "u": "https://da.wikipedia.org/wiki/Sneugle"
+  },
+  "ungfugl": {
+   "t": "Hvid fjerdragt med sorte tværbånd, ligesom hunnen.",
+   "n": "Lex",
+   "u": "https://lex.dk/sneugle"
+  }
+ },
+ "bucanetes-githagineus": {
+  "han": {
+   "t": "Om sommeren rødt næb, gråt hoved og hals og lysebrun overside.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Trumpeter_finch"
+  },
+  "hun": {
+   "t": "En meget udvasket udgave af hannen i yngledragt.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Trumpeter_finch"
+  },
+  "ungfugl": {
+   "t": "En meget udvasket udgave af hannen i yngledragt.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Trumpeter_finch"
+  }
+ },
+ "calandrella-brachydactyla": {
+  "han": {
+   "t": "Han og hun ser ens ud.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Greater_short-toed_lark"
+  }
+ },
+ "calidris-bairdii": {
+  "ungfugl": {
+   "t": "Lysebrunt hoved, skællet ryg og en tydeligere øjenbrynsstribe end de voksne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Baird's_sandpiper"
+  }
+ },
+ "calidris-himantopus": {
+  "ungfugl": {
+   "t": "Ligner de voksne med det kraftige hovedmønster og den brunlige ryg, men er ikke tværstribet på undersiden og har hvide kanter på rygfjerene.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Stilt_sandpiper"
+  }
+ },
+ "calidris-melanotos": {
+  "han": {
+   "t": "Gråbrun ryg, brunest hos hannen om sommeren.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Pectoral_sandpiper"
+  }
+ },
+ "calidris-ruficollis": {
+  "ungfugl": {
+   "t": "Mere kontrastrig ryg og svagere hvide linjer ned ad ryggen end dværgrylen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Red-necked_stint"
+  }
+ },
+ "calidris-subruficollis": {
+  "ungfugl": {
+   "t": "Ligner de voksne, men kan være lysere på bageste del af undersiden.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Buff-breasted_sandpiper"
+  }
+ },
+ "calliope-calliope": {
+  "han": {
+   "t": "Rød strube kantet af en smal sort og en bred hvid rand.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Siberian_rubythroat"
+  },
+  "hun": {
+   "t": "Mangler hannens farvestrålende strube og kanter.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Siberian_rubythroat"
+  }
+ },
+ "cecropis-daurica": {
+  "han": {
+   "t": "Han og hun ser ens ud.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eastern_red-rumped_swallow"
+  },
+  "hun": {
+   "t": "Han og hun ser ens ud.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eastern_red-rumped_swallow"
+  },
+  "ungfugl": {
+   "t": "Mere mat og brun end de voksne, med lysere overgump og kortere yderste halefjer.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Eastern_red-rumped_swallow"
+  }
+ },
+ "cecropis-rufula": {
+  "ungfugl": {
+   "t": "Mere mat, grålig sort overside uden blå glans, lysere overgump og lidt kortere halespyd end de voksne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/European_red-rumped_swallow"
+  }
+ },
+ "cecropis-semirufa": {
+  "ungfugl": {
+   "t": "Ligner rødrygget svale, men har blåt på siden af hovedet i stedet for mat rødt.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Red-breasted_swallow"
+  }
+ },
+ "cettia-cetti": {
+  "han": {
+   "t": "Han og hun har ens fjerdragt, men hannen er 26–32 % tungere og har længere vinger.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Cetti's_warbler"
+  },
+  "ungfugl": {
+   "t": "Ligner de voksne, men har frisk fjerdragt.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Cetti's_warbler"
+  }
+ },
+ "chlidonias-hybrida": {
+  "ungfugl": {
+   "t": "Issen er hvidplettet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Whiskered_tern"
+  }
+ },
+ "chroicocephalus-genei": {
+  "ungfugl": {
+   "t": "Første år sort endebånd på halen og mørke områder på vingerne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Slender-billed_gull"
+  }
+ },
+ "chroicocephalus-philadelphia": {
+  "han": {
+   "t": "Han og hun har ens fjerdragt og farver på næb og ben; hannen er som regel tungere.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Bonaparte's_gull"
+  },
+  "hun": {
+   "t": "Han og hun har ens fjerdragt og farver på næb og ben; hunnen er som regel lettere.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Bonaparte's_gull"
+  },
+  "sommer": {
+   "t": "Skiferfarvet sort hætte og orangerøde ben.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Bonaparte's_gull"
+  },
+  "vinter": {
+   "t": "Uden hætte og med lyserøde ben.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Bonaparte's_gull"
+  },
+  "ungfugl": {
+   "t": "I første år grå ryg som de voksne, men med en brun stribe hen over forvingen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Bonaparte's_gull"
+  }
+ },
+ "ciconia-nigra": {
+  "han": {
+   "t": "Han og hun ser ens ud, men hannen er i gennemsnit større.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black_stork"
+  },
+  "ungfugl": {
+   "t": "Mere gulgrønne næb og ben, hvor de voksnes er knaldrøde.",
+   "n": "Naturhistorisk Museum Aarhus",
+   "u": "https://naturhistoriskmuseum.dk/viden-forskning/naturlex/fugle/sort-stork"
+  }
+ },
+ "cisticola-juncidis": {
+  "han": {
+   "t": "Hannen har færre striber på issen og flere tegninger på ryggen end hunnen; forskellen er lille.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Zitting_cisticola"
+  },
+  "hun": {
+   "t": "Hunnen har flere striber på issen og færre tegninger på ryggen end hannen; forskellen er lille.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Zitting_cisticola"
+  }
+ },
+ "clamator-glandarius": {
+  "han": {
+   "t": "Han og hun ser ens ud.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Great_spotted_cuckoo"
+  },
+  "ungfugl": {
+   "t": "Sortlig overside og kalot og kastanjebrune håndsvingfjer.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Great_spotted_cuckoo"
+  }
+ },
+ "clanga-pomarina": {
+  "ungfugl": {
+   "t": "Mindre kontrast i vingerne end de voksne, men tydelige hvide pletter på svingfjerene og en flødefarvet nakkeplet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Lesser_spotted_eagle"
+  }
+ },
+ "coccyzus-americanus": {
+  "ungfugl": {
+   "t": "Ligner de voksne, men det sorte under halen er afløst af gråt.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Yellow-billed_cuckoo"
+  }
+ },
+ "coccyzus-erythropthalmus": {
+  "ungfugl": {
+   "t": "Mere mat end de voksne, eventuelt med lidt rødbrunt på vingen, og gul i stedet for rød ring om øjet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black-billed_cuckoo"
+  }
+ },
+ "coracias-garrulus": {
+  "han": {
+   "t": "Han og hun ser ens ud.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/European_roller"
+  },
+  "hun": {
+   "t": "Han og hun ser ens ud.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/European_roller"
+  },
+  "ungfugl": {
+   "t": "En mere mat udgave af de voksne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/European_roller"
+  }
+ },
+ "curruca-ruppeli": {
+  "hun": {
+   "t": "Lys strube og gråt i stedet for sort hoved.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/R%C3%BCppell's_warbler"
+  }
+ },
+ "curruca-sarda": {
+  "han": {
+   "t": "Voksne hanner har mørkere partier på panden og mellem øjet og næbbet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Marmora's_warbler"
+  }
+ },
+ "cursorius-cursor": {
+  "ungfugl": {
+   "t": "Mørkt marmoreret overside og mere mat hovedtegning end de voksne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Cream-coloured_courser"
+  }
+ },
+ "egretta-garzetta": {
+  "han": {
+   "t": "I yngletiden to lange prydfjer i nakken.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Little_egret"
+  },
+  "hun": {
+   "t": "I yngletiden to lange prydfjer i nakken.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Little_egret"
+  },
+  "ungfugl": {
+   "t": "Ligner de voksne uden for yngletiden, men har grønsorte ben, mattere gule fødder og eventuelt nogle grålige eller brunlige fjer.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Little_egret"
+  }
+ },
+ "elanus-caeruleus": {
+  "han": {
+   "t": "Han og hun har ens fjerdragt.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black-winged_kite"
+  },
+  "hun": {
+   "t": "Han og hun har ens fjerdragt.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black-winged_kite"
+  }
+ },
+ "emberiza-aureola": {
+  "han": {
+   "t": "I yngledragt brun overside, sort ansigt og strubebånd og lyserødt undernæb.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Yellow-breasted_bunting"
+  },
+  "hun": {
+   "t": "Kraftigt stribet gråbrun ryg og mindre kraftigt gul underside.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Yellow-breasted_bunting"
+  },
+  "ungfugl": {
+   "t": "Ligner hunnen, men undersiden og ansigtet har lysebrun grundfarve.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Yellow-breasted_bunting"
+  }
+ },
+ "emberiza-buchanani": {
+  "han": {
+   "t": "Tydelig hvid øjenring, der står i kontrast til den grå hætte.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Grey-necked_bunting"
+  }
+ },
+ "emberiza-cia": {
+  "han": {
+   "t": "I yngledragt kastanjebrun overside, ustribet dybt lysebrun underside og lysegråt hoved med sorte striber.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Rock_bunting"
+  },
+  "hun": {
+   "t": "En udvasket udgave af hannen med lysere underside, gråbrun ryg og mindre kontrastrigt hoved.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Rock_bunting"
+  },
+  "ungfugl": {
+   "t": "Ligner hunnen, men har stribet hoved.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Rock_bunting"
+  }
+ },
+ "emberiza-cineracea": {
+  "han": {
+   "t": "Mat gult hoved med klarere gul skægstribe og strube.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Cinereous_bunting"
+  }
+ },
+ "emberiza-hortulana": {
+  "han": {
+   "t": "Olivengråt hoved med gul øjenring og gul skægstribe.",
+   "n": "Lex",
+   "u": "https://lex.dk/hortulan"
+  },
+  "hun": {
+   "t": "Mere ensfarvet gråbrun end hannen.",
+   "n": "Lex",
+   "u": "https://lex.dk/hortulan"
+  }
+ },
+ "emberiza-leucocephalos": {
+  "han": {
+   "t": "Hvid isse og kinder, kastanjebrun pande og strube og kraftigt stribet brun ryg.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Pine_bunting"
+  },
+  "hun": {
+   "t": "Meget mere mat end hannen og mere stribet på undersiden.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Pine_bunting"
+  }
+ },
+ "emberiza-melanocephala": {
+  "hun": {
+   "t": "En udvasket udgave af hannen med lysere underside, gråbrun ryg og grålig hoved.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black-headed_bunting"
+  },
+  "ungfugl": {
+   "t": "Ligner hunnen, men har gul undergump.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Black-headed_bunting"
+  }
+ },
+ "emberiza-pusilla": {
+  "han": {
+   "t": "Han og hun ligner hinanden. Kastanjebrunt ansigt, hvid skægstribe, sorte isse-striber og hvid øjenring.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Little_bunting"
+  },
+  "hun": {
+   "t": "Han og hun ligner hinanden. Kastanjebrunt ansigt, hvid skægstribe, sorte isse-striber og hvid øjenring.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Little_bunting"
+  }
+ },
+ "falco-cherrug": {
+  "han": {
+   "t": "Han og hun ligner hinanden bortset fra størrelsen; hannen er mindst.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Saker_falcon"
+  },
+  "hun": {
+   "t": "Han og hun ligner hinanden bortset fra størrelsen; hunnen er størst.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Saker_falcon"
+  },
+  "ungfugl": {
+   "t": "Ligner de voksne, men er som regel mørkere og kraftigere stribet.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Saker_falcon"
+  }
+ },
+ "falco-naumanni": {
+  "han": {
+   "t": "Gråt hoved og grå hale som tårnfalkehannen, men uden mørke pletter på ryggen og uden sort skægstribe, og med grå felter i vingerne.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Lesser_kestrel"
+  },
+  "hun": {
+   "t": "Lidt lysere end tårnfalkehunnen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Lesser_kestrel"
+  },
+  "ungfugl": {
+   "t": "Lidt lysere end unge tårnfalke.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Lesser_kestrel"
+  }
+ },
+ "falco-rusticolus": {
+  "han": {
+   "t": "Hannen er mindre og lettere end hunnen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Gyrfalcon"
+  },
+  "hun": {
+   "t": "Hunnen er kraftigere og større end hannen.",
+   "n": "Wikipedia, oversat fra engelsk (CC BY-SA 4.0)",
+   "u": "https://en.wikipedia.org/wiki/Gyrfalcon"
+  }
  }
 }
