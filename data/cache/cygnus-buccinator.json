@@ -2,7 +2,8 @@
  "key": "cygnus-buccinator",
  "name": "Cygnus buccinator",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:19:41.042Z",
+ "fetchedAt": "2026-11-30T03:21:22.584Z",
+ "gbifAt": "2026-11-30T03:21:22.584Z",
  "names": {
   "da": "Trompetérsvane",
   "en": "Trumpeter Swan",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6915,
-  "observations": 52969
+  "observations": 53405
  },
  "photos": {
   "male": [
@@ -66,37 +67,27 @@
     "date": "2013-12-17"
    },
    {
-    "id": 124777933,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/124777933/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/124777933/large.jpeg",
-    "attribution": "(c) Jean-Sébastien Chartier-Dumais, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/76276818",
-    "place": "Tommy Thompson Park",
-    "date": "2021-05-01"
+    "id": 180679721,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/180679721/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/180679721/large.jpg",
+    "attribution": "(c) swanlover9999, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/107427880",
+    "place": "50 North Shore Blvd E, Burlington, ON L7T 4A4, Canada",
+    "date": "2022-02-23"
    },
    {
-    "id": 182651038,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/182651038/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/182651038/large.jpeg",
-    "attribution": "(c) Jean-Sébastien Chartier-Dumais, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/108480136",
-    "place": "Tommy Thompson Park",
-    "date": "2022-03-12"
+    "id": 45399539,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/45399539/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/45399539/large.jpg",
+    "attribution": "(c) Gary Lane, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/29099441",
+    "place": "LaSalle Park, Burlington, ON, Canada",
+    "date": "2014-02-17"
    }
   ],
   "juvenile": [
-   {
-    "id": 74710793,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/74710793/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/74710793/large.jpg",
-    "attribution": "(c) Paul Reeves, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/47107972",
-    "place": "Milliken Park, Toronto, ON, Canada",
-    "date": "2017-06-11"
-   },
    {
     "id": 435069608,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/435069608/medium.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/385444493",
     "place": "Wisconsin, US",
     "date": "2026-07-26"
+   },
+   {
+    "id": 700587003,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/700587003/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/700587003/large.jpg",
+    "attribution": "(c) VeeLorelei, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/382809630",
+    "place": "Wisconsin, US",
+    "date": "2026-07-18"
    }
   ],
-  "hero": {
-   "id": 5930863,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5930863/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5930863/large.jpeg",
-   "attribution": "(c) belyykit, some rights reserved (CC BY-NC), uploaded by belyykit",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/5930863",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 5930863,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 5930863,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5930863/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5930863/large.jpeg",
+   "attribution": "(c) belyykit, some rights reserved (CC BY-NC), uploaded by belyykit",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/5930863",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2498345,
@@ -208,15 +209,15 @@
    0,
    0
   ],
-  "worldTotal": 1038405,
+  "worldTotal": 1038577,
   "topCountries": [
    {
     "code": "US",
-    "count": 740516
+    "count": 740581
    },
    {
     "code": "CA",
-    "count": 296905
+    "count": 297012
    },
    {
     "code": "NL",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anatidae",
   "familyKey": 2986,
   "familyDa": "Andefugle",
   "order": "Anseriformes"
- },
- "gbifAt": "2026-11-25T22:23:25.809Z"
+ }
 }

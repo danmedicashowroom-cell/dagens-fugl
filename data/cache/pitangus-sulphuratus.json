@@ -2,7 +2,8 @@
  "key": "pitangus-sulphuratus",
  "name": "Pitangus sulphuratus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:46.855Z",
+ "fetchedAt": "2026-11-30T03:25:33.727Z",
+ "gbifAt": "2026-11-30T03:25:33.727Z",
  "names": {
   "da": "Kiskadie",
   "en": "Great Kiskadee",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 16956,
-  "observations": 86777
+  "observations": 87485
  },
  "photos": {
   "male": [
@@ -66,24 +67,24 @@
     "date": "2020-05-12"
    },
    {
-    "id": 11934316,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11934316/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11934316/large.jpeg",
-    "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/8875065",
-    "place": "La Castellana, Medellín, Medellin, Antioquia, Colombia",
-    "date": "2017-10-31"
+    "id": 82794445,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/82794445/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/82794445/large.jpeg",
+    "attribution": "(c) anacortes, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/52095368",
+    "place": "Hispania, Antioquia, Colombia",
+    "date": "2020-07-05"
    },
    {
-    "id": 628138856,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/628138856/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/628138856/large.jpg",
-    "attribution": "no rights reserved",
-    "license": "cc0",
-    "source": "https://www.inaturalist.org/observations/344722756",
-    "place": "3RHH+H6H, Veracruz, Nicaragua",
-    "date": "2026-03-23"
+    "id": 275570981,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/275570981/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/275570981/large.jpeg",
+    "attribution": "(c) Luciana Chiyo, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/159498012",
+    "place": "Região Norte, Foz do Iguaçu - PR, Brasil",
+    "date": "2023-04-29"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2023-07-23"
    },
    {
-    "id": 381181978,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/381181978/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/381181978/large.jpeg",
-    "attribution": "(c) Gustavo Fernando Durán, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/215638357",
-    "place": "San Jeronimo Nte., Santa Fe, Argentina",
-    "date": "2024-05-12"
+    "id": 610734971,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/610734971/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/610734971/large.jpg",
+    "attribution": "(c) J. Ribamar S. Amarante, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/336116934",
+    "place": "Floriano - PI, 64800-000, Brasil",
+    "date": "2026-01-25"
    }
   ],
-  "hero": {
-   "id": 1766279,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1766279/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1766279/large.jpg",
-   "attribution": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/1766279",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 254053451,
@@ -149,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 254053451,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/254053451/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/254053451/large.jpg",
+   "attribution": "(c) Dirk Feldhaus Marquard, some rights reserved (CC BY-NC), uploaded by Dirk Feldhaus Marquard",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/254053451",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2482755,
@@ -168,31 +169,31 @@
    0,
    0
   ],
-  "worldTotal": 2442601,
+  "worldTotal": 2442834,
   "topCountries": [
    {
     "code": "BR",
-    "count": 530716
+    "count": 530813
    },
    {
     "code": "CR",
-    "count": 362416
+    "count": 362430
    },
    {
     "code": "AR",
-    "count": 278563
+    "count": 278547
    },
    {
     "code": "US",
-    "count": 266836
+    "count": 266862
    },
    {
     "code": "MX",
-    "count": 242477
+    "count": 242542
    },
    {
     "code": "CO",
-    "count": 240664
+    "count": 240678
    },
    {
     "code": "BZ",
@@ -200,23 +201,23 @@
    },
    {
     "code": "VE",
-    "count": 73267
+    "count": 73269
    },
    {
     "code": "PA",
-    "count": 61570
+    "count": 61576
    },
    {
     "code": "UY",
-    "count": 46655
+    "count": 46656
    },
    {
     "code": "HN",
-    "count": 35292
+    "count": 35296
    },
    {
     "code": "NI",
-    "count": 27993
+    "count": 27994
    }
   ]
  },
@@ -270,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Tyrannidae",
   "familyKey": 5291,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:54.112Z"
+ }
 }

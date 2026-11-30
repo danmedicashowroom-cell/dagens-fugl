@@ -2,7 +2,8 @@
  "key": "rhea-americana",
  "name": "Rhea americana",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:36.198Z",
+ "fetchedAt": "2026-11-30T03:25:22.317Z",
+ "gbifAt": "2026-11-30T03:25:22.317Z",
  "names": {
   "da": "Nandu",
   "en": "Greater rhea",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 20512,
-  "observations": 5394
+  "observations": 5449
  },
  "photos": {
   "male": [
@@ -56,14 +57,14 @@
   ],
   "female": [
    {
-    "id": 267472918,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/267472918/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/267472918/large.jpg",
-    "attribution": "(c) El Naturalista, some rights reserved (CC BY-NC)",
+    "id": 336708457,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/336708457/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/336708457/large.jpeg",
+    "attribution": "(c) quinovasquez, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/154779269",
-    "place": "Villarino, AR-BA, AR",
-    "date": "2022-09-05"
+    "source": "https://www.inaturalist.org/observations/191871389",
+    "place": "Buenos Aires, AR",
+    "date": "2023-10-31"
    },
    {
     "id": 574696525,
@@ -76,14 +77,14 @@
     "date": "2021-12-07"
    },
    {
-    "id": 336708457,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/336708457/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/336708457/large.jpeg",
-    "attribution": "(c) quinovasquez, some rights reserved (CC BY-NC)",
+    "id": 357959387,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/357959387/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/357959387/large.jpeg",
+    "attribution": "(c) Victoria Regner, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/191871389",
-    "place": "Buenos Aires, AR",
-    "date": "2023-10-31"
+    "source": "https://www.inaturalist.org/observations/202664964",
+    "place": "La Paz, AR-ER, AR",
+    "date": "2022-10-10"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2023-06-02"
    },
    {
-    "id": 271372019,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/271372019/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/271372019/large.jpeg",
-    "attribution": "(c) solfredes, some rights reserved (CC BY-NC)",
+    "id": 1913056,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1913056/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1913056/large.jpg",
+    "attribution": "(c) Jorge Schlemmer, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/156913990",
-    "place": "Rosario Vera Peñaloza, AR-LR, AR",
-    "date": "2023-04-08"
+    "source": "https://www.inaturalist.org/observations/1544379",
+    "place": "Cerro Largo, UY",
+    "date": "2015-01-29"
    }
   ],
-  "hero": {
-   "id": 68235230,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/68235230/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/68235230/large.jpeg",
-   "attribution": "(c) Martin Arregui, some rights reserved (CC BY-NC), uploaded by Martin Arregui",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/68235230",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 68235230,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 68235230,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/68235230/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/68235230/large.jpeg",
+   "attribution": "(c) Martin Arregui, some rights reserved (CC BY-NC), uploaded by Martin Arregui",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/68235230",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2495165,
@@ -228,23 +229,23 @@
    1,
    0
   ],
-  "worldTotal": 38184,
+  "worldTotal": 38198,
   "topCountries": [
    {
     "code": "BR",
-    "count": 14835
+    "count": 14841
    },
    {
     "code": "AR",
-    "count": 13350
+    "count": 13353
    },
    {
     "code": "UY",
-    "count": 4766
+    "count": 4768
    },
    {
     "code": "BO",
-    "count": 2022
+    "count": 2023
    },
    {
     "code": "PY",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Rheidae",
   "familyKey": 5280,
   "familyDa": null,
   "order": "Rheiformes"
- },
- "gbifAt": "2026-11-25T22:23:53.016Z"
+ }
 }

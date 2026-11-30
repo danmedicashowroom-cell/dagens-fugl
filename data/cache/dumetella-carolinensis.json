@@ -2,7 +2,8 @@
  "key": "dumetella-carolinensis",
  "name": "Dumetella carolinensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:18:48.632Z",
+ "fetchedAt": "2026-11-30T03:20:29.264Z",
+ "gbifAt": "2026-11-30T03:20:29.264Z",
  "names": {
   "da": "Kattedrossel",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14995,
-  "observations": 113830
+  "observations": 114036
  },
  "photos": {
   "male": [
@@ -34,24 +35,24 @@
     "date": "2024-07-07"
    },
    {
-    "id": 167509385,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/167509385/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/167509385/large.jpg",
-    "attribution": "(c) Jeovany Tut Rodriguez, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/100370080",
-    "place": "0 San Andres, Petén, 17004, Guatemala",
-    "date": "2021-11-01"
-   },
-   {
-    "id": 288574629,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/288574629/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/288574629/large.jpg",
+    "id": 17785369,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/17785369/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/17785369/large.jpg",
     "attribution": "(c) Joe Bartok, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/166634343",
+    "source": "https://www.inaturalist.org/observations/12350114",
     "place": "Tweed, ON, Canada",
-    "date": "2023-06-10"
+    "date": "2018-05-11"
+   },
+   {
+    "id": 73387734,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/73387734/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/73387734/large.jpg",
+    "attribution": "(c) Joe Bartok, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/46273514",
+    "place": "Tweed, ON, Canada",
+    "date": "2020-05-17"
    }
   ],
   "female": [
@@ -76,14 +77,14 @@
     "date": "2023-07-09"
    },
    {
-    "id": 503239820,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/503239820/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/503239820/large.jpeg",
-    "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC)",
+    "id": 44868210,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/44868210/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/44868210/large.jpeg",
+    "attribution": "(c) Doris Williams, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/280205548",
-    "place": "Townshend, VT, USA",
-    "date": "2025-05-10"
+    "source": "https://www.inaturalist.org/observations/28769453",
+    "place": "Wicomico County, MD, USA",
+    "date": "2019-07-13"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2023-09-05"
    }
   ],
-  "hero": {
-   "id": 699810100,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/699810100/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/699810100/large.jpg",
-   "attribution": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/699810100",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 699810100,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 699810100,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/699810100/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/699810100/large.jpg",
+   "attribution": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/699810100",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2494936,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 9163247,
+  "worldTotal": 9163366,
   "topCountries": [
    {
     "code": "US",
-    "count": 8158624
+    "count": 8158725
    },
    {
     "code": "CA",
-    "count": 852093
+    "count": 852098
    },
    {
     "code": "BZ",
@@ -244,7 +245,7 @@
    },
    {
     "code": "MX",
-    "count": 40192
+    "count": 40203
    },
    {
     "code": "GT",
@@ -264,11 +265,11 @@
    },
    {
     "code": "HN",
-    "count": 8126
+    "count": 8127
    },
    {
     "code": "CR",
-    "count": 2248
+    "count": 2249
    },
    {
     "code": "KY",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Mimidae",
   "familyKey": 9321,
   "familyDa": "Spottedrosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:18.101Z"
+ }
 }

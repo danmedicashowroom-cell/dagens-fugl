@@ -1,8 +1,9 @@
 {
  "key": "leucophaeus-atricilla",
  "name": "Leucophaeus atricilla",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:21:28.934Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-30T03:23:11.377Z",
+ "gbifAt": "2026-11-30T03:23:11.377Z",
  "names": {
   "da": "Lattermåge",
   "en": "Laughing Gull",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 144514,
-  "observations": 104722
+  "observations": 105422
  },
  "photos": {
   "male": [
-   {
-    "id": 620301547,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/620301547/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/620301547/large.jpg",
-    "attribution": "(c) andombcommando, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/340822551",
-    "place": "Puerto Morelos, Quintana Roo, Mexico",
-    "date": "2026-02-23"
-   },
    {
     "id": 53506147,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/53506147/medium.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/148839870",
     "place": "Anton Lizardo",
     "date": "2023-02-15"
+   },
+   {
+    "id": 198073939,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/198073939/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/198073939/large.jpeg",
+    "attribution": "(c) dutch1831, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/117292742",
+    "place": "Oak Island, NC, USA",
+    "date": "2022-05-15"
    }
   ],
   "female": [
@@ -108,26 +109,16 @@
     "date": "2020-08-27"
    },
    {
-    "id": 624551416,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/624551416/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/624551416/large.jpg",
-    "attribution": "(c) Steven Mlodinow, some rights reserved (CC BY-NC)",
+    "id": 592486151,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/592486151/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/592486151/large.jpg",
+    "attribution": "(c) sharmacost, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/342919099",
-    "place": "Los Cabos, BCS, Mexico",
-    "date": "2026-02-22"
+    "source": "https://www.inaturalist.org/observations/327074894",
+    "place": "Lower Township, NJ, USA",
+    "date": "2024-08-03"
    }
   ],
-  "hero": {
-   "id": 4196757,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4196757/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4196757/large.jpg",
-   "attribution": "(c) José Antonio Linage Espinosa, some rights reserved (CC BY-NC), uploaded by José Antonio Linage Espinosa",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/4196757",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 4196757,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 4196757,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4196757/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4196757/large.jpg",
+   "attribution": "(c) José Antonio Linage Espinosa, some rights reserved (CC BY-NC), uploaded by José Antonio Linage Espinosa",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/4196757",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 6065844,
@@ -228,15 +229,15 @@
    1,
    59
   ],
-  "worldTotal": 2886019,
+  "worldTotal": 2886278,
   "topCountries": [
    {
     "code": "US",
-    "count": 2639923
+    "count": 2640141
    },
    {
     "code": "MX",
-    "count": 75169
+    "count": 75195
    },
    {
     "code": "CR",
@@ -260,15 +261,15 @@
    },
    {
     "code": "CU",
-    "count": 11443
+    "count": 11444
    },
    {
     "code": "PR",
-    "count": 6825
+    "count": 6822
    },
    {
     "code": "AW",
-    "count": 5783
+    "count": 5787
    },
    {
     "code": "CA",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-25T22:23:37.179Z"
+ }
 }

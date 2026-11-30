@@ -2,7 +2,8 @@
  "key": "spheniscus-magellanicus",
  "name": "Spheniscus magellanicus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:30.689Z",
+ "fetchedAt": "2026-11-30T03:25:16.341Z",
+ "gbifAt": "2026-11-30T03:25:16.341Z",
  "names": {
   "da": "Magellanpingvin",
   "en": "Magellanic Penguin",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 3812,
-  "observations": 9244
+  "observations": 9314
  },
  "photos": {
   "male": [
-   {
-    "id": 118855857,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/118855857/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/118855857/large.jpeg",
-    "attribution": "(c) Sandra Desposito, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/72851513",
-    "place": "Buenos Aires, AR",
-    "date": "2021-03-19"
-   },
    {
     "id": 231683388,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/231683388/medium.jpeg",
@@ -44,27 +35,27 @@
     "date": "2022-09-17"
    },
    {
-    "id": 514121372,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/514121372/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/514121372/large.jpg",
-    "attribution": "(c) Neptu, some rights reserved (CC BY-NC)",
+    "id": 260018541,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260018541/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260018541/large.jpeg",
+    "attribution": "(c) Skarleth, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/286008481",
-    "place": "Argentina",
-    "date": "2025-01-04"
+    "source": "https://www.inaturalist.org/observations/150759928",
+    "place": "Magallanes and Chilean Antarctica, Chile",
+    "date": "2023-03-08"
+   },
+   {
+    "id": 351299373,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/351299373/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351299373/large.jpeg",
+    "attribution": "(c) Facu Lamela, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/199222792",
+    "place": "Chubut, AR",
+    "date": "2024-02-13"
    }
   ],
   "female": [
-   {
-    "id": 263966403,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/263966403/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/263966403/large.jpeg",
-    "attribution": "(c) Sandra Desposito, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/152878675",
-    "place": "Buenos Aires, AR",
-    "date": "2023-03-30"
-   },
    {
     "id": 351298051,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/351298051/medium.jpeg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/370764565",
     "place": "São José do Norte - RS, 96225-000, Brasil",
     "date": "2026-06-11"
+   },
+   {
+    "id": 351295109,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/351295109/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351295109/large.jpeg",
+    "attribution": "(c) Facu Lamela, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/199220398",
+    "place": "Chubut, AR",
+    "date": "2024-02-13"
    }
   ],
   "juvenile": [
@@ -96,38 +97,8 @@
     "source": "https://www.inaturalist.org/observations/75260781",
     "place": "Avenida Bartolomeu de Gusmão, 126, Santos - SP, 11030-000, Brasil",
     "date": "2020-06-23"
-   },
-   {
-    "id": 150645731,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/150645731/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/150645731/large.jpg",
-    "attribution": "(c) Alejandro Duvieilh, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/91105616",
-    "place": "Buenos Aires, AR",
-    "date": "2021-08-14"
-   },
-   {
-    "id": 398264843,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/398264843/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/398264843/large.jpeg",
-    "attribution": "(c) COA Lobería., some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/224691856",
-    "place": "Buenos Aires, AR",
-    "date": "2024-06-22"
    }
   ],
-  "hero": {
-   "id": 172295470,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172295470/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172295470/large.jpg",
-   "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/172295470",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 172295470,
@@ -189,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 172295470,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172295470/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172295470/large.jpg",
+   "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/172295470",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229385,
@@ -208,23 +189,23 @@
    0,
    0
   ],
-  "worldTotal": 35996,
+  "worldTotal": 36030,
   "topCountries": [
    {
     "code": "AR",
-    "count": 12656
+    "count": 12659
    },
    {
     "code": "CL",
-    "count": 10159
+    "count": 10161
    },
    {
     "code": "FK",
-    "count": 6118
+    "count": 6146
    },
    {
     "code": "BR",
-    "count": 5816
+    "count": 5817
    },
    {
     "code": "UY",
@@ -310,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:23:52.324Z"
+ }
 }

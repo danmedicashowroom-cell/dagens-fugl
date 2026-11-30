@@ -1,8 +1,9 @@
 {
  "key": "antigone-canadensis",
  "name": "Antigone canadensis",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:20:49.055Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-30T03:22:29.863Z",
+ "gbifAt": "2026-11-30T03:22:29.863Z",
  "names": {
   "da": null,
   "en": null,
@@ -14,7 +15,7 @@
  "wiki": null,
  "inat": {
   "id": 508048,
-  "observations": 87715
+  "observations": 88363
  },
  "photos": {
   "male": [
@@ -113,16 +114,6 @@
     "date": "2015-06-29"
    }
   ],
-  "hero": {
-   "id": 252362424,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/252362424/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/252362424/large.jpg",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/252362424",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 252362424,
@@ -204,7 +195,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 252362424,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/252362424/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/252362424/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/252362424",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2474953,
@@ -223,19 +224,19 @@
    0,
    1
   ],
-  "worldTotal": 2362654,
+  "worldTotal": 2362944,
   "topCountries": [
    {
     "code": "US",
-    "count": 2097613
+    "count": 2097858
    },
    {
     "code": "CA",
-    "count": 258348
+    "count": 258395
    },
    {
     "code": "MX",
-    "count": 1401
+    "count": 1403
    },
    {
     "code": "DK",
@@ -325,13 +326,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Gruidae",
   "familyKey": 9313,
   "familyDa": "Traner",
   "order": "Gruiformes"
- },
- "gbifAt": "2026-11-25T22:23:32.354Z"
+ }
 }

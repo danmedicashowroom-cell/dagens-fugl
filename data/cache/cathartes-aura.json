@@ -2,7 +2,8 @@
  "key": "cathartes-aura",
  "name": "Cathartes aura",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:20:08.228Z",
+ "fetchedAt": "2026-11-30T03:21:52.091Z",
+ "gbifAt": "2026-11-30T03:21:52.091Z",
  "names": {
   "da": "Kalkungrib",
   "en": "Turkey Vulture",
@@ -19,10 +20,20 @@
  },
  "inat": {
   "id": 4756,
-  "observations": 280968
+  "observations": 282840
  },
  "photos": {
   "male": [
+   {
+    "id": 766338875,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/766338875/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/766338875/large.jpg",
+    "attribution": "(c) annieballestero-10c2_2026, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/416139288",
+    "place": "4FFC+PPX, Panamá, Provincia de Panamá, Panamá",
+    "date": "2026-11-21"
+   },
    {
     "id": 71251309,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/71251309/medium.jpeg",
@@ -42,29 +53,9 @@
     "source": "https://www.inaturalist.org/observations/325281096",
     "place": "San Antonio, Valparaíso, Chile",
     "date": "2025-10-31"
-   },
-   {
-    "id": 22445061,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/22445061/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/22445061/large.jpg",
-    "attribution": "(c) Maria Elena Martinez-Tapia, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/15037487",
-    "place": "Chihuahua, Chihuahua, CHIH, MX",
-    "date": "2018-08-01"
    }
   ],
   "female": [
-   {
-    "id": 435195722,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/435195722/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/435195722/large.jpeg",
-    "attribution": "(c) Matt Keevil, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/244009807",
-    "place": "North Grenville, ON, CA",
-    "date": "2024-09-24"
-   },
    {
     "id": 417823547,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/417823547/medium.jpeg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/31939207",
     "place": "Haslett, MI 48840, USA",
     "date": "2019-08-06"
+   },
+   {
+    "id": 613137106,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/613137106/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/613137106/large.jpg",
+    "attribution": "(c) Alex Rodriguez, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/337301285",
+    "place": "Crane Valley Storage 95-003 Dam, Bass Lake, CA 93604, USA",
+    "date": "2024-08-11"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2023-07-26"
    },
    {
-    "id": 134199419,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/134199419/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/134199419/large.jpeg",
-    "attribution": "(c) Heather Dionne, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/81803991",
-    "place": "Virginia, US",
-    "date": "2021-06-05"
+    "id": 103548091,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/103548091/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/103548091/large.jpeg",
+    "attribution": "(c) Nathaniel Sharp, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/64410401",
+    "place": "Johnston, RI 02919, USA",
+    "date": "2020-11-07"
    }
   ],
-  "hero": {
-   "id": 52277010,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/52277010/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/52277010/large.jpg",
-   "attribution": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/52277010",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 52277010,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 52277010,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/52277010/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/52277010/large.jpg",
+   "attribution": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/52277010",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481930,
@@ -188,55 +189,55 @@
    1,
    0
   ],
-  "worldTotal": 16069255,
+  "worldTotal": 16070150,
   "topCountries": [
    {
     "code": "US",
-    "count": 13307212
+    "count": 13307866
    },
    {
     "code": "CA",
-    "count": 1238465
+    "count": 1238496
    },
    {
     "code": "MX",
-    "count": 288226
+    "count": 288320
    },
    {
     "code": "CR",
-    "count": 282428
+    "count": 282439
    },
    {
     "code": "CO",
-    "count": 118045
+    "count": 118051
    },
    {
     "code": "PA",
-    "count": 99907
+    "count": 99931
    },
    {
     "code": "BR",
-    "count": 94339
+    "count": 94362
    },
    {
     "code": "CL",
-    "count": 92546
+    "count": 92551
    },
    {
     "code": "BZ",
-    "count": 73100
+    "count": 73101
    },
    {
     "code": "EC",
-    "count": 61832
+    "count": 61835
    },
    {
     "code": "PE",
-    "count": 59043
+    "count": 59056
    },
    {
     "code": "AR",
-    "count": 54139
+    "count": 54142
    }
   ]
  },
@@ -274,13 +275,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cathartidae",
   "familyKey": 3242141,
   "familyDa": "Amerikanske gribbe og kondorer",
   "order": "Accipitriformes"
- },
- "gbifAt": "2026-11-25T22:23:28.757Z"
+ }
 }

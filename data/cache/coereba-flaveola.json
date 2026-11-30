@@ -2,7 +2,8 @@
  "key": "coereba-flaveola",
  "name": "Coereba flaveola",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:58.502Z",
+ "fetchedAt": "2026-11-30T03:25:45.448Z",
+ "gbifAt": "2026-11-30T03:25:45.448Z",
  "names": {
   "da": "Banansmutte",
   "en": "Bananaquit",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 10199,
-  "observations": 25177
+  "observations": 25453
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 276275171,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/276275171/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/276275171/large.jpeg",
-    "attribution": "(c) Lucas Mantelo Cruz, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/159888770",
-    "place": "Jardim Panorama, Sarandi - PR, Brasil",
-    "date": "2021-12-20"
-   },
-   {
     "id": 614439975,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/614439975/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/614439975/large.jpg",
@@ -74,6 +65,16 @@
     "source": "https://www.inaturalist.org/observations/337935031",
     "place": "Voie de la Grande Anse, Deshaies, GP",
     "date": "2026-02-06"
+   },
+   {
+    "id": 276275171,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/276275171/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/276275171/large.jpeg",
+    "attribution": "(c) Lucas Mantelo Cruz, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/159888770",
+    "place": "Jardim Panorama, Sarandi - PR, Brasil",
+    "date": "2021-12-20"
    },
    {
     "id": 570160783,
@@ -108,26 +109,16 @@
     "date": "2020-09-15"
    },
    {
-    "id": 71688845,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/71688845/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/71688845/large.jpg",
-    "attribution": "(c) Antonio W. Salas, some rights reserved (CC BY)",
+    "id": 617150530,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/617150530/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/617150530/large.jpg",
+    "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY)",
     "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/45215339",
-    "place": "Las Dalias, Departamento de Lima, PE",
-    "date": "2020-05-07"
+    "source": "https://www.inaturalist.org/observations/339271874",
+    "place": "Impasse de la Canne à sucre, Le Diamant, MQ",
+    "date": "2026-02-14"
    }
   ],
-  "hero": {
-   "id": 58407889,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/58407889/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58407889/large.jpeg",
-   "attribution": "(c) subhashc, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/58407889",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 58407889,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 58407889,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/58407889/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58407889/large.jpeg",
+   "attribution": "(c) subhashc, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/58407889",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493744,
@@ -198,55 +199,55 @@
    0,
    0
   ],
-  "worldTotal": 1136160,
+  "worldTotal": 1136538,
   "topCountries": [
    {
     "code": "BR",
-    "count": 300856
+    "count": 300907
    },
    {
     "code": "CO",
-    "count": 175032
+    "count": 175056
    },
    {
     "code": "CR",
-    "count": 144372
+    "count": 144383
    },
    {
     "code": "PR",
-    "count": 91517
+    "count": 91519
    },
    {
     "code": "VE",
-    "count": 61660
+    "count": 61686
    },
    {
     "code": "EC",
-    "count": 44843
+    "count": 44849
    },
    {
     "code": "PA",
-    "count": 34500
+    "count": 34507
    },
    {
     "code": "GP",
-    "count": 33761
+    "count": 33765
    },
    {
     "code": "PE",
-    "count": 32481
+    "count": 32494
    },
    {
     "code": "TT",
-    "count": 21261
+    "count": 21266
    },
    {
     "code": "DO",
-    "count": 21178
+    "count": 21186
    },
    {
     "code": "MX",
-    "count": 16952
+    "count": 16962
    }
   ]
  },
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Thraupidae",
   "familyKey": 9352,
   "familyDa": "Tangarer",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:57.548Z"
+ }
 }

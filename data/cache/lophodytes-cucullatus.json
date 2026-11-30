@@ -2,7 +2,8 @@
  "key": "lophodytes-cucullatus",
  "name": "Lophodytes cucullatus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:21:34.752Z",
+ "fetchedAt": "2026-11-30T03:23:17.760Z",
+ "gbifAt": "2026-11-30T03:23:17.760Z",
  "names": {
   "da": "Hjelmskallesluger",
   "en": "Hooded Merganser",
@@ -14,12 +15,12 @@
  "wiki": {
   "lang": "en",
   "title": "Hooded merganser",
-  "extract": "The hooded merganser is a species of fish-eating duck in the subfamily Anatinae. It is the only extant species in the genus Lophodytes. The genus name derives from Greek: lophos meaning 'crest', and dutes meaning 'diver'. The bird is striking in appearance; both sexes have crests that they can raise or lower, and the breeding plumage of the male is handsomely patterned and colored. The hooded merganser has a sawbill but is not classified as a typical merganser.",
+  "extract": "The hooded merganser is a species of fish-eating duck in the subfamily Anatinae. It is the only extant species in the genus Lophodytes. The genus name derives from Greek: lophos meaning 'crest', and dutēs meaning 'diver'. The bird is striking in appearance; both sexes have crests that they can raise or lower, and the breeding plumage of the male is handsomely patterned and colored. The hooded merganser has a sawbill but is not classified as a typical merganser.",
   "url": "https://en.wikipedia.org/wiki/Hooded_merganser"
  },
  "inat": {
   "id": 7109,
-  "observations": 83614
+  "observations": 84570
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2020-10-28"
    },
    {
-    "id": 481035101,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/481035101/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/481035101/large.jpg",
-    "attribution": "(c) Matt Goff, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/267658662",
-    "place": "Swan Lake Peninsula, Sitka, AK, USA",
-    "date": "2025-03-25"
-   },
-   {
     "id": 255189374,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/255189374/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/255189374/large.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/148214184",
     "place": "Horn Pond, Woburn, MA, USA",
     "date": "2023-02-06"
+   },
+   {
+    "id": 613659686,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/613659686/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/613659686/large.jpg",
+    "attribution": "(c) NoNiSs, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/337555557",
+    "place": "Woodlawn Lake, San Antonio, TX, USA",
+    "date": "2026-02-06"
    }
   ],
   "female": [
@@ -76,14 +77,14 @@
     "date": "2024-02-16"
    },
    {
-    "id": 454972060,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/454972060/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/454972060/large.jpeg",
-    "attribution": "(c) Jean H., some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/254051682",
-    "place": "Fort Worth, TX, USA",
-    "date": "2024-12-01"
+    "id": 750105037,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/750105037/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/750105037/large.jpg",
+    "attribution": "(c) Thomas Boe, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/408107309",
+    "place": "Plymouth, MN, USA",
+    "date": "2024-05-15"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2026-05-26"
    }
   ],
-  "hero": {
-   "id": 338791340,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/338791340/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/338791340/large.jpg",
-   "attribution": "(c) Jason Stovin, some rights reserved (CC BY-NC), uploaded by Jason Stovin",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/338791340",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 338791340,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 338791340,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/338791340/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/338791340/large.jpg",
+   "attribution": "(c) Jason Stovin, some rights reserved (CC BY-NC), uploaded by Jason Stovin",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/338791340",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2498408,
@@ -228,15 +229,15 @@
    112,
    175
   ],
-  "worldTotal": 3119609,
+  "worldTotal": 3119998,
   "topCountries": [
    {
     "code": "US",
-    "count": 2488666
+    "count": 2488899
    },
    {
     "code": "CA",
-    "count": 617816
+    "count": 617966
    },
    {
     "code": "NL",
@@ -260,11 +261,11 @@
    },
    {
     "code": "MX",
-    "count": 662
+    "count": 665
    },
    {
     "code": "GB",
-    "count": 647
+    "count": 648
    },
    {
     "code": "DE",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anatidae",
   "familyKey": 2986,
   "familyDa": "Andefugle",
   "order": "Anseriformes"
- },
- "gbifAt": "2026-11-25T22:23:37.659Z"
+ }
 }

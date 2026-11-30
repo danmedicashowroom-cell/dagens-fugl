@@ -2,7 +2,8 @@
  "key": "agelaius-phoeniceus",
  "name": "Agelaius phoeniceus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:18:32.496Z",
+ "fetchedAt": "2026-11-30T03:20:10.059Z",
+ "gbifAt": "2026-11-30T03:20:10.059Z",
  "names": {
   "da": "Rødvinget Stærling",
   "en": "Red-winged Blackbird",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9744,
-  "observations": 319104
+  "observations": 319914
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2023-09-23"
    },
    {
-    "id": 115977699,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/115977699/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/115977699/large.jpg",
-    "attribution": "(c) Joe MDO, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/71256420",
-    "place": "Miami-Dade County, FL, USA",
-    "date": "2021-03-14"
-   },
-   {
     "id": 260867169,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260867169/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260867169/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/151211141",
     "place": "Juniper Beach, Washington, United States",
     "date": "2009-06-13"
+   },
+   {
+    "id": 137510320,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/137510320/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/137510320/large.jpg",
+    "attribution": "(c) Susan Kamps, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/83712446",
+    "place": "Infirmary Mound Park, Licking County, OH, USA",
+    "date": "2021-06-19"
    }
   ],
-  "hero": {
-   "id": 31310264,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/31310264/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31310264/large.jpg",
-   "attribution": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/31310264",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 31310264,
@@ -209,11 +200,21 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 31310264,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/31310264/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31310264/large.jpg",
+   "attribution": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/31310264",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
-  "key": 2484452,
-  "dkTotal": 0,
+  "key": 9409198,
+  "dkTotal": 3,
   "dkMonths": [
    0,
    0,
@@ -221,15 +222,64 @@
    0,
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
-   0,
-   0
+   1
   ],
-  "worldTotal": 0,
-  "topCountries": []
+  "worldTotal": 20285549,
+  "topCountries": [
+   {
+    "code": "US",
+    "count": 17033271
+   },
+   {
+    "code": "CA",
+    "count": 3146243
+   },
+   {
+    "code": "MX",
+    "count": 52943
+   },
+   {
+    "code": "CR",
+    "count": 26949
+   },
+   {
+    "code": "BS",
+    "count": 7289
+   },
+   {
+    "code": "BZ",
+    "count": 6754
+   },
+   {
+    "code": "GT",
+    "count": 3565
+   },
+   {
+    "code": "SV",
+    "count": 2532
+   },
+   {
+    "code": "NI",
+    "count": 2190
+   },
+   {
+    "code": "HN",
+    "count": 1994
+   },
+   {
+    "code": "BM",
+    "count": 121
+   },
+   {
+    "code": "CU",
+    "count": 100
+   }
+  ]
  },
  "sound": {
   "src": [
@@ -281,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
-  "family": "Emberizidae",
-  "familyKey": 9608,
-  "familyDa": "Værlinger",
+  "family": "Icteridae",
+  "familyKey": 6176,
+  "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:16.349Z"
+ }
 }

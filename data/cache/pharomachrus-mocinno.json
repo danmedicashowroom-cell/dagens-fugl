@@ -2,7 +2,8 @@
  "key": "pharomachrus-mocinno",
  "name": "Pharomachrus mocinno",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:04.604Z",
+ "fetchedAt": "2026-11-30T03:24:52.990Z",
+ "gbifAt": "2026-11-30T03:24:52.990Z",
  "names": {
   "da": "Quetzal",
   "en": "Resplendent Quetzal",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 20856,
-  "observations": 4831
+  "observations": 4855
  },
  "photos": {
   "male": [
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 466556183,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/466556183/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466556183/large.jpg",
-    "attribution": "(c) Bernd Dietrich, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/259858496",
-    "place": "San José, CR",
-    "date": "2013-11-26"
-   },
-   {
     "id": 254750313,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/254750313/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/254750313/large.jpeg",
@@ -106,6 +97,16 @@
     "source": "https://www.inaturalist.org/observations/147985835",
     "place": "Chiapas, MX",
     "date": "2023-01-21"
+   },
+   {
+    "id": 466556183,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/466556183/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466556183/large.jpg",
+    "attribution": "(c) Bernd Dietrich, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/259858496",
+    "place": "San José, CR",
+    "date": "2013-11-26"
    },
    {
     "id": 254756141,
@@ -118,17 +119,47 @@
     "date": "2023-01-23"
    }
   ],
-  "hero": {
-   "id": 177163816,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/177163816/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/177163816/large.jpg",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/177163816",
-   "place": null,
-   "date": null
-  },
   "curated": [
+   {
+    "id": 269755032,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/269755032/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/269755032/large.jpeg",
+    "attribution": "(c) er-birds, some rights reserved (CC BY), uploaded by er-birds",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/269755032",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 173404933,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/173404933/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/173404933/large.jpeg",
+    "attribution": "no rights reserved, uploaded by Dario Taraborelli",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/photos/173404933",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 175739925,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/175739925/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175739925/large.jpg",
+    "attribution": "(c) Paul Hoekman, some rights reserved (CC BY), uploaded by Paul Hoekman",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/175739925",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 531764928,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/531764928/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/531764928/large.jpg",
+    "attribution": "(c) Andros Huff, some rights reserved (CC BY-NC), uploaded by Andros Huff",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/531764928",
+    "place": null,
+    "date": null
+   },
    {
     "id": 177163816,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/177163816/medium.jpg",
@@ -168,18 +199,18 @@
     "source": "https://www.inaturalist.org/photos/350694044",
     "place": null,
     "date": null
-   },
-   {
-    "id": 5472349,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5472349/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5472349/large.jpeg",
-    "attribution": "(c) Pat Deacon, some rights reserved (CC BY-NC), uploaded by Pat Deacon",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/5472349",
-    "place": null,
-    "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 269755032,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/269755032/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/269755032/large.jpeg",
+   "attribution": "(c) er-birds, some rights reserved (CC BY), uploaded by er-birds",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/269755032",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2496723,
@@ -198,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 45964,
+  "worldTotal": 45970,
   "topCountries": [
    {
     "code": "CR",
-    "count": 33492
+    "count": 33496
    },
    {
     "code": "GT",
-    "count": 4346
+    "count": 4348
    },
    {
     "code": "PA",
@@ -300,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Trogonidae",
   "familyKey": 9356,
   "familyDa": "Trogoner",
   "order": "Trogoniformes"
- },
- "gbifAt": "2026-11-25T22:23:49.659Z"
+ }
 }

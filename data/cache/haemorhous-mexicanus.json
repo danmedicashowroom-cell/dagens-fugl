@@ -2,7 +2,8 @@
  "key": "haemorhous-mexicanus",
  "name": "Haemorhous mexicanus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:22:15.085Z",
+ "fetchedAt": "2026-11-30T03:23:59.377Z",
+ "gbifAt": "2026-11-30T03:23:59.377Z",
  "names": {
   "da": "Husfinke",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 199840,
-  "observations": 351711
+  "observations": 353656
  },
  "photos": {
   "male": [
@@ -88,46 +89,36 @@
   ],
   "juvenile": [
    {
-    "id": 21525364,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/21525364/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/21525364/large.jpg",
-    "attribution": "(c) Torsten Eriksson, some rights reserved (CC BY-NC)",
+    "id": 717238161,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/717238161/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/717238161/large.jpg",
+    "attribution": "(c) Isis Yaretzi Castillo Sánchez, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/14463133",
-    "place": "Orange County, NC, USA",
-    "date": "2018-07-18"
+    "source": "https://www.inaturalist.org/observations/391432353",
+    "place": "Distrito Federal, MX",
+    "date": "2026-08-15"
    },
    {
-    "id": 133962880,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/133962880/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/133962880/large.jpg",
-    "attribution": "(c) bungelina, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/81664989",
-    "place": "Chateau Dr, Saratoga, CA, US",
-    "date": "2021-06-04"
+    "id": 119155182,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/119155182/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/119155182/large.jpeg",
+    "attribution": "(c) Jorge A. Pérez Torres, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/73017846",
+    "place": "Jardines de Guadalupe, 57140 Nezahualcóyotl, Méx., México",
+    "date": "2021-03-31"
    },
    {
-    "id": 609261109,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/609261109/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/609261109/large.jpg",
-    "attribution": "(c) Angie ✨, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/335383100",
-    "place": "Thurston County, US-WA, US",
-    "date": "2025-04-30"
+    "id": 710499241,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/710499241/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/710499241/large.jpg",
+    "attribution": "(c) Dallan Donio, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/387970679",
+    "place": "W 7720 S, West Jordan, UT, US",
+    "date": "2026-07-14"
    }
   ],
-  "hero": {
-   "id": 56363382,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/56363382/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/56363382/large.jpg",
-   "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/56363382",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 56363382,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 56363382,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/56363382/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/56363382/large.jpg",
+   "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/56363382",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 8323485,
@@ -208,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 19411741,
+  "worldTotal": 19412683,
   "topCountries": [
    {
     "code": "US",
-    "count": 17737594
+    "count": 17738342
    },
    {
     "code": "CA",
-    "count": 1445216
+    "count": 1445332
    },
    {
     "code": "MX",
-    "count": 223797
+    "count": 223874
    },
    {
     "code": "GR",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Fringillidae",
   "familyKey": 5242,
   "familyDa": "Finker",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:44.362Z"
+ }
 }

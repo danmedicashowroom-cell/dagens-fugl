@@ -2,7 +2,8 @@
  "key": "megaceryle-alcyon",
  "name": "Megaceryle alcyon",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:20:59.174Z",
+ "fetchedAt": "2026-11-30T03:22:41.385Z",
+ "gbifAt": "2026-11-30T03:22:41.385Z",
  "names": {
   "da": "Bæltestødfisker",
   "en": "Belted Kingfisher",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 2548,
-  "observations": 92658
+  "observations": 93445
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2024-10-17"
    },
    {
-    "id": 550713437,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/550713437/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/550713437/large.jpg",
-    "attribution": "(c) Charlene Wood, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/305436350",
-    "place": "Cowichan Valley, BC, CA",
-    "date": "2025-08-09"
-   },
-   {
     "id": 206202271,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/206202271/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/206202271/large.jpeg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/121827162",
     "place": "Bedford County, PA, USA",
     "date": "2022-06-14"
+   },
+   {
+    "id": 693669315,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/693669315/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/693669315/large.jpg",
+    "attribution": "(c) BobD, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/379232892",
+    "place": "Jackson County, OR, USA",
+    "date": "2026-07-07"
    }
   ],
-  "hero": {
-   "id": 244248986,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/244248986/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/244248986/large.jpg",
-   "attribution": "(c) Dave Roberts, some rights reserved (CC BY-NC), uploaded by Dave Roberts",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/244248986",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 244248986,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 244248986,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/244248986/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/244248986/large.jpg",
+   "attribution": "(c) Dave Roberts, some rights reserved (CC BY-NC), uploaded by Dave Roberts",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/244248986",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475472,
@@ -208,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 6544526,
+  "worldTotal": 6544919,
   "topCountries": [
    {
     "code": "US",
-    "count": 5530314
+    "count": 5530614
    },
    {
     "code": "CA",
-    "count": 887881
+    "count": 887940
    },
    {
     "code": "MX",
-    "count": 48469
+    "count": 48498
    },
    {
     "code": "BZ",
@@ -252,7 +253,7 @@
    },
    {
     "code": "HN",
-    "count": 2805
+    "count": 2806
    },
    {
     "code": "KY",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Alcedinidae",
   "familyKey": 2984,
   "familyDa": "Isfugle",
   "order": "Coraciiformes"
- },
- "gbifAt": "2026-11-25T22:23:33.800Z"
+ }
 }

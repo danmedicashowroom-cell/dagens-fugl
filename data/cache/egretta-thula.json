@@ -2,7 +2,8 @@
  "key": "egretta-thula",
  "name": "Egretta thula",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:20:02.830Z",
+ "fetchedAt": "2026-11-30T03:21:45.760Z",
+ "gbifAt": "2026-11-30T03:21:45.760Z",
  "names": {
   "da": "Snehejre",
   "en": "Snowy Egret",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4940,
-  "observations": 186281
+  "observations": 187648
  },
  "photos": {
   "male": [
@@ -55,16 +56,6 @@
    }
   ],
   "female": [
-   {
-    "id": 382755511,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/382755511/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/382755511/large.jpeg",
-    "attribution": "(c) Mike Masse, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/216423714",
-    "place": "Cinco Ranch West, TX 77494, USA",
-    "date": "2024-05-17"
-   },
    {
     "id": 626093651,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/626093651/medium.jpg",
@@ -118,16 +109,6 @@
     "date": "2024-07-04"
    }
   ],
-  "hero": {
-   "id": 2415351,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2415351/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2415351/large.jpg",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/2415351",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 2415351,
@@ -169,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 2415351,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2415351/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2415351/large.jpg",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/2415351",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480873,
@@ -188,51 +179,51 @@
    0,
    0
   ],
-  "worldTotal": 4204640,
+  "worldTotal": 4205268,
   "topCountries": [
    {
     "code": "US",
-    "count": 3463942
+    "count": 3464379
    },
    {
     "code": "MX",
-    "count": 147613
+    "count": 147682
    },
    {
     "code": "BR",
-    "count": 94253
+    "count": 94286
    },
    {
     "code": "AR",
-    "count": 68762
+    "count": 68779
    },
    {
     "code": "CR",
-    "count": 63688
+    "count": 63695
    },
    {
     "code": "CO",
-    "count": 53591
+    "count": 53595
    },
    {
     "code": "CL",
-    "count": 52841
+    "count": 52850
    },
    {
     "code": "PE",
-    "count": 37222
+    "count": 37233
    },
    {
     "code": "BZ",
-    "count": 21675
+    "count": 21676
    },
    {
     "code": "EC",
-    "count": 20250
+    "count": 20251
    },
    {
     "code": "PA",
-    "count": 18738
+    "count": 18747
    },
    {
     "code": "PR",
@@ -290,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Ardeidae",
   "familyKey": 3685,
   "familyDa": "Hejre",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:23:28.134Z"
+ }
 }

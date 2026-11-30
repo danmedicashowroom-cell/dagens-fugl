@@ -2,7 +2,8 @@
  "key": "ramphastos-sulfuratus",
  "name": "Ramphastos sulfuratus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:22:42.806Z",
+ "fetchedAt": "2026-11-30T03:24:28.790Z",
+ "gbifAt": "2026-11-30T03:24:28.790Z",
  "names": {
   "da": "Kølnæbbet tukan",
   "en": "Keel-billed Toucan",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 18796,
-  "observations": 12257
+  "observations": 12388
  },
  "photos": {
   "male": [
@@ -88,26 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 723264353,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/723264353/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/723264353/large.jpg",
-    "attribution": "(c) Ana Ramirez, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/394771926",
-    "place": "Balfate, Colón, Honduras",
-    "date": "2026-07-27"
-   },
-   {
-    "id": 739079589,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/739079589/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/739079589/large.jpg",
-    "attribution": "(c) brewmaster, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/402591145",
-    "place": "Panama, Panamá Province, Panama",
-    "date": "2026-07-08"
-   },
-   {
     "id": 85744900,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/85744900/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/85744900/large.jpg",
@@ -116,18 +97,28 @@
     "source": "https://www.inaturalist.org/observations/53897691",
     "place": "Provincia de Panamá, PA",
     "date": "2020-07-21"
+   },
+   {
+    "id": 691741882,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/691741882/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/691741882/large.jpg",
+    "attribution": "(c) BRYANT JARAMILLO, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/378232984",
+    "place": "9MV9+PP4, Chiriquí, Provincia de Chiriquí, Panamá",
+    "date": "2026-04-30"
+   },
+   {
+    "id": 723264353,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/723264353/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/723264353/large.jpg",
+    "attribution": "(c) Ana Ramirez, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/394771926",
+    "place": "Balfate, Colón, Honduras",
+    "date": "2026-07-27"
    }
   ],
-  "hero": {
-   "id": 2964195,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2964195/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2964195/large.jpg",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/2964195",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 2964195,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 2964195,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2964195/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2964195/large.jpg",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/2964195",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2478771,
@@ -218,35 +219,35 @@
    0,
    0
   ],
-  "worldTotal": 293942,
+  "worldTotal": 293987,
   "topCountries": [
    {
     "code": "CR",
-    "count": 132046
+    "count": 132065
    },
    {
     "code": "PA",
-    "count": 57398
+    "count": 57411
    },
    {
     "code": "BZ",
-    "count": 42917
+    "count": 42918
    },
    {
     "code": "MX",
-    "count": 22914
+    "count": 22917
    },
    {
     "code": "GT",
-    "count": 12540
+    "count": 12541
    },
    {
     "code": "CO",
-    "count": 11720
+    "count": 11727
    },
    {
     "code": "HN",
-    "count": 10063
+    "count": 10064
    },
    {
     "code": "NI",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Ramphastidae",
   "familyKey": 9343,
   "familyDa": null,
   "order": "Piciformes"
- },
- "gbifAt": "2026-11-25T22:23:47.049Z"
+ }
 }

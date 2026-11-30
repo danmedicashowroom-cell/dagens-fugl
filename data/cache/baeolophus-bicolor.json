@@ -2,7 +2,8 @@
  "key": "baeolophus-bicolor",
  "name": "Baeolophus bicolor",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:22:09.798Z",
+ "fetchedAt": "2026-11-30T03:23:53.155Z",
+ "gbifAt": "2026-11-30T03:23:53.155Z",
  "names": {
   "da": "Toppet Topmejse",
   "en": "Tufted Titmouse",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 13632,
-  "observations": 100143
+  "observations": 100834
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2019-04-07"
    },
    {
-    "id": 473490033,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/473490033/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/473490033/large.jpeg",
-    "attribution": "(c) parrott-d, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/263554635",
-    "place": "Damon, TX 77430, USA",
-    "date": "2025-03-01"
+    "id": 281927726,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/281927726/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/281927726/large.jpeg",
+    "attribution": "(c) James Weaver, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/163026043",
+    "place": "Virginia, US",
+    "date": "2023-05-21"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2025-06-21"
    }
   ],
-  "hero": {
-   "id": 178382206,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/178382206/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/178382206/large.jpeg",
-   "attribution": "(c) Stephen Taylor, some rights reserved (CC BY-NC), uploaded by Stephen Taylor",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/178382206",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 178382206,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 178382206,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/178382206/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/178382206/large.jpeg",
+   "attribution": "(c) Stephen Taylor, some rights reserved (CC BY-NC), uploaded by Stephen Taylor",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/178382206",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2487887,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 13475908,
+  "worldTotal": 13476233,
   "topCountries": [
    {
     "code": "US",
-    "count": 13378456
+    "count": 13378781
    },
    {
     "code": "CA",
-    "count": 96867
+    "count": 96868
    },
    {
     "code": "MX",
@@ -314,13 +315,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Paridae",
   "familyKey": 9327,
   "familyDa": "Mejser",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:43.786Z"
+ }
 }

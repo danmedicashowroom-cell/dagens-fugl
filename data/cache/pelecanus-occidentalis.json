@@ -2,7 +2,8 @@
  "key": "pelecanus-occidentalis",
  "name": "Pelecanus occidentalis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:19:46.068Z",
+ "fetchedAt": "2026-11-30T03:21:28.439Z",
+ "gbifAt": "2026-11-30T03:21:28.439Z",
  "names": {
   "da": "Brun Pelikan",
   "en": "Brown pelican",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4328,
-  "observations": 152614
+  "observations": 154130
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2024-07-29"
    },
    {
-    "id": 636535426,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/636535426/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/636535426/large.jpg",
-    "attribution": "(c) iankrautter, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/348974854",
-    "place": "BLUE HERON BLVD at PHIL FOSTER PK, Riviera Beach, FL 33404, USA",
-    "date": "2026-04-11"
+    "id": 629638580,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/629638580/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/629638580/large.jpg",
+    "attribution": "(c) Jose Luis Leon de la Luz, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/345492900",
+    "place": "La Paz, B.C.S., México",
+    "date": "2026-03-26"
    }
   ],
   "juvenile": [
@@ -98,36 +99,26 @@
     "date": "2018-07-31"
    },
    {
-    "id": 441346201,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/441346201/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/441346201/large.jpg",
-    "attribution": "(c) Efraín Octavio Aguilar Pérez, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/247148366",
-    "place": "Villa de Tututepec de Melchor Ocampo, Oax., México",
-    "date": "2024-09-28"
+    "id": 76738594,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/76738594/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76738594/large.jpg",
+    "attribution": "(c) ajott, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/48366017",
+    "place": "San Cristobal, Ecuador",
+    "date": "2020-01-01"
    },
    {
-    "id": 175212698,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/175212698/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175212698/large.jpg",
-    "attribution": "(c) James Muehlner, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/104552014",
-    "place": "Baker Beach, San Francisco, CA, USA",
-    "date": "2022-01-07"
+    "id": 184303044,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/184303044/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184303044/large.jpg",
+    "attribution": "(c) Dr. Emerson Richards, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/109299805",
+    "place": "Key West Bight, Key West, FL, US",
+    "date": "2021-12-31"
    }
   ],
-  "hero": {
-   "id": 74013719,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/74013719/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/74013719/large.jpg",
-   "attribution": "(c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/74013719",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 74013719,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 74013719,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/74013719/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/74013719/large.jpg",
+   "attribution": "(c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/74013719",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229158,
@@ -228,55 +229,55 @@
    0,
    0
   ],
-  "worldTotal": 2508277,
+  "worldTotal": 2508901,
   "topCountries": [
    {
     "code": "US",
-    "count": 2037115
+    "count": 2037553
    },
    {
     "code": "MX",
-    "count": 143020
+    "count": 143114
    },
    {
     "code": "CR",
-    "count": 60191
+    "count": 60198
    },
    {
     "code": "EC",
-    "count": 40252
+    "count": 40265
    },
    {
     "code": "PR",
-    "count": 33388
+    "count": 33389
    },
    {
     "code": "PA",
-    "count": 30722
+    "count": 30730
    },
    {
     "code": "CO",
-    "count": 25555
+    "count": 25556
    },
    {
     "code": "BZ",
-    "count": 23300
+    "count": 23301
    },
    {
     "code": "CU",
-    "count": 12849
+    "count": 12861
    },
    {
     "code": "VE",
-    "count": 8656
+    "count": 8658
    },
    {
     "code": "AW",
-    "count": 8360
+    "count": 8366
    },
    {
     "code": "VI",
-    "count": 7780
+    "count": 7783
    }
   ]
  },
@@ -314,13 +315,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Pelecanidae",
   "familyKey": 9329,
   "familyDa": "Pelikaner",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:23:26.463Z"
+ }
 }

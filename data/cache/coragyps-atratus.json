@@ -2,7 +2,8 @@
  "key": "coragyps-atratus",
  "name": "Coragyps atratus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:20:19.596Z",
+ "fetchedAt": "2026-11-30T03:21:58.117Z",
+ "gbifAt": "2026-11-30T03:21:58.117Z",
  "names": {
   "da": "Ravnegrib",
   "en": "Black Vulture",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 4765,
-  "observations": 137332
+  "observations": 138728
  },
  "photos": {
   "male": [
-   {
-    "id": 239409362,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/239409362/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/239409362/large.jpg",
-    "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/139917793",
-    "place": "El Rincón, Panamá",
-    "date": "2022-10-23"
-   },
    {
     "id": 373926320,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/373926320/medium.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/407810532",
     "place": "3HQJ+7R, Villavicencio, Meta, Colombia",
     "date": "2026-10-12"
+   },
+   {
+    "id": 340677067,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/340677067/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/340677067/large.jpeg",
+    "attribution": "(c) David Ruíz Domínguez, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/193892297",
+    "place": "Morelia, Mich., México",
+    "date": "2023-12-09"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2024-11-23"
    }
   ],
-  "hero": {
-   "id": 176419188,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176419188/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176419188/large.jpg",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/176419188",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 176419188,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 176419188,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176419188/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176419188/large.jpg",
+   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/176419188",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481942,
@@ -178,51 +179,51 @@
    0,
    0
   ],
-  "worldTotal": 5651636,
+  "worldTotal": 5652117,
   "topCountries": [
    {
     "code": "US",
-    "count": 3568854
+    "count": 3569088
    },
    {
     "code": "CR",
-    "count": 348838
+    "count": 348853
    },
    {
     "code": "BR",
-    "count": 334618
+    "count": 334706
    },
    {
     "code": "CO",
-    "count": 325693
+    "count": 325707
    },
    {
     "code": "MX",
-    "count": 216774
+    "count": 216816
    },
    {
     "code": "PA",
-    "count": 139365
+    "count": 139378
    },
    {
     "code": "EC",
-    "count": 98574
+    "count": 98581
    },
    {
     "code": "VE",
-    "count": 89653
+    "count": 89655
    },
    {
     "code": "PE",
-    "count": 80848
+    "count": 80859
    },
    {
     "code": "CL",
-    "count": 78747
+    "count": 78760
    },
    {
     "code": "AR",
-    "count": 75308
+    "count": 75319
    },
    {
     "code": "BZ",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cathartidae",
   "familyKey": 3242141,
   "familyDa": "Amerikanske gribbe og kondorer",
   "order": "Accipitriformes"
- },
- "gbifAt": "2026-11-25T22:23:29.190Z"
+ }
 }

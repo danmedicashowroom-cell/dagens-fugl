@@ -2,7 +2,8 @@
  "key": "spheniscus-humboldti",
  "name": "Spheniscus humboldti",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:25.370Z",
+ "fetchedAt": "2026-11-30T03:25:11.406Z",
+ "gbifAt": "2026-11-30T03:25:11.406Z",
  "names": {
   "da": "Humboldtpingvin",
   "en": "Humboldt Penguin",
@@ -19,22 +20,12 @@
  },
  "inat": {
   "id": 3814,
-  "observations": 3152
+  "observations": 3182
  },
  "photos": {
   "male": [],
   "female": [],
   "juvenile": [
-   {
-    "id": 154616518,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/154616518/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/154616518/large.jpg",
-    "attribution": "(c) Diego Almendras, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/93300716",
-    "place": "Bahía Coquimbo, Coquimbo, Coquimbo, CL",
-    "date": "2021-09-01"
-   },
    {
     "id": 175508803,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/175508803/medium.jpeg",
@@ -46,14 +37,24 @@
     "date": "2022-01-08"
    },
    {
-    "id": 607034162,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/607034162/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/607034162/large.jpg",
-    "attribution": "(c) Ángel Gabriel Manayay Nuñez, some rights reserved (CC BY-NC)",
+    "id": 175501491,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/175501491/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175501491/large.jpeg",
+    "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/334290962",
-    "place": "Santa Rosa, Perú",
-    "date": "2026-01-10"
+    "source": "https://www.inaturalist.org/observations/104703122",
+    "place": "Choros",
+    "date": "2022-01-08"
+   },
+   {
+    "id": 728468135,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/728468135/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/728468135/large.jpg",
+    "attribution": "(c) BENJAMÍN ALONSO TXUMARI DÍAZ ALCAPÁN, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/397192744",
+    "place": "Galvez, 4260179 Talcahuano, Bío Bío, Chile",
+    "date": "2026-08-29"
    }
   ],
   "adult": [
@@ -68,36 +69,26 @@
     "date": "2022-02-22"
    },
    {
-    "id": 396330646,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/396330646/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/396330646/large.jpeg",
-    "attribution": "(c) Atreo Jofré Fernández, some rights reserved (CC BY-NC)",
+    "id": 405085684,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/405085684/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/405085684/large.jpg",
+    "attribution": "(c) Luis Agosto, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/223663959",
-    "place": "Iquique, Tarapacá, Chile",
-    "date": "2024-06-14"
+    "source": "https://www.inaturalist.org/observations/228290315",
+    "place": "Callao Region, Peru",
+    "date": "2024-06-29"
    },
    {
-    "id": 658619337,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/658619337/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/658619337/large.jpg",
-    "attribution": "(c) Ángel Gabriel Manayay Nuñez, some rights reserved (CC BY-NC)",
+    "id": 596333620,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/596333620/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/596333620/large.jpg",
+    "attribution": "(c) joegrzybowski, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/360918790",
-    "place": "Playa Hondos, Santa Rosa, Perú",
-    "date": "2026-05-02"
+    "source": "https://www.inaturalist.org/observations/329023878",
+    "place": "Chiloé, CL-LL, CL",
+    "date": "2023-11-04"
    }
   ],
-  "hero": {
-   "id": 106273398,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/106273398/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/106273398/large.jpg",
-   "attribution": "(c) jmclatchie, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/106273398",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 106273398,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 106273398,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/106273398/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/106273398/large.jpg",
+   "attribution": "(c) jmclatchie, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/106273398",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229386,
@@ -188,15 +189,15 @@
    1,
    0
   ],
-  "worldTotal": 11659,
+  "worldTotal": 11669,
   "topCountries": [
    {
     "code": "CL",
-    "count": 6052
+    "count": 6056
    },
    {
     "code": "PE",
-    "count": 4948
+    "count": 4954
    },
    {
     "code": "US",
@@ -274,13 +275,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:23:51.627Z"
+ }
 }

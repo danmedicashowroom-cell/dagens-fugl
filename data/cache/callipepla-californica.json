@@ -2,7 +2,8 @@
  "key": "callipepla-californica",
  "name": "Callipepla californica",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:22:31.418Z",
+ "fetchedAt": "2026-11-30T03:24:16.689Z",
+ "gbifAt": "2026-11-30T03:24:16.689Z",
  "names": {
   "da": "Californisk Topvagtel",
   "en": "California Quail",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1409,
-  "observations": 53823
+  "observations": 54079
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2024-03-16"
    },
    {
-    "id": 148825399,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/148825399/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/148825399/large.jpg",
-    "attribution": "(c) Barry Langdon-Lassagne, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/90078474",
-    "place": "Skyline Ridge Open Space Preserve, La Honda, CA, US",
-    "date": "2021-08-04"
-   },
-   {
     "id": 116471441,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/116471441/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/116471441/large.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/71528890",
     "place": "San Diego County, CA, USA",
     "date": "2021-03-18"
+   },
+   {
+    "id": 624293338,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/624293338/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/624293338/large.jpg",
+    "attribution": "(c) dalemeister, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/342791082",
+    "place": "Santa Rosa and San Jacinto Mountains National Monument, Mountain Center, CA, US",
+    "date": "2026-03-13"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2026-05-30"
    }
   ],
-  "hero": {
-   "id": 443842323,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/443842323/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/443842323/large.jpg",
-   "attribution": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/443842323",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 443842323,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 443842323,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/443842323/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/443842323/large.jpg",
+   "attribution": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/443842323",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228080,
@@ -228,31 +229,31 @@
    0,
    0
   ],
-  "worldTotal": 1394488,
+  "worldTotal": 1394583,
   "topCountries": [
    {
     "code": "US",
-    "count": 1158812
+    "count": 1158867
    },
    {
     "code": "CA",
-    "count": 132079
+    "count": 132086
    },
    {
     "code": "CL",
-    "count": 41684
+    "count": 41694
    },
    {
     "code": "NZ",
-    "count": 37835
+    "count": 37853
    },
    {
     "code": "MX",
-    "count": 15135
+    "count": 15136
    },
    {
     "code": "AR",
-    "count": 6637
+    "count": 6639
    },
    {
     "code": "NF",
@@ -264,7 +265,7 @@
    },
    {
     "code": "FR",
-    "count": 169
+    "count": 170
    },
    {
     "code": "BE",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Odontophoridae",
   "familyKey": 9325,
   "familyDa": "Tandvagtler",
   "order": "Galliformes"
- },
- "gbifAt": "2026-11-25T22:23:45.980Z"
+ }
 }

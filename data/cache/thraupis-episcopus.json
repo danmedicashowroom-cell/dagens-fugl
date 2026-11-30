@@ -2,7 +2,8 @@
  "key": "thraupis-episcopus",
  "name": "Thraupis episcopus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:52.715Z",
+ "fetchedAt": "2026-11-30T03:25:39.712Z",
+ "gbifAt": "2026-11-30T03:25:39.712Z",
  "names": {
   "da": "Blågrå Tangar",
   "en": "Blue-grey Tanager",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 10295,
-  "observations": 30670
+  "observations": 30977
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2022-09-04"
    },
    {
-    "id": 614624898,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/614624898/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/614624898/large.jpg",
-    "attribution": "(c) laura higuita, some rights reserved (CC BY-NC)",
+    "id": 511244682,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/511244682/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/511244682/large.jpg",
+    "attribution": "(c) Ciclolibres, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/338025169",
-    "place": "Cañasgordas, Antioquia, Colombia",
-    "date": "2026-02-09"
+    "source": "https://www.inaturalist.org/observations/284468760",
+    "place": "Urb San Martin, Pueblo Libre, Perú",
+    "date": "2025-05-26"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2020-03-11"
    },
    {
-    "id": 323228248,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/323228248/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/323228248/large.jpeg",
-    "attribution": "(c) Joseph Everth, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/185105941",
-    "place": "Avenida Petit Thouars 348, Lima 15046, Perú",
-    "date": "2023-09-24"
+    "id": 253791137,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/253791137/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/253791137/large.jpeg",
+    "attribution": "(c) Manuela927, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/147485374",
+    "place": "Santa Monica, Medellín, La América, Medellin, Antioquia, Colombia",
+    "date": "2023-01-27"
    }
   ],
-  "hero": {
-   "id": 177459123,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/177459123/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/177459123/large.jpg",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/177459123",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 177459123,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 177459123,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/177459123/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/177459123/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/177459123",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2488602,
@@ -218,43 +219,43 @@
    0,
    0
   ],
-  "worldTotal": 1231287,
+  "worldTotal": 1231358,
   "topCountries": [
    {
     "code": "CO",
-    "count": 326771
+    "count": 326780
    },
    {
     "code": "CR",
-    "count": 310164
+    "count": 310177
    },
    {
     "code": "PA",
-    "count": 119495
+    "count": 119512
    },
    {
     "code": "EC",
-    "count": 107938
+    "count": 107946
    },
    {
     "code": "VE",
-    "count": 102306
+    "count": 102308
    },
    {
     "code": "PE",
-    "count": 66119
+    "count": 66126
    },
    {
     "code": "BZ",
-    "count": 38284
+    "count": 38286
    },
    {
     "code": "MX",
-    "count": 31677
+    "count": 31684
    },
    {
     "code": "GT",
-    "count": 23856
+    "count": 23857
    },
    {
     "code": "BR",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Thraupidae",
   "familyKey": 9352,
   "familyDa": "Tangarer",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:56.930Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "piranga-olivacea",
  "name": "Piranga olivacea",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:18:21.478Z",
+ "fetchedAt": "2026-11-30T03:19:56.394Z",
+ "gbifAt": "2026-11-30T03:19:56.394Z",
  "names": {
   "da": "Skarlagentangar",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9921,
-  "observations": 30797
+  "observations": 30838
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2026-10-04"
    }
   ],
-  "hero": {
-   "id": 262509193,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/262509193/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/262509193/large.jpg",
-   "attribution": "(c) Félix Uribe, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/262509193",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 281747396,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 281747396,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/281747396/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/281747396/large.jpg",
+   "attribution": "(c) brian stahls, some rights reserved (CC BY-NC), uploaded by brian stahls",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/281747396",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2488517,
@@ -218,23 +219,23 @@
    0,
    0
   ],
-  "worldTotal": 1729909,
+  "worldTotal": 1729946,
   "topCountries": [
    {
     "code": "US",
-    "count": 1534635
+    "count": 1534652
    },
    {
     "code": "CA",
-    "count": 152375
+    "count": 152376
    },
    {
     "code": "CR",
-    "count": 12834
+    "count": 12835
    },
    {
     "code": "CO",
-    "count": 11461
+    "count": 11475
    },
    {
     "code": "PA",
@@ -242,7 +243,7 @@
    },
    {
     "code": "EC",
-    "count": 4482
+    "count": 4484
    },
    {
     "code": "BZ",
@@ -258,7 +259,7 @@
    },
    {
     "code": "HN",
-    "count": 1113
+    "count": 1115
    },
    {
     "code": "NI",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cardinalidae",
   "familyKey": 9285,
   "familyDa": "Kardinaler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:14.952Z"
+ }
 }

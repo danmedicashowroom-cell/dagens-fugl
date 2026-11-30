@@ -2,7 +2,8 @@
  "key": "strix-varia",
  "name": "Strix varia",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:22:25.815Z",
+ "fetchedAt": "2026-11-30T03:24:11.130Z",
+ "gbifAt": "2026-11-30T03:24:11.130Z",
  "names": {
   "da": "Båndet Natugle",
   "en": "Barred Owl",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 19893,
-  "observations": 85481
+  "observations": 86094
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 352807201,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/352807201/medium.gif",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/352807201/large.gif",
-    "attribution": "(c) Isabelle Cormier, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/200015047",
-    "place": "Sandy Springs, GA, USA",
-    "date": "2024-02-21"
-   },
-   {
     "id": 432975755,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/432975755/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/432975755/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/331687346",
     "place": "Austin",
     "date": "2025-12-22"
+   },
+   {
+    "id": 67579572,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/67579572/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/67579572/large.jpeg",
+    "attribution": "(c) ktappmeyer, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/42558542",
+    "place": "Missouri, US",
+    "date": "2020-04-15"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2024-07-05"
    }
   ],
-  "hero": {
-   "id": 359094470,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/large.jpg",
-   "attribution": "(c) David Yeager, some rights reserved (CC BY-NC), uploaded by David Yeager",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/359094470",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 359094470,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 359094470,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/large.jpg",
+   "attribution": "(c) David Yeager, some rights reserved (CC BY-NC), uploaded by David Yeager",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/359094470",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2497541,
@@ -198,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 1302675,
+  "worldTotal": 1302972,
   "topCountries": [
    {
     "code": "US",
-    "count": 1171741
+    "count": 1171983
    },
    {
     "code": "CA",
-    "count": 130296
+    "count": 130351
    },
    {
     "code": "ZZ",
@@ -296,13 +297,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Strigidae",
   "familyKey": 9348,
   "familyDa": "Egentlige ugler",
   "order": "Strigiformes"
- },
- "gbifAt": "2026-11-25T22:23:45.286Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "opisthocomus-hoazin",
  "name": "Opisthocomus hoazin",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:23:16.883Z",
+ "fetchedAt": "2026-11-30T03:25:03.865Z",
+ "gbifAt": "2026-11-30T03:25:03.865Z",
  "names": {
   "da": "Hoatzin",
   "en": "Hoatzin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1626,
-  "observations": 4545
+  "observations": 4597
  },
  "photos": {
   "male": [
@@ -78,16 +79,6 @@
     "date": "2019-01-16"
    },
    {
-    "id": 398212687,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/398212687/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/398212687/large.jpeg",
-    "attribution": "(c) carlene gomes, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/224667158",
-    "place": "Cocalinho - MT, 78680-000, Brasil",
-    "date": "2024-04-21"
-   },
-   {
     "id": 551893177,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/551893177/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/551893177/large.jpg",
@@ -96,18 +87,18 @@
     "source": "https://www.inaturalist.org/observations/306058422",
     "place": "Manaquiri - Amazonas, 69435-000, Brasilien",
     "date": "2025-07-08"
+   },
+   {
+    "id": 300183413,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/300183413/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/300183413/large.jpeg",
+    "attribution": "(c) subhashc, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/172889961",
+    "place": "Lago Janauacá, Amazonas, 69435-000, Brazil",
+    "date": "2023-06-15"
    }
   ],
-  "hero": {
-   "id": 335722298,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/335722298/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/335722298/large.jpg",
-   "attribution": "no rights reserved, uploaded by Philipp Hoenle",
-   "license": "cc0",
-   "source": "https://www.inaturalist.org/photos/335722298",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 335722298,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 335722298,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/335722298/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/335722298/large.jpg",
+   "attribution": "no rights reserved, uploaded by Philipp Hoenle",
+   "license": "cc0",
+   "source": "https://www.inaturalist.org/photos/335722298",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2496202,
@@ -198,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 52360,
+  "worldTotal": 52378,
   "topCountries": [
    {
     "code": "EC",
-    "count": 15155
+    "count": 15168
    },
    {
     "code": "PE",
-    "count": 13952
+    "count": 13956
    },
    {
     "code": "CO",
@@ -226,7 +227,7 @@
    },
    {
     "code": "GY",
-    "count": 627
+    "count": 628
    },
    {
     "code": "GF",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Opisthocomidae",
   "familyKey": 5261,
   "familyDa": null,
   "order": "Opisthocomiformes"
- },
- "gbifAt": "2026-11-25T22:23:50.750Z"
+ }
 }

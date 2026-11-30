@@ -2,7 +2,8 @@
  "key": "mimus-polyglottos",
  "name": "Mimus polyglottos",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:18:43.588Z",
+ "fetchedAt": "2026-11-30T03:20:22.964Z",
+ "gbifAt": "2026-11-30T03:20:22.964Z",
  "names": {
   "da": "Nordlig Spottedrossel",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14886,
-  "observations": 249828
+  "observations": 251346
  },
  "photos": {
   "male": [
@@ -66,14 +67,14 @@
     "date": "2023-06-10"
    },
    {
-    "id": 230786244,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/230786244/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/230786244/large.jpg",
-    "attribution": "(c) Jane Dorsett, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/135321572",
-    "place": "Kleinbrook, TX 77066, USA",
-    "date": "2022-09-16"
+    "id": 339258135,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/339258135/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/339258135/large.jpg",
+    "attribution": "(c) Tyler, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/193152825",
+    "place": "Valley Rim Rd, El Cajon, CA, US",
+    "date": "2023-12-05"
    },
    {
     "id": 346872845,
@@ -118,16 +119,6 @@
     "date": "2025-04-27"
    }
   ],
-  "hero": {
-   "id": 142697277,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/142697277/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/142697277/large.jpg",
-   "attribution": "(c) Kevin Milazzo, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/142697277",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 101226350,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 101226350,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101226350/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101226350/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/101226350",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231677,
@@ -218,27 +219,27 @@
    0,
    0
   ],
-  "worldTotal": 11398742,
+  "worldTotal": 11399425,
   "topCountries": [
    {
     "code": "US",
-    "count": 11075023
+    "count": 11075663
    },
    {
     "code": "MX",
-    "count": 86404
+    "count": 86420
    },
    {
     "code": "CA",
-    "count": 71935
+    "count": 71940
    },
    {
     "code": "PR",
-    "count": 48883
+    "count": 48884
    },
    {
     "code": "CU",
-    "count": 37034
+    "count": 37048
    },
    {
     "code": "BS",
@@ -246,11 +247,11 @@
    },
    {
     "code": "DO",
-    "count": 19186
+    "count": 19187
    },
    {
     "code": "KY",
-    "count": 14181
+    "count": 14184
    },
    {
     "code": "JM",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Mimidae",
   "familyKey": 9321,
   "familyDa": "Spottedrosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:17.534Z"
+ }
 }

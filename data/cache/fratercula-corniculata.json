@@ -2,7 +2,8 @@
  "key": "fratercula-corniculata",
  "name": "Fratercula corniculata",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:21:12.360Z",
+ "fetchedAt": "2026-11-30T03:22:54.984Z",
+ "gbifAt": "2026-11-30T03:22:54.984Z",
  "names": {
   "da": "Hornet Lunde",
   "en": "Horned Puffin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4508,
-  "observations": 1860
+  "observations": 1865
  },
  "photos": {
   "male": [],
@@ -48,16 +49,6 @@
     "date": "2018-08-14"
    },
    {
-    "id": 463980323,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/463980323/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/463980323/large.jpg",
-    "attribution": "(c) IanLJones, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/258584377",
-    "place": "Buldir",
-    "date": "2012-08-08"
-   },
-   {
     "id": 25576218,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/25576218/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/25576218/large.jpg",
@@ -66,18 +57,18 @@
     "source": "https://www.inaturalist.org/observations/16925510",
     "place": "St. Paul Island",
     "date": "2018-09-24"
+   },
+   {
+    "id": 421262396,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/421262396/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/421262396/large.jpg",
+    "attribution": "(c) Marcia Morris, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/236764214",
+    "place": "San Juan County, WA, USA",
+    "date": "2024-07-30"
    }
   ],
-  "hero": {
-   "id": 2816192,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2816192/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2816192/large.jpg",
-   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/2816192",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 2816192,
@@ -129,7 +120,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 2816192,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2816192/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2816192/large.jpg",
+   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/2816192",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481359,
@@ -148,11 +149,11 @@
    0,
    0
   ],
-  "worldTotal": 30920,
+  "worldTotal": 30924,
   "topCountries": [
    {
     "code": "US",
-    "count": 29399
+    "count": 29403
    },
    {
     "code": "RU",
@@ -230,13 +231,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Alcidae",
   "familyKey": 2985,
   "familyDa": "Alkefugl",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-25T22:23:35.193Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "ardea-herodias",
  "name": "Ardea herodias",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:19:57.132Z",
+ "fetchedAt": "2026-11-30T03:21:40.334Z",
+ "gbifAt": "2026-11-30T03:21:40.334Z",
  "names": {
   "da": "Stor Blåhejre",
   "en": "Great blue heron",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4956,
-  "observations": 479285
+  "observations": 482475
  },
  "photos": {
   "male": [
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 191194754,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/191194754/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/191194754/large.jpg",
-    "attribution": "no rights reserved",
-    "license": "cc0",
-    "source": "https://www.inaturalist.org/observations/113159870",
-    "place": "Greenville County, SC, USA",
-    "date": "2022-04-24"
-   },
-   {
     "id": 153957427,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/153957427/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/153957427/large.jpg",
@@ -108,26 +99,26 @@
     "date": "2021-08-21"
    },
    {
-    "id": 492560935,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/492560935/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/492560935/large.jpeg",
-    "attribution": "(c) joooom, some rights reserved (CC BY-NC)",
+    "id": 50069309,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/50069309/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50069309/large.jpg",
+    "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/31956346",
+    "place": "Yolo County, CA, USA",
+    "date": "2019-08-20"
+   },
+   {
+    "id": 517640831,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/517640831/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/517640831/large.jpg",
+    "attribution": "(c) cerysmac, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/273941158",
-    "place": "Gainesville, FL, USA",
-    "date": "2025-04-26"
+    "source": "https://www.inaturalist.org/observations/287893012",
+    "place": "Morris County, NJ, USA",
+    "date": "2025-06-08"
    }
   ],
-  "hero": {
-   "id": 65060931,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65060931/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65060931/large.jpg",
-   "attribution": "(c) Dan Roach, some rights reserved (CC BY-NC), uploaded by Dan Roach",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/65060931",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 65060931,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 65060931,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65060931/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65060931/large.jpg",
+   "attribution": "(c) Dan Roach, some rights reserved (CC BY-NC), uploaded by Dan Roach",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/65060931",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9630752,
@@ -198,39 +199,39 @@
    0,
    0
   ],
-  "worldTotal": 13181047,
+  "worldTotal": 13182765,
   "topCountries": [
    {
     "code": "US",
-    "count": 11375030
+    "count": 11376476
    },
    {
     "code": "CA",
-    "count": 1536057
+    "count": 1536238
    },
    {
     "code": "MX",
-    "count": 113150
+    "count": 113205
    },
    {
     "code": "CR",
-    "count": 36378
+    "count": 36383
    },
    {
     "code": "BZ",
-    "count": 20049
+    "count": 20050
    },
    {
     "code": "PA",
-    "count": 10830
+    "count": 10834
    },
    {
     "code": "EC",
-    "count": 9672
+    "count": 9677
    },
    {
     "code": "CU",
-    "count": 9638
+    "count": 9639
    },
    {
     "code": "BM",
@@ -242,11 +243,11 @@
    },
    {
     "code": "GT",
-    "count": 7143
+    "count": 7147
    },
    {
     "code": "BS",
-    "count": 6445
+    "count": 6446
    }
   ]
  },
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Ardeidae",
   "familyKey": 3685,
   "familyDa": "Hejre",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:23:27.622Z"
+ }
 }

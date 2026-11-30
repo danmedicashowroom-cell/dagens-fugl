@@ -2,7 +2,8 @@
  "key": "corvus-brachyrhynchos",
  "name": "Corvus brachyrhynchos",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:19:29.793Z",
+ "fetchedAt": "2026-11-30T03:21:10.843Z",
+ "gbifAt": "2026-11-30T03:21:10.843Z",
  "names": {
   "da": "Amerikansk Krage",
   "en": "American Crow",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 8021,
-  "observations": 227616
+  "observations": 228924
  },
  "photos": {
   "male": [
@@ -76,14 +77,14 @@
     "date": "2018-09-29"
    },
    {
-    "id": 433157991,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/433157991/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/433157991/large.jpg",
-    "attribution": "(c) whitemudwayne, some rights reserved (CC BY-NC)",
+    "id": 689800650,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/689800650/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/689800650/large.jpg",
+    "attribution": "(c) zuzeca, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/242951190",
-    "place": "River Valley Whitemud, Edmonton, AB, Canada",
-    "date": "2024-09-07"
+    "source": "https://www.inaturalist.org/observations/377228727",
+    "place": "Clarence / Ruth, Saskatoon, SK S7J 1M2, Canada",
+    "date": "2026-07-01"
    }
   ],
   "juvenile": [
@@ -98,16 +99,6 @@
     "date": "2018-04-30"
    },
    {
-    "id": 76043830,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/76043830/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76043830/large.jpg",
-    "attribution": "(c) citizen1, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/47937172",
-    "place": "West End, Vancouver, BC, Canada",
-    "date": "2020-05-29"
-   },
-   {
     "id": 523681546,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/523681546/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/523681546/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/291077715",
     "place": "Grant County, US-WA, US",
     "date": "2025-05-02"
+   },
+   {
+    "id": 293013541,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/293013541/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/293013541/large.jpg",
+    "attribution": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/169033102",
+    "place": "Alderson Ave, Coquitlam, BC, CA",
+    "date": "2023-06-22"
    }
   ],
-  "hero": {
-   "id": 24115,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/24115/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/24115/large.jpg",
-   "attribution": "(c) Joe McKenna, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/24115",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 24115,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 24115,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/24115/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/24115/large.jpg",
+   "attribution": "(c) Joe McKenna, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/24115",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2482507,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 28539389,
+  "worldTotal": 28539964,
   "topCountries": [
    {
     "code": "US",
-    "count": 23068179
+    "count": 23068570
    },
    {
     "code": "CA",
-    "count": 5453355
+    "count": 5453533
    },
    {
     "code": "BM",
@@ -244,7 +245,7 @@
    },
    {
     "code": "MX",
-    "count": 5379
+    "count": 5380
    },
    {
     "code": "PM",
@@ -314,13 +315,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Corvidae",
   "familyKey": 5235,
   "familyDa": "Kragefugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:22.558Z"
+ }
 }

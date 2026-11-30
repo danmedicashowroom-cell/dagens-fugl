@@ -2,7 +2,8 @@
  "key": "ara-macao",
  "name": "Ara macao",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:22:47.927Z",
+ "fetchedAt": "2026-11-30T03:24:34.231Z",
+ "gbifAt": "2026-11-30T03:24:34.231Z",
  "names": {
   "da": "Lyserød Ara",
   "en": "Scarlet macaw",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 19022,
-  "observations": 15077
+  "observations": 15297
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2026-02-12"
    },
    {
-    "id": 745744463,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/745744463/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/745744463/large.jpg",
-    "attribution": "(c) Thay, some rights reserved (CC BY-NC)",
+    "id": 599149067,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/599149067/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599149067/large.jpg",
+    "attribution": "(c) Duncan Martin Photography, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/405550408",
-    "place": "Atures, Amazonas, VE",
-    "date": "2026-02-13"
+    "source": "https://www.inaturalist.org/observations/330414628",
+    "place": "Vaca Díez, BO-EB, BO",
+    "date": "2025-12-08"
    }
   ],
   "female": [
@@ -64,16 +65,6 @@
     "source": "https://www.inaturalist.org/observations/15934283",
     "place": "San Luis Potosí, MX",
     "date": "2017-07-07"
-   },
-   {
-    "id": 359332471,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/359332471/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/359332471/large.jpeg",
-    "attribution": "(c) José Gómez, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/203383465",
-    "place": "Chiapas, MX",
-    "date": "2024-03-21"
    }
   ],
   "juvenile": [
@@ -108,16 +99,6 @@
     "date": "2021-08-09"
    }
   ],
-  "hero": {
-   "id": 233350330,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/233350330/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/233350330/large.jpg",
-   "attribution": "(c) Matthew Patchett, some rights reserved (CC BY-NC), uploaded by Matthew Patchett",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/233350330",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 233350330,
@@ -199,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 233350330,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/233350330/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/233350330/large.jpg",
+   "attribution": "(c) Matthew Patchett, some rights reserved (CC BY-NC), uploaded by Matthew Patchett",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/233350330",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5959227,
@@ -218,23 +209,23 @@
    0,
    0
   ],
-  "worldTotal": 133326,
+  "worldTotal": 133364,
   "topCountries": [
    {
     "code": "CR",
-    "count": 88022
+    "count": 88046
    },
    {
     "code": "PE",
-    "count": 12965
+    "count": 12967
    },
    {
     "code": "CO",
-    "count": 9503
+    "count": 9508
    },
    {
     "code": "BR",
-    "count": 9257
+    "count": 9258
    },
    {
     "code": "EC",
@@ -254,7 +245,7 @@
    },
    {
     "code": "PA",
-    "count": 698
+    "count": 700
    },
    {
     "code": "SR",
@@ -320,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Psittacidae",
   "familyKey": 9340,
   "familyDa": "Kakaduer & papegøjer",
   "order": "Psittaciformes"
- },
- "gbifAt": "2026-11-25T22:23:47.550Z"
+ }
 }

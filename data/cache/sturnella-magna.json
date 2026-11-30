@@ -2,7 +2,8 @@
  "key": "sturnella-magna",
  "name": "Sturnella magna",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:18:38.321Z",
+ "fetchedAt": "2026-11-30T03:20:15.754Z",
+ "gbifAt": "2026-11-30T03:20:15.754Z",
  "names": {
   "da": "Østlig Englærke",
   "en": "Eastern Meadowlark",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9528,
-  "observations": 22739
+  "observations": 22826
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2015-10-09"
    },
    {
-    "id": 41569734,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/41569734/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/41569734/large.jpg",
-    "attribution": "(c) Virginia Hamilton, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/26759296",
-    "place": "133 South Ln, Swannanoa, NC, US",
-    "date": "2019-06-10"
-   },
-   {
     "id": 144914164,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/144914164/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/144914164/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/87866823",
     "place": "Ghost Hollow Rd, West Haven, VT 05743, USA",
     "date": "2021-07-20"
+   },
+   {
+    "id": 41569734,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/41569734/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/41569734/large.jpg",
+    "attribution": "(c) Virginia Hamilton, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/26759296",
+    "place": "133 South Ln, Swannanoa, NC, US",
+    "date": "2019-06-10"
    }
   ],
-  "hero": {
-   "id": 12822129,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/12822129/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/12822129/large.jpg",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/12822129",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 12822129,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 12822129,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/12822129/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/12822129/large.jpg",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/12822129",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2484254,
@@ -208,23 +209,23 @@
    0,
    0
   ],
-  "worldTotal": 2228017,
+  "worldTotal": 2227978,
   "topCountries": [
    {
     "code": "US",
-    "count": 1938398
+    "count": 1938434
    },
    {
     "code": "CA",
-    "count": 174650
+    "count": 174652
    },
    {
     "code": "CO",
-    "count": 33996
+    "count": 33922
    },
    {
     "code": "CR",
-    "count": 18841
+    "count": 18842
    },
    {
     "code": "BZ",
@@ -232,11 +233,11 @@
    },
    {
     "code": "MX",
-    "count": 10037
+    "count": 10040
    },
    {
     "code": "PA",
-    "count": 7611
+    "count": 7614
    },
    {
     "code": "CU",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Icteridae",
   "familyKey": 6176,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:16.852Z"
+ }
 }

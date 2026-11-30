@@ -2,7 +2,8 @@
  "key": "melospiza-melodia",
  "name": "Melospiza melodia",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:19:12.068Z",
+ "fetchedAt": "2026-11-30T03:20:53.808Z",
+ "gbifAt": "2026-11-30T03:20:53.808Z",
  "names": {
   "da": "Sangspurv",
   "en": "Song Sparrow",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9100,
-  "observations": 280019
+  "observations": 281276
  },
  "photos": {
   "male": [
@@ -44,27 +45,17 @@
     "date": "2020-04-06"
    },
    {
-    "id": 387971909,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/387971909/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/387971909/large.jpeg",
-    "attribution": "(c) Callicladium, some rights reserved (CC BY-NC)",
+    "id": 397209684,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/397209684/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/397209684/large.jpeg",
+    "attribution": "(c) Cindy Lee Danyluk-Boisvert, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/218640030",
-    "place": "Elka Park, NY 12427, USA",
-    "date": "2024-05-15"
+    "source": "https://www.inaturalist.org/observations/224134096",
+    "place": "Leduc, AB, Canada",
+    "date": "2024-06-20"
    }
   ],
   "female": [
-   {
-    "id": 722543080,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/722543080/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/722543080/large.jpg",
-    "attribution": "(c) Scott Fluegel, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/394148334",
-    "place": "CR-34, Owatonna, MN, US",
-    "date": "2026-08-24"
-   },
    {
     "id": 30455929,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/30455929/medium.jpeg",
@@ -74,6 +65,16 @@
     "source": "https://www.inaturalist.org/observations/19764689",
     "place": "16 Belle Ave, Ossining, NY 10562, USA",
     "date": "2019-01-19"
+   },
+   {
+    "id": 722543080,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/722543080/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/722543080/large.jpg",
+    "attribution": "(c) Scott Fluegel, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/394148334",
+    "place": "CR-34, Owatonna, MN, US",
+    "date": "2026-08-24"
    },
    {
     "id": 70685701,
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 132372386,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/132372386/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/132372386/large.jpg",
-    "attribution": "(c) Kyle Tansley, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/80748616",
-    "place": "Hinesburg, VT, USA",
-    "date": "2021-05-29"
-   },
-   {
     "id": 354172295,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/354172295/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/354172295/large.jpg",
@@ -108,26 +99,26 @@
     "date": "2022-05-09"
    },
    {
-    "id": 146507745,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/146507745/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/146507745/large.jpeg",
-    "attribution": "(c) Austin Lombard, some rights reserved (CC BY-NC)",
+    "id": 135998443,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/135998443/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/135998443/large.jpg",
+    "attribution": "(c) Heather, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/88773290",
-    "place": "Digby County, NS, Canada",
-    "date": "2021-07-25"
+    "source": "https://www.inaturalist.org/observations/82839936",
+    "place": "Georgia, US",
+    "date": "2021-06-10"
+   },
+   {
+    "id": 666235695,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/666235695/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/666235695/large.jpg",
+    "attribution": "(c) VeeLorelei, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/364930318",
+    "place": "Wisconsin, US",
+    "date": "2026-05-24"
    }
   ],
-  "hero": {
-   "id": 104749271,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/104749271/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104749271/large.jpg",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/104749271",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 104749271,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 104749271,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/104749271/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104749271/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/104749271",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492196,
@@ -208,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 21884492,
+  "worldTotal": 21885337,
   "topCountries": [
    {
     "code": "US",
-    "count": 17880239
+    "count": 17880954
    },
    {
     "code": "CA",
-    "count": 3962419
+    "count": 3962537
    },
    {
     "code": "MX",
-    "count": 38275
+    "count": 38285
    },
    {
     "code": "PM",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Passerellidae",
   "familyKey": 9410667,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:20.901Z"
+ }
 }

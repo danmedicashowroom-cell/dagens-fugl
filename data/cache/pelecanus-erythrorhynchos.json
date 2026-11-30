@@ -2,7 +2,8 @@
  "key": "pelecanus-erythrorhynchos",
  "name": "Pelecanus erythrorhynchos",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:19:50.899Z",
+ "fetchedAt": "2026-11-30T03:21:34.673Z",
+ "gbifAt": "2026-11-30T03:21:34.673Z",
  "names": {
   "da": "Amerikansk Hvid Pelikan",
   "en": "American White Pelican",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4334,
-  "observations": 89408
+  "observations": 89978
  },
  "photos": {
   "male": [
@@ -44,27 +45,17 @@
     "date": "2019-05-24"
    },
    {
-    "id": 230748458,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/230748458/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/230748458/large.jpg",
-    "attribution": "(c) Dan Harville, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/135302283",
-    "place": "Lincoln County, NV, USA",
-    "date": "2021-04-01"
+    "id": 688829497,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/688829497/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/688829497/large.jpg",
+    "attribution": "(c) Emmanuel Licea, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/376723940",
+    "place": "Av. 597, San Juan de Aragón III Secc, 07970 Ciudad de México, CDMX, México",
+    "date": "2026-02-08"
    }
   ],
   "female": [
-   {
-    "id": 101780767,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101780767/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101780767/large.jpeg",
-    "attribution": "(c) ad4mj, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/63423654",
-    "place": "Fulton Township, IL 61252, USA",
-    "date": "2020-10-24"
-   },
    {
     "id": 498519969,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/498519969/medium.gif",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/321109503",
     "place": "Lake Merritt, Oakland, CA, USA",
     "date": "2025-10-11"
+   },
+   {
+    "id": 252214152,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/252214152/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/252214152/large.jpeg",
+    "attribution": "(c) Carlos Roberto Galaviz Sánchez, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/146668541",
+    "place": "Pista Olímpica Virgilio Uribe, Ciudad de México, CDMX, México",
+    "date": "2023-01-15"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2021-09-02"
    },
    {
-    "id": 466529902,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/466529902/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466529902/large.jpeg",
-    "attribution": "(c) Hilary A. Turner, some rights reserved (CC BY-NC)",
+    "id": 559068103,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/559068103/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/559068103/large.jpg",
+    "attribution": "(c) Peter Taylor, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/259843329",
-    "place": "Caribou County, ID, USA",
-    "date": "2018-07-30"
+    "source": "https://www.inaturalist.org/observations/309796733",
+    "place": "North Shoal Lake, Manitoba, Canada",
+    "date": "2025-08-26"
    }
   ],
-  "hero": {
-   "id": 376527241,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/376527241/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/376527241/large.jpg",
-   "attribution": "(c) Christian Nunes, some rights reserved (CC BY-NC), uploaded by Christian Nunes",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/376527241",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 376527241,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 376527241,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/376527241/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/376527241/large.jpg",
+   "attribution": "(c) Christian Nunes, some rights reserved (CC BY-NC), uploaded by Christian Nunes",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/376527241",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229155,
@@ -208,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 1940493,
+  "worldTotal": 1940784,
   "topCountries": [
    {
     "code": "US",
-    "count": 1770892
+    "count": 1771139
    },
    {
     "code": "CA",
-    "count": 122951
+    "count": 122973
    },
    {
     "code": "MX",
-    "count": 40204
+    "count": 40226
    },
    {
     "code": "CU",
@@ -294,13 +295,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Pelecanidae",
   "familyKey": 9329,
   "familyDa": "Pelikaner",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:23:27.180Z"
+ }
 }

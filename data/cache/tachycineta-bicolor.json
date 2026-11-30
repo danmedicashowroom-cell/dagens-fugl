@@ -2,7 +2,8 @@
  "key": "tachycineta-bicolor",
  "name": "Tachycineta bicolor",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:19:23.651Z",
+ "fetchedAt": "2026-11-30T03:21:05.169Z",
+ "gbifAt": "2026-11-30T03:21:05.169Z",
  "names": {
   "da": "Træsvale",
   "en": "Tree Swallow",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 11935,
-  "observations": 91138
+  "observations": 91260
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2021-05-13"
    },
    {
-    "id": 206199002,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/206199002/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/206199002/large.jpg",
-    "attribution": "(c) lauren w., some rights reserved (CC BY-NC)",
+    "id": 756594821,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/756594821/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/756594821/large.jpg",
+    "attribution": "(c) Kevin Yan, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/121825041",
-    "place": "Holmes Park, Lincoln, NE, US",
-    "date": "2022-06-14"
+    "source": "https://www.inaturalist.org/observations/411290721",
+    "place": "Baltimore County, MD, USA",
+    "date": "2025-04-29"
    }
   ],
   "female": [
@@ -66,24 +67,24 @@
     "date": "2025-05-26"
    },
    {
-    "id": 700785252,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/700785252/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/700785252/large.jpg",
-    "attribution": "(c) Liz Boudreau, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/382912760",
-    "place": "Churchill, MB R0B 0E0, Canada",
-    "date": "2026-07-19"
+    "id": 702580156,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/702580156/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/702580156/large.jpg",
+    "attribution": "(c) Tser, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/383846298",
+    "place": "Cannon Beach, OR, USA",
+    "date": "2026-07-06"
    },
    {
-    "id": 701270478,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/701270478/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/701270478/large.jpg",
-    "attribution": "(c) dword, some rights reserved (CC BY-NC)",
+    "id": 340560042,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/340560042/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/340560042/large.jpeg",
+    "attribution": "(c) Erik Johnson, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/383165663",
-    "place": "Peninsula, OH 44264, USA",
-    "date": "2026-07-06"
+    "source": "https://www.inaturalist.org/observations/193833479",
+    "place": "Lake Arthur, LA 70549, USA",
+    "date": "2023-10-28"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2015-07-14"
    }
   ],
-  "hero": {
-   "id": 196885341,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/196885341/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/196885341/large.jpeg",
-   "attribution": "no rights reserved, uploaded by Carter Dorscht",
-   "license": "cc0",
-   "source": "https://www.inaturalist.org/photos/196885341",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 196885341,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 196885341,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/196885341/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/196885341/large.jpeg",
+   "attribution": "no rights reserved, uploaded by Carter Dorscht",
+   "license": "cc0",
+   "source": "https://www.inaturalist.org/photos/196885341",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2489181,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 7686055,
+  "worldTotal": 7686145,
   "topCountries": [
    {
     "code": "US",
-    "count": 6292426
+    "count": 6292497
    },
    {
     "code": "CA",
-    "count": 1370495
+    "count": 1370514
    },
    {
     "code": "MX",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Hirundinidae",
   "familyKey": 5248,
   "familyDa": "Svaler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:22.046Z"
+ }
 }

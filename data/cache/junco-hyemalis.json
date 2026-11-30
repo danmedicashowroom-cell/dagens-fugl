@@ -1,8 +1,9 @@
 {
  "key": "junco-hyemalis",
  "name": "Junco hyemalis",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:19:00.376Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-30T03:20:41.007Z",
+ "gbifAt": "2026-11-30T03:20:41.007Z",
  "names": {
   "da": "Mørkøjet junco",
   "en": "Dark-eyed Junco",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 10094,
-  "observations": 259581
+  "observations": 262022
  },
  "photos": {
   "male": [
-   {
-    "id": 52405060,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/52405060/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/52405060/large.jpg",
-    "attribution": "(c) Jimmy Dee, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/33368824",
-    "place": "Sunbury County, NB, Canada",
-    "date": "2018-10-27"
-   },
    {
     "id": 615406596,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/615406596/medium.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/68919123",
     "place": "Townshend, VT, USA",
     "date": "2021-02-01"
+   },
+   {
+    "id": 446322849,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/446322849/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/446322849/large.jpg",
+    "attribution": "(c) song_dog, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/249655224",
+    "place": "King County, US-WA, US",
+    "date": "2024-10-17"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2023-04-30"
    }
   ],
-  "hero": {
-   "id": 111714701,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/111714701/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111714701/large.jpeg",
-   "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/111714701",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 111714701,
@@ -199,27 +190,86 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 111714701,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/111714701/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111714701/large.jpeg",
+   "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/111714701",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
-  "key": 2492010,
-  "dkTotal": 0,
+  "key": 9362842,
+  "dkTotal": 6,
   "dkMonths": [
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
+   2,
+   2,
    0,
    0,
    0,
    0
   ],
-  "worldTotal": 0,
-  "topCountries": []
+  "worldTotal": 14883741,
+  "topCountries": [
+   {
+    "code": "US",
+    "count": 12157756
+   },
+   {
+    "code": "CA",
+    "count": 2715239
+   },
+   {
+    "code": "MX",
+    "count": 4798
+   },
+   {
+    "code": "PM",
+    "count": 1860
+   },
+   {
+    "code": "NL",
+    "count": 1683
+   },
+   {
+    "code": "GB",
+    "count": 378
+   },
+   {
+    "code": "BE",
+    "count": 316
+   },
+   {
+    "code": "BM",
+    "count": 287
+   },
+   {
+    "code": "PL",
+    "count": 126
+   },
+   {
+    "code": "NO",
+    "count": 124
+   },
+   {
+    "code": "SE",
+    "count": 36
+   },
+   {
+    "code": "ZZ",
+    "count": 35
+   }
+  ]
  },
  "sound": {
   "src": [
@@ -271,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
-  "family": "Emberizidae",
-  "familyKey": 9608,
-  "familyDa": "Værlinger",
+  "family": "Passerellidae",
+  "familyKey": 9410667,
+  "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:19.383Z"
+ }
 }
