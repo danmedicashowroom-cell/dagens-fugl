@@ -439,6 +439,44 @@ function akaNames(d) {
   return a.filter((x, i) => x.toLowerCase() !== own && a.findIndex((y) => y.toLowerCase() === x.toLowerCase()) === i);
 }
 
+// Hovednavnet bruges konsekvent i teksterne: andre navne (fra »Også kendt som«) skiftes ud med hovednavnet,
+// og sætninger, der kun fortæller, at arten også hedder noget andet, fjernes (navnene står allerede øverst på siden).
+const BESTEMT = { grib: 'gribben' };
+function bestemt(navn) {
+  const ord = navn.split(' '); const sidste = ord.pop();
+  const b = /grib$/i.test(sidste) ? sidste + 'ben' : BESTEMT[sidste.toLowerCase()] || (/e$/.test(sidste) ? sidste + 'n' : /er$/.test(sidste) ? sidste + 'en' : sidste + 'en');
+  return [...ord, b].join(' ');
+}
+const reEsc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function navnKonsekvent(tekst, d) {
+  if (!tekst || typeof tekst !== 'string') return tekst;
+  const hoved = displayName(d).toLowerCase();
+  const alle = [...akaNames(d).map((x) => x.toLowerCase()), hoved];
+  const navneRe = alle.map(reEsc).join('|');
+  // 1) sætninger, der kun handler om navnet (»Fuglen kaldes også for X.«, »Arten er også blevet kaldt X.«)
+  let t = tekst.split(/(?<=[.!?])\s+/).filter((s) => !new RegExp(`^(den|fuglen|arten|[a-zæøå ]+)?\\s*(kaldes|kaldtes|er også blevet kaldt|er også kendt som|går også under navnet)[^.]*\\b(${navneRe})\\b[^.]*\\.$`, 'i').test(s.trim())).join(' ');
+  // 2) indskud som », også kaldet X,« og », af og til blot kaldt X,«
+  t = t.replace(new RegExp(`,\\s*(også kaldet|også kaldt|af og til blot kaldt|eller)\\s+(${navneRe})(en|n|et)?\\s*,\\s*`, 'gi'), ' ');
+  t = t.replace(new RegExp(`\\s+eller\\s+(${navneRe})(en|n|et)?(?=\\s)`, 'gi'), '');
+  // 3) resterende andre navne → hovednavnet (ubestemt og bestemt form)
+  for (const a of akaNames(d)) {
+    // bestemt form med tillægsord: »den røde junglehøne« → »bankivahønen«
+    const w = a.split(' ');
+    if (w.length === 2) t = t.replace(new RegExp(`(?<![\\p{L}])(den|det) ${reEsc(w[0])}e ${reEsc(w[1])}(?![\\p{L}])`, 'giu'), (m, art) => { const r = bestemt(displayName(d)).toLowerCase(); return art[0] === art[0].toUpperCase() ? r[0].toUpperCase() + r.slice(1) : r; });
+    const fix = (m, word, suf) => {
+      let r = suf ? bestemt(displayName(d)) : displayName(d);
+      if (word[0] === word[0].toLowerCase()) r = r.toLowerCase(); else r = r[0].toUpperCase() + r.slice(1).toLowerCase();
+      return r;
+    };
+    // er det andet navn en del af hovednavnet (»flamingo« i »stor flamingo«), må forleddet ikke stå foran i forvejen
+    const hv = displayName(d).toLowerCase(); const al = a.toLowerCase();
+    const forled = hv.endsWith(' ' + al) ? hv.slice(0, -al.length) : null;
+    const bag = forled ? `(?<!${reEsc(forled)})` : '';
+    t = t.replace(new RegExp(`${bag}(?<![\\p{L}])(${reEsc(a)})(en|n|et)?(?![\\p{L}])`, 'giu'), fix);
+  }
+  return t.replace(/\s{2,}/g, ' ').trim();
+}
+
 function metaDescription(d) {
   // Kendetegnet først, så Google viser noget konkret om fuglen; derefter hvad siden tilbyder, så langt der er plads.
   const name = displayName(d);
@@ -572,6 +610,8 @@ function main() {
       if (!okPh(d.photos.hero)) d.photos.hero = ['male', 'adult', 'general', 'female', 'juvenile'].map((k) => d.photos[k]?.[0]).find(Boolean) || null;
     }
     d.navnenote = NAVNENOTER[sp.key] || null;
+    if (d.wiki?.extract) d.wiki = { ...d.wiki, extract: navnKonsekvent(d.wiki.extract, d) };
+    if (d.tekst) for (const [k, v] of Object.entries(d.tekst)) if (typeof v === 'string' && k !== 'skrevet') d.tekst[k] = navnKonsekvent(v, d);
     const hasContent = d.photos?.hero || d.wiki?.extract || d.tekst?.kendetegn;
     if (!hasContent) continue; // ingen tom side
     d.slug = slugs[sp.key] || (d.names.da ? `${slugify(d.names.da)}-${sp.key}` : sp.key);
