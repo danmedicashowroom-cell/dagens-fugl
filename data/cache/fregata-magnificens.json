@@ -1,8 +1,9 @@
 {
  "key": "fregata-magnificens",
  "name": "Fregata magnificens",
- "region": "verden",
- "fetchedAt": "2026-11-17T20:25:28.465Z",
+ "region": "dk",
+ "fetchedAt": "2026-11-30T04:07:45.156Z",
+ "gbifAt": "2026-11-30T04:07:45.156Z",
  "names": {
   "da": "Pragtfregatfugl",
   "en": "Magnificent frigatebird",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4631,
-  "observations": 43322
+  "observations": 43715
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2013-10-22"
    },
    {
-    "id": 337182495,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/337182495/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/337182495/large.jpeg",
-    "attribution": "(c) Rita Jansen, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/192115671",
-    "place": "Santa Cruz, Ecuador",
-    "date": "2023-07-24"
+    "id": 471706486,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/471706486/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/471706486/large.jpeg",
+    "attribution": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/262657239",
+    "place": "Comondú Municipality, BCS, Mexico",
+    "date": "2025-02-21"
    }
   ],
   "female": [
@@ -98,16 +99,6 @@
     "date": "2024-10-27"
    },
    {
-    "id": 294883537,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/294883537/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/294883537/large.jpeg",
-    "attribution": "(c) cyric, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/170049921",
-    "place": "Narragansett, RI, USA",
-    "date": "2023-06-28"
-   },
-   {
     "id": 60572218,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/60572218/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/60572218/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/38138589",
     "place": "Monroe County, FL, USA",
     "date": "2020-01-28"
+   },
+   {
+    "id": 62365323,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/62365323/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/62365323/large.jpg",
+    "attribution": "(c) Doug D., some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/39320789",
+    "place": "Kralendijk, Caribbean Netherlands",
+    "date": "2020-02-19"
    }
   ],
-  "hero": {
-   "id": 176818863,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176818863/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176818863/large.jpg",
-   "attribution": "(c) Kenneth Lorenzen, some rights reserved (CC BY-NC), uploaded by Kenneth Lorenzen",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/176818863",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 176818863,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 176818863,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176818863/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176818863/large.jpg",
+   "attribution": "(c) Kenneth Lorenzen, some rights reserved (CC BY-NC), uploaded by Kenneth Lorenzen",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/176818863",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480189,
@@ -228,55 +229,55 @@
    0,
    0
   ],
-  "worldTotal": 779820,
+  "worldTotal": 780005,
   "topCountries": [
    {
     "code": "US",
-    "count": 144589
+    "count": 144626
    },
    {
     "code": "MX",
-    "count": 133863
+    "count": 133909
    },
    {
     "code": "CR",
-    "count": 67543
+    "count": 67554
    },
    {
     "code": "BR",
-    "count": 49849
+    "count": 49857
    },
    {
     "code": "PR",
-    "count": 48514
+    "count": 48518
    },
    {
     "code": "PA",
-    "count": 46054
+    "count": 46063
    },
    {
     "code": "EC",
-    "count": 40659
+    "count": 40664
    },
    {
     "code": "BZ",
-    "count": 31423
+    "count": 31425
    },
    {
     "code": "CO",
-    "count": 26303
+    "count": 26305
    },
    {
     "code": "AI",
-    "count": 25102
+    "count": 25108
    },
    {
     "code": "VG",
-    "count": 13283
+    "count": 13285
    },
    {
     "code": "VE",
-    "count": 12831
+    "count": 12832
    }
   ]
  },
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Fregatidae",
   "familyKey": 5241,
   "familyDa": "Fregatfugle",
   "order": "Suliformes"
- },
- "gbifAt": "2026-11-25T22:24:09.164Z"
+ }
 }

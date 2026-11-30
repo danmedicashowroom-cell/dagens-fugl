@@ -2,7 +2,8 @@
  "key": "cyanocorax-yncas",
  "name": "Cyanocorax yncas",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:24:04.050Z",
+ "fetchedAt": "2026-11-30T04:06:21.170Z",
+ "gbifAt": "2026-11-30T04:06:21.170Z",
  "names": {
   "da": "Grøn Skade",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 8474,
-  "observations": 15025
+  "observations": 15207
  },
  "photos": {
   "male": [
@@ -108,16 +109,6 @@
     "date": "2024-06-12"
    }
   ],
-  "hero": {
-   "id": 186227042,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/186227042/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/186227042/large.jpg",
-   "attribution": "(c) Andrej Chudý, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/186227042",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 77632293,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 77632293,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/77632293/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/77632293/large.jpg",
+   "attribution": "(c) Kat Milligan, some rights reserved (CC BY-NC), uploaded by Kat Milligan",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/77632293",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2482565,
@@ -218,23 +219,23 @@
    0,
    0
   ],
-  "worldTotal": 371789,
+  "worldTotal": 371846,
   "topCountries": [
    {
     "code": "US",
-    "count": 212884
+    "count": 212915
    },
    {
     "code": "MX",
-    "count": 57822
+    "count": 57840
    },
    {
     "code": "CO",
-    "count": 46323
+    "count": 46328
    },
    {
     "code": "EC",
-    "count": 20252
+    "count": 20253
    },
    {
     "code": "BZ",
@@ -242,11 +243,11 @@
    },
    {
     "code": "VE",
-    "count": 10300
+    "count": 10301
    },
    {
     "code": "PE",
-    "count": 8780
+    "count": 8781
    },
    {
     "code": "GT",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Corvidae",
   "familyKey": 5235,
   "familyDa": "Kragefugle",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:58.066Z"
+ }
 }

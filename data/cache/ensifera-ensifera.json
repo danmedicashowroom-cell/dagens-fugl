@@ -2,7 +2,8 @@
  "key": "ensifera-ensifera",
  "name": "Ensifera ensifera",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:24:56.269Z",
+ "fetchedAt": "2026-11-30T04:07:10.967Z",
+ "gbifAt": "2026-11-30T04:07:10.967Z",
  "names": {
   "da": "Sværdkolibri",
   "en": "Sword-billed hummingbird",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6458,
-  "observations": 1290
+  "observations": 1303
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2018-09-28"
    }
   ],
-  "hero": {
-   "id": 313301379,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/313301379/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/313301379/large.jpg",
-   "attribution": "(c) David Torres, some rights reserved (CC BY-NC), uploaded by David Torres",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/313301379",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 313301379,
@@ -129,7 +120,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 313301379,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/313301379/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/313301379/large.jpg",
+   "attribution": "(c) David Torres, some rights reserved (CC BY-NC), uploaded by David Torres",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/313301379",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2476884,
@@ -152,7 +153,7 @@
   "topCountries": [
    {
     "code": "CO",
-    "count": 10520
+    "count": 10518
    },
    {
     "code": "EC",
@@ -160,7 +161,7 @@
    },
    {
     "code": "PE",
-    "count": 4047
+    "count": 4049
    },
    {
     "code": "VE",
@@ -222,13 +223,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Trochilidae",
   "familyKey": 5289,
   "familyDa": null,
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-25T22:24:03.411Z"
+ }
 }

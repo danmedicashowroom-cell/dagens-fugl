@@ -2,7 +2,8 @@
  "key": "eudocimus-ruber",
  "name": "Eudocimus ruber",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:12.284Z",
+ "fetchedAt": "2026-11-30T04:07:27.888Z",
+ "gbifAt": "2026-11-30T04:07:27.888Z",
  "names": {
   "da": "Rød Ibis",
   "en": "Scarlet Ibis",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3750,
-  "observations": 4577
+  "observations": 4636
  },
  "photos": {
   "male": [
@@ -57,26 +58,16 @@
     "date": "2026-05-17"
    },
    {
-    "id": 54337146,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/54337146/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/54337146/large.jpg",
-    "attribution": "(c) Grupo Monitoreo Biodiversidad SDA, Bogotá D.C., Colombia, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/34519532",
-    "place": "PEDH Juan Amarillo; Chucua de los curíes",
-    "date": "2019-10-09"
+    "id": 686194950,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/686194950/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/686194950/large.jpg",
+    "attribution": "(c) wam973, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/375363890",
+    "place": "85 Av. Jean Michotte, Remire-Montjoly 97354, Guyane française",
+    "date": "2026-06-25"
    }
   ],
-  "hero": {
-   "id": 236792213,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/236792213/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/236792213/large.jpg",
-   "attribution": "(c) Dick Daniels, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/236792213",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 97719849,
@@ -148,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 97719849,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/97719849/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/97719849/large.jpeg",
+   "attribution": "(c) Gustavo Gonsioroski, some rights reserved (CC BY-NC), uploaded by Gustavo Gonsioroski",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/97719849",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229204,
@@ -167,15 +168,15 @@
    1,
    0
   ],
-  "worldTotal": 33435,
+  "worldTotal": 33449,
   "topCountries": [
    {
     "code": "CO",
-    "count": 11474
+    "count": 11476
    },
    {
     "code": "BR",
-    "count": 5226
+    "count": 5231
    },
    {
     "code": "VE",
@@ -199,7 +200,7 @@
    },
    {
     "code": "GF",
-    "count": 1229
+    "count": 1234
    },
    {
     "code": "NL",
@@ -253,13 +254,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Threskiornithidae",
   "familyKey": 5288,
   "familyDa": "Ibiser & skestorke",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:24:06.987Z"
+ }
 }

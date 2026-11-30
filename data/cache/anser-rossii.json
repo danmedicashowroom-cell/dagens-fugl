@@ -2,7 +2,8 @@
  "key": "anser-rossii",
  "name": "Anser rossii",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:48:09.674Z",
+ "fetchedAt": "2026-11-30T04:11:05.572Z",
+ "gbifAt": "2026-11-30T04:11:05.572Z",
  "names": {
   "da": "Dværgsnegås",
   "en": "Ross's goose",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 558427,
-  "observations": 7795
+  "observations": 7846
  },
  "photos": {
   "male": [
@@ -67,16 +68,6 @@
     "date": "2020-10-14"
    }
   ],
-  "hero": {
-   "id": 2716452,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2716452/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2716452/large.jpg",
-   "attribution": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/2716452",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 2716452,
@@ -158,7 +149,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 2716452,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2716452/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2716452/large.jpg",
+   "attribution": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/2716452",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2498161,
@@ -177,15 +178,15 @@
    100,
    1
   ],
-  "worldTotal": 198610,
+  "worldTotal": 198614,
   "topCountries": [
    {
     "code": "US",
-    "count": 171197
+    "count": 171198
    },
    {
     "code": "CA",
-    "count": 17313
+    "count": 17315
    },
    {
     "code": "NL",
@@ -197,7 +198,7 @@
    },
    {
     "code": "SE",
-    "count": 1136
+    "count": 1137
    },
    {
     "code": "MX",
@@ -263,13 +264,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anatidae",
   "familyKey": 2986,
   "familyDa": "Andefugle",
   "order": "Anseriformes"
- },
- "gbifAt": "2026-11-28T03:56:44.173Z"
+ }
 }

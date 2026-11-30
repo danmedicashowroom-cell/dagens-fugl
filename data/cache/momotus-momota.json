@@ -2,7 +2,8 @@
  "key": "momotus-momota",
  "name": "Momotus momota",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:43.846Z",
+ "fetchedAt": "2026-11-30T04:08:00.581Z",
+ "gbifAt": "2026-11-30T04:08:00.581Z",
  "names": {
   "da": "Rubinmotmot",
   "en": "Blue-crowned Motmot",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 204447,
-  "observations": 1461
+  "observations": 1480
  },
  "photos": {
   "male": [
@@ -77,16 +78,6 @@
     "date": "2021-11-28"
    }
   ],
-  "hero": {
-   "id": 475620583,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/475620583/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/475620583/large.jpg",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/475620583",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 475620583,
@@ -158,7 +149,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 475620583,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/475620583/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/475620583/large.jpg",
+   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/475620583",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2475290,
@@ -177,15 +178,15 @@
    0,
    0
   ],
-  "worldTotal": 52062,
+  "worldTotal": 52065,
   "topCountries": [
    {
     "code": "BR",
-    "count": 18159
+    "count": 18162
    },
    {
     "code": "CO",
-    "count": 14214
+    "count": 14213
    },
    {
     "code": "PE",
@@ -197,7 +198,7 @@
    },
    {
     "code": "BO",
-    "count": 2596
+    "count": 2597
    },
    {
     "code": "AR",
@@ -279,13 +280,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Momotidae",
   "familyKey": 5255,
   "familyDa": null,
   "order": "Coraciiformes"
- },
- "gbifAt": "2026-11-25T22:24:11.389Z"
+ }
 }

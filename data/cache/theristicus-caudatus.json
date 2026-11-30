@@ -2,7 +2,8 @@
  "key": "theristicus-caudatus",
  "name": "Theristicus caudatus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:16.175Z",
+ "fetchedAt": "2026-11-30T04:09:23.485Z",
+ "gbifAt": "2026-11-30T04:09:23.485Z",
  "names": {
   "da": "Brunnakket Ibis",
   "en": "Buff-necked Ibis",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3766,
-  "observations": 7564
+  "observations": 7650
  },
  "photos": {
   "male": [
@@ -78,16 +79,6 @@
     "date": "2015-10-13"
    },
    {
-    "id": 529817494,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/529817494/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/529817494/large.jpg",
-    "attribution": "(c) rudnitski, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/294353911",
-    "place": "Rua Santa Cruz, Áurea, RS, BR",
-    "date": "2025-06-21"
-   },
-   {
     "id": 608366169,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/608366169/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/608366169/large.jpg",
@@ -96,19 +87,39 @@
     "source": "https://www.inaturalist.org/observations/334940979",
     "place": "Getúlio Vargas, RS, 99900-000, Brasil",
     "date": "2019-01-05"
+   },
+   {
+    "id": 606014691,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/606014691/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/606014691/large.jpg",
+    "attribution": "(c) Miguel A. Paixão, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/333789975",
+    "place": "Jardim - MS, 79240-000, Brasil",
+    "date": "2026-01-01"
    }
   ],
-  "hero": {
-   "id": 9867600,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/9867600/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/9867600/large.jpg",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/9867600",
-   "place": null,
-   "date": null
-  },
   "curated": [
+   {
+    "id": 145008568,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/145008568/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/145008568/large.jpg",
+    "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/145008568",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 218867631,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/218867631/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/218867631/large.jpeg",
+    "attribution": "(c) Conrado Pável de Oliveira, some rights reserved (CC BY), uploaded by Conrado Pável de Oliveira",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/218867631",
+    "place": null,
+    "date": null
+   },
    {
     "id": 9867600,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/9867600/medium.jpg",
@@ -116,16 +127,6 @@
     "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/9867600",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 455601156,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/455601156/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/455601156/large.jpeg",
-    "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/455601156",
     "place": null,
     "date": null
    },
@@ -160,16 +161,6 @@
     "date": null
    },
    {
-    "id": 1105567,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1105567/medium.JPG",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1105567/large.JPG",
-    "attribution": "(c) Victor Ros, some rights reserved (CC BY-NC), uploaded by Victor Ros",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/1105567",
-    "place": null,
-    "date": null
-   },
-   {
     "id": 150799636,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/150799636/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/150799636/large.jpg",
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 145008568,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/145008568/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/145008568/large.jpg",
+   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/145008568",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480790,
@@ -198,11 +199,11 @@
    0,
    0
   ],
-  "worldTotal": 127717,
+  "worldTotal": 127747,
   "topCountries": [
    {
     "code": "BR",
-    "count": 75359
+    "count": 75392
    },
    {
     "code": "CO",
@@ -210,7 +211,7 @@
    },
    {
     "code": "AR",
-    "count": 12197
+    "count": 12194
    },
    {
     "code": "BO",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Threskiornithidae",
   "familyKey": 5288,
   "familyDa": "Ibiser & skestorke",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:24:22.560Z"
+ }
 }

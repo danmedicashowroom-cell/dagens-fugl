@@ -2,7 +2,8 @@
  "key": "tangara-seledon",
  "name": "Tangara seledon",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:05.025Z",
+ "fetchedAt": "2026-11-30T04:08:20.604Z",
+ "gbifAt": "2026-11-30T04:08:20.604Z",
  "names": {
   "da": "Trefarvet Tangar",
   "en": "Green-headed Tanager",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9557,
-  "observations": 3661
+  "observations": 3695
  },
  "photos": {
   "male": [
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 608046974,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/608046974/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/608046974/large.jpg",
-    "attribution": "(c) Coragyps atratus, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/334787727",
-    "place": "Estados, Indaial - SC, 89130-000, Brasil",
-    "date": "2026-01-14"
-   },
-   {
     "id": 256111953,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/256111953/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/256111953/large.jpg",
@@ -116,19 +107,29 @@
     "source": "https://www.inaturalist.org/observations/35825487",
     "place": "Cachoeiras de Macacu - State of Rio de Janeiro, 28680-000, Brazil",
     "date": "2006-11-20"
+   },
+   {
+    "id": 64637182,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/64637182/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/64637182/large.jpeg",
+    "attribution": "(c) Mark Dennis, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/40775325",
+    "place": "Sera Dos Tucanos Lodge Cachoeiras de Macacu - State of Rio de Janeiro, 28680-000, Brazil",
+    "date": "2006-11-19"
    }
   ],
+  "curated": [],
   "hero": {
-   "id": 366557,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/366557/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/366557/large.jpg",
-   "attribution": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/366557",
-   "place": null,
-   "date": null
-  },
-  "curated": []
+   "id": 391333080,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/391333080/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/391333080/large.jpg",
+   "attribution": "(c) Ísis Meri Medri, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/observations/221000780",
+   "place": "Hotel Guarakessaba, Guaraqueçaba - PR, Brasil",
+   "date": "2024-05-24"
+  }
  },
  "gbif": {
   "key": 2488104,
@@ -147,15 +148,15 @@
    0,
    0
   ],
-  "worldTotal": 55567,
+  "worldTotal": 55591,
   "topCountries": [
    {
     "code": "BR",
-    "count": 52274
+    "count": 52293
    },
    {
     "code": "AR",
-    "count": 3016
+    "count": 3020
    },
    {
     "code": "PY",
@@ -245,13 +246,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Thraupidae",
   "familyKey": 9352,
   "familyDa": "Tangarer",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:24:13.317Z"
+ }
 }

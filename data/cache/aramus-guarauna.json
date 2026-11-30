@@ -2,7 +2,8 @@
  "key": "aramus-guarauna",
  "name": "Aramus guarauna",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:24:23.393Z",
+ "fetchedAt": "2026-11-30T04:06:38.066Z",
+ "gbifAt": "2026-11-30T04:06:38.066Z",
  "names": {
   "da": "Riksetrane",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 7,
-  "observations": 31001
+  "observations": 31223
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2023-10-17"
    }
   ],
-  "hero": {
-   "id": 161521395,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/161521395/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/161521395/large.jpg",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC), uploaded by David Monroy R",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/161521395",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 161521395,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 161521395,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/161521395/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/161521395/large.jpg",
+   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC), uploaded by David Monroy R",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/161521395",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2474337,
@@ -228,35 +229,35 @@
    0,
    0
   ],
-  "worldTotal": 507745,
+  "worldTotal": 507870,
   "topCountries": [
    {
     "code": "US",
-    "count": 329472
+    "count": 329548
    },
    {
     "code": "AR",
-    "count": 38950
+    "count": 38962
    },
    {
     "code": "BR",
-    "count": 34354
+    "count": 34366
    },
    {
     "code": "MX",
-    "count": 15343
+    "count": 15359
    },
    {
     "code": "CO",
-    "count": 15173
+    "count": 15174
    },
    {
     "code": "BZ",
-    "count": 12637
+    "count": 12640
    },
    {
     "code": "CR",
-    "count": 8714
+    "count": 8715
    },
    {
     "code": "EC",
@@ -264,7 +265,7 @@
    },
    {
     "code": "PY",
-    "count": 5626
+    "count": 5629
    },
    {
     "code": "PE",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Aramidae",
   "familyKey": 7514,
   "familyDa": null,
   "order": "Gruiformes"
- },
- "gbifAt": "2026-11-25T22:23:59.822Z"
+ }
 }

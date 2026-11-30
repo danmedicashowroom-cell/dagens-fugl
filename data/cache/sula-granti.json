@@ -2,7 +2,8 @@
  "key": "sula-granti",
  "name": "Sula granti",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:28:23.678Z",
+ "fetchedAt": "2026-11-30T04:10:32.571Z",
+ "gbifAt": "2026-11-30T04:10:32.571Z",
  "names": {
   "da": "Nazcasule",
   "en": "Nazca Booby",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 56768,
-  "observations": 3893
+  "observations": 3915
  },
  "photos": {
   "male": [
@@ -87,16 +88,6 @@
     "date": "2022-02-25"
    }
   ],
-  "hero": {
-   "id": 207520865,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/207520865/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/207520865/large.jpg",
-   "attribution": "(c) mnwild, some rights reserved (CC BY-NC), uploaded by mnwild",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/207520865",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 207520865,
@@ -178,7 +169,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 207520865,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/207520865/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/207520865/large.jpg",
+   "attribution": "(c) mnwild, some rights reserved (CC BY-NC), uploaded by mnwild",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/207520865",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480971,
@@ -197,11 +198,11 @@
    0,
    0
   ],
-  "worldTotal": 22936,
+  "worldTotal": 22942,
   "topCountries": [
    {
     "code": "EC",
-    "count": 18570
+    "count": 18572
    },
    {
     "code": "US",
@@ -209,7 +210,7 @@
    },
    {
     "code": "MX",
-    "count": 771
+    "count": 775
    },
    {
     "code": "CR",
@@ -299,13 +300,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Sulidae",
   "familyKey": 9351,
   "familyDa": "Suler",
   "order": "Suliformes"
- },
- "gbifAt": "2026-11-25T22:24:31.204Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "galbula-ruficauda",
  "name": "Galbula ruficauda",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:31.943Z",
+ "fetchedAt": "2026-11-30T04:09:39.412Z",
+ "gbifAt": "2026-11-30T04:09:39.412Z",
  "names": {
   "da": "Rødhalet jacamar",
   "en": "Rufous-tailed Jacamar",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1468,
-  "observations": 7146
+  "observations": 7208
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2026-08-21"
    }
   ],
-  "hero": {
-   "id": 456313837,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/456313837/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/456313837/large.jpg",
-   "attribution": "(c) eric gofreed, some rights reserved (CC BY-NC), uploaded by eric gofreed",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/456313837",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 456313837,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 456313837,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/456313837/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/456313837/large.jpg",
+   "attribution": "(c) eric gofreed, some rights reserved (CC BY-NC), uploaded by eric gofreed",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/456313837",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228236,
@@ -178,15 +179,15 @@
    0,
    0
   ],
-  "worldTotal": 155224,
+  "worldTotal": 155244,
   "topCountries": [
    {
     "code": "BR",
-    "count": 43409
+    "count": 43422
    },
    {
     "code": "CR",
-    "count": 36803
+    "count": 36806
    },
    {
     "code": "CO",
@@ -194,7 +195,7 @@
    },
    {
     "code": "VE",
-    "count": 13974
+    "count": 13975
    },
    {
     "code": "BZ",
@@ -214,7 +215,7 @@
    },
    {
     "code": "MX",
-    "count": 2525
+    "count": 2526
    },
    {
     "code": "EC",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Galbulidae",
   "familyKey": 5244,
   "familyDa": "Glansfugle",
   "order": "Piciformes"
- },
- "gbifAt": "2026-11-25T22:24:24.152Z"
+ }
 }

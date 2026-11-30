@@ -2,7 +2,8 @@
  "key": "spheniscus-mendiculus",
  "name": "Spheniscus mendiculus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:28:07.058Z",
+ "fetchedAt": "2026-11-30T04:10:14.035Z",
+ "gbifAt": "2026-11-30T04:10:14.035Z",
  "names": {
   "da": "Galapagospingvin",
   "en": "Galápagos Penguin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3815,
-  "observations": 2457
+  "observations": 2480
  },
  "photos": {
   "male": [],
@@ -88,16 +89,6 @@
     "date": "2026-01-20"
    }
   ],
-  "hero": {
-   "id": 120636083,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/120636083/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/120636083/large.jpeg",
-   "attribution": "(c) William Hull, some rights reserved (CC BY-NC), uploaded by William Hull",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/120636083",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 120636083,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 120636083,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/120636083/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/120636083/large.jpeg",
+   "attribution": "(c) William Hull, some rights reserved (CC BY-NC), uploaded by William Hull",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/120636083",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229383,
@@ -188,11 +189,11 @@
    0,
    0
   ],
-  "worldTotal": 9943,
+  "worldTotal": 9953,
   "topCountries": [
    {
     "code": "EC",
-    "count": 9896
+    "count": 9906
    },
    {
     "code": "US",
@@ -250,13 +251,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Spheniscidae",
   "familyKey": 5284,
   "familyDa": "Pingvin",
   "order": "Sphenisciformes"
- },
- "gbifAt": "2026-11-25T22:24:29.783Z"
+ }
 }

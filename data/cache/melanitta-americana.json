@@ -2,7 +2,8 @@
  "key": "melanitta-americana",
  "name": "Melanitta americana",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:48:20.090Z",
+ "fetchedAt": "2026-11-30T04:11:16.478Z",
+ "gbifAt": "2026-11-30T04:11:16.478Z",
  "names": {
   "da": "Amerikansk Sortand",
   "en": "Black Scoter",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 144220,
-  "observations": 10316
+  "observations": 10464
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 176007124,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176007124/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176007124/large.jpg",
-    "attribution": "(c) dhjones4, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/104967264",
-    "place": "North Atlantic Ocean, NC, US",
-    "date": "2022-01-15"
-   },
-   {
     "id": 472158396,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/472158396/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/472158396/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/170728813",
     "place": "Cape May, NJ 08204, USA",
     "date": "2023-07-02"
+   },
+   {
+    "id": 186461259,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/186461259/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/186461259/large.jpeg",
+    "attribution": "(c) Sian Bryson, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/110526239",
+    "place": "Halifax, NS, Canada",
+    "date": "2022-04-05"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-03-15"
    }
   ],
-  "hero": {
-   "id": 29388209,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29388209/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29388209/large.jpg",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/29388209",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 29388209,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 29388209,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/29388209/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29388209/large.jpg",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/29388209",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2498250,
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anatidae",
   "familyKey": 2986,
   "familyDa": "Andefugle",
   "order": "Anseriformes"
- },
- "gbifAt": "2026-11-28T03:56:45.391Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "anhinga-anhinga",
  "name": "Anhinga anhinga",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:24:29.120Z",
+ "fetchedAt": "2026-11-30T04:06:43.311Z",
+ "gbifAt": "2026-11-30T04:06:43.311Z",
  "names": {
   "da": "Amerikansk Slangehalsfugl",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 5063,
-  "observations": 71255
+  "observations": 71811
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 366381973,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/366381973/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/366381973/large.jpg",
-    "attribution": "(c) Paula Seeger, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/207150824",
-    "place": "Provincia de Puntarenas, Garabito, Costa Rica",
-    "date": "2024-03-05"
-   },
-   {
     "id": 10701303,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/10701303/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/10701303/large.jpeg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/64876547",
     "place": "Parque Estadual Fontes do Ipiranga",
     "date": "2020-11-14"
+   },
+   {
+    "id": 477396501,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/477396501/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/477396501/large.jpeg",
+    "attribution": "(c) Matt, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/265751339",
+    "place": "Coral Springs",
+    "date": "2025-03-17"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-03-14"
    }
   ],
-  "hero": {
-   "id": 195512943,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/195512943/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/195512943/large.jpg",
-   "attribution": "(c) Shiva Shenoy, some rights reserved (CC BY), uploaded by Shiva Shenoy",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/195512943",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 195512943,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 195512943,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/195512943/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/195512943/large.jpg",
+   "attribution": "(c) Shiva Shenoy, some rights reserved (CC BY), uploaded by Shiva Shenoy",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/195512943",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2482082,
@@ -228,27 +229,27 @@
    0,
    0
   ],
-  "worldTotal": 1424376,
+  "worldTotal": 1424692,
   "topCountries": [
    {
     "code": "US",
-    "count": 1240145
+    "count": 1240409
    },
    {
     "code": "CR",
-    "count": 42735
+    "count": 42746
    },
    {
     "code": "MX",
-    "count": 32286
+    "count": 32312
    },
    {
     "code": "BR",
-    "count": 29593
+    "count": 29599
    },
    {
     "code": "PA",
-    "count": 11630
+    "count": 11634
    },
    {
     "code": "BZ",
@@ -256,7 +257,7 @@
    },
    {
     "code": "CO",
-    "count": 10650
+    "count": 10648
    },
    {
     "code": "EC",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anhingidae",
   "familyKey": 2989,
   "familyDa": "Slangehalsfugle",
   "order": "Suliformes"
- },
- "gbifAt": "2026-11-25T22:24:00.520Z"
+ }
 }

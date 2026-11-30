@@ -2,7 +2,8 @@
  "key": "caracara-plancus",
  "name": "Caracara plancus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:39.915Z",
+ "fetchedAt": "2026-11-30T04:08:51.551Z",
+ "gbifAt": "2026-11-30T04:08:51.551Z",
  "names": {
   "da": "Caracara",
   "en": "Crested Caracara",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4715,
-  "observations": 69791
+  "observations": 70410
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2024-06-05"
    }
   ],
-  "hero": {
-   "id": 344678876,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/large.jpeg",
-   "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY), uploaded by Juan Cruzado Cortés",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/344678876",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 344678876,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 344678876,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/large.jpeg",
+   "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY), uploaded by Juan Cruzado Cortés",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/344678876",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480989,
@@ -218,39 +219,39 @@
    0,
    0
   ],
-  "worldTotal": 1194496,
+  "worldTotal": 1194697,
   "topCountries": [
    {
     "code": "US",
-    "count": 423733
+    "count": 423780
    },
    {
     "code": "AR",
-    "count": 206102
+    "count": 206136
    },
    {
     "code": "BR",
-    "count": 187866
+    "count": 187915
    },
    {
     "code": "CR",
-    "count": 85508
+    "count": 85517
    },
    {
     "code": "MX",
-    "count": 72446
+    "count": 72476
    },
    {
     "code": "CO",
-    "count": 55005
+    "count": 55007
    },
    {
     "code": "CL",
-    "count": 35547
+    "count": 35556
    },
    {
     "code": "UY",
-    "count": 19416
+    "count": 19418
    },
    {
     "code": "VE",
@@ -258,15 +259,15 @@
    },
    {
     "code": "PA",
-    "count": 15010
+    "count": 15012
    },
    {
     "code": "PY",
-    "count": 10125
+    "count": 10127
    },
    {
     "code": "BO",
-    "count": 8655
+    "count": 8658
    }
   ]
  },
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Falconidae",
   "familyKey": 5240,
   "familyDa": "Falke",
   "order": "Falconiformes"
- },
- "gbifAt": "2026-11-25T22:24:18.665Z"
+ }
 }

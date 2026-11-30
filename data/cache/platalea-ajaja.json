@@ -2,7 +2,8 @@
  "key": "platalea-ajaja",
  "name": "Platalea ajaja",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:17.827Z",
+ "fetchedAt": "2026-11-30T04:07:34.001Z",
+ "gbifAt": "2026-11-30T04:07:34.001Z",
  "names": {
   "da": "Rosaskestork",
   "en": "Roseate Spoonbill",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 62529,
-  "observations": 42142
+  "observations": 42466
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2026-11-14"
    },
    {
-    "id": 1423636,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1423636/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1423636/large.jpg",
-    "attribution": "(c) delafuente, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/1132323",
-    "place": "Soto la Marina, MX-TM, MX",
-    "date": "2014-12-13"
-   },
-   {
     "id": 1485144,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1485144/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1485144/large.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/1176832",
     "place": "Jaumave, MX-TM, MX",
     "date": "2015-01-13"
+   },
+   {
+    "id": 1423636,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1423636/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1423636/large.jpg",
+    "attribution": "(c) delafuente, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/1132323",
+    "place": "Soto la Marina, MX-TM, MX",
+    "date": "2014-12-13"
    }
   ],
   "female": [
@@ -66,24 +67,24 @@
     "date": "2022-01-13"
    },
    {
-    "id": 488568756,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/488568756/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/488568756/large.jpg",
-    "attribution": "(c) Abraham A. Gómez Landero, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/271617743",
-    "place": "Celestún, Yuc., México",
-    "date": "2025-04-19"
+    "id": 615803818,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/615803818/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/615803818/large.jpg",
+    "attribution": "(c) sparkypetunia, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/338600641",
+    "place": "Orlando Wetlands",
+    "date": "2026-02-14"
    },
    {
-    "id": 339622482,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/339622482/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/339622482/large.jpeg",
-    "attribution": "(c) aargon, some rights reserved (CC BY-NC)",
+    "id": 1392003,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1392003/medium.JPG",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1392003/large.JPG",
+    "attribution": "(c) Annie Almeyda, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/193339290",
-    "place": "Garabito, CR-PU, CR",
-    "date": "2023-12-07"
+    "source": "https://www.inaturalist.org/observations/1107201",
+    "place": "Seybaplaya, Campeche, México",
+    "date": "2014-12-02"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2021-08-07"
    }
   ],
-  "hero": {
-   "id": 2069153,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2069153/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2069153/large.jpg",
-   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/2069153",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 2069153,
@@ -136,26 +127,6 @@
     "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
     "license": "cc-by",
     "source": "https://www.inaturalist.org/photos/2069153",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 13492423,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13492423/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13492423/large.jpg",
-    "attribution": "(c) Instituto Últimos Refúgios, some rights reserved (CC BY-NC), uploaded by Instituto Últimos Refúgios",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/13492423",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 61657283,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/61657283/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/61657283/large.jpeg",
-    "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY), uploaded by Sam Kieschnick",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/photos/61657283",
     "place": null,
     "date": null
    },
@@ -170,6 +141,16 @@
     "date": null
    },
    {
+    "id": 74052613,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/74052613/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/74052613/large.jpg",
+    "attribution": "(c) uzun, some rights reserved (CC BY-NC), uploaded by uzun",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/74052613",
+    "place": null,
+    "date": null
+   },
+   {
     "id": 211360600,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/211360600/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/211360600/large.jpg",
@@ -178,8 +159,28 @@
     "source": "https://www.inaturalist.org/photos/211360600",
     "place": null,
     "date": null
+   },
+   {
+    "id": 13492423,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13492423/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13492423/large.jpg",
+    "attribution": "(c) Instituto Últimos Refúgios, some rights reserved (CC BY-NC), uploaded by Instituto Últimos Refúgios",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/13492423",
+    "place": null,
+    "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 2069153,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2069153/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2069153/large.jpg",
+   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/2069153",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480803,
@@ -198,31 +199,31 @@
    0,
    2
   ],
-  "worldTotal": 680054,
+  "worldTotal": 680182,
   "topCountries": [
    {
     "code": "US",
-    "count": 537811
+    "count": 537904
    },
    {
     "code": "MX",
-    "count": 26575
+    "count": 26592
    },
    {
     "code": "CR",
-    "count": 24527
+    "count": 24533
    },
    {
     "code": "BR",
-    "count": 19607
+    "count": 19610
    },
    {
     "code": "AR",
-    "count": 18607
+    "count": 18600
    },
    {
     "code": "CO",
-    "count": 12239
+    "count": 12242
    },
    {
     "code": "BZ",
@@ -230,7 +231,7 @@
    },
    {
     "code": "EC",
-    "count": 5680
+    "count": 5682
    },
    {
     "code": "CU",
@@ -242,7 +243,7 @@
    },
    {
     "code": "PE",
-    "count": 3040
+    "count": 3041
    },
    {
     "code": "VE",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Threskiornithidae",
   "familyKey": 5288,
   "familyDa": "Ibiser & skestorke",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:24:07.480Z"
+ }
 }

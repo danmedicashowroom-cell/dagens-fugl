@@ -2,7 +2,8 @@
  "key": "ramphocelus-carbo",
  "name": "Ramphocelus carbo",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:11.136Z",
+ "fetchedAt": "2026-11-30T04:08:25.702Z",
+ "gbifAt": "2026-11-30T04:08:25.702Z",
  "names": {
   "da": "Sølvnæbbet Fløjlstangar",
   "en": "Silver-beaked Tanager",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 10056,
-  "observations": 5681
+  "observations": 5726
  },
  "photos": {
   "male": [
-   {
-    "id": 114358486,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/114358486/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114358486/large.jpeg",
-    "attribution": "(c) Esteban Poveda, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/70356134",
-    "place": "Rio Negro, Ecuador",
-    "date": "2021-02-28"
-   },
    {
     "id": 111048059,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/111048059/medium.jpeg",
@@ -42,6 +33,16 @@
     "source": "https://www.inaturalist.org/observations/68561073",
     "place": "Rio Negro, Ecuador",
     "date": "2021-01-24"
+   },
+   {
+    "id": 114358486,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/114358486/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114358486/large.jpeg",
+    "attribution": "(c) Esteban Poveda, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/70356134",
+    "place": "Rio Negro, Ecuador",
+    "date": "2021-02-28"
    },
    {
     "id": 51407148,
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 418673195,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/418673195/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/418673195/large.jpeg",
-    "attribution": "no rights reserved",
-    "license": "cc0",
-    "source": "https://www.inaturalist.org/observations/235417619",
-    "place": "Vuelta a los Cerros, Inírida, Guainía, CO",
-    "date": "2024-08-12"
-   },
-   {
     "id": 298892516,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/298892516/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/298892516/large.jpg",
@@ -106,6 +97,16 @@
     "source": "https://www.inaturalist.org/observations/172195306",
     "place": "Parauapebas, PA, BR",
     "date": "2023-07-03"
+   },
+   {
+    "id": 418673195,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/418673195/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/418673195/large.jpeg",
+    "attribution": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/235417619",
+    "place": "Vuelta a los Cerros, Inírida, Guainía, CO",
+    "date": "2024-08-12"
    },
    {
     "id": 583078271,
@@ -118,16 +119,6 @@
     "date": "2025-10-14"
    }
   ],
-  "hero": {
-   "id": 57574978,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/57574978/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/57574978/large.jpg",
-   "attribution": "(c) ierpabirding2019, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/57574978",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 57574978,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 57574978,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/57574978/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/57574978/large.jpg",
+   "attribution": "(c) ierpabirding2019, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/57574978",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2488442,
@@ -228,31 +229,31 @@
    0,
    0
   ],
-  "worldTotal": 205659,
+  "worldTotal": 205675,
   "topCountries": [
    {
     "code": "BR",
-    "count": 49815
+    "count": 49817
    },
    {
     "code": "CO",
-    "count": 43103
+    "count": 43105
    },
    {
     "code": "PE",
-    "count": 40297
+    "count": 40299
    },
    {
     "code": "EC",
-    "count": 27915
+    "count": 27917
    },
    {
     "code": "VE",
-    "count": 14732
+    "count": 14733
    },
    {
     "code": "TT",
-    "count": 9341
+    "count": 9344
    },
    {
     "code": "BO",
@@ -260,7 +261,7 @@
    },
    {
     "code": "GF",
-    "count": 4571
+    "count": 4575
    },
    {
     "code": "SR",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Thraupidae",
   "familyKey": 9352,
   "familyDa": "Tangarer",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:24:13.813Z"
+ }
 }

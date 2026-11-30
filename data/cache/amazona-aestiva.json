@@ -2,7 +2,8 @@
  "key": "amazona-aestiva",
  "name": "Amazona aestiva",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:21.785Z",
+ "fetchedAt": "2026-11-30T04:08:35.936Z",
+ "gbifAt": "2026-11-30T04:08:35.936Z",
  "names": {
   "da": "Blåpandet Amazone",
   "en": "Blue-fronted Parrot",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 18978,
-  "observations": 4591
+  "observations": 4635
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 436786993,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/436786993/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/436786993/large.jpeg",
-    "attribution": "(c) Rafael Silva, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/244831600",
-    "place": "São Paulo, BR",
-    "date": "2024-09-29"
-   },
-   {
     "id": 716722722,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/716722722/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/716722722/large.jpg",
@@ -98,16 +89,6 @@
     "date": "2017-05-16"
    }
   ],
-  "hero": {
-   "id": 751910048,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/751910048/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/751910048/large.jpg",
-   "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/751910048",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 751910048,
@@ -169,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 751910048,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/751910048/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/751910048/large.jpg",
+   "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/751910048",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2479662,
@@ -188,15 +179,15 @@
    0,
    0
   ],
-  "worldTotal": 85350,
+  "worldTotal": 85377,
   "topCountries": [
    {
     "code": "BR",
-    "count": 63553
+    "count": 63569
    },
    {
     "code": "AR",
-    "count": 11656
+    "count": 11665
    },
    {
     "code": "PY",
@@ -204,7 +195,7 @@
    },
    {
     "code": "BO",
-    "count": 3379
+    "count": 3381
    },
    {
     "code": "US",
@@ -290,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Psittacidae",
   "familyKey": 9340,
   "familyDa": "Kakaduer & papegøjer",
   "order": "Psittaciformes"
- },
- "gbifAt": "2026-11-25T22:24:15.094Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "guira-guira",
  "name": "Guira guira",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:00.003Z",
+ "fetchedAt": "2026-11-30T04:09:08.674Z",
+ "gbifAt": "2026-11-30T04:09:08.674Z",
  "names": {
   "da": "Guira",
   "en": "Guira Cuckoo",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1979,
-  "observations": 12274
+  "observations": 12386
  },
  "photos": {
   "male": [
@@ -67,36 +68,26 @@
     "date": "2024-03-01"
    },
    {
-    "id": 401865484,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/401865484/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/401865484/large.jpeg",
-    "attribution": "(c) maurrro, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/226581970",
-    "place": "15200 Las Toscas, Departamento de Canelones, Uruguay",
-    "date": "2024-03-14"
+    "id": 497758255,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/497758255/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/497758255/large.jpeg",
+    "attribution": "(c) Raquel Mondino, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/277205390",
+    "place": "Ñuflo de Chávez, Bolivia",
+    "date": "2025-04-26"
    },
    {
-    "id": 363347234,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/363347234/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/363347234/large.jpeg",
-    "attribution": "(c) Yby Naturalista, some rights reserved (CC BY-NC)",
+    "id": 542697639,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/542697639/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/542697639/large.jpg",
+    "attribution": "(c) amandapmarcon, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/205456256",
-    "place": "YBY Natureza Condomínio Reserva",
-    "date": "2024-04-04"
+    "source": "https://www.inaturalist.org/observations/301174362",
+    "place": "Ipiranga do Sul, RS, 99925-000, Brasil",
+    "date": "2016-01-01"
    }
   ],
-  "hero": {
-   "id": 244127713,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/244127713/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/244127713/large.jpeg",
-   "attribution": "(c) Andrés Pautasso, some rights reserved (CC BY-NC), uploaded by Andrés Pautasso",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/244127713",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 244127713,
@@ -178,7 +169,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 244127713,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/244127713/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/244127713/large.jpeg",
+   "attribution": "(c) Andrés Pautasso, some rights reserved (CC BY-NC), uploaded by Andrés Pautasso",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/244127713",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2496462,
@@ -197,19 +198,19 @@
    0,
    0
   ],
-  "worldTotal": 216833,
+  "worldTotal": 216892,
   "topCountries": [
    {
     "code": "BR",
-    "count": 97700
+    "count": 97740
    },
    {
     "code": "AR",
-    "count": 89638
+    "count": 89655
    },
    {
     "code": "UY",
-    "count": 11639
+    "count": 11640
    },
    {
     "code": "PY",
@@ -217,7 +218,7 @@
    },
    {
     "code": "BO",
-    "count": 7218
+    "count": 7219
    },
    {
     "code": "DE",
@@ -299,13 +300,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cuculidae",
   "familyKey": 9309,
   "familyDa": "Gøge",
   "order": "Cuculiformes"
- },
- "gbifAt": "2026-11-25T22:24:20.386Z"
+ }
 }

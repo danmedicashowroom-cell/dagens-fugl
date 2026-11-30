@@ -2,7 +2,8 @@
  "key": "turdus-rufiventris",
  "name": "Turdus rufiventris",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:48.295Z",
+ "fetchedAt": "2026-11-30T04:09:55.030Z",
+ "gbifAt": "2026-11-30T04:09:55.030Z",
  "names": {
   "da": "Orangegumpet Drossel",
   "en": "Rufous-bellied Thrush",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12738,
-  "observations": 19046
+  "observations": 19469
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2026-08-29"
    },
    {
-    "id": 663214761,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/663214761/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/663214761/large.jpg",
-    "attribution": "(c) Alini Guinzelli, some rights reserved (CC BY-NC)",
+    "id": 769147601,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/769147601/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/769147601/large.jpg",
+    "attribution": "(c) Rafael Rigues, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/363328694",
-    "place": "Passos Maia - SC, 89687-000, Brasil",
-    "date": "2026-05-19"
+    "source": "https://www.inaturalist.org/observations/417539458",
+    "place": "Vila Chane, Piraquara - PR, Brasil",
+    "date": "2026-11-28"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2021-10-22"
    }
   ],
-  "hero": {
-   "id": 1507197,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507197/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507197/large.jpg",
-   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/1507197",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 1507197,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 1507197,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507197/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507197/large.jpg",
+   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/1507197",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2490718,
@@ -218,19 +219,19 @@
    0,
    0
   ],
-  "worldTotal": 473966,
+  "worldTotal": 474060,
   "topCountries": [
    {
     "code": "BR",
-    "count": 266385
+    "count": 266455
    },
    {
     "code": "AR",
-    "count": 169447
+    "count": 169466
    },
    {
     "code": "UY",
-    "count": 27233
+    "count": 27237
    },
    {
     "code": "PY",
@@ -238,7 +239,7 @@
    },
    {
     "code": "BO",
-    "count": 2743
+    "count": 2744
    },
    {
     "code": "PE",
@@ -312,13 +313,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Turdidae",
   "familyKey": 5290,
   "familyDa": "Drosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:24:27.824Z"
+ }
 }

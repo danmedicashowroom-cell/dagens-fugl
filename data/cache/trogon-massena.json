@@ -2,7 +2,8 @@
  "key": "trogon-massena",
  "name": "Trogon massena",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:48.600Z",
+ "fetchedAt": "2026-11-30T04:08:05.209Z",
+ "gbifAt": "2026-11-30T04:08:05.209Z",
  "names": {
   "da": "Orangenæbbet Trogon",
   "en": "Slaty-tailed Trogon",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 20733,
-  "observations": 4637
+  "observations": 4681
  },
  "photos": {
   "male": [
-   {
-    "id": 650895590,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/650895590/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/650895590/large.jpg",
-    "attribution": "(c) Cornelio Chablé, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/356905317",
-    "place": "Tikal, Guatemala",
-    "date": "2026-04-26"
-   },
    {
     "id": 372818110,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/372818110/medium.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/48385890",
     "place": "Catemaco, Ver., México",
     "date": "2018-12-26"
+   },
+   {
+    "id": 432377179,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/432377179/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/432377179/large.jpeg",
+    "attribution": "(c) Derek Spencer, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/242535116",
+    "place": "Ancón, Panamá Province, Panama",
+    "date": "2023-03-17"
    }
   ],
   "female": [
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 40304728,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/40304728/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/40304728/large.jpeg",
-    "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/25982847",
-    "place": "Nuquí, Chocó, Colombia",
-    "date": "2019-05-02"
-   },
-   {
     "id": 608703594,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/608703594/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/608703594/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/29129993",
     "place": "Provincia de Panamá, , Provincia de Panamá, PA",
     "date": "2019-07-17"
+   },
+   {
+    "id": 534194235,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/534194235/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/534194235/large.jpg",
+    "attribution": "(c) calaca66, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/296659443",
+    "place": "WXPV+6JC, Limón, Costa Rica",
+    "date": "2025-07-06"
    }
   ],
-  "hero": {
-   "id": 468749046,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/468749046/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/468749046/large.jpg",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/468749046",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 468749046,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 468749046,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/468749046/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/468749046/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/468749046",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2496643,
@@ -198,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 99091,
+  "worldTotal": 99100,
   "topCountries": [
    {
     "code": "CR",
-    "count": 49467
+    "count": 49471
    },
    {
     "code": "PA",
-    "count": 22342
+    "count": 22347
    },
    {
     "code": "BZ",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Trogonidae",
   "familyKey": 9356,
   "familyDa": "Trogoner",
   "order": "Trogoniformes"
- },
- "gbifAt": "2026-11-25T22:24:11.815Z"
+ }
 }

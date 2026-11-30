@@ -2,7 +2,8 @@
  "key": "steatornis-caripensis",
  "name": "Steatornis caripensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:24:50.603Z",
+ "fetchedAt": "2026-11-30T04:07:05.268Z",
+ "gbifAt": "2026-11-30T04:07:05.268Z",
  "names": {
   "da": "Fedtfugl",
   "en": "Oilbird",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 19727,
-  "observations": 672
+  "observations": 676
  },
  "photos": {
   "male": [
@@ -32,6 +33,16 @@
     "source": "https://www.inaturalist.org/observations/124300081",
     "place": "Sopo, Sopó, Cundinamarca, Colombia",
     "date": "2008-08-23"
+   },
+   {
+    "id": 765978718,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/765978718/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/765978718/large.jpg",
+    "attribution": "(c) Brisa Mantilla, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/415955838",
+    "place": "Quito, Pichincha",
+    "date": "2026-11-19"
    },
    {
     "id": 490548399,
@@ -77,16 +88,6 @@
     "date": "2020-02-27"
    }
   ],
-  "hero": {
-   "id": 104822451,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822451/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822451/large.jpeg",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/104822451",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 104822451,
@@ -138,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 104822451,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822451/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822451/large.jpeg",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/104822451",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2497150,
@@ -157,11 +168,11 @@
    0,
    0
   ],
-  "worldTotal": 10587,
+  "worldTotal": 10584,
   "topCountries": [
    {
     "code": "CO",
-    "count": 5395
+    "count": 5396
    },
    {
     "code": "EC",
@@ -259,13 +270,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Steatornithidae",
   "familyKey": 9346,
   "familyDa": null,
   "order": "Steatornithiformes"
- },
- "gbifAt": "2026-11-25T22:24:02.649Z"
+ }
 }

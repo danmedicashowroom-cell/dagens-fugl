@@ -2,11 +2,12 @@
  "key": "milvago-chimachima",
  "name": "Milvago chimachima",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:47.997Z",
+ "fetchedAt": "2026-11-30T04:08:58.459Z",
+ "gbifAt": "2026-11-30T04:08:58.459Z",
  "names": {
   "da": "Lys caracara",
   "en": "Yellow-headed Caracara",
-  "accepted": "Milvago chimachima"
+  "accepted": "Daptrius chimachima"
  },
  "wikidata": {
   "id": "Q28484"
@@ -18,33 +19,134 @@
   "url": "https://da.wikipedia.org/wiki/Lys_caracara"
  },
  "inat": {
-  "id": 4726,
-  "observations": 0
+  "id": 1432779,
+  "observations": 22609
  },
  "photos": {
-  "male": [],
-  "female": [],
-  "juvenile": [],
-  "adult": [],
-  "general": [],
-  "hero": {
-   "id": 181323504,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/181323504/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181323504/large.jpeg",
-   "attribution": "(c) David Ángel-Vasco, some rights reserved (CC BY-NC), uploaded by David Ángel-Vasco",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/181323504",
-   "place": null,
-   "date": null
-  },
+  "male": [
+   {
+    "id": 147090628,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/147090628/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/147090628/large.jpeg",
+    "attribution": "(c) Rodrigo Paiva Lázaro, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/89097562",
+    "place": "Jardim Barbacena, Cotia - SP, Brasil",
+    "date": "2018-06-30"
+   },
+   {
+    "id": 298228395,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/298228395/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/298228395/large.jpg",
+    "attribution": "(c) Vitor C. Dias Gonçalves, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/171840013",
+    "place": "Rua Gonçalves Dias, Vila Velha, ES, BR",
+    "date": "2023-07-08"
+   },
+   {
+    "id": 329987128,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/329987128/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/329987128/large.jpeg",
+    "attribution": "(c) Lucas Mantelo Cruz, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/188524050",
+    "place": "Marialva - PR, 86990-000, Brasil",
+    "date": "2023-10-22"
+   }
+  ],
+  "female": [
+   {
+    "id": 115191918,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/115191918/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/115191918/large.jpg",
+    "attribution": "(c) Néri Andrades, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/70815518",
+    "place": "Osório, RS, 95520-000, Brasil",
+    "date": "2021-03-07"
+   },
+   {
+    "id": 166266428,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/166266428/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/166266428/large.jpeg",
+    "attribution": "(c) Sofía González, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/99705221",
+    "place": "Piriapolis, Departamento de Maldonado, Uruguay",
+    "date": "2021-10-25"
+   },
+   {
+    "id": 310226014,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/310226014/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/310226014/large.jpg",
+    "attribution": "(c) Vitor C. Dias Gonçalves, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/178294268",
+    "place": "Rua Gonçalves Dias, Vila Velha, ES, BR",
+    "date": "2023-08-08"
+   }
+  ],
+  "juvenile": [
+   {
+    "id": 388366604,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/388366604/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/388366604/large.jpeg",
+    "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/219416309",
+    "place": "Parque Ecológico, Campinas - SP, Brasil",
+    "date": "2024-05-30"
+   },
+   {
+    "id": 218860704,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/218860704/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/218860704/large.jpg",
+    "attribution": "(c) Roberto De Oliveira Silva, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/128829766",
+    "place": "Domingos Martins - ES, 29260-000, Brasil",
+    "date": "2014-07-19"
+   },
+   {
+    "id": 274097116,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/274097116/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/274097116/large.jpg",
+    "attribution": "(c) Denis Pavlenko, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/158613163",
+    "place": "Dibulla, La Guajira, Colombia",
+    "date": "2014-11-12"
+   }
+  ],
   "curated": [
    {
-    "id": 181323504,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/181323504/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181323504/large.jpeg",
-    "attribution": "(c) David Ángel-Vasco, some rights reserved (CC BY-NC), uploaded by David Ángel-Vasco",
+    "id": 677390581,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/677390581/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/677390581/large.jpg",
+    "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/181323504",
+    "source": "https://www.inaturalist.org/photos/677390581",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 677386102,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/677386102/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/677386102/large.jpg",
+    "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/677386102",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 268881866,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/268881866/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/268881866/large.jpg",
+    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/268881866",
     "place": null,
     "date": null
    },
@@ -59,16 +161,36 @@
     "date": null
    },
    {
-    "id": 31972291,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/31972291/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31972291/large.jpg",
-    "attribution": "(c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham",
+    "id": 382034160,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/382034160/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/382034160/large.jpg",
+    "attribution": "(c) christrent, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/31972291",
+    "source": "https://www.inaturalist.org/photos/382034160",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 534152097,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/534152097/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/534152097/large.jpg",
+    "attribution": "(c) Rodrigo Paiva Lázaro, some rights reserved (CC BY), uploaded by Rodrigo Paiva Lázaro",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/534152097",
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 677390581,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/677390581/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/677390581/large.jpg",
+   "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/677390581",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481066,
@@ -87,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 16644,
+  "worldTotal": 16646,
   "topCountries": [
    {
     "code": "CO",
-    "count": 14558
+    "count": 14560
    },
    {
     "code": "BR",
@@ -139,63 +261,15 @@
    }
   ]
  },
- "sound": {
-  "src": [
-   {
-    "u": "https://xeno-canto.org/817016/download",
-    "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "JAYRSON ARAUJO DE OLIVEIRA",
-  "page": "https://xeno-canto.org/817016",
-  "type": "flight call, song",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/817016/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "JAYRSON ARAUJO DE OLIVEIRA",
-    "page": "https://xeno-canto.org/817016",
-    "type": "flight call, song",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1142182/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Marcos E. Sosa",
-    "page": "https://xeno-canto.org/1142182",
-    "type": "call",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
- },
+ "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Falconidae",
   "familyKey": 5240,
   "familyDa": "Falke",
   "order": "Falconiformes"
- },
- "gbifAt": "2026-11-25T22:24:19.316Z"
+ }
 }

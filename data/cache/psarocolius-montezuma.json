@@ -2,7 +2,8 @@
  "key": "psarocolius-montezuma",
  "name": "Psarocolius montezuma",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:24:09.155Z",
+ "fetchedAt": "2026-11-30T04:06:26.306Z",
+ "gbifAt": "2026-11-30T04:06:26.306Z",
  "names": {
   "da": "Montezuma Oropendola",
   "en": "Montezuma Oropendola",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 68047,
-  "observations": 8773
+  "observations": 8846
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2025-04-19"
    },
    {
-    "id": 119916402,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/119916402/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/119916402/large.jpeg",
-    "attribution": "(c) Carlos García Casanova, some rights reserved (CC BY-NC)",
+    "id": 267614644,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/267614644/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/267614644/large.jpeg",
+    "attribution": "(c) Isaías Caamaño Rodríguez, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/73449796",
-    "place": "Tamuín, S.L.P., México",
-    "date": "2021-04-09"
+    "source": "https://www.inaturalist.org/observations/154857127",
+    "place": "91496 Ver., México",
+    "date": "2016-04-16"
    }
   ],
   "female": [
@@ -88,26 +89,16 @@
     "date": "2022-03-06"
    },
    {
-    "id": 226895793,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/226895793/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/226895793/large.jpeg",
-    "attribution": "(c) Norman Salazar Arguedas, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/133227975",
-    "place": "Finca Catie, Provincia de Cartago, Turrialba, Costa Rica",
-    "date": "2022-06-09"
+    "id": 96766770,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/96766770/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/96766770/large.jpeg",
+    "attribution": "(c) Elizabeth Jiménez, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/60509475",
+    "place": "Las Flores, Las Choapas, Ver., México",
+    "date": "2020-08-30"
    }
   ],
-  "hero": {
-   "id": 253828405,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/253828405/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/253828405/large.jpg",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/253828405",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 253828405,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 253828405,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/253828405/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/253828405/large.jpg",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/253828405",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2484246,
@@ -178,15 +179,15 @@
    0,
    0
   ],
-  "worldTotal": 272050,
+  "worldTotal": 272076,
   "topCountries": [
    {
     "code": "CR",
-    "count": 185132
+    "count": 185145
    },
    {
     "code": "MX",
-    "count": 24722
+    "count": 24730
    },
    {
     "code": "BZ",
@@ -194,7 +195,7 @@
    },
    {
     "code": "HN",
-    "count": 15569
+    "count": 15571
    },
    {
     "code": "NI",
@@ -202,11 +203,11 @@
    },
    {
     "code": "GT",
-    "count": 10139
+    "count": 10141
    },
    {
     "code": "PA",
-    "count": 8411
+    "count": 8412
    },
    {
     "code": "ZZ",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Icteridae",
   "familyKey": 6176,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:23:58.534Z"
+ }
 }

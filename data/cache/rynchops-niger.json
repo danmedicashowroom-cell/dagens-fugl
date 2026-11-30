@@ -2,7 +2,8 @@
  "key": "rynchops-niger",
  "name": "Rynchops niger",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:38.708Z",
+ "fetchedAt": "2026-11-30T04:07:55.954Z",
+ "gbifAt": "2026-11-30T04:07:55.954Z",
  "names": {
   "da": "Amerikansk Saksnæb",
   "en": "Black Skimmer",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4496,
-  "observations": 26227
+  "observations": 26397
  },
  "photos": {
   "male": [
@@ -98,26 +99,16 @@
     "date": "2020-07-25"
    },
    {
-    "id": 603523774,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/603523774/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/603523774/large.jpg",
-    "attribution": "(c) Claudia Jeannette Pérez Estrada, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/332541260",
-    "place": "La Paz, MX-BS, MX",
-    "date": "2025-07-19"
+    "id": 10460971,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/10460971/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/10460971/large.jpeg",
+    "attribution": "(c) Ben Machado, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/7925289",
+    "place": "Miami-Dade County, FL, USA",
+    "date": "2017-09-14"
    }
   ],
-  "hero": {
-   "id": 227666105,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/227666105/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/227666105/large.jpg",
-   "attribution": "(c) Scott, some rights reserved (CC BY-NC), uploaded by Scott",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/227666105",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 227666105,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 227666105,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/227666105/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/227666105/large.jpg",
+   "attribution": "(c) Scott, some rights reserved (CC BY-NC), uploaded by Scott",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/227666105",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481209,
@@ -188,27 +189,27 @@
    0,
    0
   ],
-  "worldTotal": 547767,
+  "worldTotal": 547837,
   "topCountries": [
    {
     "code": "US",
-    "count": 456338
+    "count": 456389
    },
    {
     "code": "CL",
-    "count": 16691
+    "count": 16696
    },
    {
     "code": "BR",
-    "count": 13426
+    "count": 13431
    },
    {
     "code": "PE",
-    "count": 13407
+    "count": 13411
    },
    {
     "code": "MX",
-    "count": 12763
+    "count": 12765
    },
    {
     "code": "CO",
@@ -216,7 +217,7 @@
    },
    {
     "code": "AR",
-    "count": 5538
+    "count": 5540
    },
    {
     "code": "UY",
@@ -224,7 +225,7 @@
    },
    {
     "code": "VE",
-    "count": 2651
+    "count": 2652
    },
    {
     "code": "CR",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-25T22:24:10.651Z"
+ }
 }

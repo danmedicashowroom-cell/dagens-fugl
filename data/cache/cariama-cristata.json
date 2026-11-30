@@ -2,7 +2,8 @@
  "key": "cariama-cristata",
  "name": "Cariama cristata",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:58.925Z",
+ "fetchedAt": "2026-11-30T04:08:15.730Z",
+ "gbifAt": "2026-11-30T04:08:15.730Z",
  "names": {
   "da": "Rødbenet seriema",
   "en": "Red-legged Seriema",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14,
-  "observations": 5039
+  "observations": 5087
  },
  "photos": {
   "male": [
@@ -108,16 +109,6 @@
     "date": "2026-01-08"
    }
   ],
-  "hero": {
-   "id": 467050157,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050157/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050157/large.jpg",
-   "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC), uploaded by Mauricio Silvera",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/467050157",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 467050157,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 467050157,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050157/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050157/large.jpg",
+   "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC), uploaded by Mauricio Silvera",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/467050157",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228133,
@@ -188,11 +189,11 @@
    0,
    0
   ],
-  "worldTotal": 60336,
+  "worldTotal": 60353,
   "topCountries": [
    {
     "code": "BR",
-    "count": 52491
+    "count": 52506
    },
    {
     "code": "AR",
@@ -200,7 +201,7 @@
    },
    {
     "code": "BO",
-    "count": 1242
+    "count": 1244
    },
    {
     "code": "UY",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cariamidae",
   "familyKey": 5226,
   "familyDa": "Rødbenet seriema",
   "order": "Cariamiformes"
- },
- "gbifAt": "2026-11-25T22:24:12.823Z"
+ }
 }

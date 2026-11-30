@@ -2,7 +2,8 @@
  "key": "phoenicopterus-ruber",
  "name": "Phoenicopterus ruber",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:23.214Z",
+ "fetchedAt": "2026-11-30T04:07:39.940Z",
+ "gbifAt": "2026-11-30T04:07:39.940Z",
  "names": {
   "da": "Cariberflamingo",
   "en": "American Flamingo",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4257,
-  "observations": 15692
+  "observations": 15847
  },
  "photos": {
   "male": [
@@ -77,26 +78,16 @@
     "date": "2015-03-05"
    },
    {
-    "id": 208895727,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/208895727/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/208895727/large.jpg",
-    "attribution": "(c) HUMBERTO GONZALEZ VELIZ, some rights reserved (CC BY-NC)",
+    "id": 320065008,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/320065008/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/320065008/large.jpeg",
+    "attribution": "(c) crestedcaracara, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/123317836",
-    "place": "Puerto Peñasco, Son., México",
-    "date": "2022-06-24"
+    "source": "https://www.inaturalist.org/observations/183454160",
+    "place": "Wayne County, TN, USA",
+    "date": "2023-09-05"
    }
   ],
-  "hero": {
-   "id": 108374016,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/108374016/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/108374016/large.jpg",
-   "attribution": "(c) Antonio Robles, some rights reserved (CC BY-NC-SA), uploaded by Antonio Robles",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/108374016",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 258687300,
@@ -158,7 +149,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 258687300,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/258687300/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/258687300/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/258687300",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9691034,
@@ -177,7 +178,7 @@
    0,
    0
   ],
-  "worldTotal": 138077,
+  "worldTotal": 138106,
   "topCountries": [
    {
     "code": "ZA",
@@ -189,23 +190,23 @@
    },
    {
     "code": "US",
-    "count": 17403
+    "count": 17404
    },
    {
     "code": "MX",
-    "count": 15155
+    "count": 15169
    },
    {
     "code": "BQ",
-    "count": 9869
+    "count": 9872
    },
    {
     "code": "EC",
-    "count": 8177
+    "count": 8185
    },
    {
     "code": "CW",
-    "count": 5265
+    "count": 5266
    },
    {
     "code": "CU",
@@ -263,13 +264,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Phoenicopteridae",
   "familyKey": 5269,
   "familyDa": null,
   "order": "Phoenicopteriformes"
- },
- "gbifAt": "2026-11-25T22:24:08.735Z"
+ }
 }

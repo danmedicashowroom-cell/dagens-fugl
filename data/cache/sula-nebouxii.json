@@ -2,7 +2,8 @@
  "key": "sula-nebouxii",
  "name": "Sula nebouxii",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:33.506Z",
+ "fetchedAt": "2026-11-30T04:07:50.817Z",
+ "gbifAt": "2026-11-30T04:07:50.817Z",
  "names": {
   "da": "Blåfodet Sule",
   "en": "Blue-footed Booby",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3786,
-  "observations": 10441
+  "observations": 10588
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2021-11-01"
    },
    {
-    "id": 302600821,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/302600821/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/302600821/large.jpg",
-    "attribution": "(c) Rita Jansen, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/174194563",
-    "place": "Isabela, Parque Nacional Galápagos, EC-GA, EC",
-    "date": "2023-07-21"
+    "id": 108003895,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/108003895/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/108003895/large.jpg",
+    "attribution": "(c) ajott, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/66925640",
+    "place": "Santa Cruz, Ecuador",
+    "date": "2019-12-24"
    }
   ],
   "female": [
@@ -98,16 +99,6 @@
     "date": "2004-07-11"
    },
    {
-    "id": 337184508,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/337184508/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/337184508/large.jpeg",
-    "attribution": "(c) Rita Jansen, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/192115682",
-    "place": "Santa Cruz, Ecuador",
-    "date": "2023-07-24"
-   },
-   {
     "id": 3044588,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3044588/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3044588/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/2703561",
     "place": "Galapagos, Ecuador",
     "date": "2009-04-23"
+   },
+   {
+    "id": 249098840,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/249098840/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/249098840/large.jpg",
+    "attribution": "(c) Elizabeth Axley, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/145055108",
+    "place": "Galápagos Islands, Ecuador",
+    "date": "2008-12-21"
    }
   ],
-  "hero": {
-   "id": 184079683,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/184079683/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184079683/large.jpg",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/184079683",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 184079683,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 184079683,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/184079683/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184079683/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/184079683",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480978,
@@ -228,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 64205,
+  "worldTotal": 64248,
   "topCountries": [
    {
     "code": "EC",
-    "count": 37208
+    "count": 37240
    },
    {
     "code": "MX",
-    "count": 17214
+    "count": 17224
    },
    {
     "code": "PE",
@@ -252,7 +253,7 @@
    },
    {
     "code": "PA",
-    "count": 1612
+    "count": 1613
    },
    {
     "code": "CR",
@@ -314,13 +315,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Sulidae",
   "familyKey": 9351,
   "familyDa": "Suler",
   "order": "Suliformes"
- },
- "gbifAt": "2026-11-25T22:24:09.994Z"
+ }
 }

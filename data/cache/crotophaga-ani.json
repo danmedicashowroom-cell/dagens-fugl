@@ -2,7 +2,8 @@
  "key": "crotophaga-ani",
  "name": "Crotophaga ani",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:53.849Z",
+ "fetchedAt": "2026-11-30T04:09:03.735Z",
+ "gbifAt": "2026-11-30T04:09:03.735Z",
  "names": {
   "da": "Ani",
   "en": "Smooth-billed Ani",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1971,
-  "observations": 18956
+  "observations": 19179
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2020-03-01"
    }
   ],
-  "hero": {
-   "id": 114342665,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/114342665/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114342665/large.jpeg",
-   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/114342665",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 114342665,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 114342665,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/114342665/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114342665/large.jpeg",
+   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/114342665",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2496209,
@@ -198,51 +199,51 @@
    0,
    0
   ],
-  "worldTotal": 573850,
+  "worldTotal": 573922,
   "topCountries": [
    {
     "code": "CO",
-    "count": 146874
+    "count": 146879
    },
    {
     "code": "BR",
-    "count": 137985
+    "count": 138016
    },
    {
     "code": "EC",
-    "count": 46877
+    "count": 46879
    },
    {
     "code": "PA",
-    "count": 26373
+    "count": 26380
    },
    {
     "code": "PR",
-    "count": 26146
+    "count": 26149
    },
    {
     "code": "PE",
-    "count": 24701
+    "count": 24703
    },
    {
     "code": "CU",
-    "count": 20413
+    "count": 20414
    },
    {
     "code": "VE",
-    "count": 19028
+    "count": 19031
    },
    {
     "code": "AR",
-    "count": 18101
+    "count": 18105
    },
    {
     "code": "CR",
-    "count": 14891
+    "count": 14892
    },
    {
     "code": "BS",
-    "count": 13458
+    "count": 13459
    },
    {
     "code": "TT",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cuculidae",
   "familyKey": 9309,
   "familyDa": "Gøge",
   "order": "Cuculiformes"
- },
- "gbifAt": "2026-11-25T22:24:19.876Z"
+ }
 }

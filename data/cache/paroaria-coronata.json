@@ -2,7 +2,8 @@
  "key": "paroaria-coronata",
  "name": "Paroaria coronata",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:15.972Z",
+ "fetchedAt": "2026-11-30T04:08:30.686Z",
+ "gbifAt": "2026-11-30T04:08:30.686Z",
  "names": {
   "da": "Grå Kardinal",
   "en": "Red-crested Cardinal",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 10254,
-  "observations": 21103
+  "observations": 21267
  },
  "photos": {
   "male": [
@@ -44,14 +45,14 @@
     "date": "2019-11-24"
    },
    {
-    "id": 131265271,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/131265271/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/131265271/large.jpeg",
-    "attribution": "(c) Ezequiel Vera, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/80107699",
-    "place": "Puerto Madero, CABA, Argentina",
-    "date": "2021-05-16"
+    "id": 752581920,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/752581920/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/752581920/large.jpg",
+    "attribution": "(c) pikiama, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/409324023",
+    "place": "Chacón (Guaymallén, Mendoza), Rodeo de la Cruz, Mendoza, Argentina",
+    "date": "2026-10-18"
    }
   ],
   "female": [
@@ -76,14 +77,14 @@
     "date": "2021-07-28"
    },
    {
-    "id": 623430023,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/623430023/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/623430023/large.jpg",
-    "attribution": "(c) Derek Fleming, some rights reserved (CC BY-NC)",
+    "id": 73724641,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/73724641/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/73724641/large.jpeg",
+    "attribution": "(c) Gaston Martinez, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/342355087",
-    "place": "885X+2H, Honolulu, HI 96825, USA",
-    "date": "2026-03-10"
+    "source": "https://www.inaturalist.org/observations/46481796",
+    "place": "La Capital, Santa Fe, Argentina",
+    "date": "2020-05-17"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-08-22"
    }
   ],
-  "hero": {
-   "id": 313854459,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/313854459/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/313854459/large.jpg",
-   "attribution": "(c) GUSTAVO PASCUAS, some rights reserved (CC BY-NC), uploaded by GUSTAVO PASCUAS",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/313854459",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 313854459,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 313854459,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/313854459/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/313854459/large.jpg",
+   "attribution": "(c) GUSTAVO PASCUAS, some rights reserved (CC BY-NC), uploaded by GUSTAVO PASCUAS",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/313854459",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492081,
@@ -208,35 +209,35 @@
    2,
    0
   ],
-  "worldTotal": 220893,
+  "worldTotal": 220962,
   "topCountries": [
    {
     "code": "AR",
-    "count": 80443
+    "count": 80473
    },
    {
     "code": "US",
-    "count": 80087
+    "count": 80111
    },
    {
     "code": "UY",
-    "count": 23509
+    "count": 23510
    },
    {
     "code": "BR",
-    "count": 19709
+    "count": 19719
    },
    {
     "code": "PY",
-    "count": 11619
+    "count": 11620
    },
    {
     "code": "BO",
-    "count": 4184
+    "count": 4185
    },
    {
     "code": "PE",
-    "count": 621
+    "count": 622
    },
    {
     "code": "EC",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Thraupidae",
   "familyKey": 9352,
   "familyDa": "Tangarer",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:24:14.473Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "chiroxiphia-caudata",
  "name": "Chiroxiphia caudata",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:37.401Z",
+ "fetchedAt": "2026-11-30T04:09:44.665Z",
+ "gbifAt": "2026-11-30T04:09:44.665Z",
  "names": {
   "da": "Svalehalemanakin",
   "en": "Blue Manakin",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14306,
-  "observations": 2501
+  "observations": 2514
  },
  "photos": {
   "male": [
@@ -56,24 +57,14 @@
   ],
   "female": [
    {
-    "id": 712623853,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/712623853/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/712623853/large.jpg",
-    "attribution": "(c) Elisa Tiberio, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/389066122",
-    "place": "São Tomé Das Letras, MG, BR",
-    "date": "2026-08-07"
-   },
-   {
-    "id": 13339570,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13339570/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13339570/large.jpg",
-    "attribution": "(c) Instituto Últimos Refúgios, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/9745371",
-    "place": "Viana, ES, Brasil",
-    "date": "2016-01-01"
+    "id": 767822517,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/767822517/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/767822517/large.jpg",
+    "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/416883695",
+    "place": "Angra dos Reis - Rio de Janeiro, Brazil",
+    "date": "2025-08-22"
    },
    {
     "id": 311986444,
@@ -84,29 +75,19 @@
     "source": "https://www.inaturalist.org/observations/179238201",
     "place": "Itatiaia - State of Rio de Janeiro, Brazil",
     "date": "2023-07-19"
+   },
+   {
+    "id": 13339570,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/13339570/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13339570/large.jpg",
+    "attribution": "(c) Instituto Últimos Refúgios, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/9745371",
+    "place": "Viana, ES, Brasil",
+    "date": "2016-01-01"
    }
   ],
   "juvenile": [
-   {
-    "id": 94653801,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/94653801/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/94653801/large.jpg",
-    "attribution": "(c) Liu Idárraga Orozco, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/59249009",
-    "place": "Santa Catarina, BR",
-    "date": "2018-08-24"
-   },
-   {
-    "id": 610817185,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/610817185/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/610817185/large.jpg",
-    "attribution": "(c) Jonathan Lorencetti Ehlert, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/336159348",
-    "place": "Ibirama - SC, 89140-000, Brasil",
-    "date": "2026-01-20"
-   },
    {
     "id": 664705449,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/664705449/medium.jpg",
@@ -116,18 +97,28 @@
     "source": "https://www.inaturalist.org/observations/364121085",
     "place": "Patrocínio Paulista - SP, 14415-000, Brasil",
     "date": "2026-05-22"
+   },
+   {
+    "id": 337517906,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/337517906/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/337517906/large.jpeg",
+    "attribution": "(c) Sam Darmstadt, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/192284808",
+    "place": "Iguazú Department, Misiones Province, Argentina",
+    "date": "2023-11-06"
+   },
+   {
+    "id": 135065392,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/135065392/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/135065392/large.jpeg",
+    "attribution": "(c) Carlos Guedes, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/82301737",
+    "place": "Parque Jardim da Serra, Juiz de Fora - MG, 36039-010, Brasil",
+    "date": "2021-06-09"
    }
   ],
-  "hero": {
-   "id": 543496196,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/543496196/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/543496196/large.jpg",
-   "attribution": "(c) drbrachydactyl, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/543496196",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 543496196,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 543496196,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/543496196/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/543496196/large.jpg",
+   "attribution": "(c) drbrachydactyl, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/543496196",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2487775,
@@ -188,11 +189,11 @@
    0,
    0
   ],
-  "worldTotal": 80703,
+  "worldTotal": 80715,
   "topCountries": [
    {
     "code": "BR",
-    "count": 71668
+    "count": 71679
    },
    {
     "code": "AR",
@@ -200,7 +201,7 @@
    },
    {
     "code": "PY",
-    "count": 1731
+    "count": 1732
    },
    {
     "code": "DE",
@@ -274,13 +275,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Pipridae",
   "familyKey": 5270,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:24:24.617Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "brotogeris-jugularis",
  "name": "Brotogeris jugularis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:26:27.713Z",
+ "fetchedAt": "2026-11-30T04:08:40.933Z",
+ "gbifAt": "2026-11-30T04:08:40.933Z",
  "names": {
   "da": "Toviparakit",
   "en": "Orange-chinned Parakeet",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 19211,
-  "observations": 8349
+  "observations": 8451
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2020-12-03"
    },
    {
-    "id": 17997444,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/17997444/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/17997444/large.jpeg",
-    "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/12472491",
-    "place": "Riosucio, Chocó, Colombia",
-    "date": "2018-05-05"
-   },
-   {
     "id": 281796974,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/281796974/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/281796974/large.jpeg",
@@ -52,19 +43,19 @@
     "source": "https://www.inaturalist.org/observations/162954225",
     "place": "San Onofre, Sucre, Colombia",
     "date": "2023-05-21"
+   },
+   {
+    "id": 414801287,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/414801287/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/414801287/large.jpg",
+    "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/233408635",
+    "place": "Costa del Este, Panamá, Provincia de Panamá, Panama",
+    "date": "2024-02-27"
    }
   ],
   "female": [
-   {
-    "id": 350088749,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/350088749/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/350088749/large.jpeg",
-    "attribution": "(c) Iris Isabel Guerra., some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/198607035",
-    "place": "Panamá",
-    "date": "2024-02-06"
-   },
    {
     "id": 651381609,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/651381609/medium.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/56734190",
     "place": "Panama City, Panamá, PA",
     "date": "2020-08-17"
+   },
+   {
+    "id": 109353175,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/109353175/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/109353175/large.jpg",
+    "attribution": "(c) Guillermo J. Fadul R., some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/67650645",
+    "place": "Paseo Del Valle, Panama City, Panama",
+    "date": "2020-12-03"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2022-12-18"
    }
   ],
-  "hero": {
-   "id": 157601516,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/157601516/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/157601516/large.jpg",
-   "attribution": "(c) Alejandro  Bayer Tamayo, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/157601516",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 62818381,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 62818381,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/62818381/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/62818381/large.jpeg",
+   "attribution": "(c) Jeir Ortega Galvan, some rights reserved (CC BY-NC), uploaded by Jeir Ortega Galvan",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/62818381",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2479563,
@@ -178,19 +179,19 @@
    0,
    0
   ],
-  "worldTotal": 367224,
+  "worldTotal": 367242,
   "topCountries": [
    {
     "code": "CR",
-    "count": 156852
+    "count": 156857
    },
    {
     "code": "PA",
-    "count": 81602
+    "count": 81614
    },
    {
     "code": "CO",
-    "count": 68761
+    "count": 68762
    },
    {
     "code": "SV",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Psittacidae",
   "familyKey": 9340,
   "familyDa": "Kakaduer & papegøjer",
   "order": "Psittaciformes"
- },
- "gbifAt": "2026-11-25T22:24:15.521Z"
+ }
 }

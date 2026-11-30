@@ -2,7 +2,8 @@
  "key": "mesembrinibis-cayennensis",
  "name": "Mesembrinibis cayennensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:21.019Z",
+ "fetchedAt": "2026-11-30T04:09:28.927Z",
+ "gbifAt": "2026-11-30T04:09:28.927Z",
  "names": {
   "da": "Grøn Ibis",
   "en": "Green ibis",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3770,
-  "observations": 4297
+  "observations": 4347
  },
  "photos": {
   "male": [
@@ -67,16 +68,6 @@
     "date": "2026-09-28"
    }
   ],
-  "hero": {
-   "id": 739170999,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/739170999/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/739170999/large.jpg",
-   "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/739170999",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 739170999,
@@ -85,6 +76,26 @@
     "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/739170999",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 33005997,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/33005997/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33005997/large.jpg",
+    "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC), uploaded by Ken Chamberlain",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/33005997",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 299902166,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/299902166/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/299902166/large.jpg",
+    "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/299902166",
     "place": null,
     "date": null
    },
@@ -109,22 +120,12 @@
     "date": null
    },
    {
-    "id": 33005997,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/33005997/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33005997/large.jpg",
-    "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC), uploaded by Ken Chamberlain",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/33005997",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 44698534,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/44698534/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/44698534/large.jpg",
-    "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC), uploaded by Carlos Sanchez",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/44698534",
+    "id": 682626804,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/682626804/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/682626804/large.jpg",
+    "attribution": "(c) Donald Davesne, some rights reserved (CC BY), uploaded by Donald Davesne",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/682626804",
     "place": null,
     "date": null
    },
@@ -148,7 +149,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 739170999,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/739170999/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/739170999/large.jpg",
+   "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/739170999",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480808,
@@ -167,23 +178,23 @@
    0,
    0
   ],
-  "worldTotal": 121492,
+  "worldTotal": 121502,
   "topCountries": [
    {
     "code": "BR",
-    "count": 49175
+    "count": 49182
    },
    {
     "code": "CR",
-    "count": 29902
+    "count": 29903
    },
    {
     "code": "CO",
-    "count": 24615
+    "count": 24616
    },
    {
     "code": "PE",
-    "count": 4509
+    "count": 4510
    },
    {
     "code": "PA",
@@ -269,13 +280,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Threskiornithidae",
   "familyKey": 5288,
   "familyDa": "Ibiser & skestorke",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-25T22:24:22.979Z"
+ }
 }

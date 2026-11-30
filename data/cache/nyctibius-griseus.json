@@ -2,7 +2,8 @@
  "key": "nyctibius-griseus",
  "name": "Nyctibius griseus",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:24:45.682Z",
+ "fetchedAt": "2026-11-30T04:07:00.463Z",
+ "gbifAt": "2026-11-30T04:07:00.463Z",
  "names": {
   "da": "Potu",
   "en": "Common Potoo",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 19667,
-  "observations": 5524
+  "observations": 5576
  },
  "photos": {
   "male": [
-   {
-    "id": 331244586,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/331244586/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/331244586/large.jpeg",
-    "attribution": "(c) Nelson gomez, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/189139947",
-    "place": "Guaycará, Provincia de Puntarenas, Corredores, Costa Rica",
-    "date": "2023-10-23"
-   },
    {
     "id": 345751774,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/345751774/medium.jpg",
@@ -56,26 +47,6 @@
   ],
   "female": [
    {
-    "id": 748925159,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/748925159/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/748925159/large.jpg",
-    "attribution": "(c) Jacó Ramos Rodrigues, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/407530100",
-    "place": "Acauã - PI, 64748-000, Brasil",
-    "date": "2025-12-26"
-   },
-   {
-    "id": 665786946,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/665786946/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/665786946/large.jpg",
-    "attribution": "(c) Harold Echavarría Cano, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/364696159",
-    "place": "Medellín, Antioquia, Colombia",
-    "date": "2026-05-23"
-   },
-   {
     "id": 270382893,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/270382893/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/270382893/large.jpeg",
@@ -84,6 +55,16 @@
     "source": "https://www.inaturalist.org/observations/156366438",
     "place": "Chamizal",
     "date": "2009-06-25"
+   },
+   {
+    "id": 472924133,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/472924133/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/472924133/large.jpeg",
+    "attribution": "(c) Adrielly Vieira, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/263265586",
+    "place": "Rondonópolis - MT, Brasil",
+    "date": "2025-02-12"
    }
   ],
   "juvenile": [
@@ -118,16 +99,6 @@
     "date": "2021-12-19"
    }
   ],
-  "hero": {
-   "id": 508102028,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/508102028/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/508102028/large.jpg",
-   "attribution": "(c) Gabriel Delasala, some rights reserved (CC BY-NC), uploaded by Gabriel Delasala",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/508102028",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 508102028,
@@ -189,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 508102028,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/508102028/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/508102028/large.jpg",
+   "attribution": "(c) Gabriel Delasala, some rights reserved (CC BY-NC), uploaded by Gabriel Delasala",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/508102028",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2496811,
@@ -208,7 +189,7 @@
    0,
    0
   ],
-  "worldTotal": 67712,
+  "worldTotal": 67723,
   "topCountries": [
    {
     "code": "CO",
@@ -216,7 +197,7 @@
    },
    {
     "code": "BR",
-    "count": 15085
+    "count": 15089
    },
    {
     "code": "EC",
@@ -228,7 +209,7 @@
    },
    {
     "code": "AR",
-    "count": 4514
+    "count": 4516
    },
    {
     "code": "PE",
@@ -244,11 +225,11 @@
    },
    {
     "code": "PY",
-    "count": 1207
+    "count": 1209
    },
    {
     "code": "BO",
-    "count": 870
+    "count": 872
    },
    {
     "code": "VE",
@@ -310,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Nyctibiidae",
   "familyKey": 9324,
   "familyDa": "Potuer",
   "order": "Nyctibiiformes"
- },
- "gbifAt": "2026-11-25T22:24:02.137Z"
+ }
 }

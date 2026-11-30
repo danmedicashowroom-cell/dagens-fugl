@@ -2,7 +2,8 @@
  "key": "vanellus-chilensis",
  "name": "Vanellus chilensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:05.404Z",
+ "fetchedAt": "2026-11-30T04:09:13.958Z",
+ "gbifAt": "2026-11-30T04:09:13.958Z",
  "names": {
   "da": "Sydvibe",
   "en": "Southern Lapwing",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4867,
-  "observations": 41935
+  "observations": 42296
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2019-03-17"
    },
    {
-    "id": 320463364,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/320463364/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/320463364/large.jpeg",
-    "attribution": "(c) André Júlio Costa, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/183663464",
-    "place": "Avenida Picadilly 150 Nova Lima - Minas Gerais Brasil, Nova Lima - MG, 34018-006, Brasil",
-    "date": "2023-09-17"
-   },
-   {
     "id": 278828289,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/278828289/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/278828289/large.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/161319165",
     "place": "La Tebaida-Armenia, Armenia, Quindío, Colombia",
     "date": "2023-02-27"
+   },
+   {
+    "id": 719246479,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/719246479/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/719246479/large.jpg",
+    "attribution": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/392464692",
+    "place": "Feliz, RS, 95770-000, Brasil",
+    "date": "2026-08-18"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2025-09-24"
    }
   ],
-  "hero": {
-   "id": 366729434,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/366729434/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/366729434/large.jpg",
-   "attribution": "(c) joakosbirdlife, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/366729434",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 366729434,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 366729434,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/366729434/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/366729434/large.jpg",
+   "attribution": "(c) joakosbirdlife, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/366729434",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229146,
@@ -228,43 +229,43 @@
    0,
    0
   ],
-  "worldTotal": 1088314,
+  "worldTotal": 1088498,
   "topCountries": [
    {
     "code": "BR",
-    "count": 270202
+    "count": 270281
    },
    {
     "code": "AR",
-    "count": 249472
+    "count": 249511
    },
    {
     "code": "CL",
-    "count": 192498
+    "count": 192543
    },
    {
     "code": "CO",
-    "count": 177736
+    "count": 177730
    },
    {
     "code": "CR",
-    "count": 39484
+    "count": 39489
    },
    {
     "code": "UY",
-    "count": 38155
+    "count": 38156
    },
    {
     "code": "PA",
-    "count": 36667
+    "count": 36676
    },
    {
     "code": "VE",
-    "count": 22733
+    "count": 22736
    },
    {
     "code": "PY",
-    "count": 14507
+    "count": 14509
    },
    {
     "code": "EC",
@@ -276,7 +277,7 @@
    },
    {
     "code": "TT",
-    "count": 8011
+    "count": 8016
    }
   ]
  },
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Charadriidae",
   "familyKey": 2480210,
   "familyDa": "Brokfugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-25T22:24:21.113Z"
+ }
 }

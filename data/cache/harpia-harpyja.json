@@ -2,7 +2,8 @@
  "key": "harpia-harpyja",
  "name": "Harpia harpyja",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:25:06.684Z",
+ "fetchedAt": "2026-11-30T04:07:21.713Z",
+ "gbifAt": "2026-11-30T04:07:21.713Z",
  "names": {
   "da": "Harpy",
   "en": "Harpy eagle",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 5321,
-  "observations": 1708
+  "observations": 1757
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 154445790,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/154445790/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/154445790/large.jpeg",
-    "attribution": "(c) Sidnei Dantas, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/93205945",
-    "place": "Mato Grosso, BR",
-    "date": "2021-08-31"
-   },
-   {
     "id": 349397189,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/349397189/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/349397189/large.jpeg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/251771091",
     "place": "Meta, CO",
     "date": "2024-07-01"
+   },
+   {
+    "id": 107377489,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/107377489/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/107377489/large.jpeg",
+    "attribution": "(c) Marcio Santos Ferreira, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/66588490",
+    "place": "Espírito Santo, BR",
+    "date": "2017-03-15"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-03-12"
    }
   ],
-  "hero": {
-   "id": 447085421,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/447085421/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/447085421/large.jpeg",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/447085421",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 447085421,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 447085421,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/447085421/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/447085421/large.jpeg",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/447085421",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480516,
@@ -218,19 +219,19 @@
    0,
    0
   ],
-  "worldTotal": 6251,
+  "worldTotal": 6257,
   "topCountries": [
    {
     "code": "BR",
-    "count": 1681
+    "count": 1683
    },
    {
     "code": "PA",
-    "count": 1371
+    "count": 1372
    },
    {
     "code": "EC",
-    "count": 803
+    "count": 804
    },
    {
     "code": "PE",
@@ -238,7 +239,7 @@
    },
    {
     "code": "CO",
-    "count": 501
+    "count": 503
    },
    {
     "code": "GY",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Accipitridae",
   "familyKey": 2877,
   "familyDa": "Glenter, ørne & høge",
   "order": "Accipitriformes"
- },
- "gbifAt": "2026-11-25T22:24:06.484Z"
+ }
 }

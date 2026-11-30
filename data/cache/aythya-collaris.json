@@ -2,7 +2,8 @@
  "key": "aythya-collaris",
  "name": "Aythya collaris",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:48:40.276Z",
+ "fetchedAt": "2026-11-30T04:11:38.987Z",
+ "gbifAt": "2026-11-30T04:11:38.987Z",
  "names": {
   "da": "Halsbåndstroldand",
   "en": "Ring-necked Duck",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 7044,
-  "observations": 77401
+  "observations": 77926
  },
  "photos": {
   "male": [
@@ -108,26 +109,16 @@
     "date": "2024-07-19"
    },
    {
-    "id": 418870665,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/418870665/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/418870665/large.jpeg",
-    "attribution": "(c) Mike Masse, some rights reserved (CC BY-NC)",
+    "id": 250314951,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/250314951/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/250314951/large.jpg",
+    "attribution": "(c) Christopher Rustay, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/235518417",
-    "place": "Larimer County, CO, USA",
-    "date": "2024-08-12"
+    "source": "https://www.inaturalist.org/observations/145698270",
+    "place": "Taos County, NM, USA",
+    "date": "2023-01-01"
    }
   ],
-  "hero": {
-   "id": 352276771,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/352276771/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/352276771/large.jpeg",
-   "attribution": "(c) lonnyholmes, some rights reserved (CC BY-NC), uploaded by lonnyholmes",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/352276771",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 352276771,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 352276771,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/352276771/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/352276771/large.jpeg",
+   "attribution": "(c) lonnyholmes, some rights reserved (CC BY-NC), uploaded by lonnyholmes",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/352276771",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2498264,
@@ -188,7 +189,7 @@
    254,
    288
   ],
-  "worldTotal": 3316167,
+  "worldTotal": 3316237,
   "topCountries": [
    {
     "code": "US",
@@ -212,7 +213,7 @@
    },
    {
     "code": "SE",
-    "count": 6833
+    "count": 6898
    },
    {
     "code": "PT",
@@ -232,7 +233,7 @@
    },
    {
     "code": "NO",
-    "count": 2172
+    "count": 2177
    },
    {
     "code": "BS",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anatidae",
   "familyKey": 2986,
   "familyDa": "Andefugle",
   "order": "Anseriformes"
- },
- "gbifAt": "2026-11-28T03:56:48.440Z"
+ }
 }

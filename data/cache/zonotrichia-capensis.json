@@ -2,7 +2,8 @@
  "key": "zonotrichia-capensis",
  "name": "Zonotrichia capensis",
  "region": "verden",
- "fetchedAt": "2026-11-17T20:27:53.869Z",
+ "fetchedAt": "2026-11-30T04:10:00.664Z",
+ "gbifAt": "2026-11-30T04:10:00.664Z",
  "names": {
   "da": "Morgenværling",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9183,
-  "observations": 48105
+  "observations": 49083
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2020-11-07"
    }
   ],
-  "hero": {
-   "id": 112061150,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/112061150/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/112061150/large.jpeg",
-   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/112061150",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 112061150,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 112061150,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/112061150/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/112061150/large.jpeg",
+   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/112061150",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231103,
@@ -218,55 +219,55 @@
    0,
    0
   ],
-  "worldTotal": 1378457,
+  "worldTotal": 1378620,
   "topCountries": [
    {
     "code": "AR",
-    "count": 278961
+    "count": 279005
    },
    {
     "code": "CO",
-    "count": 254726
+    "count": 254745
    },
    {
     "code": "CL",
-    "count": 213788
+    "count": 213811
    },
    {
     "code": "BR",
-    "count": 169108
+    "count": 169127
    },
    {
     "code": "CR",
-    "count": 142037
+    "count": 142045
    },
    {
     "code": "EC",
-    "count": 92296
+    "count": 92310
    },
    {
     "code": "PE",
-    "count": 88057
+    "count": 88070
    },
    {
     "code": "UY",
-    "count": 38424
+    "count": 38427
    },
    {
     "code": "GT",
-    "count": 31774
+    "count": 31778
    },
    {
     "code": "VE",
-    "count": 15921
+    "count": 15923
    },
    {
     "code": "BO",
-    "count": 14375
+    "count": 14388
    },
    {
     "code": "PA",
-    "count": 11546
+    "count": 11547
    }
   ]
  },
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Passerellidae",
   "familyKey": 9410667,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-25T22:24:28.421Z"
+ }
 }
