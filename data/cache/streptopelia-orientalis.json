@@ -2,7 +2,8 @@
  "key": "streptopelia-orientalis",
  "name": "Streptopelia orientalis",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:49:41.894Z",
+ "fetchedAt": "2026-12-01T10:45:36.656Z",
+ "gbifAt": "2026-12-01T10:45:36.656Z",
  "names": {
   "da": "Østlig Turteldue",
   "en": "Oriental Turtle Dove",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 2927,
-  "observations": 30737
+  "observations": 30923
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 385521332,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/385521332/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/385521332/large.jpg",
-    "attribution": "(c) Zinogre, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/236282129",
-    "place": "正兴翡翠城, 郑州市, 河南省, CN",
-    "date": "2024-05-24"
-   },
-   {
     "id": 393560916,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/393560916/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/393560916/large.jpeg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/45690947",
     "place": "с. Заковряшино Алтайский край, Россия, 658743",
     "date": "2020-05-11"
+   },
+   {
+    "id": 476198366,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/476198366/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/476198366/large.jpeg",
+    "attribution": "(c) 胡正恆(Jackson Hu), some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/265142311",
+    "place": "台灣臺北",
+    "date": "2025-03-12"
    }
   ],
   "juvenile": [
@@ -98,16 +99,6 @@
     "date": "2019-09-09"
    },
    {
-    "id": 712462500,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/712462500/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/712462500/large.jpg",
-    "attribution": "(c) Александр Лисеенко, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/388969718",
-    "place": "Кувандыкский р-н, Оренбургская обл., Россия",
-    "date": "2014-05-16"
-   },
-   {
     "id": 19760577,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/19760577/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/19760577/large.jpeg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/13460705",
     "place": "대한민국 충청남도 서산시 동문1동",
     "date": "2017-09-21"
+   },
+   {
+    "id": 12425690,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/12425690/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/12425690/large.jpg",
+    "attribution": "(c) Alexander Ganse, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/9181452",
+    "place": "대한민국 강원도 횡성군 안흥면",
+    "date": "2017-09-27"
    }
   ],
-  "hero": {
-   "id": 64197228,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/64197228/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/64197228/large.jpg",
-   "attribution": "(c) 戴安國, some rights reserved (CC BY-NC), uploaded by 戴安國",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/64197228",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 64197228,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 64197228,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/64197228/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/64197228/large.jpg",
+   "attribution": "(c) 戴安國, some rights reserved (CC BY-NC), uploaded by 戴安國",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/64197228",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2495681,
@@ -218,19 +219,19 @@
    0,
    1
   ],
-  "worldTotal": 540189,
+  "worldTotal": 540332,
   "topCountries": [
    {
     "code": "TW",
-    "count": 154620
+    "count": 154710
    },
    {
     "code": "JP",
-    "count": 115716
+    "count": 115719
    },
    {
     "code": "KR",
-    "count": 88218
+    "count": 88219
    },
    {
     "code": "IN",
@@ -250,11 +251,11 @@
    },
    {
     "code": "RU",
-    "count": 5860
+    "count": 5859
    },
    {
     "code": "SE",
-    "count": 4982
+    "count": 5023
    },
    {
     "code": "HK",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Columbidae",
   "familyKey": 5233,
   "familyDa": "Duer",
   "order": "Columbiformes"
- },
- "gbifAt": "2026-11-28T03:56:55.551Z"
+ }
 }

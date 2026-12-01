@@ -2,7 +2,8 @@
  "key": "calidris-acuminata",
  "name": "Calidris acuminata",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:35.476Z",
+ "fetchedAt": "2026-12-01T10:47:07.798Z",
+ "gbifAt": "2026-12-01T10:47:07.798Z",
  "names": {
   "da": "Spidshalet ryle",
   "en": "Sharp-tailed Sandpiper",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3844,
-  "observations": 5336
+  "observations": 5380
  },
  "photos": {
   "male": [
@@ -78,16 +79,6 @@
     "date": "2019-10-07"
    }
   ],
-  "hero": {
-   "id": 447383422,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/447383422/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/447383422/large.jpg",
-   "attribution": "(c) Samuel Amaris, some rights reserved (CC BY-NC), uploaded by Samuel Amaris",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/447383422",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 447383422,
@@ -139,7 +130,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 447383422,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/447383422/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/447383422/large.jpg",
+   "attribution": "(c) Samuel Amaris, some rights reserved (CC BY-NC), uploaded by Samuel Amaris",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/447383422",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481769,
@@ -158,7 +159,7 @@
    0,
    0
   ],
-  "worldTotal": 178343,
+  "worldTotal": 178344,
   "topCountries": [
    {
     "code": "AU",
@@ -206,7 +207,7 @@
    },
    {
     "code": "SE",
-    "count": 474
+    "count": 475
    }
   ]
  },
@@ -260,13 +261,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:07.575Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "ichthyaetus-ichthyaetus",
  "name": "Ichthyaetus ichthyaetus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:53:28.070Z",
+ "fetchedAt": "2026-12-01T10:49:09.627Z",
+ "gbifAt": "2026-12-01T10:49:09.627Z",
  "names": {
   "da": "Stor Sorthovedet Måge",
   "en": "Pallas's Gull",
@@ -19,22 +20,11 @@
  },
  "inat": {
   "id": 144521,
-  "observations": 4292
+  "observations": 4326
  },
  "photos": {
   "male": [],
-  "female": [
-   {
-    "id": 653503694,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/653503694/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/653503694/large.jpg",
-    "attribution": "(c) Yaroslav Magazov, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/358245342",
-    "place": "Советский р-н, Челябинск, Челябинская обл., Россия",
-    "date": "2026-05-03"
-   }
-  ],
+  "female": [],
   "juvenile": [
    {
     "id": 114277539,
@@ -57,26 +47,48 @@
     "date": "2024-09-28"
    },
    {
-    "id": 662670585,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/662670585/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/662670585/large.jpg",
-    "attribution": "(c) Ярослав Бурматов, some rights reserved (CC BY-NC)",
+    "id": 456805770,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/456805770/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/456805770/large.jpeg",
+    "attribution": "(c) Dinesh Sharma, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/363081370",
-    "place": "Ишимский р-н, Тюменская обл., Россия",
-    "date": "2026-05-16"
+    "source": "https://www.inaturalist.org/observations/254961650",
+    "place": "Bhimgoda Barrage, Haridwar, Uttarakhand 249401, Indi",
+    "date": "2024-12-12"
    }
   ],
-  "hero": {
-   "id": 3084594,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3084594/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3084594/large.jpg",
-   "attribution": "(c) Ketan Aloni, some rights reserved (CC BY-NC), uploaded by Ketan Aloni",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/3084594",
-   "place": null,
-   "date": null
-  },
+  "adult": [
+   {
+    "id": 210419801,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/210419801/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/210419801/large.jpg",
+    "attribution": "(c) richfisc, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/124161384",
+    "place": "Shemya Island, AK, US",
+    "date": "2019-05-03"
+   },
+   {
+    "id": 339925578,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/339925578/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/339925578/large.jpeg",
+    "attribution": "(c) Gennadiy Okatov, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/193501948",
+    "place": "Ленина, Краснодарский край, Россия, 350037",
+    "date": "2023-12-09"
+   },
+   {
+    "id": 658859290,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/658859290/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/658859290/large.jpg",
+    "attribution": "(c) Антон Лабачоў, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/361042554",
+    "place": "Ульяновск, Ульяновская обл., Россия",
+    "date": "2026-04-29"
+   }
+  ],
   "curated": [
    {
     "id": 3084594,
@@ -138,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 3084594,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3084594/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3084594/large.jpg",
+   "attribution": "(c) Ketan Aloni, some rights reserved (CC BY-NC), uploaded by Ketan Aloni",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/3084594",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 8028588,
@@ -259,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:22.731Z"
+ }
 }

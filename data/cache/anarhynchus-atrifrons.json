@@ -2,7 +2,8 @@
  "key": "anarhynchus-atrifrons",
  "name": "Anarhynchus atrifrons",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:50:40.572Z",
+ "fetchedAt": "2026-12-01T10:46:13.081Z",
+ "gbifAt": "2026-11-28T03:57:02.141Z",
  "names": {
   "da": null,
   "en": "Tibetan Sand Plover",
@@ -11,15 +12,10 @@
  "wikidata": {
   "id": "Q114843683"
  },
- "wiki": {
-  "lang": "en",
-  "title": "Tibetan sand plover",
-  "extract": "The Tibetan sand plover is a small wader in the plover family of birds, breeds in Pamir Mountains, Tian Shan, Tibetan Plateau and south Mongolia, winters in east and south Africa, south, east and southeast Asia.",
-  "url": "https://en.wikipedia.org/wiki/Tibetan_sand_plover"
- },
+ "wiki": null,
  "inat": {
   "id": 1505780,
-  "observations": 5775
+  "observations": 5839
  },
  "photos": {
   "male": [
@@ -98,16 +94,6 @@
     "date": "2021-09-18"
    }
   ],
-  "hero": {
-   "id": 500551435,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/500551435/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/500551435/large.jpeg",
-   "attribution": "(c) Геннадий Дякин, some rights reserved (CC BY-NC), uploaded by Геннадий Дякин",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/500551435",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 500551435,
@@ -169,7 +155,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 500551435,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/500551435/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/500551435/large.jpeg",
+   "attribution": "(c) Геннадий Дякин, some rights reserved (CC BY-NC), uploaded by Геннадий Дякин",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/500551435",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480251,
@@ -242,13 +238,13 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Charadriidae",
   "familyKey": 2480210,
   "familyDa": "Brokfugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:02.141Z"
+ }
 }

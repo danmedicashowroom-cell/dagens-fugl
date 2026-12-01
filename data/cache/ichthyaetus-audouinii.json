@@ -2,7 +2,8 @@
  "key": "ichthyaetus-audouinii",
  "name": "Ichthyaetus audouinii",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:53:33.824Z",
+ "fetchedAt": "2026-12-01T10:49:14.508Z",
+ "gbifAt": "2026-12-01T10:49:14.508Z",
  "names": {
   "da": "Audouinsmåge",
   "en": "Audouin's Gull",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 144522,
-  "observations": 5800
+  "observations": 5857
  },
  "photos": {
   "male": [
@@ -67,16 +68,6 @@
     "date": "2026-08-14"
    }
   ],
-  "hero": {
-   "id": 107270089,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/107270089/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/107270089/large.jpg",
-   "attribution": "(c) Xavier Rufray, some rights reserved (CC BY-NC), uploaded by Xavier Rufray",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/107270089",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 107270089,
@@ -128,7 +119,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 107270089,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/107270089/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/107270089/large.jpg",
+   "attribution": "(c) Xavier Rufray, some rights reserved (CC BY-NC), uploaded by Xavier Rufray",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/107270089",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 7406504,
@@ -249,13 +250,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:23.430Z"
+ }
 }

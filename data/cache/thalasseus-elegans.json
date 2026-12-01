@@ -2,7 +2,8 @@
  "key": "thalasseus-elegans",
  "name": "Thalasseus elegans",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:52:49.635Z",
+ "fetchedAt": "2026-12-01T10:48:30.020Z",
+ "gbifAt": "2026-12-01T10:48:30.020Z",
  "names": {
   "da": "Aztekerterne",
   "en": "Elegant Tern",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 144542,
-  "observations": 10826
+  "observations": 10875
  },
  "photos": {
   "male": [
@@ -88,16 +89,6 @@
     "date": "2024-08-22"
    }
   ],
-  "hero": {
-   "id": 184077990,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/184077990/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184077990/large.jpg",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/184077990",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 184077990,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 184077990,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/184077990/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184077990/large.jpg",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/184077990",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481285,
@@ -274,13 +275,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:17.331Z"
+ }
 }

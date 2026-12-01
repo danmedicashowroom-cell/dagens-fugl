@@ -2,7 +2,8 @@
  "key": "mareca-americana",
  "name": "Mareca americana",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:49:00.404Z",
+ "fetchedAt": "2026-12-01T10:44:21.699Z",
+ "gbifAt": "2026-12-01T10:44:21.699Z",
  "names": {
   "da": "Amerikansk pibeand",
   "en": "American wigeon",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 485176,
-  "observations": 84922
+  "observations": 85684
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2022-07-03"
    }
   ],
-  "hero": {
-   "id": 616731557,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/616731557/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/616731557/large.jpg",
-   "attribution": "(c) silvertop41, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/616731557",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 616731557,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 616731557,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/616731557/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/616731557/large.jpg",
+   "attribution": "(c) silvertop41, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/616731557",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2498155,
@@ -188,15 +189,15 @@
    59,
    68
   ],
-  "worldTotal": 3391052,
+  "worldTotal": 3391088,
   "topCountries": [
    {
     "code": "US",
-    "count": 2610286
+    "count": 2610293
    },
    {
     "code": "CA",
-    "count": 730416
+    "count": 730418
    },
    {
     "code": "MX",
@@ -204,7 +205,7 @@
    },
    {
     "code": "SE",
-    "count": 6507
+    "count": 6530
    },
    {
     "code": "NL",
@@ -228,7 +229,7 @@
    },
    {
     "code": "NO",
-    "count": 1723
+    "count": 1726
    },
    {
     "code": "DK",
@@ -290,13 +291,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Anatidae",
   "familyKey": 2986,
   "familyDa": "Andefugle",
   "order": "Anseriformes"
- },
- "gbifAt": "2026-11-28T03:56:51.025Z"
+ }
 }

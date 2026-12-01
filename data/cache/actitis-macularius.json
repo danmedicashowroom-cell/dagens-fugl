@@ -2,7 +2,8 @@
  "key": "actitis-macularius",
  "name": "Actitis macularius",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:14.244Z",
+ "fetchedAt": "2026-12-01T10:46:45.451Z",
+ "gbifAt": "2026-12-01T10:46:45.451Z",
  "names": {
   "da": "Plettet mudderklire",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 72458,
-  "observations": 91954
+  "observations": 92449
  },
  "photos": {
   "male": [
@@ -88,6 +89,26 @@
   ],
   "juvenile": [
    {
+    "id": 124131260,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/124131260/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/124131260/large.jpg",
+    "attribution": "(c) Tom Clenche, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/75863099",
+    "place": "Division No. 7, NL, Canada",
+    "date": "2018-07-25"
+   },
+   {
+    "id": 708709644,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/708709644/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/708709644/large.jpg",
+    "attribution": "(c) Yusuf Jassim, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/387051607",
+    "place": "Chicago, IL, USA",
+    "date": "2026-06-26"
+   },
+   {
     "id": 543712667,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/543712667/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/543712667/large.jpg",
@@ -96,38 +117,8 @@
     "source": "https://www.inaturalist.org/observations/301718377",
     "place": "Pierce County, WA, USA",
     "date": "2025-07-26"
-   },
-   {
-    "id": 148805151,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/148805151/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/148805151/large.jpeg",
-    "attribution": "(c) Sean Cozart, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/90067846",
-    "place": "Baker County, OR, USA",
-    "date": "2021-08-01"
-   },
-   {
-    "id": 711219845,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/711219845/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/711219845/large.jpg",
-    "attribution": "(c) alexanderachillesll, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/388337610",
-    "place": "Wickiup Reservoir",
-    "date": "2026-08-01"
    }
   ],
-  "hero": {
-   "id": 46532647,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/large.jpg",
-   "attribution": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/46532647",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 46532647,
@@ -146,6 +137,16 @@
     "attribution": "(c) Blake Ross, some rights reserved (CC BY), uploaded by Blake Ross",
     "license": "cc-by",
     "source": "https://www.inaturalist.org/photos/198183635",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 634294040,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/634294040/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/634294040/large.jpg",
+    "attribution": "(c) Fabrizio Migliore, some rights reserved (CC BY-NC), uploaded by Fabrizio Migliore",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/634294040",
     "place": null,
     "date": null
    },
@@ -188,8 +189,28 @@
     "source": "https://www.inaturalist.org/photos/165676052",
     "place": null,
     "date": null
+   },
+   {
+    "id": 379807136,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/379807136/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/379807136/large.jpg",
+    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/379807136",
+    "place": null,
+    "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 46532647,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/large.jpg",
+   "attribution": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/46532647",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481798,
@@ -310,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:05.244Z"
+ }
 }

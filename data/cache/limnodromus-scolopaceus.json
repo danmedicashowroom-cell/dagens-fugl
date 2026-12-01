@@ -2,7 +2,8 @@
  "key": "limnodromus-scolopaceus",
  "name": "Limnodromus scolopaceus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:08.234Z",
+ "fetchedAt": "2026-12-01T10:46:40.521Z",
+ "gbifAt": "2026-12-01T10:46:40.521Z",
  "names": {
   "da": "Langnæbbet sneppeklire",
   "en": "Long-billed Dowitcher",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3873,
-  "observations": 24120
+  "observations": 24302
  },
  "photos": {
   "male": [],
@@ -67,16 +68,6 @@
     "date": "2024-09-14"
    }
   ],
-  "hero": {
-   "id": 412478087,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/412478087/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/412478087/large.jpeg",
-   "attribution": "(c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/412478087",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 412478087,
@@ -128,7 +119,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 412478087,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/412478087/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/412478087/large.jpeg",
+   "attribution": "(c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/412478087",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481670,
@@ -249,13 +250,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:04.709Z"
+ }
 }

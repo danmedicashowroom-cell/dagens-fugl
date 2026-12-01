@@ -2,7 +2,8 @@
  "key": "uria-lomvia",
  "name": "Uria lomvia",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:52:34.825Z",
+ "fetchedAt": "2026-12-01T10:48:12.475Z",
+ "gbifAt": "2026-12-01T10:48:12.475Z",
  "names": {
   "da": "Polarlomvie",
   "en": "Thick-billed Murre",
@@ -19,22 +20,12 @@
  },
  "inat": {
   "id": 4516,
-  "observations": 3432
+  "observations": 3447
  },
  "photos": {
   "male": [],
   "female": [],
   "juvenile": [
-   {
-    "id": 235586496,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/235586496/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/235586496/large.jpeg",
-    "attribution": "(c) Alex Lin-Moore, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/137893884",
-    "place": "Salisbury, MA, USA",
-    "date": "2017-01-22"
-   },
    {
     "id": 435200665,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/435200665/medium.jpeg",
@@ -54,6 +45,16 @@
     "source": "https://www.inaturalist.org/observations/70775215",
     "place": "Gloucester, MA, USA",
     "date": "2021-03-06"
+   },
+   {
+    "id": 741545385,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/741545385/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/741545385/large.jpg",
+    "attribution": "(c) Carina Gsottbauer, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/403845631",
+    "place": "On the bird cliffs close to the fur seal hide, St Paul, AK, USA",
+    "date": "2026-08-11"
    }
   ],
   "adult": [
@@ -88,16 +89,6 @@
     "date": "2025-08-06"
    }
   ],
-  "hero": {
-   "id": 101335750,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101335750/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101335750/large.jpeg",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/101335750",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 101335750,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 101335750,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101335750/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101335750/large.jpeg",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/101335750",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481339,
@@ -198,7 +199,7 @@
    2,
    9
   ],
-  "worldTotal": 67550,
+  "worldTotal": 67552,
   "topCountries": [
    {
     "code": "US",
@@ -214,7 +215,7 @@
    },
    {
     "code": "NO",
-    "count": 3934
+    "count": 3935
    },
    {
     "code": "IS",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Alcidae",
   "familyKey": 2985,
   "familyDa": "Alkefugl",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:15.309Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "pelecanus-crispus",
  "name": "Pelecanus crispus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:54:42.387Z",
+ "fetchedAt": "2026-12-01T10:50:31.021Z",
+ "gbifAt": "2026-12-01T10:50:31.021Z",
  "names": {
   "da": "Krøltoppet pelikan",
   "en": "Dalmatian Pelican",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4333,
-  "observations": 5652
+  "observations": 5686
  },
  "photos": {
   "male": [
@@ -77,16 +78,6 @@
     "date": "2022-04-29"
    }
   ],
-  "hero": {
-   "id": 466241273,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/466241273/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466241273/large.jpeg",
-   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/466241273",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 466241273,
@@ -168,7 +159,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 466241273,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/466241273/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466241273/large.jpeg",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/466241273",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480353,
@@ -187,7 +188,7 @@
    2,
    0
   ],
-  "worldTotal": 51752,
+  "worldTotal": 51754,
   "topCountries": [
    {
     "code": "GR",
@@ -223,7 +224,7 @@
    },
    {
     "code": "SE",
-    "count": 1173
+    "count": 1175
    },
    {
     "code": "IR",
@@ -273,13 +274,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Pelecanidae",
   "familyKey": 9329,
   "familyDa": "Pelikaner",
   "order": "Pelecaniformes"
- },
- "gbifAt": "2026-11-28T03:57:32.336Z"
+ }
 }

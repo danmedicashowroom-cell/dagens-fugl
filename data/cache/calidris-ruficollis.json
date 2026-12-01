@@ -2,7 +2,8 @@
  "key": "calidris-ruficollis",
  "name": "Calidris ruficollis",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:48.515Z",
+ "fetchedAt": "2026-12-01T10:47:22.137Z",
+ "gbifAt": "2026-12-01T10:47:22.137Z",
  "names": {
   "da": "Rødhalset ryle",
   "en": "Red-necked Stint",
@@ -19,22 +20,12 @@
  },
  "inat": {
   "id": 3854,
-  "observations": 9915
+  "observations": 10014
  },
  "photos": {
   "male": [],
   "female": [],
   "juvenile": [
-   {
-    "id": 440061973,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/440061973/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/440061973/large.jpeg",
-    "attribution": "(c) cjp5826, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/246494933",
-    "place": "Taiwan",
-    "date": "2024-10-08"
-   },
    {
     "id": 719762846,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/719762846/medium.jpg",
@@ -44,6 +35,16 @@
     "source": "https://www.inaturalist.org/observations/392731053",
     "place": "Анадырский р-н, Чукотский автономный округ, Россия",
     "date": "2026-07-30"
+   },
+   {
+    "id": 440061973,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/440061973/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/440061973/large.jpeg",
+    "attribution": "(c) cjp5826, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/246494933",
+    "place": "Taiwan",
+    "date": "2024-10-08"
    },
    {
     "id": 255714351,
@@ -68,36 +69,26 @@
     "date": "2024-12-29"
    },
    {
-    "id": 245932506,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/245932506/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/245932506/large.jpeg",
-    "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/143407012",
-    "place": "Jam Jerrup VIC 3984, Australia",
-    "date": "2022-12-01"
+    "id": 198653638,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/198653638/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/198653638/large.jpg",
+    "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/117618522",
+    "place": "Khok Kham, Mueang Samut Sakhon District, Samut Sakhon 74000, Thailand",
+    "date": "2022-05-14"
    },
    {
-    "id": 606357798,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/606357798/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/606357798/large.jpg",
-    "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/333956040",
-    "place": "Rhyll VIC 3923, Australia",
-    "date": "2026-01-08"
+    "id": 368417413,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/368417413/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/368417413/large.jpeg",
+    "attribution": "(c) Eddy Smith, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/208235987",
+    "place": "Snapper Point, Aldinga Beach SA 5173, Australia",
+    "date": "2024-04-20"
    }
   ],
-  "hero": {
-   "id": 209826148,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/209826148/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/209826148/large.jpg",
-   "attribution": "(c) Cameron Eckert, some rights reserved (CC BY-NC), uploaded by Cameron Eckert",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/209826148",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 209826148,
@@ -139,7 +130,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 209826148,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/209826148/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/209826148/large.jpg",
+   "attribution": "(c) Cameron Eckert, some rights reserved (CC BY-NC), uploaded by Cameron Eckert",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/209826148",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481746,
@@ -260,13 +261,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:08.491Z"
+ }
 }

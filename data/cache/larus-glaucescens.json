@@ -2,7 +2,8 @@
  "key": "larus-glaucescens",
  "name": "Larus glaucescens",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:53:49.306Z",
+ "fetchedAt": "2026-12-01T10:49:33.056Z",
+ "gbifAt": "2026-12-01T10:49:33.056Z",
  "names": {
   "da": "Gråvinget Måge",
   "en": "Glaucous-winged Gull",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4399,
-  "observations": 24476
+  "observations": 24631
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2025-09-23"
    }
   ],
-  "hero": {
-   "id": 6533141,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/6533141/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/6533141/large.jpeg",
-   "attribution": "(c) Warren Cronan, some rights reserved (CC BY-NC), uploaded by Warren Cronan",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/6533141",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 6533141,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 6533141,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/6533141/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/6533141/large.jpeg",
+   "attribution": "(c) Warren Cronan, some rights reserved (CC BY-NC), uploaded by Warren Cronan",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/6533141",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481196,
@@ -228,7 +229,7 @@
    13,
    11
   ],
-  "worldTotal": 1455808,
+  "worldTotal": 1455809,
   "topCountries": [
    {
     "code": "US",
@@ -236,7 +237,7 @@
    },
    {
     "code": "CA",
-    "count": 587649
+    "count": 587650
    },
    {
     "code": "JP",
@@ -314,13 +315,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:25.332Z"
+ }
 }

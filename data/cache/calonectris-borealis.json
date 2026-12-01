@@ -2,7 +2,8 @@
  "key": "calonectris-borealis",
  "name": "Calonectris borealis",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:54:01.207Z",
+ "fetchedAt": "2026-12-01T10:49:45.472Z",
+ "gbifAt": "2026-12-01T10:49:45.472Z",
  "names": {
   "da": "Atlantisk Skråpe",
   "en": "Cory's Shearwater",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 320711,
-  "observations": 4194
+  "observations": 4207
  },
  "photos": {
   "male": [
@@ -37,26 +38,6 @@
   "female": [],
   "juvenile": [
    {
-    "id": 281923519,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/281923519/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/281923519/large.jpg",
-    "attribution": "(c) judit_aus, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/163024002",
-    "place": "Salvador - State of Bahia, Brazil",
-    "date": "2023-05-21"
-   },
-   {
-    "id": 585489880,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/585489880/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/585489880/large.jpg",
-    "attribution": "(c) Vítor Jorge, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/323564831",
-    "place": "Funchal (Sé), Portugal",
-    "date": "2025-10-21"
-   },
-   {
     "id": 546008863,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/546008863/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/546008863/large.jpg",
@@ -65,18 +46,18 @@
     "source": "https://www.inaturalist.org/observations/302952890",
     "place": "Portugal",
     "date": "2025-08-01"
+   },
+   {
+    "id": 544386286,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/544386286/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/544386286/large.jpg",
+    "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/302077571",
+    "place": "Ponta Delgada, Azores, Portugal",
+    "date": "2025-07-26"
    }
   ],
-  "hero": {
-   "id": 312408035,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/312408035/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/312408035/large.jpg",
-   "attribution": "(c) Luke Foster, some rights reserved (CC BY-NC), uploaded by Luke Foster",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/312408035",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 312408035,
@@ -138,7 +119,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 312408035,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/312408035/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/312408035/large.jpg",
+   "attribution": "(c) Luke Foster, some rights reserved (CC BY-NC), uploaded by Luke Foster",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/312408035",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 6178228,
@@ -259,13 +250,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Procellariidae",
   "familyKey": 9339,
   "familyDa": "Egentlige Stormfugle",
   "order": "Procellariiformes"
- },
- "gbifAt": "2026-11-28T03:57:26.574Z"
+ }
 }

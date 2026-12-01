@@ -2,7 +2,8 @@
  "key": "phalaropus-tricolor",
  "name": "Phalaropus tricolor",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:19.847Z",
+ "fetchedAt": "2026-12-01T10:46:51.536Z",
+ "gbifAt": "2026-12-01T10:46:51.536Z",
  "names": {
   "da": "Amerikansk svømmesneppe",
   "en": "Wilson's Phalarope",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 144497,
-  "observations": 16827
+  "observations": 16865
  },
  "photos": {
   "male": [
@@ -98,36 +99,26 @@
     "date": "2019-07-23"
    },
    {
-    "id": 569242287,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/569242287/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/569242287/large.jpg",
-    "attribution": "(c) ewransky, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/315126228",
-    "place": "Sanibel, FL, USA",
-    "date": "2025-09-19"
+    "id": 301364471,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/301364471/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/301364471/large.jpeg",
+    "attribution": "(c) Addy, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/173529551",
+    "place": "Red Deer County, AB, Canada",
+    "date": "2023-07-17"
    },
    {
-    "id": 555540429,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/555540429/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/555540429/large.jpg",
-    "attribution": "(c) Sam Darmstadt, some rights reserved (CC BY-NC)",
+    "id": 307095382,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/307095382/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/307095382/large.jpg",
+    "attribution": "(c) stanlilley, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/307955901",
-    "place": "Vergennes, VT, US",
-    "date": "2025-08-14"
+    "source": "https://www.inaturalist.org/observations/176626901",
+    "place": "Isabella County, MI, USA",
+    "date": "2023-08-04"
    }
   ],
-  "hero": {
-   "id": 381136722,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/381136722/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/381136722/large.jpg",
-   "attribution": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/381136722",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 381136722,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 381136722,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/381136722/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/381136722/large.jpg",
+   "attribution": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/381136722",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229389,
@@ -228,7 +229,7 @@
    48,
    0
   ],
-  "worldTotal": 438224,
+  "worldTotal": 438225,
   "topCountries": [
    {
     "code": "US",
@@ -314,13 +315,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:05.688Z"
+ }
 }

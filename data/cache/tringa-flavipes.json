@@ -2,7 +2,8 @@
  "key": "tringa-flavipes",
  "name": "Tringa flavipes",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:24.862Z",
+ "fetchedAt": "2026-12-01T10:46:56.837Z",
+ "gbifAt": "2026-12-01T10:46:56.837Z",
  "names": {
   "da": "Lille gulben",
   "en": "Lesser Yellowlegs",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 3893,
-  "observations": 40789
+  "observations": 40904
  },
  "photos": {
   "male": [
-   {
-    "id": 135193898,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/135193898/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/135193898/large.jpeg",
-    "attribution": "(c) Quinn, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/82376281",
-    "place": "Savary Island, Powell River A, BC, Canada",
-    "date": "2019-08-04"
-   },
    {
     "id": 37876107,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/37876107/medium.jpg",
@@ -77,16 +68,6 @@
     "date": "2022-08-18"
    }
   ],
-  "hero": {
-   "id": 260887463,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260887463/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260887463/large.jpg",
-   "attribution": "(c) Jonathan Irons, some rights reserved (CC BY-NC), uploaded by Jonathan Irons",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/260887463",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 260887463,
@@ -138,7 +119,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 260887463,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/260887463/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260887463/large.jpg",
+   "attribution": "(c) Jonathan Irons, some rights reserved (CC BY-NC), uploaded by Jonathan Irons",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/260887463",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481721,
@@ -157,7 +148,7 @@
    87,
    0
   ],
-  "worldTotal": 1903410,
+  "worldTotal": 1903411,
   "topCountries": [
    {
     "code": "US",
@@ -259,13 +250,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:06.401Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "sula-leucogaster",
  "name": "Sula leucogaster",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:54:24.286Z",
+ "fetchedAt": "2026-12-01T10:50:11.181Z",
+ "gbifAt": "2026-12-01T10:50:11.181Z",
  "names": {
   "da": "Brun Sule",
   "en": "Brown Booby",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 3797,
-  "observations": 10281
+  "observations": 10344
  },
  "photos": {
   "male": [
-   {
-    "id": 203780707,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/203780707/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/203780707/large.jpeg",
-    "attribution": "(c) sscowen, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/120480844",
-    "place": "Parekura Bay, New Zealand",
-    "date": "2021-09-03"
-   },
    {
     "id": 94263914,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/94263914/medium.jpg",
@@ -42,6 +33,16 @@
     "source": "https://www.inaturalist.org/observations/59016394",
     "place": "Christman Rd, Green, OH, US",
     "date": "2020-09-03"
+   },
+   {
+    "id": 194456621,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/194456621/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/194456621/large.jpeg",
+    "attribution": "(c) Glenn Ehrenberg, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/115211108",
+    "place": "Tecomán, MX-CL, MX",
+    "date": "2022-04-23"
    },
    {
     "id": 203780682,
@@ -66,16 +67,6 @@
     "date": "2018-07-07"
    },
    {
-    "id": 482659123,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/482659123/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/482659123/large.jpg",
-    "attribution": "(c) siddiqj, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/268509128",
-    "place": "Pulu Keeling National Park, CC",
-    "date": "2025-04-02"
-   },
-   {
     "id": 8377962,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/8377962/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/8377962/large.jpeg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/6599031",
     "place": "Windham, NH, USA",
     "date": "2017-06-11"
+   },
+   {
+    "id": 724671601,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/724671601/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/724671601/large.jpg",
+    "attribution": "(c) Rafael Gianni-Zurita, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/395232566",
+    "place": "Isla Conejo (punto 2), Archipielago Los Testigos, Dependencias Federales, Mar Caribe, Venezuela",
+    "date": "2026-05-06"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2021-09-09"
    }
   ],
-  "hero": {
-   "id": 211511287,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/211511287/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/211511287/large.jpg",
-   "attribution": "(c) Максим Стефанович, some rights reserved (CC BY-NC), uploaded by Максим Стефанович",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/211511287",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 211511287,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 211511287,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/211511287/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/211511287/large.jpg",
+   "attribution": "(c) Максим Стефанович, some rights reserved (CC BY-NC), uploaded by Максим Стефанович",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/211511287",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480975,
@@ -198,7 +199,7 @@
    90,
    0
   ],
-  "worldTotal": 295196,
+  "worldTotal": 295246,
   "topCountries": [
    {
     "code": "AI",
@@ -229,12 +230,12 @@
     "count": 5459
    },
    {
-    "code": "VI",
-    "count": 4799
+    "code": "TW",
+    "count": 4842
    },
    {
-    "code": "TW",
-    "count": 4792
+    "code": "VI",
+    "count": 4799
    },
    {
     "code": "CO",
@@ -284,13 +285,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Sulidae",
   "familyKey": 9351,
   "familyDa": "Suler",
   "order": "Suliformes"
- },
- "gbifAt": "2026-11-28T03:57:30.928Z"
+ }
 }

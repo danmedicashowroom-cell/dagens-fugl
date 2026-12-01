@@ -2,31 +2,37 @@
  "key": "anarhynchus-leschenaultii",
  "name": "Anarhynchus leschenaultii",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:50:52.831Z",
+ "fetchedAt": "2026-12-01T10:46:25.271Z",
+ "gbifAt": "2026-12-01T10:46:25.271Z",
  "names": {
   "da": "Ørkenpræstekrave",
-  "en": null,
+  "en": "Greater sand plover",
   "accepted": "Anarhynchus leschenaultii"
  },
  "wikidata": {
   "id": "Q137159050"
  },
- "wiki": null,
+ "wiki": {
+  "lang": "en",
+  "title": "Greater sand plover",
+  "extract": "The greater sand plover is a small wader in the plover family of birds. The spelling is often given as \"greater sandplover\" or \"greater sand-plover\", but the official IOC and British Ornithologists' Union spelling is \"Greater Sand Plover\". The specific leschenaultii commemorates the French botanist Jean Baptiste Leschenault de la Tour. Like most other species in the genus Anarhynchus, it was until recently included in the genus Charadrius.",
+  "url": "https://en.wikipedia.org/wiki/Greater_sand_plover"
+ },
  "inat": {
   "id": 1505629,
-  "observations": 4873
+  "observations": 4926
  },
  "photos": {
   "male": [
    {
-    "id": 185453104,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/185453104/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/185453104/large.jpeg",
-    "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
+    "id": 765752042,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/765752042/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/765752042/large.jpg",
+    "attribution": "(c) Сергей Б., some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/109977480",
-    "place": "Tehran Province, Iran",
-    "date": "2022-03-28"
+    "source": "https://www.inaturalist.org/observations/415832850",
+    "place": "6VQM+46G, Алматы 050000, Казахстан",
+    "date": "2026-04-17"
    },
    {
     "id": 760616013,
@@ -39,14 +45,14 @@
     "date": "2018-04-12"
    },
    {
-    "id": 8726166,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/8726166/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/8726166/large.jpeg",
-    "attribution": "(c) Parham Beyhaghi, some rights reserved (CC BY-NC)",
+    "id": 185453104,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/185453104/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/185453104/large.jpeg",
+    "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/6849437",
-    "place": "Qazvin Province, Iran",
-    "date": "2017-06-05"
+    "source": "https://www.inaturalist.org/observations/109977480",
+    "place": "Tehran Province, Iran",
+    "date": "2022-03-28"
    }
   ],
   "female": [
@@ -62,6 +68,16 @@
    }
   ],
   "juvenile": [
+   {
+    "id": 768294236,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/768294236/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/768294236/large.jpg",
+    "attribution": "(c) Hiroki Shudo, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/417115152",
+    "place": "Okinawa, JP",
+    "date": "2026-09-27"
+   },
    {
     "id": 666361889,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/666361889/medium.jpg",
@@ -81,28 +97,8 @@
     "source": "https://www.inaturalist.org/observations/224358064",
     "place": "日本、〒904-2301 沖縄県うるま市与那城照間",
     "date": "2023-08-19"
-   },
-   {
-    "id": 552277614,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/552277614/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/552277614/large.jpg",
-    "attribution": "(c) Mickey Wu, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/306262810",
-    "place": "Taiwan, TW",
-    "date": "2025-08-13"
    }
   ],
-  "hero": {
-   "id": 401359304,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/401359304/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/401359304/large.jpg",
-   "attribution": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/401359304",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 401359304,
@@ -144,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 401359304,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/401359304/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/401359304/large.jpg",
+   "attribution": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/401359304",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480297,
@@ -217,13 +223,13 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Charadriidae",
   "familyKey": 2480210,
   "familyDa": "Brokfugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:03.131Z"
+ }
 }

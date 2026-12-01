@@ -2,7 +2,8 @@
  "key": "calidris-fuscicollis",
  "name": "Calidris fuscicollis",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:52:09.326Z",
+ "fetchedAt": "2026-12-01T10:47:45.532Z",
+ "gbifAt": "2026-12-01T10:47:45.532Z",
  "names": {
   "da": "Hvidrygget ryle",
   "en": "White-rumped Sandpiper",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3866,
-  "observations": 9544
+  "observations": 9587
  },
  "photos": {
   "male": [],
@@ -57,26 +58,16 @@
     "date": "2026-10-06"
    },
    {
-    "id": 238390799,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/238390799/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/238390799/large.jpg",
-    "attribution": "(c) ewransky, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/139384906",
-    "place": "Impound",
-    "date": "2022-10-19"
+    "id": 487581139,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/487581139/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/487581139/large.jpg",
+    "attribution": "(c) David McCorquodale, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/271081983",
+    "place": "Donkin, NS, Canada",
+    "date": "2017-10-21"
    }
   ],
-  "hero": {
-   "id": 137964615,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/137964615/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/137964615/large.jpeg",
-   "attribution": "(c) Hannah Floyd, some rights reserved (CC BY-NC), uploaded by Hannah Floyd",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/137964615",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 137964615,
@@ -118,7 +109,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 137964615,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/137964615/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/137964615/large.jpeg",
+   "attribution": "(c) Hannah Floyd, some rights reserved (CC BY-NC), uploaded by Hannah Floyd",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/137964615",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481756,
@@ -137,7 +138,7 @@
    0,
    0
   ],
-  "worldTotal": 296387,
+  "worldTotal": 296388,
   "topCountries": [
    {
     "code": "US",
@@ -177,7 +178,7 @@
    },
    {
     "code": "SE",
-    "count": 1912
+    "count": 1913
    },
    {
     "code": "FK",
@@ -239,13 +240,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:13.082Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "larus-armenicus",
  "name": "Larus armenicus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:53:44.026Z",
+ "fetchedAt": "2026-12-01T10:49:26.490Z",
+ "gbifAt": "2026-12-01T10:49:26.490Z",
  "names": {
   "da": "Armensk Måge",
   "en": "Armenian Gull",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 144523,
-  "observations": 1810
+  "observations": 1839
  },
  "photos": {
   "male": [
@@ -67,16 +68,6 @@
     "date": "2026-04-26"
    }
   ],
-  "hero": {
-   "id": 211807500,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/211807500/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/211807500/large.jpg",
-   "attribution": "(c) Ilya Burylov, some rights reserved (CC BY-NC), uploaded by Ilya Burylov",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/211807500",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 211807500,
@@ -148,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 211807500,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/211807500/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/211807500/large.jpg",
+   "attribution": "(c) Ilya Burylov, some rights reserved (CC BY-NC), uploaded by Ilya Burylov",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/211807500",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481171,
@@ -167,7 +168,7 @@
    0,
    0
   ],
-  "worldTotal": 99377,
+  "worldTotal": 99378,
   "topCountries": [
    {
     "code": "AM",
@@ -175,7 +176,7 @@
    },
    {
     "code": "IL",
-    "count": 20430
+    "count": 20431
    },
    {
     "code": "TR",
@@ -253,13 +254,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:24.424Z"
+ }
 }

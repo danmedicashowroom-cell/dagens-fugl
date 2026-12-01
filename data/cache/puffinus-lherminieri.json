@@ -2,7 +2,8 @@
  "key": "puffinus-lherminieri",
  "name": "Puffinus lherminieri",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:54:19.368Z",
+ "fetchedAt": "2026-12-01T10:50:05.313Z",
+ "gbifAt": "2026-12-01T10:50:05.313Z",
  "names": {
   "da": "Tropeskråpe",
   "en": "Audubon's Shearwater",
@@ -19,23 +20,13 @@
  },
  "inat": {
   "id": 201450,
-  "observations": 685
+  "observations": 687
  },
  "photos": {
   "male": [],
   "female": [],
   "juvenile": [],
   "adult": [
-   {
-    "id": 196659068,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/196659068/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/196659068/large.jpg",
-    "attribution": "(c) Ingrid Messbauer, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/116499458",
-    "place": "North Atlantic Ocean",
-    "date": "2021-08-07"
-   },
    {
     "id": 292059685,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/292059685/medium.jpg",
@@ -55,6 +46,48 @@
     "source": "https://www.inaturalist.org/observations/182251785",
     "place": null,
     "date": "2023-08-28"
+   },
+   {
+    "id": 614193044,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/614193044/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/614193044/large.jpg",
+    "attribution": "(c) Rafael Gianni-Zurita, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/337814901",
+    "place": "Venezuela",
+    "date": "2026-02-06"
+   }
+  ],
+  "curated": [
+   {
+    "id": 19483224,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/19483224/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/19483224/large.jpg",
+    "attribution": "(c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/19483224",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 734845,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/734845/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/734845/large.jpg",
+    "attribution": "(c) edwardrooks, some rights reserved (CC BY-NC), uploaded by edwardrooks",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/734845",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 136384328,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/136384328/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/136384328/large.jpg",
+    "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC), uploaded by Nick Moore",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/136384328",
+    "place": null,
+    "date": null
    }
   ],
   "hero": {
@@ -66,43 +99,11 @@
    "source": "https://www.inaturalist.org/photos/19483224",
    "place": null,
    "date": null
-  },
-  "curated": [
-   {
-    "id": 19483224,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/19483224/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/19483224/large.jpg",
-    "attribution": "(c) BJ Stacey,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי BJ Stacey",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/19483224",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 734845,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/734845/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/734845/large.jpg",
-    "attribution": "(c) edwardrooks,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי edwardrooks",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/734845",
-    "place": null,
-    "date": null
-   },
-   {
-    "id": 136384328,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/136384328/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/136384328/large.jpg",
-    "attribution": "(c) Nick Moore,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Nick Moore",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/136384328",
-    "place": null,
-    "date": null
-   }
-  ]
+  }
  },
  "gbif": {
   "key": 5229361,
-  "dkTotal": 1,
+  "dkTotal": 2,
   "dkMonths": [
    0,
    0,
@@ -112,12 +113,12 @@
    0,
    0,
    0,
-   1,
+   2,
    0,
    0,
    0
   ],
-  "worldTotal": 26754,
+  "worldTotal": 26758,
   "topCountries": [
    {
     "code": "US",
@@ -149,7 +150,7 @@
    },
    {
     "code": "MQ",
-    "count": 171
+    "count": 173
    },
    {
     "code": "CA",
@@ -219,13 +220,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Procellariidae",
   "familyKey": 9339,
   "familyDa": "Egentlige Stormfugle",
   "order": "Procellariiformes"
- },
- "gbifAt": "2026-11-28T03:57:28.249Z"
+ }
 }

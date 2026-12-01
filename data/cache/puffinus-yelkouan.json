@@ -2,7 +2,8 @@
  "key": "puffinus-yelkouan",
  "name": "Puffinus yelkouan",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:54:12.757Z",
+ "fetchedAt": "2026-12-01T10:49:58.914Z",
+ "gbifAt": "2026-12-01T10:49:58.914Z",
  "names": {
   "da": "Middelhavsskråpe",
   "en": "Yelkouan Shearwater",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4109,
-  "observations": 1391
+  "observations": 1396
  },
  "photos": {
   "male": [],
@@ -48,16 +49,6 @@
     "date": "2022-07-01"
    },
    {
-    "id": 391614118,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/391614118/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/391614118/large.jpg",
-    "attribution": "(c) Yann Geshors, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/221149316",
-    "place": "Valras-Plage, France",
-    "date": "2024-06-07"
-   },
-   {
     "id": 251930888,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/251930888/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/251930888/large.jpg",
@@ -66,18 +57,18 @@
     "source": "https://www.inaturalist.org/observations/146524931",
     "place": "Le Grau-du-Roi, France",
     "date": "2022-12-29"
+   },
+   {
+    "id": 610777156,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/610777156/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/610777156/large.jpg",
+    "attribution": "(c) Sylvain G, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/336141630",
+    "place": "Pyrénées-Orientales, Languedoc-Roussillon, FR",
+    "date": "2026-01-25"
    }
   ],
-  "hero": {
-   "id": 140249969,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/140249969/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/140249969/large.jpeg",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/140249969",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 140249969,
@@ -149,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 140249969,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/140249969/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/140249969/large.jpeg",
+   "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/140249969",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229377,
@@ -270,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Procellariidae",
   "familyKey": 9339,
   "familyDa": "Egentlige Stormfugle",
   "order": "Procellariiformes"
- },
- "gbifAt": "2026-11-28T03:57:27.799Z"
+ }
 }

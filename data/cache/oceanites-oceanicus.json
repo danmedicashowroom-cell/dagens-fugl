@@ -2,7 +2,8 @@
  "key": "oceanites-oceanicus",
  "name": "Oceanites oceanicus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:53:55.913Z",
+ "fetchedAt": "2026-12-01T10:49:39.669Z",
+ "gbifAt": "2026-12-01T10:49:39.669Z",
  "names": {
   "da": "Wilsons Stormsvale",
   "en": "Wilson's Storm Petrel",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4146,
-  "observations": 4392
+  "observations": 4428
  },
  "photos": {
   "male": [],
@@ -47,26 +48,16 @@
     "date": "2026-08-22"
    },
    {
-    "id": 511296972,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/511296972/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/511296972/large.jpg",
-    "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/284503192",
-    "place": "Chatham Islands Territory, 8016, New Zealand",
-    "date": "2024-12-04"
+    "id": 707261722,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/707261722/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/707261722/large.jpg",
+    "attribution": "(c) Noellotherium aliceii, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/386287110",
+    "place": "Barnstable County, MA, USA",
+    "date": "2026-07-27"
    }
   ],
-  "hero": {
-   "id": 145853274,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/145853274/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/145853274/large.jpeg",
-   "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/145853274",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 145853274,
@@ -138,7 +129,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 145853274,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/145853274/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/145853274/large.jpeg",
+   "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/145853274",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229419,
@@ -157,7 +158,7 @@
    0,
    0
   ],
-  "worldTotal": 166054,
+  "worldTotal": 166064,
   "topCountries": [
    {
     "code": "US",
@@ -259,13 +260,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Hydrobatidae",
   "familyKey": 5249,
   "familyDa": "Stormsvaler",
   "order": "Procellariiformes"
- },
- "gbifAt": "2026-11-28T03:57:26.168Z"
+ }
 }

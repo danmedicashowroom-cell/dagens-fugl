@@ -2,7 +2,8 @@
  "key": "calidris-himantopus",
  "name": "Calidris himantopus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:42.115Z",
+ "fetchedAt": "2026-12-01T10:47:14.236Z",
+ "gbifAt": "2026-12-01T10:47:14.236Z",
  "names": {
   "da": "Klireryle",
   "en": "Stilt Sandpiper",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 3850,
-  "observations": 10035
+  "observations": 10069
  },
  "photos": {
   "male": [],
@@ -46,14 +47,14 @@
     "date": "2019-08-23"
    },
    {
-    "id": 420939103,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/420939103/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/420939103/large.jpg",
-    "attribution": "(c) Nick Carter, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/236598595",
-    "place": "Strathcona County, AB, Canada",
-    "date": "2024-08-18"
+    "id": 20629241,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/20629241/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/20629241/large.jpg",
+    "attribution": "(c) Jean-François Rousseau, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/13955887",
+    "place": "Barachois de la rivière Malbaie, QC, Canada",
+    "date": "2017-08-19"
    }
   ],
   "adult": [
@@ -88,16 +89,6 @@
     "date": "2024-09-01"
    }
   ],
-  "hero": {
-   "id": 231298,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/231298/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/231298/large.jpg",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/231298",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 231298,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 231298,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/231298/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/231298/large.jpg",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/231298",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5229400,
@@ -178,7 +179,7 @@
    0,
    0
   ],
-  "worldTotal": 322338,
+  "worldTotal": 322339,
   "topCountries": [
    {
     "code": "US",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:07.994Z"
+ }
 }

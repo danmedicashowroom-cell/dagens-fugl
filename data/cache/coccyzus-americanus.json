@@ -2,7 +2,8 @@
  "key": "coccyzus-americanus",
  "name": "Coccyzus americanus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:49:25.619Z",
+ "fetchedAt": "2026-12-01T10:44:51.477Z",
+ "gbifAt": "2026-12-01T10:44:51.477Z",
  "names": {
   "da": "Gulnæbbet Gøg",
   "en": "Yellow-billed Cuckoo",
@@ -14,12 +15,12 @@
  "wiki": {
   "lang": "en",
   "title": "Yellow-billed cuckoo",
-  "extract": "The yellow-billed cuckoo is a member of the cuckoo family. Common folk names for this bird in the southern United States are rain crow and storm crow. These likely refer to the bird's habit of calling on hot days, often presaging rain showers or thunderstorms. The genus name is from the Ancient Greek kokkuzo, which means to call like a common cuckoo, and americanus means \"of America\".",
+  "extract": "The yellow-billed cuckoo is a member of the cuckoo family. Common folk names for this bird in the southern United States are rain crow and storm crow. These likely refer to the bird's habit of calling on hot and humid days, often presaging rain showers or thunderstorms, as birds can detect drops in barometric pressure and low-frequency infrasound from approaching weather systems, as long before humans do.\nThe genus name is from the Ancient Greek kokkuzo, which means to call like a common cuckoo, and americanus means \"of America\".",
   "url": "https://en.wikipedia.org/wiki/Yellow-billed_cuckoo"
  },
  "inat": {
   "id": 1965,
-  "observations": 19063
+  "observations": 19103
  },
  "photos": {
   "male": [
@@ -44,48 +45,17 @@
     "date": "2018-05-25"
    },
    {
-    "id": 501991072,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/501991072/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/501991072/large.jpg",
-    "attribution": "(c) John Maresh, some rights reserved (CC BY-NC)",
+    "id": 420159457,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/420159457/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/420159457/large.jpeg",
+    "attribution": "(c) ruggy, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/279545274",
-    "place": "Kimble County, TX, USA",
-    "date": "2025-05-04"
+    "source": "https://www.inaturalist.org/observations/236185959",
+    "place": "Bowie, TX, US",
+    "date": "2024-08-16"
    }
   ],
-  "female": [
-   {
-    "id": 9741789,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/9741789/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/9741789/large.jpeg",
-    "attribution": "(c) kclarksdnhmorg, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/7481835",
-    "place": "California, US",
-    "date": "2017-07-12"
-   },
-   {
-    "id": 387174348,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/387174348/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/387174348/large.jpg",
-    "attribution": "(c) John Maresh, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/218779650",
-    "place": "Harper, TX 78631, USA",
-    "date": "2024-05-27"
-   },
-   {
-    "id": 518521117,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/518521117/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/518521117/large.jpg",
-    "attribution": "(c) anon, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/288337997",
-    "place": "Franklin, TN 37067, USA",
-    "date": "2025-06-09"
-   }
-  ],
+  "female": [],
   "juvenile": [
    {
     "id": 711843941,
@@ -118,16 +88,6 @@
     "date": "2019-09-01"
    }
   ],
-  "hero": {
-   "id": 33263626,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/33263626/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33263626/large.jpeg",
-   "attribution": "(c) kirk gardner, some rights reserved (CC BY), uploaded by kirk gardner",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/33263626",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 33263626,
@@ -179,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 33263626,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/33263626/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33263626/large.jpeg",
+   "attribution": "(c) kirk gardner, some rights reserved (CC BY), uploaded by kirk gardner",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/33263626",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2496287,
@@ -198,7 +168,7 @@
    0,
    0
   ],
-  "worldTotal": 1238718,
+  "worldTotal": 1238720,
   "topCountries": [
    {
     "code": "US",
@@ -300,13 +270,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cuculidae",
   "familyKey": 9309,
   "familyDa": "Gøge",
   "order": "Cuculiformes"
- },
- "gbifAt": "2026-11-28T03:56:54.106Z"
+ }
 }

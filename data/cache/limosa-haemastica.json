@@ -2,7 +2,8 @@
  "key": "limosa-haemastica",
  "name": "Limosa haemastica",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:51:03.377Z",
+ "fetchedAt": "2026-12-01T10:46:35.056Z",
+ "gbifAt": "2026-12-01T10:46:35.056Z",
  "names": {
   "da": "Canadisk kobbersneppe",
   "en": "Hudsonian Godwit",
@@ -19,30 +20,10 @@
  },
  "inat": {
   "id": 3950,
-  "observations": 4978
+  "observations": 4996
  },
  "photos": {
   "male": [
-   {
-    "id": 365884752,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/365884752/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/365884752/large.jpeg",
-    "attribution": "(c) Royal Tyler, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/206884828",
-    "place": "Mansfield, LA 71052, USA",
-    "date": "2024-04-12"
-   },
-   {
-    "id": 365883143,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/365883143/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/365883143/large.jpeg",
-    "attribution": "(c) Royal Tyler, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/206883965",
-    "place": "Mansfield, LA 71052, USA",
-    "date": "2024-04-12"
-   },
    {
     "id": 391027308,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/391027308/medium.jpg",
@@ -52,6 +33,26 @@
     "source": "https://www.inaturalist.org/observations/220834931",
     "place": "Webb County, TX, USA",
     "date": "2024-05-10"
+   },
+   {
+    "id": 314199936,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/314199936/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/314199936/large.jpg",
+    "attribution": "(c) Carolina Allendes, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/180382254",
+    "place": "Chile",
+    "date": "2023-04-16"
+   },
+   {
+    "id": 660195887,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/660195887/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/660195887/large.jpg",
+    "attribution": "(c) Cameron Eckert, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/361739658",
+    "place": "Yukon River, Whitehorse, YT, CA",
+    "date": "2026-05-15"
    }
   ],
   "female": [
@@ -98,16 +99,6 @@
     "date": "2023-09-13"
    }
   ],
-  "hero": {
-   "id": 32324974,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/32324974/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/32324974/large.jpg",
-   "attribution": "(c) Gustavo Masuzzo, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/32324974",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 32324974,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 32324974,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/32324974/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/32324974/large.jpg",
+   "attribution": "(c) Gustavo Masuzzo, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/32324974",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481680,
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Scolopacidae",
   "familyKey": 5282,
   "familyDa": "Sneppefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:04.160Z"
+ }
 }

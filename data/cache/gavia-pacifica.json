@@ -2,7 +2,8 @@
  "key": "gavia-pacifica",
  "name": "Gavia pacifica",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:49:09.960Z",
+ "fetchedAt": "2026-12-01T10:44:34.374Z",
+ "gbifAt": "2026-12-01T10:44:34.374Z",
  "names": {
   "da": "Stillehavslom",
   "en": "Pacific Diver",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4621,
-  "observations": 6207
+  "observations": 6362
  },
  "photos": {
   "male": [
@@ -46,16 +47,6 @@
     "date": "2022-06-29"
    },
    {
-    "id": 239815416,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/239815416/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/239815416/large.jpg",
-    "attribution": "(c) Matt Goff, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/140127193",
-    "place": "Sitka, AK, USA",
-    "date": "2022-01-01"
-   },
-   {
     "id": 12894963,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/12894963/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/12894963/large.jpg",
@@ -64,6 +55,16 @@
     "source": "https://www.inaturalist.org/observations/9474753",
     "place": "Sitka, AK, USA",
     "date": "2018-01-14"
+   },
+   {
+    "id": 248402743,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/248402743/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/248402743/large.jpeg",
+    "attribution": "(c) mcfaddea, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/144696532",
+    "place": "Colorado, US",
+    "date": "2022-12-18"
    }
   ],
   "juvenile": [
@@ -98,16 +99,6 @@
     "date": "2015-11-19"
    }
   ],
-  "hero": {
-   "id": 172494537,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172494537/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172494537/large.jpg",
-   "attribution": "(c) Frank Sengpiel, some rights reserved (CC BY), uploaded by Frank Sengpiel",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/172494537",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 172494537,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 172494537,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/172494537/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172494537/large.jpg",
+   "attribution": "(c) Frank Sengpiel, some rights reserved (CC BY), uploaded by Frank Sengpiel",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/172494537",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481955,
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Gaviidae",
   "familyKey": 9312,
   "familyDa": "Lommer",
   "order": "Gaviiformes"
- },
- "gbifAt": "2026-11-28T03:56:52.236Z"
+ }
 }

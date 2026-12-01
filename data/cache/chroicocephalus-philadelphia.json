@@ -2,7 +2,8 @@
  "key": "chroicocephalus-philadelphia",
  "name": "Chroicocephalus philadelphia",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:53:15.196Z",
+ "fetchedAt": "2026-12-01T10:48:55.987Z",
+ "gbifAt": "2026-12-01T10:48:55.987Z",
  "names": {
   "da": "Bonapartemåge",
   "en": "Bonaparte's Gull",
@@ -19,19 +20,19 @@
  },
  "inat": {
   "id": 144502,
-  "observations": 29202
+  "observations": 29541
  },
  "photos": {
   "male": [
    {
-    "id": 765633535,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/765633535/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/765633535/large.jpg",
-    "attribution": "(c) Damon Fortney, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/415771854",
-    "place": "W Lake St, Tawas City, MI, US",
-    "date": "2026-11-18"
+    "id": 391079642,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/391079642/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/391079642/large.jpeg",
+    "attribution": "(c) datadan, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/220863525",
+    "place": "Marin County, CA, USA",
+    "date": "2024-06-05"
    },
    {
     "id": 200661633,
@@ -44,27 +45,17 @@
     "date": "2022-05-25"
    },
    {
-    "id": 391079642,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/391079642/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/391079642/large.jpeg",
-    "attribution": "(c) datadan, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/220863525",
-    "place": "Marin County, CA, USA",
-    "date": "2024-06-05"
+    "id": 396716480,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/396716480/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/396716480/large.jpeg",
+    "attribution": "(c) Addy, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/223875811",
+    "place": "Red Deer County, AB, Canada",
+    "date": "2024-06-19"
    }
   ],
   "female": [
-   {
-    "id": 460783610,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/460783610/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/460783610/large.jpeg",
-    "attribution": "(c) Elaine Hammond, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/256933106",
-    "place": "Beechwood, MI, USA",
-    "date": "2024-11-09"
-   },
    {
     "id": 547569144,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/547569144/medium.jpg",
@@ -74,6 +65,16 @@
     "source": "https://www.inaturalist.org/observations/303781336",
     "place": "Toronto Harbour, Toronto, ON, CA",
     "date": "2025-08-04"
+   },
+   {
+    "id": 460783610,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/460783610/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/460783610/large.jpeg",
+    "attribution": "(c) Elaine Hammond, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/256933106",
+    "place": "Beechwood, MI, USA",
+    "date": "2024-11-09"
    },
    {
     "id": 567009252,
@@ -98,36 +99,26 @@
     "date": "2022-06-11"
    },
    {
-    "id": 315207732,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/315207732/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/315207732/large.jpeg",
-    "attribution": "(c) Peter Taylor, some rights reserved (CC BY-NC)",
+    "id": 518241453,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/518241453/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/518241453/large.jpg",
+    "attribution": "(c) Andrew Creese, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/180907485",
-    "place": "Patricia Beach Provincial Park, MB, Canada",
-    "date": "2023-08-28"
+    "source": "https://www.inaturalist.org/observations/288190333",
+    "place": "Les Bergeronnes, QC, CA",
+    "date": "2025-06-06"
    },
    {
-    "id": 48594698,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/48594698/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/48594698/large.jpg",
-    "attribution": "(c) Blake A. Mann, some rights reserved (CC BY-NC)",
+    "id": 347414566,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/347414566/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/347414566/large.jpg",
+    "attribution": "(c) hobiecat, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/31072497",
-    "place": "1118 Point Pelee Dr, Leamington, ON N8H 3V4, Canada",
-    "date": "2019-08-17"
+    "source": "https://www.inaturalist.org/observations/197276115",
+    "place": "Grand Isle, VT 05458, USA",
+    "date": "1997-07-31"
    }
   ],
-  "hero": {
-   "id": 211016518,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/211016518/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/211016518/large.jpg",
-   "attribution": "(c) Scott O'Donnell, some rights reserved (CC BY-NC), uploaded by Scott O'Donnell",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/211016518",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 211016518,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 211016518,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/211016518/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/211016518/large.jpg",
+   "attribution": "(c) Scott O'Donnell, some rights reserved (CC BY-NC), uploaded by Scott O'Donnell",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/211016518",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 6065818,
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laridae",
   "familyKey": 9316,
   "familyDa": "Mågefugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:21.433Z"
+ }
 }

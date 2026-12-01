@@ -2,19 +2,25 @@
  "key": "anarhynchus-mongolus",
  "name": "Anarhynchus mongolus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:50:46.182Z",
+ "fetchedAt": "2026-12-01T10:46:18.272Z",
+ "gbifAt": "2026-11-28T03:57:02.507Z",
  "names": {
   "da": null,
-  "en": null,
+  "en": "Siberian sand plover",
   "accepted": "Anarhynchus mongolus"
  },
  "wikidata": {
   "id": "Q137161769"
  },
- "wiki": null,
+ "wiki": {
+  "lang": "en",
+  "title": "Siberian sand plover",
+  "extract": "The Siberian sand plover is a small wader in the plover family of birds. The International Ornithologists' Union split the Tibetan sand plover from the lesser sand plover and changed its vernacular name to Siberian sand plover. The specific mongolus is Latin and refers to Mongolia, which at the time of naming referred to a larger area than the present country.",
+  "url": "https://en.wikipedia.org/wiki/Siberian_sand_plover"
+ },
  "inat": {
   "id": 1505781,
-  "observations": 3423
+  "observations": 3440
  },
  "photos": {
   "male": [
@@ -93,16 +99,6 @@
     "date": "2025-08-12"
    }
   ],
-  "hero": {
-   "id": 11099773,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11099773/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11099773/large.jpeg",
-   "attribution": "(c) Daniel, some rights reserved (CC BY-NC), uploaded by Daniel",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/11099773",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 11099773,
@@ -124,7 +120,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 11099773,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11099773/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11099773/large.jpeg",
+   "attribution": "(c) Daniel, some rights reserved (CC BY-NC), uploaded by Daniel",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/11099773",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480251,
@@ -197,13 +203,13 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Charadriidae",
   "familyKey": 2480210,
   "familyDa": "Brokfugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-28T03:57:02.507Z"
+ }
 }
