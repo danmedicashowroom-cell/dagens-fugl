@@ -2,7 +2,8 @@
  "key": "apus-caffer",
  "name": "Apus caffer",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:55:14.128Z",
+ "fetchedAt": "2026-12-01T11:41:33.216Z",
+ "gbifAt": "2026-12-01T11:41:33.216Z",
  "names": {
   "da": "Kaffersejler",
   "en": "White-rumped Swift",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6619,
-  "observations": 1305
+  "observations": 1334
  },
  "photos": {
   "male": [],
@@ -88,16 +89,6 @@
     "date": "2023-06-23"
    }
   ],
-  "hero": {
-   "id": 114206234,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/114206234/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114206234/large.jpg",
-   "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC), uploaded by Martin Grimm",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/114206234",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 114206234,
@@ -139,7 +130,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 114206234,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/114206234/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114206234/large.jpg",
+   "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC), uploaded by Martin Grimm",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/114206234",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228644,
@@ -244,13 +245,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Apodidae",
   "familyKey": 2993,
   "familyDa": "Sejlere",
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-28T03:57:35.563Z"
+ }
 }

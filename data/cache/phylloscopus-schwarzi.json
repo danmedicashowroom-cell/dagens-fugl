@@ -2,7 +2,8 @@
  "key": "phylloscopus-schwarzi",
  "name": "Phylloscopus schwarzi",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:58:15.645Z",
+ "fetchedAt": "2026-12-01T11:44:29.241Z",
+ "gbifAt": "2026-12-01T11:44:29.241Z",
  "names": {
   "da": "Schwarz’ løvsanger",
   "en": "Radde’s Warbler",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 117047,
-  "observations": 856
+  "observations": 863
  },
  "photos": {
   "male": [
@@ -36,16 +37,6 @@
   ],
   "female": [],
   "juvenile": [],
-  "hero": {
-   "id": 34470524,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34470524/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34470524/large.jpg",
-   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC), uploaded by Carlos Sanchez",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/34470524",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 34470524,
@@ -77,7 +68,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 34470524,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/34470524/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/34470524/large.jpg",
+   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC), uploaded by Carlos Sanchez",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/34470524",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493063,
@@ -198,13 +199,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Phylloscopidae",
   "familyKey": 6100963,
   "familyDa": "Løvsangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:58.480Z"
+ }
 }

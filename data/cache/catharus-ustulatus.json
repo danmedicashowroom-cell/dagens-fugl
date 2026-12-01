@@ -2,7 +2,8 @@
  "key": "catharus-ustulatus",
  "name": "Catharus ustulatus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:59:30.735Z",
+ "fetchedAt": "2026-12-01T11:45:48.421Z",
+ "gbifAt": "2026-12-01T11:45:48.421Z",
  "names": {
   "da": "Olivenskovdrossel",
   "en": "Swainson's Thrush",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12878,
-  "observations": 39907
+  "observations": 40042
  },
  "photos": {
   "male": [
@@ -64,26 +65,6 @@
     "source": "https://www.inaturalist.org/observations/54073217",
     "place": "Craven, SK S0G 0W0, Canada",
     "date": "2020-07-21"
-   },
-   {
-    "id": 70406235,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/70406235/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/70406235/large.jpg",
-    "attribution": "(c) abigailb, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/44406458",
-    "place": "Ridgewood Ct, Floyds Knobs, IN, US",
-    "date": "2020-04-30"
-   },
-   {
-    "id": 750081249,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/750081249/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/750081249/large.jpg",
-    "attribution": "(c) Cris, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/408095845",
-    "place": "Arcata, CA, USA",
-    "date": "2026-10-13"
    }
   ],
   "juvenile": [
@@ -98,6 +79,16 @@
     "date": "2020-07-20"
    },
    {
+    "id": 540561737,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/540561737/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/540561737/large.jpg",
+    "attribution": "(c) Quirien Mulder ten Kate, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/300029313",
+    "place": "Quarry Rd, Coquitlam, BC, CA",
+    "date": "2025-07-21"
+   },
+   {
     "id": 687504062,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/687504062/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/687504062/large.jpg",
@@ -106,28 +97,8 @@
     "source": "https://www.inaturalist.org/observations/376039976",
     "place": "Issaquah, WA, USA",
     "date": "2026-06-27"
-   },
-   {
-    "id": 218038803,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/218038803/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/218038803/large.jpg",
-    "attribution": "(c) gshugart, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/128327858",
-    "place": "King County, US-WA, US",
-    "date": "2022-07-28"
    }
   ],
-  "hero": {
-   "id": 194570525,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/194570525/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/194570525/large.jpg",
-   "attribution": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/194570525",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 194570525,
@@ -199,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 194570525,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/194570525/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/194570525/large.jpg",
+   "attribution": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/194570525",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2490821,
@@ -218,7 +199,7 @@
    0,
    0
   ],
-  "worldTotal": 2328018,
+  "worldTotal": 2328020,
   "topCountries": [
    {
     "code": "US",
@@ -226,11 +207,11 @@
    },
    {
     "code": "CA",
-    "count": 531660
+    "count": 531659
    },
    {
     "code": "CO",
-    "count": 58469
+    "count": 58470
    },
    {
     "code": "CR",
@@ -320,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Turdidae",
   "familyKey": 5290,
   "familyDa": "Drosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:08.576Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "sturnus-unicolor",
  "name": "Sturnus unicolor",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:59:19.030Z",
+ "fetchedAt": "2026-12-01T11:45:35.798Z",
+ "gbifAt": "2026-12-01T11:45:35.798Z",
  "names": {
   "da": "Ensfarvet Stær",
   "en": "Spotless Starling",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 14849,
-  "observations": 17879
+  "observations": 17996
  },
  "photos": {
   "male": [
@@ -88,14 +89,14 @@
   ],
   "juvenile": [
    {
-    "id": 660133415,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/660133415/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/660133415/large.jpg",
-    "attribution": "(c) alvaromp, some rights reserved (CC BY-NC)",
+    "id": 668812359,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/668812359/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/668812359/large.jpg",
+    "attribution": "(c) fedecontu, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/361704394",
-    "place": "Palacio Viejo O de la Cadena, 10200 Trujillo, Cáceres, España",
-    "date": "2026-05-09"
+    "source": "https://www.inaturalist.org/observations/366279864",
+    "place": "Iglesias Campi Tennis Orunesu, 09016 Iglesias CI, Italia",
+    "date": "2026-05-29"
    },
    {
     "id": 759569178,
@@ -108,26 +109,16 @@
     "date": "2026-10-04"
    },
    {
-    "id": 668812359,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/668812359/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/668812359/large.jpg",
-    "attribution": "(c) fedecontu, some rights reserved (CC BY-NC)",
+    "id": 660133415,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/660133415/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/660133415/large.jpg",
+    "attribution": "(c) alvaromp, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/366279864",
-    "place": "Iglesias Campi Tennis Orunesu, 09016 Iglesias CI, Italia",
-    "date": "2026-05-29"
+    "source": "https://www.inaturalist.org/observations/361704394",
+    "place": "Palacio Viejo O de la Cadena, 10200 Trujillo, Cáceres, España",
+    "date": "2026-05-09"
    }
   ],
-  "hero": {
-   "id": 202494131,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/202494131/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/202494131/large.jpg",
-   "attribution": "(c) Luca Ghiraldi, some rights reserved (CC BY-NC), uploaded by Luca Ghiraldi",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/202494131",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 202494131,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 202494131,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/202494131/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/202494131/large.jpg",
+   "attribution": "(c) Luca Ghiraldi, some rights reserved (CC BY-NC), uploaded by Luca Ghiraldi",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/202494131",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2489104,
@@ -178,7 +179,7 @@
    0,
    0
   ],
-  "worldTotal": 1098491,
+  "worldTotal": 1098631,
   "topCountries": [
    {
     "code": "ES",
@@ -186,7 +187,7 @@
    },
    {
     "code": "PT",
-    "count": 281191
+    "count": 281331
    },
    {
     "code": "MA",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Sturnidae",
   "familyKey": 9350,
   "familyDa": "Stære",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:07.668Z"
+ }
 }

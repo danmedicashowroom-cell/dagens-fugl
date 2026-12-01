@@ -2,7 +2,8 @@
  "key": "falco-eleonorae",
  "name": "Falco eleonorae",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:56:17.350Z",
+ "fetchedAt": "2026-12-01T11:42:40.149Z",
+ "gbifAt": "2026-12-01T11:42:40.149Z",
  "names": {
   "da": "Eleonorafalk",
   "en": "Eleonora's Falcon",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4671,
-  "observations": 1582
+  "observations": 1584
  },
  "photos": {
   "male": [
@@ -74,16 +75,6 @@
     "source": "https://www.inaturalist.org/observations/249051550",
     "place": "Pyrgos 842 01, Greece",
     "date": "2022-07-10"
-   },
-   {
-    "id": 531437166,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/531437166/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/531437166/large.jpg",
-    "attribution": "(c) Stephen M., some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/295217248",
-    "place": "Worth Marshes",
-    "date": "2022-06-03"
    }
   ],
   "juvenile": [
@@ -98,16 +89,6 @@
     "date": "2025-05-23"
    },
    {
-    "id": 303790334,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/303790334/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/303790334/large.jpg",
-    "attribution": "(c) Sol de la Quadra-Salcedo, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/174839047",
-    "place": "Islas Baleares, España",
-    "date": "2015-07-13"
-   },
-   {
     "id": 576416024,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/576416024/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/576416024/large.jpg",
@@ -116,18 +97,18 @@
     "source": "https://www.inaturalist.org/observations/318906522",
     "place": "Morocco",
     "date": "2025-10-04"
+   },
+   {
+    "id": 87000160,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/87000160/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/87000160/large.jpg",
+    "attribution": "(c) tonipons, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/54668579",
+    "place": "Baleares, ES-PM, ES",
+    "date": "2020-07-26"
    }
   ],
-  "hero": {
-   "id": 460018123,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/460018123/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/460018123/large.jpg",
-   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC), uploaded by Valia Pavlou",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/460018123",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 460018123,
@@ -209,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 460018123,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/460018123/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/460018123/large.jpg",
+   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC), uploaded by Valia Pavlou",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/460018123",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481037,
@@ -314,13 +305,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Falconidae",
   "familyKey": 5240,
   "familyDa": "Falke",
   "order": "Falconiformes"
- },
- "gbifAt": "2026-11-28T03:57:43.700Z"
+ }
 }

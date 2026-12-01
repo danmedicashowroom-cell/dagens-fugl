@@ -2,7 +2,8 @@
  "key": "falco-cherrug",
  "name": "Falco cherrug",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:56:22.570Z",
+ "fetchedAt": "2026-12-01T11:42:45.703Z",
+ "gbifAt": "2026-12-01T11:42:45.703Z",
  "names": {
   "da": "Slagfalk",
   "en": "Saker Falcon",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 4691,
-  "observations": 1443
+  "observations": 1456
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2024-10-29"
    }
   ],
-  "hero": {
-   "id": 69598157,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/69598157/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/69598157/large.jpg",
-   "attribution": "(c) Rino Di Noto, some rights reserved (CC BY-NC), uploaded by Rino Di Noto",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/69598157",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 69598157,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 69598157,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/69598157/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/69598157/large.jpg",
+   "attribution": "(c) Rino Di Noto, some rights reserved (CC BY-NC), uploaded by Rino Di Noto",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/69598157",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2481034,
@@ -218,31 +219,31 @@
    9,
    12
   ],
-  "worldTotal": 8225,
+  "worldTotal": 8328,
   "topCountries": [
    {
     "code": "RU",
-    "count": 2367
+    "count": 2372
    },
    {
     "code": "KZ",
-    "count": 1268
+    "count": 1286
    },
    {
     "code": "UA",
-    "count": 795
+    "count": 799
    },
    {
     "code": "HU",
-    "count": 574
+    "count": 586
    },
    {
     "code": "MN",
-    "count": 548
+    "count": 586
    },
    {
     "code": "CN",
-    "count": 430
+    "count": 449
    },
    {
     "code": "DK",
@@ -304,13 +305,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Falconidae",
   "familyKey": 5240,
   "familyDa": "Falke",
   "order": "Falconiformes"
- },
- "gbifAt": "2026-11-28T03:57:44.201Z"
+ }
 }

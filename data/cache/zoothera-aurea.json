@@ -2,7 +2,8 @@
  "key": "zoothera-aurea",
  "name": "Zoothera aurea",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:59:25.628Z",
+ "fetchedAt": "2026-12-01T11:45:43.208Z",
+ "gbifAt": "2026-12-01T11:45:43.208Z",
  "names": {
   "da": "Nordlig Gulddrossel",
   "en": "White's Thrush",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 497042,
-  "observations": 2371
+  "observations": 2388
  },
  "photos": {
   "male": [],
@@ -68,6 +69,16 @@
     "date": "2022-10-10"
    },
    {
+    "id": 164265351,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/164265351/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/164265351/large.jpeg",
+    "attribution": "(c) Bastien Louboutin, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/98636180",
+    "place": "Ouessant, France",
+    "date": "2021-10-14"
+   },
+   {
     "id": 462350164,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/462350164/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/462350164/large.jpeg",
@@ -76,28 +87,8 @@
     "source": "https://www.inaturalist.org/observations/257710015",
     "place": "杭州市江洋畈生态公园",
     "date": "2024-12-27"
-   },
-   {
-    "id": 110506061,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/110506061/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/110506061/large.jpeg",
-    "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/68272528",
-    "place": "日本、〒206-0021 東京都多摩市連光寺",
-    "date": "2021-01-06"
    }
   ],
-  "hero": {
-   "id": 2740950,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2740950/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2740950/large.jpg",
-   "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY), uploaded by Kim, Hyun-tae",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/2740950",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 2740950,
@@ -149,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 2740950,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2740950/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2740950/large.jpg",
+   "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY), uploaded by Kim, Hyun-tae",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/2740950",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 4408785,
@@ -270,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Turdidae",
   "familyKey": 5290,
   "familyDa": "Drosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:08.099Z"
+ }
 }

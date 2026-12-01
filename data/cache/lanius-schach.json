@@ -2,7 +2,8 @@
  "key": "lanius-schach",
  "name": "Lanius schach",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:56:41.518Z",
+ "fetchedAt": "2026-12-01T11:42:56.941Z",
+ "gbifAt": "2026-12-01T11:42:56.941Z",
  "names": {
   "da": "Langhalet Tornskade",
   "en": "Long-tailed Shrike",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12035,
-  "observations": 18859
+  "observations": 19088
  },
  "photos": {
   "male": [
@@ -74,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/6562703",
     "place": "Shanghai Livingston American School, Shanghai",
     "date": "2017-06-06"
+   },
+   {
+    "id": 770040733,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/770040733/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/770040733/large.jpg",
+    "attribution": "(c) alvaromagalhaes, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/417988661",
+    "place": "Viqueque, Timor-Leste",
+    "date": "2026-11-30"
    }
   ],
   "juvenile": [
@@ -88,16 +99,6 @@
     "date": "2026-05-30"
    },
    {
-    "id": 82649562,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/82649562/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/82649562/large.jpeg",
-    "attribution": "(c) johnallcock, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/52003069",
-    "place": "Tai Po, HK",
-    "date": "2020-07-04"
-   },
-   {
     "id": 372970163,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/372970163/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/372970163/large.jpeg",
@@ -106,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/210932035",
     "place": "Taiwan",
     "date": "2024-04-27"
+   },
+   {
+    "id": 293179289,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/293179289/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/293179289/large.jpeg",
+    "attribution": "(c) emanon, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/169126286",
+    "place": "中國陝西省漢中市漢台區",
+    "date": "2023-06-06"
    }
   ],
-  "hero": {
-   "id": 349298427,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/349298427/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/349298427/large.jpeg",
-   "attribution": "(c) D.A. Ostiarius, some rights reserved (CC BY-NC), uploaded by D.A. Ostiarius",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/349298427",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 349298427,
@@ -159,11 +160,21 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 349298427,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/349298427/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/349298427/large.jpeg",
+   "attribution": "(c) D.A. Ostiarius, some rights reserved (CC BY-NC), uploaded by D.A. Ostiarius",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/349298427",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
-  "key": 2492847,
-  "dkTotal": 0,
+  "key": 9273219,
+  "dkTotal": 90,
   "dkMonths": [
    0,
    0,
@@ -174,22 +185,71 @@
    0,
    0,
    0,
-   0,
+   89,
    0,
    0
   ],
-  "worldTotal": 0,
-  "topCountries": []
+  "worldTotal": 469731,
+  "topCountries": [
+   {
+    "code": "IN",
+    "count": 220984
+   },
+   {
+    "code": "TW",
+    "count": 93249
+   },
+   {
+    "code": "CN",
+    "count": 68161
+   },
+   {
+    "code": "NP",
+    "count": 19978
+   },
+   {
+    "code": "HK",
+    "count": 15971
+   },
+   {
+    "code": "PH",
+    "count": 10445
+   },
+   {
+    "code": "TH",
+    "count": 7735
+   },
+   {
+    "code": "SG",
+    "count": 5940
+   },
+   {
+    "code": "BD",
+    "count": 5060
+   },
+   {
+    "code": "MY",
+    "count": 3462
+   },
+   {
+    "code": "PK",
+    "count": 3187
+   },
+   {
+    "code": "VN",
+    "count": 2835
+   }
+  ]
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Laniidae",
   "familyKey": 9315,
   "familyDa": "Tornskader",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:48.084Z"
+ }
 }

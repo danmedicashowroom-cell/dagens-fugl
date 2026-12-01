@@ -2,7 +2,8 @@
  "key": "oenanthe-pleschanka",
  "name": "Oenanthe pleschanka",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:00:29.752Z",
+ "fetchedAt": "2026-12-01T11:46:47.674Z",
+ "gbifAt": "2026-12-01T11:46:47.674Z",
  "names": {
   "da": "Nonnestenpikker",
   "en": "Pied Wheatear",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12830,
-  "observations": 4123
+  "observations": 4150
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2014-12-14"
    },
    {
-    "id": 146354623,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/146354623/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/146354623/large.jpeg",
-    "attribution": "(c) Kai, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/88684435",
-    "place": "Kavarna, Bulgarien",
-    "date": "2021-07-20"
-   },
-   {
     "id": 41317894,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/41317894/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/41317894/large.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/26603116",
     "place": "Караджинская бухта ",
     "date": "2019-06-07"
+   },
+   {
+    "id": 146354623,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/146354623/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/146354623/large.jpeg",
+    "attribution": "(c) Kai, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/88684435",
+    "place": "Kavarna, Bulgarien",
+    "date": "2021-07-20"
    }
   ],
   "female": [
@@ -66,16 +67,6 @@
     "date": "2020-05-05"
    },
    {
-    "id": 331050915,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/331050915/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/331050915/large.jpg",
-    "attribution": "(c) Сергей Кукуев, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/189046422",
-    "place": "Апанасенковский р-н, Ставропольский край, Россия",
-    "date": "2021-05-05"
-   },
-   {
     "id": 512505306,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/512505306/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/512505306/large.jpg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/285142807",
     "place": "город Судак",
     "date": "2025-05-28"
+   },
+   {
+    "id": 500912813,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/500912813/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/500912813/large.jpg",
+    "attribution": "(c) Gabi Rusu, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/278960377",
+    "place": "Mihail Kogalniceanu, Romania",
+    "date": "2025-04-30"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-07-22"
    }
   ],
-  "hero": {
-   "id": 339406955,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/339406955/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/339406955/large.jpg",
-   "attribution": "(c) Natalya Andreyenkova, some rights reserved (CC BY-NC), uploaded by Natalya Andreyenkova",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/339406955",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 339406955,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 339406955,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/339406955/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/339406955/large.jpg",
+   "attribution": "(c) Natalya Andreyenkova, some rights reserved (CC BY-NC), uploaded by Natalya Andreyenkova",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/339406955",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231233,
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:17.116Z"
+ }
 }

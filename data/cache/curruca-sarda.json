@@ -2,7 +2,8 @@
  "key": "curruca-sarda",
  "name": "Curruca sarda",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:58:53.377Z",
+ "fetchedAt": "2026-12-01T11:45:09.064Z",
+ "gbifAt": "2026-12-01T11:45:09.064Z",
  "names": {
   "da": "Sardinsk sanger",
   "en": null,
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 1289468,
-  "observations": 255
+  "observations": 256
  },
  "photos": {
   "male": [
-   {
-    "id": 613967469,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/613967469/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/613967469/large.jpg",
-    "attribution": "(c) Stephen M., some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/337706037",
-    "place": "Blorenge",
-    "date": "2010-06-12"
-   },
    {
     "id": 104803693,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/104803693/medium.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/248598197",
     "place": "Calvi, Frankreich",
     "date": "2024-05-20"
+   },
+   {
+    "id": 460498939,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/460498939/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/460498939/large.jpeg",
+    "attribution": "(c) benjamin_petra_schattanek-wiesmair, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/256794649",
+    "place": "Nuoro, Italien",
+    "date": "2023-03-19"
    }
   ],
   "female": [
@@ -88,22 +89,12 @@
     "date": "2021-08-09"
    }
   ],
-  "hero": {
-   "id": 432278800,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/432278800/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/432278800/large.jpg",
-   "attribution": "(c) ulysse_lafond, some rights reserved (CC BY-NC), uploaded by ulysse_lafond",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/432278800",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 432278800,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/432278800/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/432278800/large.jpg",
-    "attribution": "(c) ulysse_lafond, some rights reserved (CC BY-NC), uploaded by ulysse_lafond",
+    "attribution": "(c) ulysse_lafond,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי ulysse_lafond",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/432278800",
     "place": null,
@@ -113,7 +104,7 @@
     "id": 88158908,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/88158908/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/88158908/large.jpg",
-    "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain",
+    "attribution": "(c) Luca Boscain,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Luca Boscain",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/88158908",
     "place": null,
@@ -123,7 +114,7 @@
     "id": 112364715,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/112364715/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/112364715/large.jpeg",
-    "attribution": "(c) Mourad Harzallah, some rights reserved (CC BY), uploaded by Mourad Harzallah",
+    "attribution": "(c) Mourad Harzallah,  זכויות יוצרים חלקיות (CC BY), הועלה על ידי Mourad Harzallah",
     "license": "cc-by",
     "source": "https://www.inaturalist.org/photos/112364715",
     "place": null,
@@ -133,13 +124,23 @@
     "id": 222528343,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/222528343/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/222528343/large.jpeg",
-    "attribution": "(c) Daniel König, some rights reserved (CC BY-NC), uploaded by Daniel König",
+    "attribution": "(c) Daniel König,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Daniel König",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/222528343",
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 432278800,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/432278800/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/432278800/large.jpg",
+   "attribution": "(c) ulysse_lafond,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי ulysse_lafond",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/432278800",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492965,
@@ -260,13 +261,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Sylviidae",
   "familyKey": 5285,
   "familyDa": "Sangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:04.846Z"
+ }
 }

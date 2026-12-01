@@ -2,7 +2,8 @@
  "key": "catharus-guttatus",
  "name": "Catharus guttatus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:59:35.862Z",
+ "fetchedAt": "2026-12-01T11:45:53.920Z",
+ "gbifAt": "2026-12-01T11:45:53.920Z",
  "names": {
   "da": "Eremitdrossel",
   "en": "Hermit Thrush",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12890,
-  "observations": 68286
+  "observations": 68784
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2018-05-02"
    },
    {
-    "id": 333217135,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/333217135/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/333217135/large.jpg",
-    "attribution": "(c) aldenohere, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/190121340",
-    "place": "Crow Hollow Rd, Fayetteville, WV, US",
-    "date": "2023-11-04"
-   },
-   {
     "id": 498249195,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/498249195/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/498249195/large.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/277485500",
     "place": "Myles Standish State Forest, Massachusetts, USA",
     "date": "2025-05-01"
+   },
+   {
+    "id": 726939897,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/726939897/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/726939897/large.jpg",
+    "attribution": "(c) bluefeathers, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/396380856",
+    "place": "Brotherhood Bridge Trail, Juneau, AK, USA ",
+    "date": "2026-07-13"
    }
   ],
   "female": [
@@ -66,16 +67,6 @@
     "date": "2018-06-07"
    },
    {
-    "id": 579333007,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/579333007/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/579333007/large.jpg",
-    "attribution": "(c) Sasha Chilibeck, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/320422786",
-    "place": "Nova Scotia, CA",
-    "date": "2025-05-27"
-   },
-   {
     "id": 477137981,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/477137981/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/477137981/large.jpeg",
@@ -84,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/265620161",
     "place": "Jamaica Beach, TX 77554, USA",
     "date": "2025-03-16"
+   },
+   {
+    "id": 498248874,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/498248874/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/498248874/large.jpg",
+    "attribution": "(c) tprario, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/277485343",
+    "place": "Myles Standish State Forest, Massachusetts, USA",
+    "date": "2025-05-01"
    }
   ],
   "juvenile": [
@@ -98,14 +99,14 @@
     "date": "2022-09-30"
    },
    {
-    "id": 400877428,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/400877428/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/400877428/large.jpg",
-    "attribution": "(c) Jimmy Dee, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/226063611",
-    "place": "Capital Region Rural District, NB, Canada",
-    "date": "2024-06-28"
+    "id": 767156422,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/767156422/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/767156422/large.jpg",
+    "attribution": "(c) tyler__-, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/416548218",
+    "place": "Rainbow Trail, South Lake Tahoe, CA, US",
+    "date": "2026-11-22"
    },
    {
     "id": 558955214,
@@ -118,16 +119,6 @@
     "date": "2025-08-28"
    }
   ],
-  "hero": {
-   "id": 55985643,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/55985643/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/55985643/large.jpg",
-   "attribution": "(c) matthew_wills, some rights reserved (CC BY-NC), uploaded by matthew_wills",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/55985643",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 55985643,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 55985643,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/55985643/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/55985643/large.jpg",
+   "attribution": "(c) matthew_wills, some rights reserved (CC BY-NC), uploaded by matthew_wills",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/55985643",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2490810,
@@ -228,11 +229,11 @@
    9,
    0
   ],
-  "worldTotal": 3245513,
+  "worldTotal": 3245519,
   "topCountries": [
    {
     "code": "US",
-    "count": 2704826
+    "count": 2704830
    },
    {
     "code": "CA",
@@ -314,14 +315,14 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1196068/download",
+      "u": "https://xeno-canto.org/1197870/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Don Henise",
-    "page": "https://xeno-canto.org/1196068",
+    "artist": "Bill Pyle",
+    "page": "https://xeno-canto.org/1197870",
     "type": "call",
     "q": "A",
     "via": "xeno-canto",
@@ -330,13 +331,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Turdidae",
   "familyKey": 5290,
   "familyDa": "Drosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:09.082Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "apus-pallidus",
  "name": "Apus pallidus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:55:25.673Z",
+ "fetchedAt": "2026-12-01T11:41:45.759Z",
+ "gbifAt": "2026-12-01T11:41:45.759Z",
  "names": {
   "da": "Gråsejler",
   "en": "Pallid Swift",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6643,
-  "observations": 4887
+  "observations": 4912
  },
  "photos": {
   "male": [],
@@ -36,37 +37,27 @@
     "date": "2017-07-04"
    },
    {
-    "id": 290875038,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/290875038/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/290875038/large.jpeg",
-    "attribution": "(c) Darío Calvente Viera, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/167879174",
-    "place": "Cercadilla-Medina Azahara, Córdoba, España",
-    "date": "2023-06-17"
+    "id": 523917394,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/523917394/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/523917394/large.jpg",
+    "attribution": "(c) Ángel Páez, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/291202072",
+    "place": "29620 Torremolinos, Málaga, España",
+    "date": "2025-06-20"
    },
    {
-    "id": 359984216,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/359984216/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/359984216/large.jpeg",
-    "attribution": "(c) Tyson Lee Holmes, some rights reserved (CC BY-NC)",
+    "id": 210527131,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/210527131/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/210527131/large.jpeg",
+    "attribution": "(c) María Ontenient, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/203722500",
-    "place": "Gibraltar GX11 1AA, Gibraltar",
-    "date": "2021-06-03"
+    "source": "https://www.inaturalist.org/observations/124219427",
+    "place": "03330 Crevillente, Alicante, España",
+    "date": "2022-07-01"
    }
   ],
   "adult": [
-   {
-    "id": 192796753,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/192796753/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/192796753/large.jpg",
-    "attribution": "(c) jjulio2000, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/114151468",
-    "place": "Alicante, España",
-    "date": "2022-04-30"
-   },
    {
     "id": 131199009,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/131199009/medium.jpeg",
@@ -76,6 +67,16 @@
     "source": "https://www.inaturalist.org/observations/80068036",
     "place": "Zelenodol'skiy rayon, RU-TT, RU",
     "date": "2021-05-23"
+   },
+   {
+    "id": 192796753,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/192796753/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/192796753/large.jpg",
+    "attribution": "(c) jjulio2000, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/114151468",
+    "place": "Alicante, España",
+    "date": "2022-04-30"
    },
    {
     "id": 587174881,
@@ -88,16 +89,6 @@
     "date": "2025-06-16"
    }
   ],
-  "hero": {
-   "id": 189184432,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/189184432/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/189184432/large.jpg",
-   "attribution": "(c) cog2022, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/189184432",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 189184432,
@@ -149,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 189184432,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/189184432/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/189184432/large.jpg",
+   "attribution": "(c) cog2022, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/189184432",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228695,
@@ -270,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Apodidae",
   "familyKey": 2993,
   "familyDa": "Sejlere",
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-28T03:57:36.644Z"
+ }
 }

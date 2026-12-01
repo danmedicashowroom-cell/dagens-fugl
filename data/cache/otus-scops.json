@@ -2,7 +2,8 @@
  "key": "otus-scops",
  "name": "Otus scops",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:55:30.999Z",
+ "fetchedAt": "2026-12-01T11:41:51.381Z",
+ "gbifAt": "2026-12-01T11:41:51.381Z",
  "names": {
   "da": "Dværghornugle",
   "en": "Eurasian Scops Owl",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 20244,
-  "observations": 7501
+  "observations": 7532
  },
  "photos": {
   "male": [
-   {
-    "id": 253383354,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/253383354/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/253383354/large.jpg",
-    "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/147270040",
-    "place": "Ζωγράφος, Αττική, GR",
-    "date": "2022-12-14"
-   },
    {
     "id": 697495900,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/697495900/medium.jpg",
@@ -52,29 +43,19 @@
     "source": "https://www.inaturalist.org/observations/77859673",
     "place": "3 орбита, Алматы, Қазақстан",
     "date": "2021-05-07"
+   },
+   {
+    "id": 699195504,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/699195504/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/699195504/large.jpg",
+    "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/381188570",
+    "place": "Santander, Cantabria, España",
+    "date": "2026-07-07"
    }
   ],
   "female": [
-   {
-    "id": 57192561,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/57192561/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/57192561/large.jpg",
-    "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/36199047",
-    "place": "Άλσος Νέας Φιλαδελφειας, Νέας Φιλαδέλφειας, Αττική, GR",
-    "date": "2019-11-26"
-   },
-   {
-    "id": 65441616,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/65441616/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/65441616/large.jpg",
-    "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/41262155",
-    "place": "Κλαζομενών, Καισαριανή, Αττική, GR",
-    "date": "2020-04-02"
-   },
    {
     "id": 537968319,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/537968319/medium.jpg",
@@ -84,6 +65,26 @@
     "source": "https://www.inaturalist.org/observations/298646335",
     "place": "Spain",
     "date": "2025-07-17"
+   },
+   {
+    "id": 697453241,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/697453241/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/697453241/large.jpg",
+    "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/381188571",
+    "place": "Santander, Cantabria, España",
+    "date": "2026-07-06"
+   },
+   {
+    "id": 544831098,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/544831098/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/544831098/large.jpg",
+    "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/302316082",
+    "place": "39011 Santander, Cantabria, España",
+    "date": "2025-07-30"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2021-08-01"
    }
   ],
-  "hero": {
-   "id": 32019292,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/32019292/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/32019292/large.jpg",
-   "attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/32019292",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 32019292,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 32019292,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/32019292/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/32019292/large.jpg",
+   "attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/32019292",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2497701,
@@ -208,7 +209,7 @@
    3,
    0
   ],
-  "worldTotal": 151778,
+  "worldTotal": 151779,
   "topCountries": [
    {
     "code": "ES",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Strigidae",
   "familyKey": 9348,
   "familyDa": "Egentlige ugler",
   "order": "Strigiformes"
- },
- "gbifAt": "2026-11-28T03:57:37.371Z"
+ }
 }

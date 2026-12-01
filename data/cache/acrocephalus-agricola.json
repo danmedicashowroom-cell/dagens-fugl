@@ -2,7 +2,8 @@
  "key": "acrocephalus-agricola",
  "name": "Acrocephalus agricola",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:57:25.339Z",
+ "fetchedAt": "2026-12-01T11:43:40.081Z",
+ "gbifAt": "2026-12-01T11:43:40.081Z",
  "names": {
   "da": "Lille Rørsanger",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 116791,
-  "observations": 2988
+  "observations": 3008
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2025-09-27"
    }
   ],
-  "hero": {
-   "id": 152057555,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/152057555/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/152057555/large.jpeg",
-   "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY), uploaded by Andrew Bazdyrev",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/152057555",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 152057555,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 152057555,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/152057555/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/152057555/large.jpeg",
+   "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY), uploaded by Andrew Bazdyrev",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/152057555",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493137,
@@ -208,7 +209,7 @@
    0,
    0
   ],
-  "worldTotal": 27615,
+  "worldTotal": 27619,
   "topCountries": [
    {
     "code": "IN",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Acrocephalidae",
   "familyKey": 6101019,
   "familyDa": "Rørsangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:52.565Z"
+ }
 }

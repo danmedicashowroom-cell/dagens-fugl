@@ -2,7 +2,8 @@
  "key": "curruca-cantillans",
  "name": "Curruca cantillans",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:59:14.011Z",
+ "fetchedAt": "2026-12-01T11:45:30.078Z",
+ "gbifAt": "2026-12-01T11:45:30.078Z",
  "names": {
   "da": "Hvidskægget Sanger",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1289200,
-  "observations": 1167
+  "observations": 1169
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 50303574,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/50303574/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50303574/large.jpeg",
-    "attribution": "(c) jakebi, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/32093599",
-    "place": "Unnamed Road,, Kerkira 490 81, Griechenland",
-    "date": "2019-09-03"
-   },
-   {
     "id": 263326927,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/263326927/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/263326927/large.jpg",
@@ -74,6 +65,16 @@
     "source": "https://www.inaturalist.org/observations/152533185",
     "place": "Κρήτη, Ελλάδα",
     "date": "2023-03-23"
+   },
+   {
+    "id": 50303574,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/50303574/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50303574/large.jpeg",
+    "attribution": "(c) jakebi, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/32093599",
+    "place": "Unnamed Road,, Kerkira 490 81, Griechenland",
+    "date": "2019-09-03"
    },
    {
     "id": 667329457,
@@ -98,16 +99,6 @@
     "date": "2025-08-16"
    }
   ],
-  "hero": {
-   "id": 1852354,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1852354/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1852354/large.jpg",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/1852354",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 1852354,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 1852354,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1852354/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1852354/large.jpg",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/1852354",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9317615,
@@ -178,7 +179,7 @@
    0,
    0
   ],
-  "worldTotal": 25396,
+  "worldTotal": 25389,
   "topCountries": [
    {
     "code": "GR",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Sylviidae",
   "familyKey": 5285,
   "familyDa": "Sangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:06.954Z"
+ }
 }

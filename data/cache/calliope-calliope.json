@@ -2,7 +2,8 @@
  "key": "calliope-calliope",
  "name": "Calliope calliope",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:00:03.558Z",
+ "fetchedAt": "2026-12-01T11:46:21.495Z",
+ "gbifAt": "2026-12-01T11:46:21.495Z",
  "names": {
   "da": "Rubinnattergal",
   "en": "Siberian Rubythroat",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 145064,
-  "observations": 3175
+  "observations": 3193
  },
  "photos": {
   "male": [
@@ -56,14 +57,14 @@
   ],
   "female": [
    {
-    "id": 681457330,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/681457330/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/681457330/large.jpg",
-    "attribution": "(c) Paul Ha, some rights reserved (CC BY-NC)",
+    "id": 81703618,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/81703618/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/81703618/large.jpeg",
+    "attribution": "(c) Lola Smirnova, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/372908723",
-    "place": "대한민국 제주특별자치도 서귀포시 대정읍",
-    "date": "2026-05-13"
+    "source": "https://www.inaturalist.org/observations/51431124",
+    "place": "Заринский р-н, Алтайский край, Россия",
+    "date": "2020-06-11"
    },
    {
     "id": 460653721,
@@ -76,14 +77,14 @@
     "date": "2024-12-31"
    },
    {
-    "id": 81703618,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/81703618/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/81703618/large.jpeg",
-    "attribution": "(c) Lola Smirnova, some rights reserved (CC BY-NC)",
+    "id": 681457330,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/681457330/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/681457330/large.jpg",
+    "attribution": "(c) Paul Ha, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/51431124",
-    "place": "Заринский р-н, Алтайский край, Россия",
-    "date": "2020-06-11"
+    "source": "https://www.inaturalist.org/observations/372908723",
+    "place": "대한민국 제주특별자치도 서귀포시 대정읍",
+    "date": "2026-05-13"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2017-08-17"
    }
   ],
-  "hero": {
-   "id": 393256080,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/393256080/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/393256080/large.jpg",
-   "attribution": "(c) Leonid, some rights reserved (CC BY-NC), uploaded by Leonid",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/393256080",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 393256080,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 393256080,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/393256080/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/393256080/large.jpg",
+   "attribution": "(c) Leonid, some rights reserved (CC BY-NC), uploaded by Leonid",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/393256080",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492537,
@@ -218,11 +219,11 @@
    4,
    0
   ],
-  "worldTotal": 76683,
+  "worldTotal": 76687,
   "topCountries": [
    {
     "code": "TW",
-    "count": 37334
+    "count": 37338
    },
    {
     "code": "CN",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:14.244Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "falco-naumanni",
  "name": "Falco naumanni",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:56:12.468Z",
+ "fetchedAt": "2026-12-01T11:42:34.191Z",
+ "gbifAt": "2026-12-01T11:42:34.191Z",
  "names": {
   "da": "Lille Tårnfalk",
   "en": "Lesser Kestrel",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 59845,
-  "observations": 7234
+  "observations": 7274
  },
  "photos": {
   "male": [
@@ -69,7 +70,7 @@
     "id": 631430644,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/631430644/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/631430644/large.jpg",
-    "attribution": "(c) Johannes S., some rights reserved (CC BY)",
+    "attribution": "(c) Johannes Anton Salcher, some rights reserved (CC BY)",
     "license": "cc-by",
     "source": "https://www.inaturalist.org/observations/346401479",
     "place": "Gouvernement al-Dschahra, Kuwait",
@@ -118,16 +119,6 @@
     "date": "2025-07-01"
    }
   ],
-  "hero": {
-   "id": 294564709,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/294564709/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/294564709/large.jpeg",
-   "attribution": "(c) Геннадий Дякин, some rights reserved (CC BY-NC), uploaded by Геннадий Дякин",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/294564709",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 294564709,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 294564709,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/294564709/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/294564709/large.jpeg",
+   "attribution": "(c) Геннадий Дякин, some rights reserved (CC BY-NC), uploaded by Геннадий Дякин",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/294564709",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9584698,
@@ -208,7 +209,7 @@
    0,
    0
   ],
-  "worldTotal": 224090,
+  "worldTotal": 224112,
   "topCountries": [
    {
     "code": "ES",
@@ -224,7 +225,7 @@
    },
    {
     "code": "PT",
-    "count": 11172
+    "count": 11194
    },
    {
     "code": "IL",
@@ -294,13 +295,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Falconidae",
   "familyKey": 5240,
   "familyDa": "Falke",
   "order": "Falconiformes"
- },
- "gbifAt": "2026-11-28T03:57:43.187Z"
+ }
 }

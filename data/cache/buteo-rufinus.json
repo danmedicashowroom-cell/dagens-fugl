@@ -2,7 +2,8 @@
  "key": "buteo-rufinus",
  "name": "Buteo rufinus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:56:07.206Z",
+ "fetchedAt": "2026-12-01T11:42:28.248Z",
+ "gbifAt": "2026-12-01T11:42:28.248Z",
  "names": {
   "da": "Ørnevåge",
   "en": "Long-legged Buzzard",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 5192,
-  "observations": 8697
+  "observations": 8767
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2023-07-30"
    },
    {
-    "id": 197829646,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/197829646/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/197829646/large.jpg",
-    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/117161920",
-    "place": "Сузакский район, Казахстан",
-    "date": "2022-05-06"
-   },
-   {
     "id": 28474477,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/28474477/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/28474477/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/18605123",
     "place": "Kungrad District, Usbekistan",
     "date": "2012-06-28"
+   },
+   {
+    "id": 82270893,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/82270893/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/82270893/large.jpg",
+    "attribution": "(c) Rujuta Vinod, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/51768818",
+    "place": "Rann of Kutch, Gujarat",
+    "date": "2020-01-29"
    }
   ],
-  "hero": {
-   "id": 359224284,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/359224284/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/359224284/large.jpg",
-   "attribution": "(c) Константин Шатилов, some rights reserved (CC BY), uploaded by Константин Шатилов",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/359224284",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 359224284,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 359224284,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/359224284/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/359224284/large.jpg",
+   "attribution": "(c) Константин Шатилов, some rights reserved (CC BY), uploaded by Константин Шатилов",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/359224284",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480564,
@@ -228,11 +229,11 @@
    20,
    2
   ],
-  "worldTotal": 127334,
+  "worldTotal": 127336,
   "topCountries": [
    {
     "code": "IL",
-    "count": 22828
+    "count": 22830
    },
    {
     "code": "TR",
@@ -314,13 +315,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Accipitridae",
   "familyKey": 2877,
   "familyDa": "Glenter, ørne & høge",
   "order": "Accipitriformes"
- },
- "gbifAt": "2026-11-28T03:57:42.676Z"
+ }
 }

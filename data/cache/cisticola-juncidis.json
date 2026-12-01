@@ -2,7 +2,8 @@
  "key": "cisticola-juncidis",
  "name": "Cisticola juncidis",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:57:05.442Z",
+ "fetchedAt": "2026-12-01T11:43:18.277Z",
+ "gbifAt": "2026-12-01T11:43:18.277Z",
  "names": {
   "da": "Cistussanger",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 7697,
-  "observations": 19760
+  "observations": 19884
  },
  "photos": {
   "male": [
@@ -78,16 +79,6 @@
   ],
   "juvenile": [
    {
-    "id": 510486438,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/510486438/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/510486438/large.jpg",
-    "attribution": "(c) vermocane, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/284074431",
-    "place": "Arles, Francia",
-    "date": "2025-05-22"
-   },
-   {
     "id": 306690682,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/306690682/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/306690682/large.jpg",
@@ -96,6 +87,16 @@
     "source": "https://www.inaturalist.org/observations/176405222",
     "place": "León, España",
     "date": "2023-08-03"
+   },
+   {
+    "id": 510486438,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/510486438/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/510486438/large.jpg",
+    "attribution": "(c) vermocane, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/284074431",
+    "place": "Arles, Francia",
+    "date": "2025-05-22"
    },
    {
     "id": 157503872,
@@ -108,16 +109,6 @@
     "date": "2021-07-18"
    }
   ],
-  "hero": {
-   "id": 180576291,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/180576291/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/180576291/large.jpg",
-   "attribution": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/180576291",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 52049983,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 52049983,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/52049983/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/52049983/large.jpg",
+   "attribution": "(c) Karim Haddad, some rights reserved (CC BY), uploaded by Karim Haddad",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/52049983",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492822,
@@ -178,7 +179,7 @@
    0,
    0
   ],
-  "worldTotal": 1171467,
+  "worldTotal": 1171582,
   "topCountries": [
    {
     "code": "ES",
@@ -186,7 +187,7 @@
    },
    {
     "code": "PT",
-    "count": 201185
+    "count": 201298
    },
    {
     "code": "FR",
@@ -280,13 +281,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Cisticolidae",
   "familyKey": 9293,
   "familyDa": "Cistussangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:50.268Z"
+ }
 }

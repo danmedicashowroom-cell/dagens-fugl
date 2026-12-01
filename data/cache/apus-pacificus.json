@@ -2,7 +2,8 @@
  "key": "apus-pacificus",
  "name": "Apus pacificus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:55:06.692Z",
+ "fetchedAt": "2026-12-01T11:41:25.605Z",
+ "gbifAt": "2026-12-01T11:41:25.605Z",
  "names": {
   "da": "Orientsejler",
   "en": null,
@@ -19,33 +20,12 @@
  },
  "inat": {
   "id": 202491,
-  "observations": 2961
+  "observations": 2975
  },
  "photos": {
   "male": [],
   "female": [],
-  "juvenile": [
-   {
-    "id": 315673292,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/315673292/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/315673292/large.jpg",
-    "attribution": "(c) Илья Руденко, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/181150337",
-    "place": "улица Октябрьской Революции, Иркутск, Иркутская область, RU",
-    "date": "2023-07-25"
-   },
-   {
-    "id": 414640389,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/414640389/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/414640389/large.jpeg",
-    "attribution": "(c) ko0129oc, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/233321900",
-    "place": "г. Ачинск, Красноярский край, Россия",
-    "date": "2024-08-02"
-   }
-  ],
+  "juvenile": [],
   "adult": [
    {
     "id": 726797649,
@@ -78,16 +58,6 @@
     "date": "2019-12-31"
    }
   ],
-  "hero": {
-   "id": 418995629,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/418995629/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/418995629/large.jpg",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC), uploaded by Геннадий",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/418995629",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 418995629,
@@ -169,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 418995629,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/418995629/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/418995629/large.jpg",
+   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC), uploaded by Геннадий",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/418995629",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228670,
@@ -188,7 +168,7 @@
    0,
    0
   ],
-  "worldTotal": 60404,
+  "worldTotal": 60405,
   "topCountries": [
    {
     "code": "AU",
@@ -196,7 +176,7 @@
    },
    {
     "code": "TW",
-    "count": 12567
+    "count": 12568
    },
    {
     "code": "CN",
@@ -290,13 +270,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Apodidae",
   "familyKey": 2993,
   "familyDa": "Sejlere",
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-28T03:57:34.712Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "apus-affinis",
  "name": "Apus affinis",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:55:18.907Z",
+ "fetchedAt": "2026-12-01T11:41:38.465Z",
+ "gbifAt": "2026-12-01T11:41:38.465Z",
  "names": {
   "da": "Lille Sejler",
   "en": "Little Swift",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 6612,
-  "observations": 7276
+  "observations": 7385
  },
  "photos": {
   "male": [
@@ -67,26 +68,16 @@
     "date": "2014-02-01"
    },
    {
-    "id": 20846993,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/20846993/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/20846993/large.jpg",
-    "attribution": "(c) Edward Lin, some rights reserved (CC BY-NC)",
+    "id": 285201407,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/285201407/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/285201407/large.jpeg",
+    "attribution": "(c) Azan Khan, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/14081420",
-    "place": "台灣屏東縣",
-    "date": "2017-08-13"
+    "source": "https://www.inaturalist.org/observations/164805999",
+    "place": "Saidu Sharif, Swat",
+    "date": "2020-07-03"
    }
   ],
-  "hero": {
-   "id": 173576219,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/173576219/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/173576219/large.jpg",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/173576219",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 173576219,
@@ -158,7 +149,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 173576219,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/173576219/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/173576219/large.jpg",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/173576219",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5228662,
@@ -177,11 +178,11 @@
    0,
    0
   ],
-  "worldTotal": 504970,
+  "worldTotal": 504972,
   "topCountries": [
    {
     "code": "IN",
-    "count": 201781
+    "count": 201782
    },
    {
     "code": "ZA",
@@ -279,13 +280,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Apodidae",
   "familyKey": 2993,
   "familyDa": "Sejlere",
   "order": "Apodiformes"
- },
- "gbifAt": "2026-11-28T03:57:35.981Z"
+ }
 }

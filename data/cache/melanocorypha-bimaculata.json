@@ -2,7 +2,8 @@
  "key": "melanocorypha-bimaculata",
  "name": "Melanocorypha bimaculata",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:57:00.424Z",
+ "fetchedAt": "2026-12-01T11:43:13.317Z",
+ "gbifAt": "2026-12-01T11:43:13.317Z",
  "names": {
   "da": "Østlig Kalanderlærke",
   "en": "Bimaculated Lark",
@@ -22,51 +23,20 @@
   "observations": 167
  },
  "photos": {
-  "male": [],
-  "female": [],
-  "juvenile": [],
-  "adult": [
+  "male": [
    {
-    "id": 82266987,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/82266987/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/82266987/large.jpeg",
-    "attribution": "(c) Rujuta Vinod, some rights reserved (CC BY-NC)",
+    "id": 685220512,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/685220512/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/685220512/large.jpg",
+    "attribution": "(c) Alexey Katz, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/51766746",
-    "place": "Rann of Kutch, Gujarat",
-    "date": "2020-02-01"
-   },
-   {
-    "id": 517545940,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/517545940/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/517545940/large.jpg",
-    "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/287818324",
-    "place": "Quchan, Razavi Khorasan Province, Iran",
-    "date": "2025-06-04"
-   },
-   {
-    "id": 616412327,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/616412327/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/616412327/large.jpg",
-    "attribution": "(c) Jens Thalund, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/338909507",
-    "place": "İpekyolu/Van, Tyrkiet",
-    "date": "2015-05-31"
+    "source": "https://www.inaturalist.org/observations/374865130",
+    "place": "Pahtachi District, Samarqand Region, Uzbekistan",
+    "date": "2026-04-13"
    }
   ],
-  "hero": {
-   "id": 117209398,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/117209398/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/117209398/large.jpeg",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/117209398",
-   "place": null,
-   "date": null
-  },
+  "female": [],
+  "juvenile": [],
   "curated": [
    {
     "id": 117209398,
@@ -128,7 +98,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 117209398,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/117209398/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/117209398/large.jpeg",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/117209398",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2490609,
@@ -249,13 +229,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Alaudidae",
   "familyKey": 7211,
   "familyDa": "Lærker",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:49.658Z"
+ }
 }

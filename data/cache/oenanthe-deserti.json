@@ -2,7 +2,8 @@
  "key": "oenanthe-deserti",
  "name": "Oenanthe deserti",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:00:24.873Z",
+ "fetchedAt": "2026-12-01T11:46:42.400Z",
+ "gbifAt": "2026-12-01T11:46:42.400Z",
  "names": {
   "da": "Ørkenstenpikker",
   "en": "Desert Wheatear",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 12842,
-  "observations": 2866
+  "observations": 2895
  },
  "photos": {
   "male": [
-   {
-    "id": 614133248,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/614133248/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/614133248/large.jpg",
-    "attribution": "(c) Stephen M., some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/337789762",
-    "place": "Bray Head",
-    "date": "2011-11-15"
-   },
    {
     "id": 630474753,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/630474753/medium.jpg",
@@ -44,14 +35,24 @@
     "date": "2026-03-29"
    },
    {
-    "id": 614139668,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/614139668/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/614139668/large.jpg",
-    "attribution": "(c) Stephen M., some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/337789763",
-    "place": "Bull Island",
-    "date": "2011-11-21"
+    "id": 11914626,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11914626/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11914626/large.jpeg",
+    "attribution": "(c) noranten, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/8862595",
+    "place": null,
+    "date": "2017-11-17"
+   },
+   {
+    "id": 315165707,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/315165707/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/315165707/large.jpg",
+    "attribution": "(c) Алексей Сальников, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/180884940",
+    "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
+    "date": "2023-05-26"
    }
   ],
   "female": [
@@ -118,16 +119,6 @@
     "date": "2024-11-01"
    }
   ],
-  "hero": {
-   "id": 591870994,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/591870994/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/591870994/large.jpg",
-   "attribution": "(c) Bastien Louboutin, some rights reserved (CC BY-NC), uploaded by Bastien Louboutin",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/591870994",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 591870994,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 591870994,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/591870994/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/591870994/large.jpg",
+   "attribution": "(c) Bastien Louboutin, some rights reserved (CC BY-NC), uploaded by Bastien Louboutin",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/591870994",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231244,
@@ -198,7 +199,7 @@
    296,
    42
   ],
-  "worldTotal": 75928,
+  "worldTotal": 75932,
   "topCountries": [
    {
     "code": "IN",
@@ -226,7 +227,7 @@
    },
    {
     "code": "SE",
-    "count": 3442
+    "count": 3446
    },
    {
     "code": "KW",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:16.598Z"
+ }
 }

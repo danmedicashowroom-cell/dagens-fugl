@@ -2,7 +2,8 @@
  "key": "hippolais-polyglotta",
  "name": "Hippolais polyglotta",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:57:10.648Z",
+ "fetchedAt": "2026-12-01T11:43:24.006Z",
+ "gbifAt": "2026-12-01T11:43:24.006Z",
  "names": {
   "da": "Spottesanger",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 116923,
-  "observations": 6216
+  "observations": 6226
  },
  "photos": {
   "male": [
@@ -87,16 +88,6 @@
     "date": "2023-09-09"
    }
   ],
-  "hero": {
-   "id": 31707568,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/31707568/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31707568/large.jpg",
-   "attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/31707568",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 31707568,
@@ -168,7 +159,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 31707568,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/31707568/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31707568/large.jpg",
+   "attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/31707568",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493214,
@@ -187,7 +188,7 @@
    0,
    0
   ],
-  "worldTotal": 412393,
+  "worldTotal": 412395,
   "topCountries": [
    {
     "code": "FR",
@@ -199,7 +200,7 @@
    },
    {
     "code": "PT",
-    "count": 26212
+    "count": 26214
    },
    {
     "code": "CH",
@@ -289,13 +290,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Acrocephalidae",
   "familyKey": 6101019,
   "familyDa": "Rørsangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:50.683Z"
+ }
 }

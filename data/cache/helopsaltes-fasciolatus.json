@@ -2,7 +2,8 @@
  "key": "helopsaltes-fasciolatus",
  "name": "Helopsaltes fasciolatus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:57:32.249Z",
+ "fetchedAt": "2026-12-01T11:43:45.938Z",
+ "gbifAt": "2026-12-01T11:43:45.938Z",
  "names": {
   "da": "Stor græshoppesanger",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1289504,
-  "observations": 99
+  "observations": 100
  },
  "photos": {
   "male": [
@@ -36,17 +37,17 @@
   ],
   "female": [],
   "juvenile": [],
+  "curated": [],
   "hero": {
-   "id": 2645600,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/2645600/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2645600/large.jpg",
-   "attribution": "(c) Hiyashi Haka, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/2645600",
-   "place": null,
-   "date": null
-  },
-  "curated": []
+   "id": 658533381,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/658533381/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/658533381/large.jpg",
+   "attribution": "(c) Константин Самодуров, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/observations/36964521",
+   "place": "Асиновский р-н, Томская обл., Россия",
+   "date": "2018-07-05"
+  }
  },
  "gbif": {
   "key": 10258717,
@@ -159,13 +160,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Locustellidae",
   "familyKey": 6100825,
   "familyDa": "Græssangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:53.282Z"
+ }
 }

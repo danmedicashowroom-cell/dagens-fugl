@@ -2,7 +2,8 @@
  "key": "saxicola-maurus",
  "name": "Saxicola maurus",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:00:18.251Z",
+ "fetchedAt": "2026-12-01T11:46:37.552Z",
+ "gbifAt": "2026-12-01T11:46:37.552Z",
  "names": {
   "da": "Sibirisk Bynkefugl",
   "en": "Siberian Stonechat",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 201193,
-  "observations": 21080
+  "observations": 21176
  },
  "photos": {
   "male": [
@@ -98,14 +99,14 @@
     "date": "2015-10-19"
    },
    {
-    "id": 544805530,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/544805530/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/544805530/large.jpg",
-    "attribution": "(c) Евгений Маринкин, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/302302197",
-    "place": "Карабаш, Челябинская обл., Россия",
-    "date": "2025-07-30"
+    "id": 215497761,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/215497761/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/215497761/large.jpg",
+    "attribution": "(c) Константин Самодуров, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/126969589",
+    "place": "Асиновский р-н, Томская обл., Россия",
+    "date": "2022-07-15"
    },
    {
     "id": 710043264,
@@ -118,16 +119,6 @@
     "date": "2026-07-20"
    }
   ],
-  "hero": {
-   "id": 57800736,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/57800736/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/57800736/large.jpg",
-   "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY), uploaded by Константин Селивёрстов",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/57800736",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 57800736,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 57800736,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/57800736/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/57800736/large.jpg",
+   "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY), uploaded by Константин Селивёрстов",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/57800736",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5846290,
@@ -198,7 +199,7 @@
    81,
    4
   ],
-  "worldTotal": 184495,
+  "worldTotal": 184498,
   "topCountries": [
    {
     "code": "IN",
@@ -214,11 +215,11 @@
    },
    {
     "code": "IL",
-    "count": 5252
+    "count": 5253
    },
    {
     "code": "SE",
-    "count": 4683
+    "count": 4684
    },
    {
     "code": "CN",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:16.112Z"
+ }
 }

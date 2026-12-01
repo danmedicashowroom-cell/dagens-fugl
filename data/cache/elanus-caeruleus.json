@@ -2,7 +2,8 @@
  "key": "elanus-caeruleus",
  "name": "Elanus caeruleus",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:55:36.321Z",
+ "fetchedAt": "2026-12-01T11:41:57.247Z",
+ "gbifAt": "2026-12-01T11:41:57.247Z",
  "names": {
   "da": "Blå Glente",
   "en": "Black-winged kite",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 5275,
-  "observations": 18579
+  "observations": 18804
  },
  "photos": {
   "male": [
@@ -108,16 +109,6 @@
     "date": "2021-08-10"
    }
   ],
-  "hero": {
-   "id": 183749378,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/183749378/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/183749378/large.jpeg",
-   "attribution": "(c) Daniel Liepack, some rights reserved (CC BY-NC), uploaded by Daniel Liepack",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/183749378",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 183749378,
@@ -199,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 183749378,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/183749378/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/183749378/large.jpeg",
+   "attribution": "(c) Daniel Liepack, some rights reserved (CC BY-NC), uploaded by Daniel Liepack",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/183749378",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480372,
@@ -218,7 +219,7 @@
    109,
    63
   ],
-  "worldTotal": 682586,
+  "worldTotal": 682593,
   "topCountries": [
    {
     "code": "ZA",
@@ -234,7 +235,7 @@
    },
    {
     "code": "IL",
-    "count": 42561
+    "count": 42567
    },
    {
     "code": "FR",
@@ -242,7 +243,7 @@
    },
    {
     "code": "PT",
-    "count": 33868
+    "count": 33869
    },
    {
     "code": "ES",
@@ -320,13 +321,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Accipitridae",
   "familyKey": 2877,
   "familyDa": "Glenter, ørne & høge",
   "order": "Accipitriformes"
- },
- "gbifAt": "2026-11-28T03:57:37.771Z"
+ }
 }

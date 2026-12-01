@@ -2,7 +2,8 @@
  "key": "phylloscopus-bonelli",
  "name": "Phylloscopus bonelli",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:58:05.017Z",
+ "fetchedAt": "2026-12-01T11:44:18.461Z",
+ "gbifAt": "2026-12-01T11:44:18.461Z",
  "names": {
   "da": "Bjergløvsanger",
   "en": "Western Bonelli's Warbler",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 117007,
-  "observations": 3829
+  "observations": 3834
  },
  "photos": {
   "male": [
@@ -44,27 +45,17 @@
     "date": "2016-10-19"
    },
    {
-    "id": 496536749,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/496536749/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/496536749/large.jpeg",
-    "attribution": "(c) Pep Cantó, some rights reserved (CC BY-NC)",
+    "id": 653503731,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/653503731/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/653503731/large.jpg",
+    "attribution": "(c) randomphotos, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/276501513",
-    "place": "Valencia, España",
-    "date": "2025-04-28"
+    "source": "https://www.inaturalist.org/observations/358246306",
+    "place": "Huesca, ES-AR, ES",
+    "date": "2026-04-24"
    }
   ],
   "female": [
-   {
-    "id": 678837683,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/678837683/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/678837683/large.jpg",
-    "attribution": "(c) Pep Cantó, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/371536913",
-    "place": "Alicante, España",
-    "date": "2026-06-13"
-   },
    {
     "id": 667678956,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/667678956/medium.jpg",
@@ -74,6 +65,16 @@
     "source": "https://www.inaturalist.org/observations/365686734",
     "place": "Alicante, España",
     "date": "2026-05-27"
+   },
+   {
+    "id": 678837683,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/678837683/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/678837683/large.jpg",
+    "attribution": "(c) Pep Cantó, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/371536913",
+    "place": "Alicante, España",
+    "date": "2026-06-13"
    },
    {
     "id": 286636753,
@@ -118,16 +119,6 @@
     "date": "2020-07-08"
    }
   ],
-  "hero": {
-   "id": 177324940,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/177324940/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/177324940/large.jpg",
-   "attribution": "(c) David Barros Cardona, some rights reserved (CC BY-NC), uploaded by David Barros Cardona",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/177324940",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 177324940,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 177324940,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/177324940/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/177324940/large.jpg",
+   "attribution": "(c) David Barros Cardona, some rights reserved (CC BY-NC), uploaded by David Barros Cardona",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/177324940",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493070,
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Phylloscopidae",
   "familyKey": 6100963,
   "familyDa": "Løvsangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:57:57.245Z"
+ }
 }

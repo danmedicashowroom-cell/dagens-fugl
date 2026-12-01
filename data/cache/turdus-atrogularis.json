@@ -2,7 +2,8 @@
  "key": "turdus-atrogularis",
  "name": "Turdus atrogularis",
  "region": "dk",
- "fetchedAt": "2026-11-20T13:59:41.111Z",
+ "fetchedAt": "2026-12-01T11:45:59.582Z",
+ "gbifAt": "2026-12-01T11:45:59.582Z",
  "names": {
   "da": "Sortstrubet Drossel",
   "en": "Black-throated Thrush",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 145086,
-  "observations": 3750
+  "observations": 3762
  },
  "photos": {
   "male": [
@@ -34,16 +35,6 @@
     "date": "2020-02-25"
    },
    {
-    "id": 179010649,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/179010649/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/179010649/large.jpg",
-    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/106549864",
-    "place": "Тюлькубасский, Казахстан",
-    "date": "2022-02-11"
-   },
-   {
     "id": 63171424,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/63171424/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/63171424/large.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/39793942",
     "place": "Новоалтайск, Алтайский край, Россия",
     "date": "2020-03-10"
+   },
+   {
+    "id": 347407639,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/347407639/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/347407639/large.jpeg",
+    "attribution": "(c) emeadows, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/197274434",
+    "place": "Tophill Low Nature Reserve, East Riding of Yorkshire, UK",
+    "date": "2024-01-20"
    }
   ],
   "female": [
@@ -66,16 +67,6 @@
     "date": "2011-12-19"
    },
    {
-    "id": 252919586,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/252919586/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/252919586/large.jpg",
-    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/147028202",
-    "place": "Ак Бийк, Казахстан",
-    "date": "2023-01-21"
-   },
-   {
     "id": 352972593,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/352972593/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/352972593/large.jpeg",
@@ -84,29 +75,19 @@
     "source": "https://www.inaturalist.org/observations/200098260",
     "place": "Majid Abad, District 4, Tehran, Tehran Province, Iran",
     "date": "2024-02-22"
+   },
+   {
+    "id": 344128314,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/344128314/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/344128314/large.jpeg",
+    "attribution": "(c) kartik balasubramaniam, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/195586962",
+    "place": "Munsyari, Uttarakhand 262554, India",
+    "date": "2023-12-26"
    }
   ],
   "juvenile": [
-   {
-    "id": 265895262,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/265895262/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/265895262/large.jpg",
-    "attribution": "(c) Nikita Tiunov, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/153914203",
-    "place": "Усть-Коксинский р-н, Респ. Алтай, Россия",
-    "date": "2016-07-21"
-   },
-   {
-    "id": 324367357,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/324367357/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/324367357/large.jpeg",
-    "attribution": "(c) ko0129oc, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/185700201",
-    "place": "Томская обл., Россия, 634050",
-    "date": "2023-09-25"
-   },
    {
     "id": 436544554,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/436544554/medium.jpg",
@@ -116,18 +97,28 @@
     "source": "https://www.inaturalist.org/observations/244713549",
     "place": "Шегарский р-н, Томская обл., Россия",
     "date": "2024-09-29"
+   },
+   {
+    "id": 43696062,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/43696062/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/43696062/large.jpg",
+    "attribution": "(c) Константин Самодуров, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/28047538",
+    "place": "Асиновский р-н, Томская обл., Россия",
+    "date": "2019-06-24"
+   },
+   {
+    "id": 732930653,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/732930653/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/732930653/large.jpg",
+    "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/399479137",
+    "place": "Peykan Shahr, District 22, Tehran, Tehran Province, Iran",
+    "date": "2024-03-24"
    }
   ],
-  "hero": {
-   "id": 608876660,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/608876660/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/608876660/large.jpg",
-   "attribution": "(c) дуплозыр, some rights reserved (CC BY-NC), uploaded by дуплозыр",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/608876660",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 608876660,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 608876660,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/608876660/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/608876660/large.jpg",
+   "attribution": "(c) дуплозыр, some rights reserved (CC BY-NC), uploaded by дуплозыр",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/608876660",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 4408790,
@@ -198,7 +199,7 @@
    45,
    128
   ],
-  "worldTotal": 31431,
+  "worldTotal": 31441,
   "topCountries": [
    {
     "code": "IN",
@@ -206,7 +207,7 @@
    },
    {
     "code": "SE",
-    "count": 4495
+    "count": 4496
    },
    {
     "code": "RU",
@@ -234,7 +235,7 @@
    },
    {
     "code": "NO",
-    "count": 887
+    "count": 896
    },
    {
     "code": "IR",
@@ -300,13 +301,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Turdidae",
   "familyKey": 5290,
   "familyDa": "Drosler",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:11.674Z"
+ }
 }
