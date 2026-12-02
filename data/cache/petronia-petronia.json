@@ -2,8 +2,8 @@
  "key": "petronia-petronia",
  "name": "Petronia petronia",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:15:45.596Z",
- "gbifAt": "2026-11-25T22:15:45.596Z",
+ "fetchedAt": "2026-12-02T18:08:12.707Z",
+ "gbifAt": "2026-12-02T18:08:12.707Z",
  "names": {
   "da": "Stenspurv",
   "en": "Rock Sparrow",
@@ -20,20 +20,10 @@
  },
  "inat": {
   "id": 14076,
-  "observations": 4582
+  "observations": 4596
  },
  "photos": {
   "male": [
-   {
-    "id": 469566809,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/469566809/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/469566809/large.jpeg",
-    "attribution": "(c) Sylvain G, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/261378227",
-    "place": "05150 Rosans, France",
-    "date": "2022-06-23"
-   },
    {
     "id": 197820644,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/197820644/medium.jpg",
@@ -43,6 +33,16 @@
     "source": "https://www.inaturalist.org/observations/117153409",
     "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
     "date": "2022-05-02"
+   },
+   {
+    "id": 469566809,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/469566809/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/469566809/large.jpeg",
+    "attribution": "(c) Sylvain G, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/261378227",
+    "place": "05150 Rosans, France",
+    "date": "2022-06-23"
    },
    {
     "id": 383109382,
@@ -56,16 +56,6 @@
    }
   ],
   "female": [
-   {
-    "id": 537748015,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/537748015/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/537748015/large.jpg",
-    "attribution": "(c) Gianluca Congi🪶🦆🌲, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/298532900",
-    "place": "Parco nazionale della Sila",
-    "date": "2025-07-15"
-   },
    {
     "id": 125229517,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/125229517/medium.jpg",
@@ -85,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/218036986",
     "place": "Кумторкалинский р-н, Респ. Дагестан, Россия",
     "date": "2024-05-19"
+   },
+   {
+    "id": 609262373,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/609262373/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/609262373/large.jpg",
+    "attribution": "(c) albertvliegenthart, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/335385328",
+    "place": "48150 Hures-la-Parade, France",
+    "date": "2023-07-17"
    }
   ],
   "juvenile": [
@@ -119,16 +119,6 @@
     "date": "2021-07-03"
    }
   ],
-  "hero": {
-   "id": 7408820,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/7408820/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7408820/large.jpeg",
-   "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY), uploaded by Ani Sarkisyan",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/7408820",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 7408820,
@@ -170,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 7408820,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/7408820/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7408820/large.jpeg",
+   "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY), uploaded by Ani Sarkisyan",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/7408820",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492350,
@@ -189,19 +189,19 @@
    0,
    0
   ],
-  "worldTotal": 184167,
+  "worldTotal": 184187,
   "topCountries": [
    {
     "code": "ES",
-    "count": 124916
+    "count": 124920
    },
    {
     "code": "FR",
-    "count": 20129
+    "count": 20133
    },
    {
     "code": "PT",
-    "count": 13007
+    "count": 13010
    },
    {
     "code": "TR",
@@ -229,7 +229,7 @@
    },
    {
     "code": "IR",
-    "count": 1517
+    "count": 1518
    },
    {
     "code": "CN",
@@ -237,7 +237,7 @@
    },
    {
     "code": "GR",
-    "count": 1272
+    "count": 1273
    }
   ]
  },
@@ -275,15 +275,15 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1196482/download",
+      "u": "https://xeno-canto.org/1133362/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Thierry THOMAS",
-    "page": "https://xeno-canto.org/1196482",
-    "type": "call, flight call",
+    "artist": "Pere Josa",
+    "page": "https://xeno-canto.org/1133362",
+    "type": "call",
     "q": "A",
     "via": "xeno-canto",
     "kind": "kald"
@@ -291,7 +291,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

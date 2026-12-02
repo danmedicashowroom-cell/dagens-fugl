@@ -2,8 +2,8 @@
  "key": "pterocles-alchata",
  "name": "Pterocles alchata",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:15:18.698Z",
- "gbifAt": "2026-11-25T22:15:18.698Z",
+ "fetchedAt": "2026-12-02T18:07:54.456Z",
+ "gbifAt": "2026-12-02T18:07:54.456Z",
  "names": {
   "da": "Spidshalet Sandhøne",
   "en": "Pin-tailed Sandgrouse",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 117078,
-  "observations": 1142
+  "observations": 1151
  },
  "photos": {
   "male": [
@@ -45,14 +45,14 @@
     "date": "2017-08-17"
    },
    {
-    "id": 176001404,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176001404/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176001404/large.jpg",
-    "attribution": "(c) Khalid Alastad, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/104964673",
-    "place": "Dubai - United Arab Emirates",
-    "date": "2022-01-10"
+    "id": 176603239,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176603239/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176603239/large.jpeg",
+    "attribution": "(c) Mourad Harzallah, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/105276490",
+    "place": "Mecheria, Algérie",
+    "date": "2019-09-27"
    }
   ],
   "female": [
@@ -89,26 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 304553099,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/304553099/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/304553099/large.jpg",
-    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/175255135",
-    "place": "Сузакский район, Казахстан",
-    "date": "2023-07-27"
-   },
-   {
-    "id": 168269796,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/168269796/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168269796/large.jpg",
-    "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/100797918",
-    "place": "Zaragoza, ES-AR, ES",
-    "date": "2021-11-10"
-   },
-   {
     "id": 234768263,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/234768263/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/234768263/large.jpg",
@@ -117,24 +97,34 @@
     "source": "https://www.inaturalist.org/observations/137457908",
     "place": "Zaragoza, ES-AR, ES",
     "date": "2022-07-28"
+   },
+   {
+    "id": 184220425,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/184220425/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184220425/large.jpeg",
+    "attribution": "(c) Daniel König, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/109316102",
+    "place": "Lleida, ES-CT, ES",
+    "date": "2019-09-26"
+   },
+   {
+    "id": 278153101,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/278153101/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/278153101/large.jpeg",
+    "attribution": "(c) Mourad Harzallah, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/160946684",
+    "place": "Mecheria, Algérie",
+    "date": "2019-09-28"
    }
   ],
-  "hero": {
-   "id": 76457166,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457166/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457166/large.jpeg",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/76457166",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 76457166,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457166/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457166/large.jpeg",
-    "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
+    "attribution": "(c) abcdefgewing, certains droits réservés (CC BY-NC), publiées par abcdefgewing",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/76457166",
     "place": null,
@@ -144,7 +134,7 @@
     "id": 585267533,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/585267533/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/585267533/large.jpg",
-    "attribution": "(c) Anaëlle FRANCIA, some rights reserved (CC BY-NC), uploaded by Anaëlle FRANCIA",
+    "attribution": "(c) Anaëlle FRANCIA, certains droits réservés (CC BY-NC), publiées par Anaëlle FRANCIA",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/585267533",
     "place": null,
@@ -154,7 +144,7 @@
     "id": 320121466,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/320121466/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/320121466/large.jpg",
-    "attribution": "(c) Shlomi Levi, some rights reserved (CC BY-NC), uploaded by Shlomi Levi",
+    "attribution": "(c) Shlomi Levi, certains droits réservés (CC BY-NC), publiées par Shlomi Levi",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/320121466",
     "place": null,
@@ -164,7 +154,7 @@
     "id": 76457179,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457179/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457179/large.jpeg",
-    "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
+    "attribution": "(c) abcdefgewing, certains droits réservés (CC BY-NC), publiées par abcdefgewing",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/76457179",
     "place": null,
@@ -174,7 +164,7 @@
     "id": 181703718,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/181703718/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181703718/large.jpg",
-    "attribution": "(c) kasikog, some rights reserved (CC BY-NC), uploaded by kasikog",
+    "attribution": "(c) kasikog, certains droits réservés (CC BY-NC), publiées par kasikog",
     "license": "cc-by-nc",
     "source": "https://www.inaturalist.org/photos/181703718",
     "place": null,
@@ -184,13 +174,23 @@
     "id": 176603239,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/176603239/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176603239/large.jpeg",
-    "attribution": "(c) Mourad Harzallah, some rights reserved (CC BY), uploaded by Mourad Harzallah",
+    "attribution": "(c) Mourad Harzallah, certains droits réservés (CC BY), publiées par Mourad Harzallah",
     "license": "cc-by",
     "source": "https://www.inaturalist.org/photos/176603239",
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 76457166,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457166/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76457166/large.jpeg",
+   "attribution": "(c) abcdefgewing, certains droits réservés (CC BY-NC), publiées par abcdefgewing",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/76457166",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480204,
@@ -209,15 +209,15 @@
    0,
    0
   ],
-  "worldTotal": 34724,
+  "worldTotal": 34728,
   "topCountries": [
    {
     "code": "ES",
-    "count": 18916
+    "count": 18917
    },
    {
     "code": "FR",
-    "count": 9465
+    "count": 9466
    },
    {
     "code": "AE",
@@ -225,7 +225,7 @@
    },
    {
     "code": "IL",
-    "count": 1994
+    "count": 1995
    },
    {
     "code": "IQ",
@@ -233,7 +233,7 @@
    },
    {
     "code": "MA",
-    "count": 491
+    "count": 492
    },
    {
     "code": "KZ",
@@ -295,7 +295,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

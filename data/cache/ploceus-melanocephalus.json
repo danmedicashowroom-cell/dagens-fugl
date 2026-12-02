@@ -2,8 +2,8 @@
  "key": "ploceus-melanocephalus",
  "name": "Ploceus melanocephalus",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:15:02.960Z",
- "gbifAt": "2026-11-25T22:15:02.960Z",
+ "fetchedAt": "2026-12-02T18:07:48.301Z",
+ "gbifAt": "2026-12-02T18:07:48.301Z",
  "names": {
   "da": "Sorthovedet Væver",
   "en": "Black-headed Weaver",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 13793,
-  "observations": 1606
+  "observations": 1602
  },
  "photos": {
   "male": [
@@ -119,16 +119,6 @@
     "date": "2021-06-26"
    }
   ],
-  "hero": {
-   "id": 4725762,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4725762/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4725762/large.jpg",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/4725762",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 4725762,
@@ -170,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 4725762,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4725762/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4725762/large.jpg",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/4725762",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2494070,
@@ -189,15 +189,15 @@
    0,
    0
   ],
-  "worldTotal": 41472,
+  "worldTotal": 41495,
   "topCountries": [
    {
     "code": "ES",
-    "count": 12731
+    "count": 12734
    },
    {
     "code": "UG",
-    "count": 9358
+    "count": 9362
    },
    {
     "code": "PT",
@@ -205,15 +205,15 @@
    },
    {
     "code": "SN",
-    "count": 3023
+    "count": 3025
    },
    {
     "code": "RW",
-    "count": 2614
+    "count": 2623
    },
    {
     "code": "GM",
-    "count": 1161
+    "count": 1165
    },
    {
     "code": "KE",
@@ -291,7 +291,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {
