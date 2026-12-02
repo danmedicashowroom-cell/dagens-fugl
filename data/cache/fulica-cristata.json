@@ -2,8 +2,8 @@
  "key": "fulica-cristata",
  "name": "Fulica cristata",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:12:45.724Z",
- "gbifAt": "2026-11-25T22:12:45.724Z",
+ "fetchedAt": "2026-12-02T17:47:03.094Z",
+ "gbifAt": "2026-12-02T17:47:03.094Z",
  "names": {
   "da": "Kamblishøne",
   "en": "Red-knobbed Coot",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 487,
-  "observations": 8232
+  "observations": 8289
  },
  "photos": {
   "male": [
@@ -99,36 +99,26 @@
     "date": "2020-09-03"
    },
    {
-    "id": 54084647,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/54084647/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/54084647/large.jpeg",
-    "attribution": "(c) Liv MW, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/34371188",
-    "place": "City of Cape Town, Western Cape, South Africa",
-    "date": "2019-09-27"
+    "id": 271355077,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/271355077/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/271355077/large.jpg",
+    "attribution": "(c) Douglas Napier, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/156903345",
+    "place": "Baleares, ES-PM, ES",
+    "date": "2023-04-27"
    },
    {
-    "id": 337826368,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/337826368/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/337826368/large.jpeg",
-    "attribution": "(c) Gerald Wingate, some rights reserved (CC BY-NC)",
+    "id": 171944031,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/171944031/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/171944031/large.jpeg",
+    "attribution": "(c) Fiona Hellmann, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/192441901",
-    "place": "Olienhout Park, Plattekloof",
-    "date": "2023-11-27"
+    "source": "https://www.inaturalist.org/observations/102811007",
+    "place": "West Coast DC, South Africa",
+    "date": "2021-12-03"
    }
   ],
-  "hero": {
-   "id": 107238717,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/107238717/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/107238717/large.jpg",
-   "attribution": "(c) Xavier Rufray, some rights reserved (CC BY-NC), uploaded by Xavier Rufray",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/107238717",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 107238717,
@@ -200,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 107238717,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/107238717/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/107238717/large.jpg",
+   "attribution": "(c) Xavier Rufray, some rights reserved (CC BY-NC), uploaded by Xavier Rufray",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/107238717",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2474381,
@@ -219,23 +219,23 @@
    0,
    0
   ],
-  "worldTotal": 280415,
+  "worldTotal": 280481,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 238611
+    "count": 238643
    },
    {
     "code": "ES",
-    "count": 17734
+    "count": 17760
    },
    {
     "code": "KE",
-    "count": 6260
+    "count": 6261
    },
    {
     "code": "NA",
-    "count": 4080
+    "count": 4081
    },
    {
     "code": "MA",
@@ -243,7 +243,7 @@
    },
    {
     "code": "TZ",
-    "count": 2248
+    "count": 2250
    },
    {
     "code": "ET",
@@ -251,7 +251,7 @@
    },
    {
     "code": "ZW",
-    "count": 1394
+    "count": 1396
    },
    {
     "code": "BW",
@@ -259,7 +259,7 @@
    },
    {
     "code": "ZM",
-    "count": 669
+    "count": 670
    },
    {
     "code": "PT",
@@ -267,7 +267,7 @@
    },
    {
     "code": "OM",
-    "count": 645
+    "count": 646
    }
   ]
  },
@@ -321,7 +321,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

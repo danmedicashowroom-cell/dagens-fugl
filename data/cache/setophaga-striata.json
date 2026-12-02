@@ -2,7 +2,8 @@
  "key": "setophaga-striata",
  "name": "Setophaga striata",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:02:27.844Z",
+ "fetchedAt": "2026-12-02T17:41:39.757Z",
+ "gbifAt": "2026-12-02T17:41:39.757Z",
  "names": {
   "da": "Stribet Sanger",
   "en": "Blackpoll Warbler",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 145240,
-  "observations": 15762
+  "observations": 15789
  },
  "photos": {
   "male": [
@@ -88,26 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 4339569,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/4339569/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4339569/large.jpeg",
-    "attribution": "(c) Chris Rimmer, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/3734560",
-    "place": "Mt Mansfield State Frst, Stowe, VT, US",
-    "date": "2016-06-30"
-   },
-   {
-    "id": 550187312,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/550187312/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/550187312/large.jpg",
-    "attribution": "(c) Nick Carter, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/305162618",
-    "place": "Lake Louise, AB T0L 1E0, Canada",
-    "date": "2025-08-08"
-   },
-   {
     "id": 554856151,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/554856151/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/554856151/large.jpg",
@@ -116,18 +97,28 @@
     "source": "https://www.inaturalist.org/observations/307608430",
     "place": "Fairbanks North Star Borough, AK, USA",
     "date": "2025-08-18"
+   },
+   {
+    "id": 233275646,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/233275646/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/233275646/large.jpeg",
+    "attribution": "(c) wanderingeden, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/136661202",
+    "place": "Bangor, ME 04401, USA",
+    "date": "2022-09-26"
+   },
+   {
+    "id": 227006577,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/227006577/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/227006577/large.jpeg",
+    "attribution": "(c) Nathaniel Sharp, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/133283274",
+    "place": "Stowe, VT 05672, USA",
+    "date": "2022-07-13"
    }
   ],
-  "hero": {
-   "id": 164386122,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/164386122/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/164386122/large.jpeg",
-   "attribution": "(c) Frank Beres, some rights reserved (CC BY-NC), uploaded by Frank Beres",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/164386122",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 164386122,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 164386122,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/164386122/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/164386122/large.jpeg",
+   "attribution": "(c) Frank Beres, some rights reserved (CC BY-NC), uploaded by Frank Beres",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/164386122",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 6092935,
@@ -198,7 +199,7 @@
    0,
    0
   ],
-  "worldTotal": 994124,
+  "worldTotal": 994111,
   "topCountries": [
    {
     "code": "US",
@@ -253,60 +254,28 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1014475/download",
+    "u": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/78/Setophaga_striata_-_Blackpoll_Warbler_-_XC61892.ogg/Setophaga_striata_-_Blackpoll_Warbler_-_XC61892.ogg.mp3",
     "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Stanislas Wroza",
-  "page": "https://xeno-canto.org/1014475",
-  "type": "song",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1014475/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Stanislas Wroza",
-    "page": "https://xeno-canto.org/1014475",
-    "type": "song",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
    },
    {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1191742/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "JAYRSON ARAUJO DE OLIVEIRA",
-    "page": "https://xeno-canto.org/1191742",
-    "type": "call",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "kald"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Setophaga_striata_-_Blackpoll_Warbler_-_XC61892.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "type": "application/ogg"
    }
-  ]
+  ],
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Jonathon Jongsma",
+  "page": "https://commons.wikimedia.org/wiki/File:Setophaga_striata_-_Blackpoll_Warbler_-_XC61892.ogg",
+  "via": "Wikimedia Commons"
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Parulidae",
   "familyKey": 5263,
   "familyDa": "Amerikanske sangere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:29.618Z"
+ }
 }

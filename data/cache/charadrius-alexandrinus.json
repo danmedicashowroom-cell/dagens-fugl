@@ -2,7 +2,8 @@
  "key": "charadrius-alexandrinus",
  "name": "Charadrius alexandrinus",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:38:37.916Z",
+ "fetchedAt": "2026-12-02T17:43:49.237Z",
+ "gbifAt": "2026-12-02T17:43:49.237Z",
  "names": {
   "da": "Hvidbrystet præstekrave",
   "en": "Kentish Plover",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1505620,
-  "observations": 18831
+  "observations": 18979
  },
  "photos": {
   "male": [
@@ -88,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 131121882,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/131121882/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/131121882/large.jpg",
-    "attribution": "(c) Zinogre, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/80026495",
-    "place": "中国河北省唐山市曹妃甸区",
-    "date": "2021-05-23"
-   },
-   {
     "id": 289563258,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/289563258/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/289563258/large.jpeg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/86383164",
     "place": "Provincia di Rovigo, Italia",
     "date": "2021-06-04"
+   },
+   {
+    "id": 84586190,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/84586190/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/84586190/large.jpeg",
+    "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/53192260",
+    "place": "Calvados, Basse-Normandie, FR",
+    "date": "2020-07-11"
    }
   ],
-  "hero": {
-   "id": 379996503,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/379996503/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/379996503/large.jpg",
-   "attribution": "(c) Szymon Bzoma, some rights reserved (CC BY-NC), uploaded by Szymon Bzoma",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/379996503",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 379996503,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 379996503,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/379996503/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/379996503/large.jpg",
+   "attribution": "(c) Szymon Bzoma, some rights reserved (CC BY-NC), uploaded by Szymon Bzoma",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/379996503",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480311,
@@ -208,7 +209,7 @@
    81,
    33
   ],
-  "worldTotal": 517514,
+  "worldTotal": 517550,
   "topCountries": [
    {
     "code": "TW",
@@ -216,15 +217,15 @@
    },
    {
     "code": "ES",
-    "count": 98498
+    "count": 98502
    },
    {
     "code": "FR",
-    "count": 50402
+    "count": 50403
    },
    {
     "code": "PT",
-    "count": 37372
+    "count": 37375
    },
    {
     "code": "IN",
@@ -248,7 +249,7 @@
    },
    {
     "code": "GR",
-    "count": 8549
+    "count": 8553
    },
    {
     "code": "SE",
@@ -262,7 +263,7 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -270,6 +271,5 @@
   "familyKey": 2480210,
   "familyDa": "Brokfugle",
   "order": "Charadriiformes"
- },
- "gbifAt": "2026-11-29T03:05:42.403Z"
+ }
 }

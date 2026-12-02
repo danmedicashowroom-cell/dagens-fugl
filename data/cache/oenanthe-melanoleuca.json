@@ -2,7 +2,8 @@
  "key": "oenanthe-melanoleuca",
  "name": "Oenanthe melanoleuca",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:00:34.744Z",
+ "fetchedAt": "2026-12-02T17:24:01.759Z",
+ "gbifAt": "2026-12-02T17:24:01.760Z",
  "names": {
   "da": null,
   "en": "Eastern Black-eared Wheatear",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1286971,
-  "observations": 2846
+  "observations": 2870
  },
  "photos": {
   "male": [
@@ -44,27 +45,17 @@
     "date": "2022-04-10"
    },
    {
-    "id": 596409522,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/596409522/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/596409522/large.jpg",
-    "attribution": "(c) Nino, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/329061822",
-    "place": "Athenian Treasury, Delfi 330 54, Grèce",
-    "date": "2023-08-14"
+    "id": 700138923,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/700138923/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/700138923/large.jpg",
+    "attribution": "(c) fiser_jan, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/382577366",
+    "place": "Crete, Greece",
+    "date": "2026-06-12"
    }
   ],
   "female": [
-   {
-    "id": 18277055,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/18277055/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/18277055/large.jpeg",
-    "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/12643500",
-    "place": "Armenia",
-    "date": "2018-05-10"
-   },
    {
     "id": 206019093,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/206019093/medium.jpg",
@@ -74,6 +65,16 @@
     "source": "https://www.inaturalist.org/observations/121730466",
     "place": "Ararat, Armenia",
     "date": "2022-06-03"
+   },
+   {
+    "id": 18277055,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/18277055/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/18277055/large.jpeg",
+    "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/12643500",
+    "place": "Armenia",
+    "date": "2018-05-10"
    },
    {
     "id": 700247805,
@@ -118,16 +119,6 @@
     "date": "2023-08-10"
    }
   ],
-  "hero": {
-   "id": 1867257,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1867257/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1867257/large.jpg",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/1867257",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 1867257,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 1867257,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1867257/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1867257/large.jpg",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/1867257",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5845302,
@@ -208,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 55997,
+  "worldTotal": 56005,
   "topCountries": [
    {
     "code": "GR",
-    "count": 15597
+    "count": 15605
    },
    {
     "code": "IL",
@@ -260,63 +261,15 @@
    }
   ]
  },
- "sound": {
-  "src": [
-   {
-    "u": "https://xeno-canto.org/1134445/download",
-    "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Stanislas Wroza",
-  "page": "https://xeno-canto.org/1134445",
-  "type": "call, imitation, song, imitations of barn swallow and greater short-toed lark",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1134445/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Stanislas Wroza",
-    "page": "https://xeno-canto.org/1134445",
-    "type": "call, imitation, song, imitations of barn swallow and greater short-toed lark",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1134559/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Stanislas Wroza",
-    "page": "https://xeno-canto.org/1134559",
-    "type": "alarm call, call, flight call, chasing a stonechat in flight",
-    "q": "B",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
- },
+ "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:17.759Z"
+ }
 }

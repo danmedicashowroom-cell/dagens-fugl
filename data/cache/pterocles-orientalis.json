@@ -2,8 +2,8 @@
  "key": "pterocles-orientalis",
  "name": "Pterocles orientalis",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:14:55.247Z",
- "gbifAt": "2026-11-25T22:14:55.247Z",
+ "fetchedAt": "2026-12-02T17:48:06.700Z",
+ "gbifAt": "2026-12-02T17:48:06.700Z",
  "names": {
   "da": "Sortbuget Sandhøne",
   "en": "Black-bellied Sandgrouse",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 117088,
-  "observations": 1245
+  "observations": 1248
  },
  "photos": {
   "male": [
@@ -88,16 +88,6 @@
    }
   ],
   "juvenile": [],
-  "hero": {
-   "id": 480944894,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/480944894/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/480944894/large.jpeg",
-   "attribution": "(c) BEKKOUCHE Abdelkader, some rights reserved (CC BY-NC), uploaded by BEKKOUCHE Abdelkader",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/480944894",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 480944894,
@@ -139,7 +129,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 480944894,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/480944894/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/480944894/large.jpeg",
+   "attribution": "(c) BEKKOUCHE Abdelkader, some rights reserved (CC BY-NC), uploaded by BEKKOUCHE Abdelkader",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/480944894",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480193,
@@ -158,19 +158,19 @@
    0,
    0
   ],
-  "worldTotal": 39793,
+  "worldTotal": 39815,
   "topCountries": [
    {
     "code": "ES",
-    "count": 23678
+    "count": 23691
+   },
+   {
+    "code": "PT",
+    "count": 4087
    },
    {
     "code": "IL",
     "count": 4082
-   },
-   {
-    "code": "PT",
-    "count": 4079
    },
    {
     "code": "KZ",
@@ -178,7 +178,7 @@
    },
    {
     "code": "MA",
-    "count": 1696
+    "count": 1697
    },
    {
     "code": "TR",
@@ -260,7 +260,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

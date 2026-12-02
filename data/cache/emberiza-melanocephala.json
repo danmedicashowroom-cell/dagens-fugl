@@ -2,7 +2,8 @@
  "key": "emberiza-melanocephala",
  "name": "Emberiza melanocephala",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:41:13.069Z",
+ "fetchedAt": "2026-12-02T17:45:47.427Z",
+ "gbifAt": "2026-12-02T17:45:47.427Z",
  "names": {
   "da": "Hætteværling",
   "en": "Black-headed Bunting",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1720219,
-  "observations": 2992
+  "observations": 3018
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2026-08-06"
    }
   ],
-  "hero": {
-   "id": 3777512,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3777512/medium.JPG",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3777512/large.JPG",
-   "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY), uploaded by Ani Sarkisyan",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/3777512",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 3777512,
@@ -159,7 +150,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 3777512,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3777512/medium.JPG",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3777512/large.JPG",
+   "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY), uploaded by Ani Sarkisyan",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/3777512",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9613112,
@@ -178,7 +179,7 @@
    0,
    0
   ],
-  "worldTotal": 45404,
+  "worldTotal": 45405,
   "topCountries": [
    {
     "code": "TR",
@@ -232,7 +233,7 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -240,6 +241,5 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:53.472Z"
+ }
 }

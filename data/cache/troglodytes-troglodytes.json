@@ -2,7 +2,8 @@
  "key": "troglodytes-troglodytes",
  "name": "Troglodytes troglodytes",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:39:22.099Z",
+ "fetchedAt": "2026-12-02T17:44:21.457Z",
+ "gbifAt": "2026-12-02T17:44:21.457Z",
  "names": {
   "da": "Gærdesmutte",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1720028,
-  "observations": 62244
+  "observations": 62715
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2026-05-28"
    }
   ],
-  "hero": {
-   "id": 123587461,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/large.jpg",
-   "attribution": "(c) William Stephens, some rights reserved (CC BY), uploaded by William Stephens",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/123587461",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 123587461,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 123587461,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/large.jpg",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY), uploaded by William Stephens",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/123587461",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231438,
@@ -198,7 +199,7 @@
    36106,
    28227
   ],
-  "worldTotal": 6525539,
+  "worldTotal": 6526576,
   "topCountries": [
    {
     "code": "GB",
@@ -210,11 +211,11 @@
    },
    {
     "code": "FR",
-    "count": 790160
+    "count": 790263
    },
    {
     "code": "NL",
-    "count": 689778
+    "count": 690389
    },
    {
     "code": "DK",
@@ -222,11 +223,11 @@
    },
    {
     "code": "DE",
-    "count": 385339
+    "count": 385358
    },
    {
     "code": "ES",
-    "count": 329253
+    "count": 329256
    },
    {
     "code": "BE",
@@ -234,25 +235,25 @@
    },
    {
     "code": "NO",
-    "count": 304439
+    "count": 304690
    },
    {
     "code": "CH",
-    "count": 260686
+    "count": 260689
    },
    {
     "code": "PT",
-    "count": 153848
+    "count": 153851
    },
    {
     "code": "IT",
-    "count": 76749
+    "count": 76750
    }
   ]
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -260,6 +261,5 @@
   "familyKey": 9355,
   "familyDa": "Smutter",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:44.425Z"
+ }
 }

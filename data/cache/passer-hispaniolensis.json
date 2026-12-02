@@ -2,7 +2,8 @@
  "key": "passer-hispaniolensis",
  "name": "Passer hispaniolensis",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:01:08.952Z",
+ "fetchedAt": "2026-12-02T17:30:22.437Z",
+ "gbifAt": "2026-12-02T17:30:22.437Z",
  "names": {
   "da": "Spansk Spurv",
   "en": "Spanish Sparrow",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 13854,
-  "observations": 8060
+  "observations": 8128
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 279585500,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/279585500/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/279585500/large.jpg",
-    "attribution": "(c) Vahid_Ashrafi, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/161736419",
-    "place": "Razavi Khorasan Province, Iran",
-    "date": "2023-05-14"
-   },
-   {
     "id": 460896745,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/460896745/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/460896745/large.jpeg",
@@ -74,6 +65,16 @@
     "source": "https://www.inaturalist.org/observations/256984308",
     "place": "Щелкан, Ставропольский край, Россия, 356365",
     "date": "2025-01-01"
+   },
+   {
+    "id": 279585500,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/279585500/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/279585500/large.jpg",
+    "attribution": "(c) Vahid_Ashrafi, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/161736419",
+    "place": "Razavi Khorasan Province, Iran",
+    "date": "2023-05-14"
    },
    {
     "id": 681406277,
@@ -118,16 +119,6 @@
     "date": "2024-04-30"
    }
   ],
-  "hero": {
-   "id": 620387040,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/620387040/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/620387040/large.jpg",
-   "attribution": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)",
-   "license": "cc-by-nc-sa",
-   "source": "https://www.inaturalist.org/photos/620387040",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 98727834,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 98727834,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/98727834/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/98727834/large.jpeg",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/98727834",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231209,
@@ -188,19 +189,19 @@
    0,
    0
   ],
-  "worldTotal": 320934,
+  "worldTotal": 320985,
   "topCountries": [
    {
     "code": "ES",
-    "count": 181225
+    "count": 181238
    },
    {
     "code": "IL",
-    "count": 34543
+    "count": 34545
    },
    {
     "code": "PT",
-    "count": 27595
+    "count": 27624
    },
    {
     "code": "TR",
@@ -208,7 +209,7 @@
    },
    {
     "code": "GR",
-    "count": 10361
+    "count": 10365
    },
    {
     "code": "BG",
@@ -240,63 +241,15 @@
    }
   ]
  },
- "sound": {
-  "src": [
-   {
-    "u": "https://xeno-canto.org/1178070/download",
-    "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "András Schmidt",
-  "page": "https://xeno-canto.org/1178070",
-  "type": "song",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1178070/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "András Schmidt",
-    "page": "https://xeno-canto.org/1178070",
-    "type": "song",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1177887/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "András Schmidt",
-    "page": "https://xeno-canto.org/1177887",
-    "type": "call",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
- },
+ "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Passeridae",
   "familyKey": 5264,
   "familyDa": "Spurve",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:22.459Z"
+ }
 }

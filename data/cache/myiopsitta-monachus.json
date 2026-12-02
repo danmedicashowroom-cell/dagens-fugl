@@ -2,8 +2,8 @@
  "key": "myiopsitta-monachus",
  "name": "Myiopsitta monachus",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:14:21.102Z",
- "gbifAt": "2026-11-25T22:14:21.102Z",
+ "fetchedAt": "2026-12-02T17:47:45.611Z",
+ "gbifAt": "2026-12-02T17:47:45.611Z",
  "names": {
   "da": "Munkeparakit",
   "en": "Monk Parakeet",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 19349,
-  "observations": 63287
+  "observations": 63469
  },
  "photos": {
   "male": [
@@ -35,24 +35,24 @@
     "date": "2019-05-07"
    },
    {
-    "id": 618425401,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/618425401/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/618425401/large.jpg",
-    "attribution": "(c) Pedro Lucero T, some rights reserved (CC BY-NC)",
+    "id": 760108503,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/760108503/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/760108503/large.jpg",
+    "attribution": "(c) Adrian Matala, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/339899897",
-    "place": "La Hacienda, 36112 Silao de la Victoria, Gto., México",
-    "date": "2026-02-21"
+    "source": "https://www.inaturalist.org/observations/413031414",
+    "place": "Boitsfort, Watermael-Boitsfort, Belgium",
+    "date": "2026-11-05"
    },
    {
-    "id": 398648443,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/398648443/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/398648443/large.jpeg",
-    "attribution": "(c) M.ALI, some rights reserved (CC BY-NC)",
+    "id": 333190095,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/333190095/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/333190095/large.jpeg",
+    "attribution": "(c) Mario Tarantino, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/224891100",
-    "place": "08203 Sabadell, Barcelona, España",
-    "date": "2024-06-24"
+    "source": "https://www.inaturalist.org/observations/190108142",
+    "place": "Santa Maria, 76121 Barletta BT, Italia",
+    "date": "2023-05-06"
    }
   ],
   "female": [
@@ -77,14 +77,14 @@
     "date": "2016-09-10"
    },
    {
-    "id": 162290990,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/162290990/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/162290990/large.jpeg",
-    "attribution": "(c) Alén Villalón, some rights reserved (CC BY-NC)",
+    "id": 752914318,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/752914318/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/752914318/large.jpg",
+    "attribution": "(c) Stefano Battaglia, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/97571324",
-    "place": "El Tabo, Valparaíso, Chile",
-    "date": "2021-10-08"
+    "source": "https://www.inaturalist.org/observations/409484260",
+    "place": "Thiseio, Athina 118 51, Grecia",
+    "date": "2026-10-19"
    }
   ],
   "juvenile": [
@@ -119,16 +119,6 @@
     "date": "2020-09-13"
    }
   ],
-  "hero": {
-   "id": 101224790,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101224790/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101224790/large.jpg",
-   "attribution": "(c) Juan Emilio, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/101224790",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 139363990,
@@ -150,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 139363990,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/139363990/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/139363990/large.jpg",
+   "attribution": "(c) Becky Matsubara, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/139363990",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2479407,
@@ -169,55 +169,55 @@
    1,
    2
   ],
-  "worldTotal": 812297,
+  "worldTotal": 812473,
   "topCountries": [
    {
     "code": "AR",
-    "count": 227054
+    "count": 227088
    },
    {
     "code": "US",
-    "count": 181416
+    "count": 181446
    },
    {
     "code": "ES",
-    "count": 155631
+    "count": 155668
    },
    {
     "code": "BR",
-    "count": 44933
+    "count": 44943
    },
    {
     "code": "CL",
-    "count": 43166
+    "count": 43170
    },
    {
     "code": "UY",
-    "count": 40230
+    "count": 40232
    },
    {
     "code": "MX",
-    "count": 31524
+    "count": 31551
    },
    {
     "code": "IL",
-    "count": 30760
+    "count": 30770
    },
    {
     "code": "PR",
-    "count": 17829
+    "count": 17831
    },
    {
     "code": "PY",
-    "count": 14694
+    "count": 14698
    },
    {
     "code": "IT",
-    "count": 8841
+    "count": 8846
    },
    {
     "code": "GR",
-    "count": 4599
+    "count": 4603
    }
   ]
  },
@@ -271,7 +271,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

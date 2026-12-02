@@ -2,7 +2,8 @@
  "key": "emberiza-buchanani",
  "name": "Emberiza buchanani",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:02:02.483Z",
+ "fetchedAt": "2026-12-02T17:35:25.062Z",
+ "gbifAt": "2026-12-02T17:35:25.062Z",
  "names": {
   "da": "Bjerghortulan",
   "en": "Grey-necked Bunting",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 9205,
-  "observations": 637
+  "observations": 650
  },
  "photos": {
   "male": [
-   {
-    "id": 28793256,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/28793256/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/28793256/large.jpeg",
-    "attribution": "(c) harshithjv, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/18798095",
-    "place": "Dharwad, IN-KA, IN",
-    "date": "2018-12-02"
-   },
    {
     "id": 325260192,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/325260192/medium.jpeg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/68558051",
     "place": "Shemiranat, Tehran Province, Iran",
     "date": "2017-05-18"
+   },
+   {
+    "id": 642336754,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/642336754/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/642336754/large.jpg",
+    "attribution": "(c) Elena Shnayder, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/351955739",
+    "place": "Эрзинский кожуун, Респу́блика Тыва́, Россия",
+    "date": "2020-06-30"
    }
   ],
   "female": [
@@ -88,16 +89,6 @@
     "date": "2025-11-28"
    }
   ],
-  "hero": {
-   "id": 101886708,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101886708/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101886708/large.jpg",
-   "attribution": "(c) Daniel König, some rights reserved (CC BY-NC), uploaded by Daniel König",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/101886708",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 101886708,
@@ -149,11 +140,21 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 101886708,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/101886708/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/101886708/large.jpg",
+   "attribution": "(c) Daniel König, some rights reserved (CC BY-NC), uploaded by Daniel König",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/101886708",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
-  "key": 2491485,
-  "dkTotal": 0,
+  "key": 9566476,
+  "dkTotal": 273,
   "dkMonths": [
    0,
    0,
@@ -164,12 +165,61 @@
    0,
    0,
    0,
-   0,
+   273,
    0,
    0
   ],
-  "worldTotal": 0,
-  "topCountries": []
+  "worldTotal": 11478,
+  "topCountries": [
+   {
+    "code": "IN",
+    "count": 7855
+   },
+   {
+    "code": "AM",
+    "count": 690
+   },
+   {
+    "code": "KZ",
+    "count": 676
+   },
+   {
+    "code": "IR",
+    "count": 338
+   },
+   {
+    "code": "MN",
+    "count": 321
+   },
+   {
+    "code": "DK",
+    "count": 273
+   },
+   {
+    "code": "TR",
+    "count": 271
+   },
+   {
+    "code": "KG",
+    "count": 230
+   },
+   {
+    "code": "CN",
+    "count": 181
+   },
+   {
+    "code": "RU",
+    "count": 109
+   },
+   {
+    "code": "PK",
+    "count": 104
+   },
+   {
+    "code": "AZ",
+    "count": 84
+   }
+  ]
  },
  "sound": {
   "src": [
@@ -221,13 +271,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Emberizidae",
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:26.562Z"
+ }
 }

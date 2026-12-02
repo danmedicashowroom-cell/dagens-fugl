@@ -2,7 +2,8 @@
  "key": "emberiza-cirlus",
  "name": "Emberiza cirlus",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:02:12.531Z",
+ "fetchedAt": "2026-12-02T17:37:54.784Z",
+ "gbifAt": "2026-12-02T17:37:54.784Z",
  "names": {
   "da": "Gærdeværling",
   "en": "Cirl Bunting",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 9192,
-  "observations": 13894
+  "observations": 13953
  },
  "photos": {
   "male": [
-   {
-    "id": 425880106,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/425880106/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/425880106/large.jpeg",
-    "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/239151329",
-    "place": "Moa Point, Wellington 6022, New Zealand",
-    "date": "2024-09-01"
-   },
    {
     "id": 419157198,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/419157198/medium.jpeg",
@@ -52,9 +43,39 @@
     "source": "https://www.inaturalist.org/observations/403204185",
     "place": "Glenduan 7071, New Zealand",
     "date": "2026-09-04"
+   },
+   {
+    "id": 417950836,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/417950836/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/417950836/large.jpg",
+    "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/235044689",
+    "place": "Moa Point, Wellington 6022, New Zealand",
+    "date": "2024-08-11"
    }
   ],
   "female": [
+   {
+    "id": 515074918,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/515074918/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/515074918/large.jpg",
+    "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/286509040",
+    "place": "Dadía Forest Inn Lodge, Ostmakedonien und Thrakien, Griechenland",
+    "date": "2025-05-03"
+   },
+   {
+    "id": 300837910,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/300837910/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/300837910/large.jpg",
+    "attribution": "(c) djhird, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/173245975",
+    "place": "Cádiz, Spain",
+    "date": "2023-07-13"
+   },
    {
     "id": 687858077,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/687858077/medium.jpg",
@@ -64,26 +85,6 @@
     "source": "https://www.inaturalist.org/observations/376223983",
     "place": "Alicante, España",
     "date": "2019-12-08"
-   },
-   {
-    "id": 7568019,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/7568019/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7568019/large.jpeg",
-    "attribution": "(c) Thomas Koffel, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/6041570",
-    "place": "Les Cévennes, Montpellier, France",
-    "date": "2017-04-27"
-   },
-   {
-    "id": 490308272,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/490308272/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/490308272/large.jpeg",
-    "attribution": "(c) Daniel Gaona Carrilero, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/272479388",
-    "place": "Montejo de la Sierra, 28190, Madrid, España",
-    "date": "2025-04-23"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2025-07-08"
    }
   ],
-  "hero": {
-   "id": 52767308,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/52767308/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/52767308/large.jpg",
-   "attribution": "(c) Paco Gómez, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/52767308",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 6974442,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 6974442,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/6974442/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/6974442/large.jpg",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/6974442",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 7626513,
@@ -208,15 +209,15 @@
    28,
    2
   ],
-  "worldTotal": 613891,
+  "worldTotal": 613941,
   "topCountries": [
    {
     "code": "FR",
-    "count": 273555
+    "count": 273557
    },
    {
     "code": "ES",
-    "count": 187138
+    "count": 187139
    },
    {
     "code": "PT",
@@ -224,15 +225,15 @@
    },
    {
     "code": "CH",
-    "count": 29212
+    "count": 29215
    },
    {
     "code": "IT",
-    "count": 20280
+    "count": 20281
    },
    {
     "code": "GR",
-    "count": 18838
+    "count": 18848
    },
    {
     "code": "TR",
@@ -244,7 +245,7 @@
    },
    {
     "code": "DE",
-    "count": 5919
+    "count": 5920
    },
    {
     "code": "BG",
@@ -252,7 +253,7 @@
    },
    {
     "code": "HR",
-    "count": 3642
+    "count": 3644
    },
    {
     "code": "MA",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Emberizidae",
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:28.188Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "oenanthe-leucopyga",
  "name": "Oenanthe leucopyga",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:00:48.731Z",
+ "fetchedAt": "2026-12-02T17:26:31.533Z",
+ "gbifAt": "2026-12-02T17:26:31.533Z",
  "names": {
   "da": "Hvidkronet Stenpikker",
   "en": "White-crowned Wheatear",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 12832,
-  "observations": 2010
+  "observations": 2028
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2010-03-30"
    }
   ],
-  "hero": {
-   "id": 116680855,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/116680855/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/116680855/large.jpeg",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/116680855",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 116680855,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 116680855,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/116680855/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/116680855/large.jpeg",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/116680855",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231253,
@@ -208,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 33420,
+  "worldTotal": 33419,
   "topCountries": [
    {
     "code": "MA",
-    "count": 13637
+    "count": 13636
    },
    {
     "code": "IL",
@@ -310,13 +311,13 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:20.936Z"
+ }
 }

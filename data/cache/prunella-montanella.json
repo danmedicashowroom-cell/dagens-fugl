@@ -2,7 +2,8 @@
  "key": "prunella-montanella",
  "name": "Prunella montanella",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:01:02.818Z",
+ "fetchedAt": "2026-12-02T17:29:07.449Z",
+ "gbifAt": "2026-12-02T17:29:07.449Z",
  "names": {
   "da": "Sibirisk Jernspurv",
   "en": "Siberian Accentor",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 13983,
-  "observations": 472
+  "observations": 481
  },
  "photos": {
   "male": [],
@@ -57,16 +58,6 @@
     "date": "2022-04-03"
    }
   ],
-  "hero": {
-   "id": 168189616,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/168189616/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168189616/large.jpg",
-   "attribution": "(c) Яков Любченко, some rights reserved (CC BY-NC), uploaded by Яков Любченко",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/168189616",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 168189616,
@@ -148,7 +139,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 168189616,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/168189616/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168189616/large.jpg",
+   "attribution": "(c) Яков Любченко, some rights reserved (CC BY-NC), uploaded by Яков Любченко",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/168189616",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231759,
@@ -219,63 +220,15 @@
    }
   ]
  },
- "sound": {
-  "src": [
-   {
-    "u": "https://xeno-canto.org/674675/download",
-    "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-ND 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-  "artist": "Albert Lastukhin",
-  "page": "https://xeno-canto.org/674675",
-  "type": "song",
-  "q": "B",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/674675/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-ND 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "artist": "Albert Lastukhin",
-    "page": "https://xeno-canto.org/674675",
-    "type": "song",
-    "q": "B",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/616469/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Jarek Matusiak",
-    "page": "https://xeno-canto.org/616469",
-    "type": "call",
-    "q": "B",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
- },
+ "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Prunellidae",
   "familyKey": 5273,
   "familyDa": "Jernspurve",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:22.058Z"
+ }
 }

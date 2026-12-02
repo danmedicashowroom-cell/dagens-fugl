@@ -2,7 +2,8 @@
  "key": "galerida-cristata",
  "name": "Galerida cristata",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:39:11.014Z",
+ "fetchedAt": "2026-12-02T17:44:13.500Z",
+ "gbifAt": "2026-12-02T17:44:13.500Z",
  "names": {
   "da": "Toplærke",
   "en": "Crested Lark",
@@ -19,10 +20,20 @@
  },
  "inat": {
   "id": 578607,
-  "observations": 21551
+  "observations": 21708
  },
  "photos": {
   "male": [
+   {
+    "id": 467127808,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/467127808/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/467127808/large.jpeg",
+    "attribution": "(c) Анна Кириченко, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/260148222",
+    "place": "г. Краснодар, Краснодарский край, Россия",
+    "date": "2025-01-31"
+   },
    {
     "id": 532296922,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/532296922/medium.jpg",
@@ -42,30 +53,9 @@
     "source": "https://www.inaturalist.org/observations/411318500",
     "place": "18100 Çankırı Merkez/Çankırı, Türkiye",
     "date": "2026-10-28"
-   },
-   {
-    "id": 686502887,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/686502887/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/686502887/large.jpg",
-    "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/375517396",
-    "place": "827191 Enisala, Romania",
-    "date": "2026-06-26"
    }
   ],
-  "female": [
-   {
-    "id": 257579329,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/257579329/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/257579329/large.jpg",
-    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/149476864",
-    "place": "Байдибекский район, Казахстан",
-    "date": "2023-02-23"
-   }
-  ],
+  "female": [],
   "juvenile": [
    {
     "id": 316384407,
@@ -78,16 +68,6 @@
     "date": "2023-09-02"
    },
    {
-    "id": 289562294,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/289562294/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/289562294/large.jpeg",
-    "attribution": "(c) Bruno Peixoto, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/167169511",
-    "place": "Cádis, Espanha",
-    "date": "2023-06-09"
-   },
-   {
     "id": 174111244,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/174111244/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/174111244/large.jpg",
@@ -96,18 +76,18 @@
     "source": "https://www.inaturalist.org/observations/103950528",
     "place": "Badajoz, España",
     "date": "2021-07-24"
+   },
+   {
+    "id": 289562294,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/289562294/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/289562294/large.jpeg",
+    "attribution": "(c) Bruno Peixoto, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/167169511",
+    "place": "Cádis, Espanha",
+    "date": "2023-06-09"
    }
   ],
-  "hero": {
-   "id": 61326230,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/61326230/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/61326230/large.jpg",
-   "attribution": "(c) Koshy Koshy, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/61326230",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 61326230,
@@ -189,7 +169,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 61326230,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/61326230/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/61326230/large.jpg",
+   "attribution": "(c) Koshy Koshy, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/61326230",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2490669,
@@ -208,15 +198,15 @@
    163,
    132
   ],
-  "worldTotal": 983154,
+  "worldTotal": 983427,
   "topCountries": [
    {
     "code": "ES",
-    "count": 395899
+    "count": 395945
    },
    {
     "code": "PT",
-    "count": 118883
+    "count": 119082
    },
    {
     "code": "IL",
@@ -224,15 +214,15 @@
    },
    {
     "code": "FR",
-    "count": 64383
+    "count": 64388
    },
    {
     "code": "TR",
-    "count": 42062
+    "count": 42063
    },
    {
     "code": "GR",
-    "count": 36875
+    "count": 36886
    },
    {
     "code": "AE",
@@ -256,13 +246,61 @@
    },
    {
     "code": "MA",
-    "count": 10610
+    "count": 10611
    }
   ]
  },
- "sound": null,
+ "sound": {
+  "src": [
+   {
+    "u": "https://xeno-canto.org/694989/download",
+    "type": "audio/mpeg"
+   }
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Romuald Mikusek",
+  "page": "https://xeno-canto.org/694989",
+  "type": "call, song",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/694989/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Romuald Mikusek",
+    "page": "https://xeno-canto.org/694989",
+    "type": "call, song",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "sang"
+   },
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/943249/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Jarek Matusiak",
+    "page": "https://xeno-canto.org/943249",
+    "type": "call, flight call",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
+ },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -270,6 +308,5 @@
   "familyKey": 7211,
   "familyDa": "Lærker",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:43.999Z"
+ }
 }

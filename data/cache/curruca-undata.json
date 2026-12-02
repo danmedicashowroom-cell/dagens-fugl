@@ -2,8 +2,8 @@
  "key": "curruca-undata",
  "name": "Curruca undata",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:14:36.630Z",
- "gbifAt": "2026-11-25T22:14:36.630Z",
+ "fetchedAt": "2026-12-02T17:47:56.398Z",
+ "gbifAt": "2026-12-02T17:47:56.398Z",
  "names": {
   "da": "Provence-sanger",
   "en": null,
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 1289467,
-  "observations": 3514
+  "observations": 3538
  },
  "photos": {
   "male": [
@@ -89,16 +89,6 @@
   ],
   "juvenile": [
    {
-    "id": 545063289,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/545063289/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/545063289/large.jpg",
-    "attribution": "(c) Will Taylor, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/302445303",
-    "place": "England, GB",
-    "date": "2025-07-25"
-   },
-   {
     "id": 294660167,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/294660167/medium.jpeg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/294660167/large.jpeg",
@@ -107,6 +97,16 @@
     "source": "https://www.inaturalist.org/observations/168528000",
     "place": "Horcajuelo de la Sierra, 28191, Madrid, España",
     "date": "2023-06-20"
+   },
+   {
+    "id": 545063289,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/545063289/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/545063289/large.jpg",
+    "attribution": "(c) Will Taylor, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/302445303",
+    "place": "England, GB",
+    "date": "2025-07-25"
    },
    {
     "id": 218308055,
@@ -119,16 +119,6 @@
     "date": "2022-07-05"
    }
   ],
-  "hero": {
-   "id": 5703674,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/5703674/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/5703674/large.jpeg",
-   "attribution": "(c) Carles Pastor, some rights reserved (CC BY-SA), uploaded by Carles Pastor",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/5703674",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 127393516,
@@ -170,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 127393516,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/127393516/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/127393516/large.jpeg",
+   "attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/127393516",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492949,
@@ -189,15 +189,15 @@
    0,
    0
   ],
-  "worldTotal": 204644,
+  "worldTotal": 204665,
   "topCountries": [
    {
     "code": "ES",
-    "count": 95322
+    "count": 95326
    },
    {
     "code": "FR",
-    "count": 60081
+    "count": 60090
    },
    {
     "code": "PT",
@@ -205,7 +205,7 @@
    },
    {
     "code": "GB",
-    "count": 8171
+    "count": 8172
    },
    {
     "code": "NL",
@@ -236,7 +236,7 @@
     "count": 122
    },
    {
-    "code": "GI",
+    "code": "DZ",
     "count": 98
    }
   ]
@@ -291,7 +291,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

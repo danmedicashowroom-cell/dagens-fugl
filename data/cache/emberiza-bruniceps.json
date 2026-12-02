@@ -2,7 +2,8 @@
  "key": "emberiza-bruniceps",
  "name": "Emberiza bruniceps",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:41:25.302Z",
+ "fetchedAt": "2026-12-02T17:45:54.486Z",
+ "gbifAt": "2026-12-02T17:45:54.486Z",
  "names": {
   "da": "Brunhovedet Værling",
   "en": "Red-headed Bunting",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1720230,
-  "observations": 1075
+  "observations": 1088
  },
  "photos": {
   "male": [
@@ -56,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 11174723,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11174723/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11174723/large.jpg",
-    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/8201664",
-    "place": "Badam river, South Kazakhstan",
-    "date": "2016-09-12"
-   },
-   {
     "id": 672353973,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/672353973/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/672353973/large.jpg",
@@ -84,19 +75,19 @@
     "source": "https://www.inaturalist.org/observations/296038101",
     "place": "Иссык-атинский, Кыргызстан",
     "date": "2025-07-07"
+   },
+   {
+    "id": 596871195,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/596871195/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/596871195/large.jpg",
+    "attribution": "(c) Arpit_nature, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/329293258",
+    "place": "Pune Division, Maharashtra, India",
+    "date": "2025-11-30"
    }
   ],
   "juvenile": [],
-  "hero": {
-   "id": 67919730,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/67919730/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/67919730/large.jpg",
-   "attribution": "(c) Dr. Raju Kasambe, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/67919730",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 40950372,
@@ -138,7 +129,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 40950372,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/40950372/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/40950372/large.jpg",
+   "attribution": "(c) Vijay Vanaparthy, some rights reserved (CC BY), uploaded by Vijay Vanaparthy",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/40950372",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2491521,
@@ -211,7 +212,7 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -219,6 +220,5 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:54.039Z"
+ }
 }

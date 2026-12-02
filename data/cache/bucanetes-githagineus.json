@@ -2,7 +2,8 @@
  "key": "bucanetes-githagineus",
  "name": "Bucanetes githagineus",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:01:24.493Z",
+ "fetchedAt": "2026-12-02T17:34:09.186Z",
+ "gbifAt": "2026-12-02T17:34:09.186Z",
  "names": {
   "da": "Ørkendompap",
   "en": "Trumpeter Finch",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 72572,
-  "observations": 1394
+  "observations": 1400
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2022-12-11"
    }
   ],
-  "hero": {
-   "id": 3322634,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322634/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322634/large.jpg",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/3322634",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 3322634,
@@ -149,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 3322634,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322634/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322634/large.jpg",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/3322634",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2494394,
@@ -168,15 +169,15 @@
    0,
    0
   ],
-  "worldTotal": 31262,
+  "worldTotal": 31267,
   "topCountries": [
    {
     "code": "ES",
-    "count": 14063
+    "count": 14067
    },
    {
     "code": "IL",
-    "count": 5928
+    "count": 5929
    },
    {
     "code": "MA",
@@ -220,63 +221,15 @@
    }
   ]
  },
- "sound": {
-  "src": [
-   {
-    "u": "https://xeno-canto.org/1098109/download",
-    "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Stanislas Wroza",
-  "page": "https://xeno-canto.org/1098109",
-  "type": "call, song, pure call",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1098109/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Stanislas Wroza",
-    "page": "https://xeno-canto.org/1098109",
-    "type": "call, song, pure call",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1100574/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Sathyan Meppayur",
-    "page": "https://xeno-canto.org/1100574",
-    "type": "call",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
- },
+ "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Fringillidae",
   "familyKey": 5242,
   "familyDa": "Finker",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:23.984Z"
+ }
 }

@@ -2,7 +2,8 @@
  "key": "emberiza-pusilla",
  "name": "Emberiza pusilla",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:39:43.326Z",
+ "fetchedAt": "2026-12-02T17:44:38.925Z",
+ "gbifAt": "2026-12-02T17:44:38.925Z",
  "names": {
   "da": "Dværgværling",
   "en": "Little Bunting",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1720550,
-  "observations": 4703
+  "observations": 4829
  },
  "photos": {
   "male": [
@@ -98,16 +99,6 @@
     "date": "2014-06-27"
    },
    {
-    "id": 542711797,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/542711797/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/542711797/large.jpg",
-    "attribution": "(c) Sergey_Cher, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/301193929",
-    "place": "9JQ9RFHG+V5",
-    "date": "2004-07-15"
-   },
-   {
     "id": 605134815,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/605134815/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/605134815/large.jpg",
@@ -116,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/333286052",
     "place": "Le Soglitelle",
     "date": "2026-01-03"
+   },
+   {
+    "id": 323850507,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/323850507/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/323850507/large.jpg",
+    "attribution": "(c) Александр Гончаров, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/185431836",
+    "place": "г. Воркута, Респ. Коми, Россия",
+    "date": "2023-07-20"
    }
   ],
-  "hero": {
-   "id": 1939351,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1939351/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1939351/large.jpg",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/1939351",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 1939351,
@@ -179,7 +170,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 1939351,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1939351/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1939351/large.jpg",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/1939351",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2491544,
@@ -198,7 +199,7 @@
    231,
    98
   ],
-  "worldTotal": 88748,
+  "worldTotal": 88785,
   "topCountries": [
    {
     "code": "CN",
@@ -206,7 +207,7 @@
    },
    {
     "code": "TW",
-    "count": 11757
+    "count": 11774
    },
    {
     "code": "SE",
@@ -214,7 +215,7 @@
    },
    {
     "code": "NL",
-    "count": 8878
+    "count": 8880
    },
    {
     "code": "HK",
@@ -230,7 +231,7 @@
    },
    {
     "code": "FI",
-    "count": 3661
+    "count": 3679
    },
    {
     "code": "RU",
@@ -252,7 +253,7 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -260,6 +261,5 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:48.044Z"
+ }
 }

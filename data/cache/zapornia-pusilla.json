@@ -2,7 +2,8 @@
  "key": "zapornia-pusilla",
  "name": "Zapornia pusilla",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:40:09.001Z",
+ "fetchedAt": "2026-12-02T17:45:00.680Z",
+ "gbifAt": "2026-12-02T17:45:00.680Z",
  "names": {
   "da": "Dværgrørvagtel",
   "en": "Baillon's crake",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 508920,
-  "observations": 1929
+  "observations": 1955
  },
  "photos": {
   "male": [
-   {
-    "id": 266770267,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/266770267/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/266770267/large.jpg",
-    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/154393575",
-    "place": "Adelaide SA, Australia",
-    "date": "2021-11-16"
-   },
    {
     "id": 762575255,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/762575255/medium.jpg",
@@ -52,6 +43,16 @@
     "source": "https://www.inaturalist.org/observations/129023475",
     "place": "Saint-Quentin-en-Tourmont, France",
     "date": "2022-08-01"
+   },
+   {
+    "id": 346645140,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/346645140/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/346645140/large.jpg",
+    "attribution": "(c) Eddy Smith, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/196896400",
+    "place": "Laratinga Wetlands, Bald Hills Rd, Mount Barker SA 5251, Australia",
+    "date": "2024-01-14"
    }
   ],
   "female": [
@@ -64,26 +65,6 @@
     "source": "https://www.inaturalist.org/observations/34351416",
     "place": "Werribee Water Treatment Plant, Point Wilson VIC 3212, Australia",
     "date": "2018-09-25"
-   },
-   {
-    "id": 266962705,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/266962705/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/266962705/large.jpg",
-    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/154500757",
-    "place": "Adelaide SA, Australia",
-    "date": "2017-09-10"
-   },
-   {
-    "id": 266820681,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/266820681/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/266820681/large.jpg",
-    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/154422032",
-    "place": "Mount Barker SA 5251, Australia",
-    "date": "2018-10-28"
    }
   ],
   "juvenile": [
@@ -118,16 +99,6 @@
     "date": "2025-10-18"
    }
   ],
-  "hero": {
-   "id": 1834885,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1834885/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1834885/large.jpg",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/1834885",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 1834885,
@@ -149,7 +120,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 1834885,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/1834885/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1834885/large.jpg",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/1834885",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2474628,
@@ -168,7 +149,7 @@
    0,
    0
   ],
-  "worldTotal": 51004,
+  "worldTotal": 51007,
   "topCountries": [
    {
     "code": "AU",
@@ -270,7 +251,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -278,6 +259,5 @@
   "familyKey": 9342,
   "familyDa": "Vandhøns",
   "order": "Gruiformes"
- },
- "gbifAt": "2026-11-29T03:05:50.850Z"
+ }
 }

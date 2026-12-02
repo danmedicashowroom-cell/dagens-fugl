@@ -2,8 +2,8 @@
  "key": "geronticus-eremita",
  "name": "Geronticus eremita",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:11:56.145Z",
- "gbifAt": "2026-11-25T22:11:56.145Z",
+ "fetchedAt": "2026-12-02T17:46:38.433Z",
+ "gbifAt": "2026-12-02T17:46:38.433Z",
  "names": {
   "da": "Eremitibis",
   "en": "Northern Bald Ibis",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 3753,
-  "observations": 2214
+  "observations": 2227
  },
  "photos": {
   "male": [
@@ -109,34 +109,24 @@
     "date": "2026-03-09"
    },
    {
-    "id": 630558047,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/630558047/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/630558047/large.jpg",
-    "attribution": "(c) Simon Plat, some rights reserved (CC BY-NC)",
+    "id": 737045701,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/737045701/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/737045701/large.jpg",
+    "attribution": "(c) Jorgao45, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/345963029",
-    "place": "Türkiye",
-    "date": "2013-05-22"
+    "source": "https://www.inaturalist.org/observations/401559141",
+    "place": "Valencia, ES-VC, ES",
+    "date": "2026-09-18"
    }
   ],
-  "hero": {
-   "id": 330765224,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/330765224/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/330765224/large.jpg",
-   "attribution": "(c) Burak Doğansoysal, some rights reserved (CC BY-NC), uploaded by Burak Doğansoysal",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/330765224",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
-    "id": 330765224,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/330765224/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/330765224/large.jpg",
-    "attribution": "(c) Burak Doğansoysal, some rights reserved (CC BY-NC), uploaded by Burak Doğansoysal",
+    "id": 432015122,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/432015122/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/432015122/large.jpg",
+    "attribution": "(c) Levente Pribéli, some rights reserved (CC BY-NC), uploaded by Levente Pribéli",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/330765224",
+    "source": "https://www.inaturalist.org/photos/432015122",
     "place": null,
     "date": null
    },
@@ -151,12 +141,32 @@
     "date": null
    },
    {
+    "id": 86886022,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/86886022/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/86886022/large.jpg",
+    "attribution": "(c) cotinga, some rights reserved (CC BY-NC), uploaded by cotinga",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/86886022",
+    "place": null,
+    "date": null
+   },
+   {
     "id": 11320704,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/11320704/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11320704/large.jpg",
     "attribution": "(c) Paolo Zucca, some rights reserved (CC BY), uploaded by Paolo Zucca",
     "license": "cc-by",
     "source": "https://www.inaturalist.org/photos/11320704",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 471012243,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/471012243/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/471012243/large.jpg",
+    "attribution": "(c) Diego González Dopico, some rights reserved (CC BY), uploaded by Diego González Dopico",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/471012243",
     "place": null,
     "date": null
    },
@@ -179,18 +189,18 @@
     "source": "https://www.inaturalist.org/photos/107238781",
     "place": null,
     "date": null
-   },
-   {
-    "id": 86886022,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/86886022/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/86886022/large.jpg",
-    "attribution": "(c) cotinga, some rights reserved (CC BY-NC), uploaded by cotinga",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/photos/86886022",
-    "place": null,
-    "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 432015122,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/432015122/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/432015122/large.jpg",
+   "attribution": "(c) Levente Pribéli, some rights reserved (CC BY-NC), uploaded by Levente Pribéli",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/432015122",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2480770,
@@ -209,19 +219,19 @@
    424,
    4
   ],
-  "worldTotal": 15195,
+  "worldTotal": 15233,
   "topCountries": [
    {
     "code": "ES",
-    "count": 5862
+    "count": 5877
    },
    {
     "code": "MA",
-    "count": 3129
+    "count": 3136
    },
    {
     "code": "IT",
-    "count": 1055
+    "count": 1056
    },
    {
     "code": "TR",
@@ -229,7 +239,7 @@
    },
    {
     "code": "AT",
-    "count": 982
+    "count": 985
    },
    {
     "code": "SE",
@@ -253,7 +263,7 @@
    },
    {
     "code": "FR",
-    "count": 153
+    "count": 155
    },
    {
     "code": "IL",
@@ -295,7 +305,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

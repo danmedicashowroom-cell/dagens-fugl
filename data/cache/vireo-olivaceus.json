@@ -2,7 +2,8 @@
  "key": "vireo-olivaceus",
  "name": "Vireo olivaceus",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:40:40.918Z",
+ "fetchedAt": "2026-12-02T17:45:25.702Z",
+ "gbifAt": "2026-12-02T17:45:25.702Z",
  "names": {
   "da": "Rødøjet Vireo",
   "en": "Red-eyed Vireo",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 891704,
-  "observations": 44630
+  "observations": 44677
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2019-07-27"
    }
   ],
-  "hero": {
-   "id": 45523359,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/45523359/medium.jpeg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/45523359/large.jpeg",
-   "attribution": "(c) jefferykarafa, some rights reserved (CC BY-NC), uploaded by jefferykarafa",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/45523359",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 45523359,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 45523359,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/45523359/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/45523359/large.jpeg",
+   "attribution": "(c) jefferykarafa, some rights reserved (CC BY-NC), uploaded by jefferykarafa",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/45523359",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2487430,
@@ -228,7 +229,7 @@
    0,
    0
   ],
-  "worldTotal": 5716261,
+  "worldTotal": 5716266,
   "topCountries": [
    {
     "code": "US",
@@ -244,7 +245,7 @@
    },
    {
     "code": "CO",
-    "count": 42095
+    "count": 42100
    },
    {
     "code": "CR",
@@ -330,7 +331,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -338,6 +339,5 @@
   "familyKey": 9358,
   "familyDa": "Vireoer",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:51.819Z"
+ }
 }

@@ -2,8 +2,8 @@
  "key": "passer-italiae",
  "name": "Passer italiae",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:12:20.059Z",
- "gbifAt": "2026-11-25T22:12:20.059Z",
+ "fetchedAt": "2026-12-02T17:46:50.494Z",
+ "gbifAt": "2026-12-02T17:46:50.494Z",
  "names": {
   "da": "Italiensk Spurv",
   "en": "Italian Sparrow",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 201233,
-  "observations": 17165
+  "observations": 17126
  },
  "photos": {
   "male": [
@@ -67,16 +67,6 @@
     "date": "2023-05-10"
    },
    {
-    "id": 611169916,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/611169916/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/611169916/large.jpg",
-    "attribution": "(c) Sarah Gregg, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/336333945",
-    "place": "67062 Rosciolo dei Marsi, Province of L'Aquila, Italy",
-    "date": "2026-01-26"
-   },
-   {
     "id": 485255686,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/485255686/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/485255686/large.jpg",
@@ -85,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/269859028",
     "place": "Via Luigi Petroselli, Rome, Lazio, IT",
     "date": "2025-03-26"
+   },
+   {
+    "id": 501316707,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/501316707/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/501316707/large.jpg",
+    "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/279179470",
+    "place": "schreckbichl 39057 Colterenzio, Autonomous Province of Bolzano – South Tyrol, Italy",
+    "date": "2025-04-17"
    }
   ],
   "juvenile": [
@@ -109,26 +109,16 @@
     "date": "2026-07-28"
    },
    {
-    "id": 150472383,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/150472383/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/150472383/large.jpeg",
-    "attribution": "(c) Elio Giacone, some rights reserved (CC BY-NC)",
+    "id": 300031227,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/300031227/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/300031227/large.jpg",
+    "attribution": "(c) Dmitry Shtol, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/91008202",
-    "place": "Racconigi - CN - Italia",
-    "date": "2021-08-12"
+    "source": "https://www.inaturalist.org/observations/172805218",
+    "place": "Колимвари, Греция",
+    "date": "2023-07-09"
    }
   ],
-  "hero": {
-   "id": 376663737,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/376663737/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/376663737/large.jpg",
-   "attribution": "(c) mauro_fioretto, some rights reserved (CC BY-NC)",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/376663737",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 376663737,
@@ -200,7 +190,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 376663737,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/376663737/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/376663737/large.jpg",
+   "attribution": "(c) mauro_fioretto, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/376663737",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 8426551,
@@ -219,23 +219,23 @@
    0,
    0
   ],
-  "worldTotal": 159893,
+  "worldTotal": 159944,
   "topCountries": [
    {
     "code": "IT",
-    "count": 128562
+    "count": 128602
    },
    {
     "code": "CH",
-    "count": 16449
+    "count": 16450
    },
    {
     "code": "FR",
-    "count": 9005
+    "count": 9014
    },
    {
     "code": "GR",
-    "count": 4613
+    "count": 4614
    },
    {
     "code": "VA",
@@ -321,7 +321,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

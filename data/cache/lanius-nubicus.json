@@ -2,8 +2,8 @@
  "key": "lanius-nubicus",
  "name": "Lanius nubicus",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:14:02.672Z",
- "gbifAt": "2026-11-25T22:14:02.672Z",
+ "fetchedAt": "2026-12-02T17:47:40.269Z",
+ "gbifAt": "2026-12-02T17:47:40.269Z",
  "names": {
   "da": "Masketornskade",
   "en": "Masked Shrike",
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 12023,
-  "observations": 1286
+  "observations": 1289
  },
  "photos": {
   "male": [
@@ -57,16 +57,6 @@
   ],
   "female": [
    {
-    "id": 311234059,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/311234059/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/311234059/large.jpg",
-    "attribution": "(c) SteveM4560, some rights reserved (CC BY)",
-    "license": "cc-by",
-    "source": "https://www.inaturalist.org/observations/178821719",
-    "place": "Parvomay, Bulgaria",
-    "date": "2023-08-17"
-   },
-   {
     "id": 524531300,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/524531300/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/524531300/large.jpg",
@@ -85,6 +75,16 @@
     "source": "https://www.inaturalist.org/observations/34579496",
     "place": "Baibariu, Kenya",
     "date": "2017-03-03"
+   },
+   {
+    "id": 658506338,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/658506338/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/658506338/large.jpg",
+    "attribution": "(c) Steve Mayo, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/360854402",
+    "place": "Skala Kallonis, Greece",
+    "date": "2026-05-04"
    }
   ],
   "juvenile": [
@@ -119,16 +119,6 @@
     "date": "2024-10-05"
    }
   ],
-  "hero": {
-   "id": 118443879,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/118443879/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/118443879/large.jpg",
-   "attribution": "(c) Len Worthington, some rights reserved (CC BY-SA)",
-   "license": "cc-by-sa",
-   "source": "https://www.inaturalist.org/photos/118443879",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 110098599,
@@ -170,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 110098599,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/110098599/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/110098599/large.jpeg",
+   "attribution": "(c) Yaman Omran, some rights reserved (CC BY-NC), uploaded by Yaman Omran",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/110098599",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492855,
@@ -189,7 +189,7 @@
    0,
    0
   ],
-  "worldTotal": 62389,
+  "worldTotal": 62400,
   "topCountries": [
    {
     "code": "IL",
@@ -201,7 +201,7 @@
    },
    {
     "code": "GR",
-    "count": 5766
+    "count": 5773
    },
    {
     "code": "CY",
@@ -225,7 +225,7 @@
    },
    {
     "code": "SA",
-    "count": 1193
+    "count": 1194
    },
    {
     "code": "JO",
@@ -237,7 +237,7 @@
    },
    {
     "code": "QA",
-    "count": 611
+    "count": 613
    }
   ]
  },
@@ -291,7 +291,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

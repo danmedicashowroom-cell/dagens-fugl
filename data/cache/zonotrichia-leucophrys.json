@@ -2,7 +2,8 @@
  "key": "zonotrichia-leucophrys",
  "name": "Zonotrichia leucophrys",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:02:22.886Z",
+ "fetchedAt": "2026-12-02T17:40:24.788Z",
+ "gbifAt": "2026-12-02T17:40:24.788Z",
  "names": {
   "da": "Hvidkronet Spurv",
   "en": null,
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 9176,
-  "observations": 161639
+  "observations": 162777
  },
  "photos": {
   "male": [
@@ -66,27 +67,37 @@
     "date": "2024-12-25"
    },
    {
-    "id": 410548056,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/410548056/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/410548056/large.jpeg",
-    "attribution": "(c) pickin, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/231171283",
-    "place": "Agua Fria National Monument, Black Canyon City, AZ 85324, USA",
-    "date": "2024-02-28"
+    "id": 612262771,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/612262771/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/612262771/large.jpg",
+    "attribution": "(c) Linda Jo Conn, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/336874017",
+    "place": "5365 CR 326, Lexington, Lee Co, TX, USA",
+    "date": "2026-01-30"
    },
    {
-    "id": 349214360,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/349214360/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/349214360/large.jpeg",
-    "attribution": "(c) deerly, some rights reserved (CC BY-NC)",
+    "id": 109247248,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/109247248/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/109247248/large.jpeg",
+    "attribution": "(c) Krush6, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/198168597",
-    "place": "Maricopa County, US-AZ, US",
-    "date": "2024-02-01"
+    "source": "https://www.inaturalist.org/observations/67594395",
+    "place": "Northwest Community Park, Fort Worth, TX",
+    "date": "2021-01-04"
    }
   ],
   "juvenile": [
+   {
+    "id": 597176391,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/597176391/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/597176391/large.jpg",
+    "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/329443066",
+    "place": "Bucks County, PA, USA",
+    "date": "2025-10-24"
+   },
    {
     "id": 760257460,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/760257460/medium.jpg",
@@ -96,16 +107,6 @@
     "source": "https://www.inaturalist.org/observations/413105670",
     "place": "Richmond, UT 84333, USA",
     "date": "2026-06-28"
-   },
-   {
-    "id": 752066906,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/752066906/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/752066906/large.jpg",
-    "attribution": "(c) Hal, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/409072814",
-    "place": "South Loop District, Bloomington, MN, USA",
-    "date": "2026-10-17"
    },
    {
     "id": 708806452,
@@ -118,16 +119,6 @@
     "date": "2026-07-31"
    }
   ],
-  "hero": {
-   "id": 27928,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/27928/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/27928/large.jpg",
-   "attribution": "(c) Mike Baird, some rights reserved (CC BY)",
-   "license": "cc-by",
-   "source": "https://www.inaturalist.org/photos/27928",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 27928,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 27928,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/27928/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/27928/large.jpg",
+   "attribution": "(c) Mike Baird, some rights reserved (CC BY)",
+   "license": "cc-by",
+   "source": "https://www.inaturalist.org/photos/27928",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231132,
@@ -228,11 +229,11 @@
    0,
    0
   ],
-  "worldTotal": 6286037,
+  "worldTotal": 6286044,
   "topCountries": [
    {
     "code": "US",
-    "count": 5411883
+    "count": 5411890
    },
    {
     "code": "CA",
@@ -283,60 +284,24 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1151439/download",
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Zonotrichia_leucophrys_-_White-crowned_Sparrow_XC477752.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Don Profota",
-  "page": "https://xeno-canto.org/1151439",
-  "type": "song",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1151439/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Don Profota",
-    "page": "https://xeno-canto.org/1151439",
-    "type": "song",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1183609/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Don Profota",
-    "page": "https://xeno-canto.org/1183609",
-    "type": "call",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kimberly Arthur",
+  "page": "https://commons.wikimedia.org/wiki/File:Zonotrichia_leucophrys_-_White-crowned_Sparrow_XC477752.mp3",
+  "via": "Wikimedia Commons"
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Passerellidae",
   "familyKey": 9410667,
   "familyDa": null,
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:29.125Z"
+ }
 }

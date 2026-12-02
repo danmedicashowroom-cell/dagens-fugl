@@ -2,7 +2,8 @@
  "key": "zapornia-parva",
  "name": "Zapornia parva",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:39:59.814Z",
+ "fetchedAt": "2026-12-02T17:44:53.615Z",
+ "gbifAt": "2026-12-02T17:44:53.615Z",
  "names": {
   "da": "Lille Rørvagtel",
   "en": "Little Crake",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 508919,
-  "observations": 1241
+  "observations": 1262
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2019-11-27"
    }
   ],
-  "hero": {
-   "id": 323059744,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/323059744/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/323059744/large.jpg",
-   "attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/323059744",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 323059744,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 323059744,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/323059744/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/323059744/large.jpg",
+   "attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/323059744",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2474627,
@@ -310,7 +311,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -318,6 +319,5 @@
   "familyKey": 9342,
   "familyDa": "Vandhøns",
   "order": "Gruiformes"
- },
- "gbifAt": "2026-11-29T03:05:50.026Z"
+ }
 }

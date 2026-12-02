@@ -2,7 +2,8 @@
  "key": "emberiza-rustica",
  "name": "Emberiza rustica",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:39:50.324Z",
+ "fetchedAt": "2026-12-02T17:44:47.150Z",
+ "gbifAt": "2026-12-02T17:44:47.150Z",
  "names": {
   "da": "Pileværling",
   "en": "Rustic Bunting",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 1081583,
-  "observations": 4800
+  "observations": 4873
  },
  "photos": {
   "male": [
@@ -56,14 +57,14 @@
   ],
   "female": [
    {
-    "id": 600449544,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/600449544/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/600449544/large.jpg",
-    "attribution": "(c) Ariel Cabrera Foix, some rights reserved (CC BY-NC-SA)",
-    "license": "cc-by-nc-sa",
-    "source": "https://www.inaturalist.org/observations/331046106",
-    "place": "Maeguchi, Kusatsu, Agatsuma District, Gunma 377-1712, Japan",
-    "date": "2025-11-07"
+    "id": 666621709,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/666621709/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/666621709/large.jpg",
+    "attribution": "(c) Zorkii_XM, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/365136229",
+    "place": "Khanty-Mansiyskiy rayon, RU-KM, RU",
+    "date": "2026-05-11"
    },
    {
     "id": 563492907,
@@ -76,14 +77,14 @@
     "date": "2025-09-07"
    },
    {
-    "id": 666621709,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/666621709/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/666621709/large.jpg",
-    "attribution": "(c) Zorkii_XM, some rights reserved (CC BY-NC)",
+    "id": 264980826,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/264980826/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/264980826/large.jpg",
+    "attribution": "(c) Ольга Курякова, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/365136229",
-    "place": "Khanty-Mansiyskiy rayon, RU-KM, RU",
-    "date": "2026-05-11"
+    "source": "https://www.inaturalist.org/observations/153420489",
+    "place": "Mil'kovskiy rayon, RU-KQ, RU",
+    "date": "2012-07-11"
    }
   ],
   "juvenile": [
@@ -108,26 +109,16 @@
     "date": "2024-08-10"
    },
    {
-    "id": 551245158,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/551245158/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/551245158/large.jpg",
-    "attribution": "(c) Лида Онищенко, some rights reserved (CC BY-NC)",
+    "id": 74570240,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/74570240/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/74570240/large.jpeg",
+    "attribution": "(c) Jarkko Peltoniemi, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/305715234",
-    "place": "Syktyvdinskiy rayon, RU-KO, RU",
-    "date": "2025-08-07"
+    "source": "https://www.inaturalist.org/observations/47021258",
+    "place": "88900 Kuhmo, Suomi",
+    "date": "2018-08-27"
    }
   ],
-  "hero": {
-   "id": 684147649,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/684147649/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/684147649/large.jpg",
-   "attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/684147649",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 684147649,
@@ -189,7 +180,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 684147649,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/684147649/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/684147649/large.jpg",
+   "attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/684147649",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2491582,
@@ -208,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 119719,
+  "worldTotal": 119800,
   "topCountries": [
    {
     "code": "FI",
-    "count": 41639
+    "count": 41717
    },
    {
     "code": "SE",
@@ -240,7 +241,7 @@
    },
    {
     "code": "TW",
-    "count": 1702
+    "count": 1704
    },
    {
     "code": "US",
@@ -252,7 +253,7 @@
    },
    {
     "code": "NO",
-    "count": 788
+    "count": 789
    },
    {
     "code": "HK",
@@ -262,7 +263,7 @@
  },
  "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -270,6 +271,5 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:48.533Z"
+ }
 }

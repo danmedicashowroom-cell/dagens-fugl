@@ -2,7 +2,8 @@
  "key": "oenanthe-isabellina",
  "name": "Oenanthe isabellina",
  "region": "dk",
- "fetchedAt": "2026-11-20T14:00:39.935Z",
+ "fetchedAt": "2026-12-02T17:25:16.618Z",
+ "gbifAt": "2026-12-02T17:25:16.618Z",
  "names": {
   "da": "Isabellastenpikker",
   "en": "Isabelline Wheatear",
@@ -19,20 +20,10 @@
  },
  "inat": {
   "id": 12837,
-  "observations": 5940
+  "observations": 5988
  },
  "photos": {
   "male": [
-   {
-    "id": 33492172,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/33492172/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33492172/large.jpeg",
-    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
-    "license": "cc-by-sa",
-    "source": "https://www.inaturalist.org/observations/21634573",
-    "place": "Сарыагашский район, Казахстан",
-    "date": "2019-03-25"
-   },
    {
     "id": 524772878,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/524772878/medium.jpg",
@@ -52,19 +43,19 @@
     "source": "https://www.inaturalist.org/observations/361104342",
     "place": "Banavan, Garni 2215, Arménie",
     "date": "2017-04-07"
+   },
+   {
+    "id": 500427350,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/500427350/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/500427350/large.jpg",
+    "attribution": "(c) Gabi Rusu, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/278694967",
+    "place": "Deleni, Romania",
+    "date": "2025-04-27"
    }
   ],
   "female": [
-   {
-    "id": 198630508,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/198630508/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/198630508/large.jpg",
-    "attribution": "(c) Irina Krug, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/117601609",
-    "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
-    "date": "2022-05-02"
-   },
    {
     "id": 480451178,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/480451178/medium.jpeg",
@@ -76,14 +67,24 @@
     "date": "2025-03-28"
    },
    {
-    "id": 605526609,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/605526609/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/605526609/large.jpg",
-    "attribution": "(c) Samay Srivastava, some rights reserved (CC BY-NC)",
+    "id": 198630508,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/198630508/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/198630508/large.jpg",
+    "attribution": "(c) Irina Krug, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/333523510",
-    "place": "Hatar, Rajasthan, India",
-    "date": "2025-12-28"
+    "source": "https://www.inaturalist.org/observations/117601609",
+    "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
+    "date": "2022-05-02"
+   },
+   {
+    "id": 767599090,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/767599090/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/767599090/large.jpg",
+    "attribution": "(c) Andreas Ranner, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/416771369",
+    "place": "Gemeinde Weiden am See, Österreich",
+    "date": "2019-04-13"
    }
   ],
   "juvenile": [
@@ -118,16 +119,6 @@
     "date": "2020-07-13"
    }
   ],
-  "hero": {
-   "id": 527169743,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/527169743/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/527169743/large.jpg",
-   "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/527169743",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 527169743,
@@ -209,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 527169743,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/527169743/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/527169743/large.jpg",
+   "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/527169743",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 5231245,
@@ -228,7 +229,7 @@
    67,
    0
   ],
-  "worldTotal": 117894,
+  "worldTotal": 117898,
   "topCountries": [
    {
     "code": "IL",
@@ -260,7 +261,7 @@
    },
    {
     "code": "OM",
-    "count": 3348
+    "count": 3349
    },
    {
     "code": "RU",
@@ -280,63 +281,15 @@
    }
   ]
  },
- "sound": {
-  "src": [
-   {
-    "u": "https://xeno-canto.org/1049220/download",
-    "type": "audio/mpeg"
-   }
-  ],
-  "license": "CC BY-NC-ND 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-  "artist": "Manuel Oudard",
-  "page": "https://xeno-canto.org/1049220",
-  "type": "song",
-  "q": "A",
-  "via": "xeno-canto",
-  "kinds": [
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1049220/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-ND 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "artist": "Manuel Oudard",
-    "page": "https://xeno-canto.org/1049220",
-    "type": "song",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "sang"
-   },
-   {
-    "src": [
-     {
-      "u": "https://xeno-canto.org/1028205/download",
-      "type": "audio/mpeg"
-     }
-    ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Richard E. Webster",
-    "page": "https://xeno-canto.org/1028205",
-    "type": "call",
-    "q": "A",
-    "via": "xeno-canto",
-    "kind": "kald"
-   }
-  ]
- },
+ "sound": null,
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
+ "refetchedFor": null,
  "warnings": [],
  "taxon": {
   "family": "Muscicapidae",
   "familyKey": 9322,
   "familyDa": "Fluesnappere",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-28T03:58:20.286Z"
+ }
 }

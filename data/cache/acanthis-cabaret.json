@@ -2,7 +2,8 @@
  "key": "acanthis-cabaret",
  "name": "Acanthis cabaret",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:39:25.893Z",
+ "fetchedAt": "2026-12-02T17:44:22.964Z",
+ "gbifAt": "2026-12-02T17:44:22.964Z",
  "names": {
   "da": "Lille gråsisken",
   "en": null,
@@ -29,11 +30,11 @@
    871,
    519
   ],
-  "worldTotal": 263339,
+  "worldTotal": 263423,
   "topCountries": [
    {
     "code": "NO",
-    "count": 63883
+    "count": 63949
    },
    {
     "code": "SE",
@@ -53,7 +54,7 @@
    },
    {
     "code": "NL",
-    "count": 11206
+    "count": 11216
    },
    {
     "code": "IE",
@@ -84,18 +85,54 @@
  "sound": {
   "src": [
    {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/63/Acanthis_cabaret_-_Lesser_Redpoll_XC482789.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "u": "https://xeno-canto.org/132608/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Pascal Christe",
-  "page": "https://commons.wikimedia.org/wiki/File:Acanthis_cabaret_-_Lesser_Redpoll_XC482789.mp3",
-  "via": "Wikimedia Commons"
+  "license": "CC BY-NC-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "artist": "Jarek Matusiak",
+  "page": "https://xeno-canto.org/132608",
+  "type": "song",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/132608/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "artist": "Jarek Matusiak",
+    "page": "https://xeno-canto.org/132608",
+    "type": "song",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "sang"
+   },
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1064502/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "David Darrell-Lambert",
+    "page": "https://xeno-canto.org/1064502",
+    "type": "call",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -103,6 +140,5 @@
   "familyKey": 5242,
   "familyDa": "Finker",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:45.004Z"
+ }
 }

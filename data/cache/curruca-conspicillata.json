@@ -2,8 +2,8 @@
  "key": "curruca-conspicillata",
  "name": "Curruca conspicillata",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:11:14.009Z",
- "gbifAt": "2026-11-25T22:11:14.009Z",
+ "fetchedAt": "2026-12-02T17:46:14.418Z",
+ "gbifAt": "2026-12-02T17:46:14.418Z",
  "names": {
   "da": "Brillesanger",
   "en": null,
@@ -20,7 +20,7 @@
  },
  "inat": {
   "id": 1289469,
-  "observations": 1329
+  "observations": 1333
  },
  "photos": {
   "male": [
@@ -99,16 +99,6 @@
     "date": "2026-06-27"
    }
   ],
-  "hero": {
-   "id": 3177612,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3177612/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3177612/large.jpg",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/3177612",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 3177612,
@@ -150,7 +140,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 3177612,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/3177612/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/3177612/large.jpg",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/3177612",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2492959,
@@ -169,23 +169,23 @@
    0,
    0
   ],
-  "worldTotal": 49246,
+  "worldTotal": 49276,
   "topCountries": [
    {
     "code": "ES",
-    "count": 27865
+    "count": 27875
    },
    {
     "code": "FR",
-    "count": 4957
+    "count": 4961
    },
    {
     "code": "PT",
-    "count": 3170
+    "count": 3173
    },
    {
     "code": "IL",
-    "count": 2940
+    "count": 2941
    },
    {
     "code": "CY",
@@ -193,11 +193,11 @@
    },
    {
     "code": "MA",
-    "count": 1975
+    "count": 1978
    },
    {
     "code": "CV",
-    "count": 1819
+    "count": 1820
    },
    {
     "code": "PS",
@@ -205,11 +205,11 @@
    },
    {
     "code": "IT",
-    "count": 964
+    "count": 969
    },
    {
     "code": "MT",
-    "count": 425
+    "count": 426
    },
    {
     "code": "TN",
@@ -271,7 +271,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {

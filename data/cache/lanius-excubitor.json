@@ -2,7 +2,8 @@
  "key": "lanius-excubitor",
  "name": "Lanius excubitor",
  "region": "dk",
- "fetchedAt": "2026-11-21T10:39:03.538Z",
+ "fetchedAt": "2026-12-02T17:44:07.129Z",
+ "gbifAt": "2026-12-02T17:44:07.129Z",
  "names": {
   "da": "Stor tornskade",
   "en": "Great Grey Shrike",
@@ -19,7 +20,7 @@
  },
  "inat": {
   "id": 559070,
-  "observations": 18685
+  "observations": 18885
  },
  "photos": {
   "male": [
@@ -118,16 +119,6 @@
     "date": "2024-10-18"
    }
   ],
-  "hero": {
-   "id": 137178343,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/137178343/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/137178343/large.jpg",
-   "attribution": "(c) Дмитрий Осипов, some rights reserved (CC BY-NC), uploaded by Дмитрий Осипов",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/137178343",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 137178343,
@@ -169,7 +160,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 137178343,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/137178343/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/137178343/large.jpg",
+   "attribution": "(c) Дмитрий Осипов, some rights reserved (CC BY-NC), uploaded by Дмитрий Осипов",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/137178343",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 9444556,
@@ -188,7 +189,7 @@
    7915,
    5508
   ],
-  "worldTotal": 812059,
+  "worldTotal": 812563,
   "topCountries": [
    {
     "code": "SE",
@@ -196,7 +197,7 @@
    },
    {
     "code": "NL",
-    "count": 99157
+    "count": 99492
    },
    {
     "code": "DK",
@@ -204,23 +205,23 @@
    },
    {
     "code": "NO",
-    "count": 42678
+    "count": 42737
    },
    {
     "code": "ES",
-    "count": 31249
+    "count": 31332
    },
    {
     "code": "FR",
-    "count": 24695
+    "count": 24697
    },
    {
     "code": "IL",
-    "count": 23653
+    "count": 23658
    },
    {
     "code": "FI",
-    "count": 23266
+    "count": 23271
    },
    {
     "code": "PL",
@@ -243,18 +244,54 @@
  "sound": {
   "src": [
    {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Lanius_excubitor_-_Great_Grey_Shrike_XC595816.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "u": "https://xeno-canto.org/1167359/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Pascal Christe",
-  "page": "https://commons.wikimedia.org/wiki/File:Lanius_excubitor_-_Great_Grey_Shrike_XC595816.mp3",
-  "via": "Wikimedia Commons"
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Stanislas Wroza",
+  "page": "https://xeno-canto.org/1167359",
+  "type": "call, song",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1167359/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Stanislas Wroza",
+    "page": "https://xeno-canto.org/1167359",
+    "type": "call, song",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "sang"
+   },
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/627168/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Jarek Matusiak",
+    "page": "https://xeno-canto.org/627168",
+    "type": "flight call, aggression",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
  "warnings": [],
  "taxon": {
@@ -262,6 +299,5 @@
   "familyKey": 9315,
   "familyDa": "Tornskader",
   "order": "Passeriformes"
- },
- "gbifAt": "2026-11-29T03:05:43.441Z"
+ }
 }

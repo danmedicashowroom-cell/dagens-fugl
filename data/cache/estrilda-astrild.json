@@ -2,8 +2,8 @@
  "key": "estrilda-astrild",
  "name": "Estrilda astrild",
  "region": "verden",
- "fetchedAt": "2026-11-25T22:12:06.966Z",
- "gbifAt": "2026-11-25T22:12:06.966Z",
+ "fetchedAt": "2026-12-02T17:46:44.444Z",
+ "gbifAt": "2026-12-02T17:46:44.444Z",
  "names": {
   "da": "Helenaastrild",
   "en": "Common Waxbill",
@@ -20,10 +20,20 @@
  },
  "inat": {
   "id": 13770,
-  "observations": 14485
+  "observations": 14569
  },
  "photos": {
   "male": [
+   {
+    "id": 731343424,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/731343424/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/731343424/large.jpg",
+    "attribution": "(c) Gerhard Lemmer, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/398660740",
+    "place": "Cotswold, Gqeberha, South Africa",
+    "date": "2026-09-02"
+   },
    {
     "id": 510065429,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/510065429/medium.jpg",
@@ -43,16 +53,6 @@
     "source": "https://www.inaturalist.org/observations/63606497",
     "place": "Olaria, Lorena - SP, Brasil",
     "date": "2014-11-18"
-   },
-   {
-    "id": 731343424,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/731343424/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/731343424/large.jpg",
-    "attribution": "(c) Gerhard Lemmer, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/398660740",
-    "place": "Cotswold, Gqeberha, South Africa",
-    "date": "2026-09-02"
    }
   ],
   "female": [
@@ -77,14 +77,14 @@
     "date": "2026-09-02"
    },
    {
-    "id": 22200953,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/22200953/medium.jpg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/22200953/large.jpg",
-    "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC)",
+    "id": 768506940,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/768506940/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/768506940/large.jpg",
+    "attribution": "(c) Gerhard Lemmer, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/14872905",
-    "place": "Nagero, Democratic Republic of the Congo",
-    "date": "2018-07-29"
+    "source": "https://www.inaturalist.org/observations/417222488",
+    "place": "Cotswold, Gqeberha, South Africa",
+    "date": "2026-11-23"
    }
   ],
   "juvenile": [
@@ -99,16 +99,6 @@
     "date": "2024-11-05"
    },
    {
-    "id": 280608395,
-    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/280608395/medium.jpeg",
-    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/280608395/large.jpeg",
-    "attribution": "(c) Raquel Ribeiro, some rights reserved (CC BY-NC)",
-    "license": "cc-by-nc",
-    "source": "https://www.inaturalist.org/observations/162291897",
-    "place": "Vila do Conde, Portugal",
-    "date": "2023-05-18"
-   },
-   {
     "id": 522536378,
     "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/522536378/medium.jpg",
     "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/522536378/large.jpg",
@@ -117,18 +107,18 @@
     "source": "https://www.inaturalist.org/observations/290466669",
     "place": "Campos Eliseos, Duque de Caxias - RJ, 25223, Brasil",
     "date": "2025-06-17"
+   },
+   {
+    "id": 339375364,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/339375364/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/339375364/large.jpeg",
+    "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/193210630",
+    "place": "Dae, Campinas - SP, Brasil",
+    "date": "2023-12-06"
    }
   ],
-  "hero": {
-   "id": 397446858,
-   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/397446858/medium.jpg",
-   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/397446858/large.jpg",
-   "attribution": "(c) David Barros Cardona, some rights reserved (CC BY-NC), uploaded by David Barros Cardona",
-   "license": "cc-by-nc",
-   "source": "https://www.inaturalist.org/photos/397446858",
-   "place": null,
-   "date": null
-  },
   "curated": [
    {
     "id": 397446858,
@@ -210,7 +200,17 @@
     "place": null,
     "date": null
    }
-  ]
+  ],
+  "hero": {
+   "id": 397446858,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/397446858/medium.jpg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/397446858/large.jpg",
+   "attribution": "(c) David Barros Cardona, some rights reserved (CC BY-NC), uploaded by David Barros Cardona",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/397446858",
+   "place": null,
+   "date": null
+  }
  },
  "gbif": {
   "key": 2493660,
@@ -229,27 +229,27 @@
    0,
    0
   ],
-  "worldTotal": 536422,
+  "worldTotal": 536511,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 198477
+    "count": 198497
    },
    {
     "code": "PT",
-    "count": 100428
+    "count": 100440
    },
    {
     "code": "ES",
-    "count": 76325
+    "count": 76349
    },
    {
     "code": "US",
-    "count": 49108
+    "count": 49113
    },
    {
     "code": "BR",
-    "count": 48031
+    "count": 48044
    },
    {
     "code": "KE",
@@ -257,7 +257,7 @@
    },
    {
     "code": "NA",
-    "count": 7100
+    "count": 7107
    },
    {
     "code": "ZW",
@@ -331,7 +331,7 @@
   ]
  },
  "soundVersion": 4,
- "photoVersion": 3,
+ "photoVersion": 4,
  "refetchedFor": null,
  "warnings": [],
  "taxon": {
