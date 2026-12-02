@@ -6,6 +6,7 @@
  */
 var SITE = 'https://dagensfugl.dk';
 var NAME = 'Dagens Fugl';
+var GH_REPO = 'danmedicashowroom-cell/dagens-fugl';
 
 function sheet_() {
   var props = PropertiesService.getScriptProperties();
@@ -140,31 +141,81 @@ function doGet(e) {
   return page_('Linket virker ikke', 'Linket er for gammelt eller forkert. Prøv at tilmelde dig igen på dagensfugl.dk.');
 }
 
-/** Sendes hver morgen af en tidsudløser (se opsaetning). */
-function sendMorgenmail() {
-  var data = JSON.parse(UrlFetchApp.fetch(SITE + '/mail.json?t=' + Date.now(), { muteHttpExceptions: false }).getContentText());
-  // Send aldrig gårsdagens fugl: er natbygningen forsinket, springes dagens udsendelse over.
-  var today = Utilities.formatDate(new Date(), 'Europe/Copenhagen', 'yyyy-MM-dd');
-  if (data.date !== today) {
-    console.warn('Sprunget over: mail.json har dato ' + data.date + ', men i dag er ' + today + '.');
-    return;
-  }
-  var r = rows_();
-  var sent = 0;
-  for (var i = 1; i < r.v.length; i++) {
-    if (r.v[i][1] !== 'bekræftet') continue;
-    if (MailApp.getRemainingDailyQuota() < 1) break;
-    var unsub = url_() + '?a=afmeld&t=' + r.v[i][2];
-    MailApp.sendEmail({ to: r.v[i][0], name: NAME, subject: data.subject, htmlBody: data.html.replace('{{AFMELD}}', unsub), body: data.text.replace('{{AFMELD}}', unsub) });
-    sent++;
-  }
-  console.log('Sendt: ' + sent);
+function iDag_() { return Utilities.formatDate(new Date(), 'Europe/Copenhagen', 'yyyy-MM-dd'); }
+
+function mailData_() {
+  return JSON.parse(UrlFetchApp.fetch(SITE + '/mail.json?t=' + Date.now(), { muteHttpExceptions: false }).getContentText());
 }
 
-/** Kør én gang: opretter arket og morgenudløseren (ca. kl. 7 dansk tid). */
+/**
+ * Starter natbygningen på GitHub. GitHubs egne planlagte kørsler kan komme mange timer for sent,
+ * så Google-udløseren sørger for, at siden skifter fugl kort efter midnat.
+ * Kræver scriptegenskaben GH_TOKEN (fine-grained token med kun »Actions: Read and write« på repoet dagens-fugl).
+ * Starter kun en bygning, hvis siden ikke allerede viser dagens fugl.
+ */
+function startByg() {
+  var today = iDag_();
+  try { if (mailData_().date === today) { console.log('Siden er allerede bygget for ' + today + '.'); return; } } catch (err) { console.warn('Kunne ikke læse mail.json: ' + err); }
+  var token = PropertiesService.getScriptProperties().getProperty('GH_TOKEN');
+  if (!token) { console.error('Mangler scriptegenskaben GH_TOKEN – kan ikke starte bygningen.'); return; }
+  // Start højst én bygning pr. halve time, så udløserne ikke stabler kørsler op.
+  var props = PropertiesService.getScriptProperties();
+  var last = Number(props.getProperty('BYG_START') || 0);
+  if (Date.now() - last < 30 * 60 * 1000) { console.log('En bygning er startet for nylig – venter.'); return; }
+  var res = UrlFetchApp.fetch('https://api.github.com/repos/' + GH_REPO + '/actions/workflows/build.yml/dispatches', {
+    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+    headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+    payload: JSON.stringify({ ref: 'main', inputs: { max_fetch: '60' } })
+  });
+  if (res.getResponseCode() === 204) { props.setProperty('BYG_START', String(Date.now())); console.log('Bygning startet.'); }
+  else console.error('GitHub svarede ' + res.getResponseCode() + ': ' + res.getContentText());
+}
+
+/**
+ * Sendes hver morgen af tidsudløsere (se opsaetning) – første forsøg ved 7-tiden, derefter hver time til kl. 10.
+ * Send aldrig gårsdagens fugl: er bygningen forsinket, startes den, og der prøves igen ved næste udløser.
+ * Hver adresse får højst én mail pr. dag, også hvis en kørsel stopper halvvejs.
+ */
+function sendMorgenmail() {
+  var today = iDag_();
+  var hour = Number(Utilities.formatDate(new Date(), 'Europe/Copenhagen', 'H'));
+  if (hour < 7) return;
+  var props = PropertiesService.getScriptProperties();
+  if (props.getProperty('MAIL_DAG') === today) return; // allerede sendt i dag
+  var data = mailData_();
+  if (data.date !== today) {
+    console.warn('Venter: mail.json har dato ' + data.date + ', men i dag er ' + today + '. Prøver igen ved næste udløser.');
+    startByg();
+    return;
+  }
+  var lock = LockService.getScriptLock(); if (!lock.tryLock(1000)) return;
+  try {
+    var r = rows_();
+    var sent = 0;
+    for (var i = 1; i < r.v.length; i++) {
+      if (r.v[i][1] !== 'bekræftet') continue;
+      if (r.v[i][7] === today) continue; // fik allerede dagens mail
+      if (MailApp.getRemainingDailyQuota() < 1) break;
+      var unsub = url_() + '?a=afmeld&t=' + r.v[i][2];
+      MailApp.sendEmail({ to: r.v[i][0], name: NAME, subject: data.subject, htmlBody: data.html.replace('{{AFMELD}}', unsub), body: data.text.replace('{{AFMELD}}', unsub) });
+      r.sh.getRange(i + 1, 8).setValue(today);
+      sent++;
+    }
+    props.setProperty('MAIL_DAG', today);
+    console.log('Sendt: ' + sent);
+  } finally { lock.releaseLock(); }
+}
+
+/** Kør én gang (og igen efter hver kodeopdatering): opretter arket og udløserne. */
 function opsaetning() {
   sheet_();
-  ScriptApp.getProjectTriggers().forEach(function (tr) { if (tr.getHandlerFunction() === 'sendMorgenmail') ScriptApp.deleteTrigger(tr); });
-  ScriptApp.newTrigger('sendMorgenmail').timeBased().everyDays(1).atHour(7).inTimezone('Europe/Copenhagen').create();
+  ScriptApp.getProjectTriggers().forEach(function (tr) {
+    var f = tr.getHandlerFunction();
+    if (f === 'sendMorgenmail' || f === 'startByg') ScriptApp.deleteTrigger(tr);
+  });
+  // Bygning lige efter midnat, med et ekstra forsøg ved 3-tiden, hvis den første ikke kom igennem
+  [0, 3].forEach(function (h) { ScriptApp.newTrigger('startByg').timeBased().everyDays(1).atHour(h).nearMinute(10).inTimezone('Europe/Copenhagen').create(); });
+  // Morgenmail ved 7-tiden – og nye forsøg ved 8, 9 og 10, hvis bygningen ikke var klar
+  [7, 8, 9, 10].forEach(function (h) { ScriptApp.newTrigger('sendMorgenmail').timeBased().everyDays(1).atHour(h).inTimezone('Europe/Copenhagen').create(); });
   console.log('Klar. Ark: ' + sheet_().getParent().getUrl());
 }
