@@ -231,7 +231,55 @@
    }
   ]
  },
- "sound": null,
+ "sound": {
+  "src": [
+   {
+    "u": "https://xeno-canto.org/980995/download",
+    "type": "audio/mpeg"
+   }
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Martinez Nicolas",
+  "page": "https://xeno-canto.org/980995",
+  "type": "song",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/980995/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Martinez Nicolas",
+    "page": "https://xeno-canto.org/980995",
+    "type": "song",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "sang"
+   },
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/903036/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Stanislas Wroza",
+    "page": "https://xeno-canto.org/903036",
+    "type": "flight call",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
+ },
  "soundVersion": 4,
  "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
@@ -241,5 +289,6 @@
   "familyKey": 9608,
   "familyDa": "Værlinger",
   "order": "Passeriformes"
- }
+ },
+ "soundCheckedAt": "2026-12-03T07:35:55.369Z"
 }

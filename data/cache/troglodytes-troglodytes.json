@@ -251,7 +251,55 @@
    }
   ]
  },
- "sound": null,
+ "sound": {
+  "src": [
+   {
+    "u": "https://xeno-canto.org/1151575/download",
+    "type": "audio/mpeg"
+   }
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Sunny Tseng",
+  "page": "https://xeno-canto.org/1151575",
+  "type": "song",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1151575/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Sunny Tseng",
+    "page": "https://xeno-canto.org/1151575",
+    "type": "song",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "sang"
+   },
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1198548/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "David Darrell-Lambert",
+    "page": "https://xeno-canto.org/1198548",
+    "type": "call",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
+ },
  "soundVersion": 4,
  "photoVersion": 4,
  "refetchedFor": "2026-11-21b",
@@ -261,5 +309,6 @@
   "familyKey": 9355,
   "familyDa": "Smutter",
   "order": "Passeriformes"
- }
+ },
+ "soundCheckedAt": "2026-12-03T07:34:41.104Z"
 }
