@@ -3,7 +3,7 @@
  "name": "Branta ruficollis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:14.936Z",
- "gbifAt": "2026-11-26T04:07:14.936Z",
+ "gbifAt": "2026-12-03T21:28:19.980Z",
  "names": {
   "da": "Rødhalset gås",
   "en": "Red-breasted Goose",
@@ -168,15 +168,15 @@
    270,
    242
   ],
-  "worldTotal": 77970,
+  "worldTotal": 78040,
   "topCountries": [
    {
     "code": "NL",
-    "count": 38688
+    "count": 38744
    },
    {
     "code": "SE",
-    "count": 17206
+    "count": 17212
    },
    {
     "code": "DK",
@@ -184,7 +184,7 @@
    },
    {
     "code": "GB",
-    "count": 3031
+    "count": 3032
    },
    {
     "code": "BE",
@@ -192,11 +192,11 @@
    },
    {
     "code": "DE",
-    "count": 1553
+    "count": 1557
    },
    {
     "code": "RU",
-    "count": 1330
+    "count": 1331
    },
    {
     "code": "NO",
@@ -216,7 +216,7 @@
    },
    {
     "code": "RO",
-    "count": 699
+    "count": 700
    }
   ]
  },

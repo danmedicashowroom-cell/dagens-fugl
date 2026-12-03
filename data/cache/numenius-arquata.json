@@ -3,7 +3,7 @@
  "name": "Numenius arquata",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:40.791Z",
- "gbifAt": "2026-11-26T05:00:40.791Z",
+ "gbifAt": "2026-12-03T21:29:37.165Z",
  "names": {
   "da": "Storspove",
   "en": "Eurasian Curlew",
@@ -194,46 +194,46 @@
  },
  "gbif": {
   "key": 2481792,
-  "dkTotal": 248976,
+  "dkTotal": 248985,
   "dkMonths": [
    18360,
    14088,
-   22020,
-   31809,
+   22021,
+   31810,
    14891,
    16494,
-   29407,
-   33380,
-   21379,
-   20593,
-   14323,
-   11996
+   29409,
+   33501,
+   21431,
+   20601,
+   14334,
+   12000
   ],
-  "worldTotal": 2692930,
+  "worldTotal": 2693883,
   "topCountries": [
    {
     "code": "SE",
-    "count": 531672
+    "count": 531772
    },
    {
     "code": "GB",
-    "count": 489922
+    "count": 489966
    },
    {
     "code": "NL",
-    "count": 419356
+    "count": 419953
    },
    {
     "code": "DK",
-    "count": 248976
+    "count": 248985
    },
    {
     "code": "NO",
-    "count": 241168
+    "count": 241229
    },
    {
     "code": "FR",
-    "count": 147847
+    "count": 147872
    },
    {
     "code": "BE",
@@ -241,23 +241,23 @@
    },
    {
     "code": "FI",
-    "count": 81859
+    "count": 81904
    },
    {
     "code": "ES",
-    "count": 70183
+    "count": 70191
    },
    {
     "code": "DE",
-    "count": 42744
+    "count": 42756
    },
    {
     "code": "IE",
-    "count": 36510
+    "count": 36515
    },
    {
     "code": "PT",
-    "count": 20261
+    "count": 20262
    }
   ]
  },

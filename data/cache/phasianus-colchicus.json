@@ -3,7 +3,7 @@
  "name": "Phasianus colchicus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:53.711Z",
- "gbifAt": "2026-11-26T04:09:53.711Z",
+ "gbifAt": "2026-12-03T21:28:40.759Z",
  "names": {
   "da": "Fasan",
   "en": "Common Pheasant",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9752149,
-  "dkTotal": 203872,
+  "dkTotal": 203878,
   "dkMonths": [
    15872,
    12067,
    23736,
-   38107,
+   38109,
    34560,
    17908,
    9644,
    8380,
    9383,
    12804,
-   11701,
-   9590
+   11704,
+   9591
   ],
-  "worldTotal": 3572639,
+  "worldTotal": 3574055,
   "topCountries": [
    {
     "code": "US",
-    "count": 780214
+    "count": 780249
    },
    {
     "code": "GB",
-    "count": 616133
+    "count": 616196
    },
    {
     "code": "NL",
-    "count": 392467
+    "count": 393218
    },
    {
     "code": "SE",
-    "count": 299968
+    "count": 300087
    },
    {
     "code": "BE",
-    "count": 266538
+    "count": 266539
    },
    {
     "code": "FR",
-    "count": 218884
+    "count": 218914
    },
    {
     "code": "DK",
-    "count": 203872
+    "count": 203878
    },
    {
     "code": "CA",
-    "count": 176584
+    "count": 176600
    },
    {
     "code": "DE",
-    "count": 117736
+    "count": 117801
    },
    {
     "code": "FI",
-    "count": 75962
+    "count": 75992
    },
    {
     "code": "PL",
-    "count": 38161
+    "count": 38168
    },
    {
     "code": "CN",
-    "count": 35646
+    "count": 35663
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Botaurus stellaris",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:36.451Z",
- "gbifAt": "2026-11-26T04:11:36.451Z",
+ "gbifAt": "2026-12-03T21:28:51.603Z",
  "names": {
   "da": "Rørdrum",
   "en": "Eurasian Bittern",
@@ -209,15 +209,15 @@
    534,
    725
   ],
-  "worldTotal": 493763,
+  "worldTotal": 493899,
   "topCountries": [
    {
     "code": "SE",
-    "count": 162435
+    "count": 162443
    },
    {
     "code": "NL",
-    "count": 82104
+    "count": 82195
    },
    {
     "code": "DK",
@@ -225,11 +225,11 @@
    },
    {
     "code": "GB",
-    "count": 42800
+    "count": 42808
    },
    {
     "code": "FR",
-    "count": 22289
+    "count": 22299
    },
    {
     "code": "BE",
@@ -241,7 +241,7 @@
    },
    {
     "code": "FI",
-    "count": 11963
+    "count": 11960
    },
    {
     "code": "PL",
@@ -253,11 +253,11 @@
    },
    {
     "code": "DE",
-    "count": 5954
+    "count": 5956
    },
    {
     "code": "RU",
-    "count": 5137
+    "count": 5142
    }
   ]
  },

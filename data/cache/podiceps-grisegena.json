@@ -3,7 +3,7 @@
  "name": "Podiceps grisegena",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:33.384Z",
- "gbifAt": "2026-11-26T04:10:33.384Z",
+ "gbifAt": "2026-12-03T21:28:45.995Z",
  "names": {
   "da": "Gråstrubet lappedykker",
   "en": "Red-necked Grebe",
@@ -204,54 +204,54 @@
  },
  "gbif": {
   "key": 2482051,
-  "dkTotal": 152535,
+  "dkTotal": 152539,
   "dkMonths": [
    3468,
-   4558,
+   4559,
    21094,
    35537,
-   29936,
+   29939,
    18460,
    11926,
    7599,
    5216,
    6977,
-   5249,
+   5250,
    2459
   ],
-  "worldTotal": 1117314,
+  "worldTotal": 1117594,
   "topCountries": [
    {
     "code": "US",
-    "count": 332441
+    "count": 332461
    },
    {
     "code": "CA",
-    "count": 281531
+    "count": 281566
    },
    {
     "code": "SE",
-    "count": 211565
+    "count": 211589
    },
    {
     "code": "DK",
-    "count": 152535
+    "count": 152539
    },
    {
     "code": "NL",
-    "count": 31846
+    "count": 31989
    },
    {
     "code": "NO",
-    "count": 25202
+    "count": 25218
    },
    {
     "code": "DE",
-    "count": 13544
+    "count": 13547
    },
    {
     "code": "FI",
-    "count": 12422
+    "count": 12445
    },
    {
     "code": "GB",
@@ -263,7 +263,7 @@
    },
    {
     "code": "BE",
-    "count": 6022
+    "count": 6024
    },
    {
     "code": "PL",

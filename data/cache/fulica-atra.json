@@ -3,7 +3,7 @@
  "name": "Fulica atra",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:11.165Z",
- "gbifAt": "2026-11-26T04:58:11.165Z",
+ "gbifAt": "2026-12-03T21:29:18.462Z",
  "names": {
   "da": "Blishøne",
   "en": "Common Coot",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2474377,
-  "dkTotal": 453618,
+  "dkTotal": 453631,
   "dkMonths": [
-   40899,
+   40900,
    39439,
    58881,
-   62823,
-   56228,
-   41490,
-   33763,
+   62824,
+   56229,
+   41491,
+   33764,
    31456,
    24379,
-   22809,
-   20100,
-   21260
+   22810,
+   20117,
+   21261
   ],
-  "worldTotal": 6362804,
+  "worldTotal": 6365800,
   "topCountries": [
    {
     "code": "NL",
-    "count": 1143723
+    "count": 1144896
    },
    {
     "code": "GB",
-    "count": 790526
+    "count": 790630
    },
    {
     "code": "AU",
-    "count": 746014
+    "count": 746615
    },
    {
     "code": "SE",
-    "count": 604817
+    "count": 604940
    },
    {
     "code": "FR",
-    "count": 454195
+    "count": 454409
    },
    {
     "code": "DK",
-    "count": 453618
+    "count": 453631
    },
    {
     "code": "ES",
-    "count": 323864
+    "count": 323950
    },
    {
     "code": "BE",
-    "count": 300780
+    "count": 300785
    },
    {
     "code": "DE",
-    "count": 280564
+    "count": 280665
    },
    {
     "code": "CH",
-    "count": 189682
+    "count": 189713
    },
    {
     "code": "IN",
-    "count": 168588
+    "count": 168599
    },
    {
     "code": "NO",
-    "count": 93170
+    "count": 93214
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Limosa limosa",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:23.255Z",
- "gbifAt": "2026-11-26T05:00:23.255Z",
+ "gbifAt": "2026-12-03T21:29:35.759Z",
  "names": {
   "da": "Stor kobbersneppe",
   "en": "Black-tailed Godwit",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2481685,
-  "dkTotal": 38866,
+  "dkTotal": 38867,
   "dkMonths": [
    60,
    43,
@@ -226,18 +226,18 @@
    4167,
    2472,
    1304,
-   391,
+   392,
    31
   ],
-  "worldTotal": 1319451,
+  "worldTotal": 1319785,
   "topCountries": [
    {
     "code": "NL",
-    "count": 471776
+    "count": 471938
    },
    {
     "code": "GB",
-    "count": 221694
+    "count": 221748
    },
    {
     "code": "SE",
@@ -249,27 +249,27 @@
    },
    {
     "code": "ES",
-    "count": 57961
+    "count": 57968
    },
    {
     "code": "FR",
-    "count": 56038
+    "count": 56056
    },
    {
     "code": "IN",
-    "count": 40600
+    "count": 40609
    },
    {
     "code": "DK",
-    "count": 38866
+    "count": 38867
    },
    {
     "code": "PT",
-    "count": 37733
+    "count": 37744
    },
    {
     "code": "AU",
-    "count": 27964
+    "count": 27972
    },
    {
     "code": "NO",
@@ -277,7 +277,7 @@
    },
    {
     "code": "IS",
-    "count": 23593
+    "count": 23601
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Ciconia ciconia",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:19.979Z",
- "gbifAt": "2026-11-26T04:55:19.979Z",
+ "gbifAt": "2026-12-03T21:28:57.560Z",
  "names": {
   "da": "Hvid stork",
   "en": "White stork",
@@ -194,14 +194,14 @@
  },
  "gbif": {
   "key": 2481912,
-  "dkTotal": 25173,
+  "dkTotal": 25175,
   "dkMonths": [
    186,
    459,
    2127,
    7070,
-   7313,
-   2902,
+   7314,
+   2903,
    1897,
    1717,
    849,
@@ -209,35 +209,35 @@
    166,
    97
   ],
-  "worldTotal": 2047546,
+  "worldTotal": 2048390,
   "topCountries": [
    {
     "code": "NL",
-    "count": 579772
+    "count": 580269
    },
    {
     "code": "ES",
-    "count": 427568
+    "count": 427607
    },
    {
     "code": "DE",
-    "count": 173617
+    "count": 173653
    },
    {
     "code": "FR",
-    "count": 167242
+    "count": 167255
    },
    {
     "code": "PT",
-    "count": 135618
+    "count": 135754
    },
    {
     "code": "PL",
-    "count": 84105
+    "count": 84109
    },
    {
     "code": "SE",
-    "count": 54981
+    "count": 54993
    },
    {
     "code": "BE",
@@ -245,7 +245,7 @@
    },
    {
     "code": "CH",
-    "count": 36888
+    "count": 36892
    },
    {
     "code": "BG",
@@ -257,7 +257,7 @@
    },
    {
     "code": "IL",
-    "count": 28459
+    "count": 28462
    }
   ]
  },

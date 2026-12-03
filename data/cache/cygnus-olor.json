@@ -3,7 +3,7 @@
  "name": "Cygnus olor",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:00.902Z",
- "gbifAt": "2026-11-26T04:06:00.902Z",
+ "gbifAt": "2026-12-03T21:28:12.505Z",
  "names": {
   "da": "Knopsvane",
   "en": "Mute Swan",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2498343,
-  "dkTotal": 690552,
+  "dkTotal": 690588,
   "dkMonths": [
-   75971,
-   67757,
-   80545,
-   84834,
-   73108,
-   50223,
-   40867,
+   75976,
+   67765,
+   80554,
+   84836,
+   73112,
+   50226,
+   40871,
    41312,
    43788,
-   48806,
-   40967,
+   48809,
+   40993,
    42251
   ],
-  "worldTotal": 6949825,
+  "worldTotal": 6952554,
   "topCountries": [
    {
     "code": "US",
-    "count": 1436461
+    "count": 1436586
    },
    {
     "code": "SE",
-    "count": 983582
+    "count": 984002
    },
    {
     "code": "GB",
-    "count": 871099
+    "count": 871262
    },
    {
     "code": "NL",
-    "count": 842009
+    "count": 843035
    },
    {
     "code": "DK",
-    "count": 690552
+    "count": 690588
    },
    {
     "code": "NO",
-    "count": 346930
+    "count": 347147
    },
    {
     "code": "FR",
-    "count": 346188
+    "count": 346318
    },
    {
     "code": "CA",
-    "count": 304236
+    "count": 304269
    },
    {
     "code": "DE",
-    "count": 286862
+    "count": 286977
    },
    {
     "code": "BE",
-    "count": 122042
+    "count": 122047
    },
    {
     "code": "PL",
-    "count": 115395
+    "count": 115453
    },
    {
     "code": "CH",
-    "count": 96914
+    "count": 96941
    }
   ]
  },

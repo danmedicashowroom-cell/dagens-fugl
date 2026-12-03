@@ -3,7 +3,7 @@
  "name": "Haliaeetus albicilla",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:56.206Z",
- "gbifAt": "2026-11-26T04:55:56.206Z",
+ "gbifAt": "2026-12-03T21:29:01.303Z",
  "names": {
   "da": "Havørn",
   "en": "White-tailed Eagle",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2480449,
-  "dkTotal": 383809,
+  "dkTotal": 383832,
   "dkMonths": [
-   34785,
+   34786,
    35840,
    44304,
    44636,
    35553,
    19887,
    21904,
-   31277,
-   34999,
-   35009,
-   23887,
-   21283
+   31278,
+   35005,
+   35010,
+   23903,
+   21284
   ],
-  "worldTotal": 2212757,
+  "worldTotal": 2214385,
   "topCountries": [
    {
     "code": "SE",
-    "count": 998299
+    "count": 998829
    },
    {
     "code": "DK",
-    "count": 383809
+    "count": 383832
    },
    {
     "code": "NO",
-    "count": 202202
+    "count": 202497
    },
    {
     "code": "NL",
-    "count": 169239
+    "count": 169672
    },
    {
     "code": "FI",
-    "count": 96993
+    "count": 97120
    },
    {
     "code": "RU",
-    "count": 55958
+    "count": 56047
    },
    {
     "code": "DE",
-    "count": 49946
+    "count": 50004
    },
    {
     "code": "EE",
-    "count": 45248
+    "count": 45249
    },
    {
     "code": "PL",
-    "count": 31165
+    "count": 31170
    },
    {
     "code": "GB",
-    "count": 19043
+    "count": 19048
    },
    {
     "code": "LV",
-    "count": 16804
+    "count": 16807
    },
    {
     "code": "CZ",
-    "count": 13025
+    "count": 13033
    }
   ]
  },

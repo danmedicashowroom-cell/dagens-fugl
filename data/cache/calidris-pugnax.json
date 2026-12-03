@@ -3,7 +3,7 @@
  "name": "Calidris pugnax",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:42.858Z",
- "gbifAt": "2026-11-26T04:59:42.858Z",
+ "gbifAt": "2026-12-03T21:29:29.528Z",
  "names": {
   "da": "Brushane",
   "en": "Ruff",
@@ -194,54 +194,54 @@
  },
  "gbif": {
   "key": 8250742,
-  "dkTotal": 130524,
+  "dkTotal": 130527,
   "dkMonths": [
    140,
    102,
    3560,
-   18881,
+   18882,
    19709,
    12126,
    24060,
-   28744,
-   17702,
+   28756,
+   17706,
    4805,
    398,
    129
   ],
-  "worldTotal": 1591777,
+  "worldTotal": 1592033,
   "topCountries": [
    {
     "code": "SE",
-    "count": 418552
+    "count": 418571
    },
    {
     "code": "NL",
-    "count": 288807
+    "count": 288899
    },
    {
     "code": "DK",
-    "count": 130524
+    "count": 130527
    },
    {
     "code": "GB",
-    "count": 102000
+    "count": 102015
    },
    {
     "code": "NO",
-    "count": 87963
+    "count": 87965
    },
    {
     "code": "ES",
-    "count": 53671
+    "count": 53678
    },
    {
     "code": "FR",
-    "count": 48794
+    "count": 48797
    },
    {
     "code": "FI",
-    "count": 46436
+    "count": 46486
    },
    {
     "code": "BE",
@@ -249,11 +249,11 @@
    },
    {
     "code": "ZA",
-    "count": 40238
+    "count": 40240
    },
    {
     "code": "IN",
-    "count": 33986
+    "count": 33987
    },
    {
     "code": "IL",

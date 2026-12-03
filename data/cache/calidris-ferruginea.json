@@ -3,7 +3,7 @@
  "name": "Calidris ferruginea",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:26.353Z",
- "gbifAt": "2026-11-26T04:59:26.353Z",
+ "gbifAt": "2026-12-03T21:29:28.054Z",
  "names": {
   "da": "Krumnæbbet ryle",
   "en": "Curlew Sandpiper",
@@ -203,21 +203,21 @@
    2334,
    655,
    19798,
-   17170,
+   17171,
    6088,
    45,
    2,
    1
   ],
-  "worldTotal": 594695,
+  "worldTotal": 594856,
   "topCountries": [
    {
     "code": "SE",
-    "count": 125336
+    "count": 125343
    },
    {
     "code": "AU",
-    "count": 75143
+    "count": 75232
    },
    {
     "code": "DK",
@@ -225,39 +225,39 @@
    },
    {
     "code": "ZA",
-    "count": 44181
+    "count": 44184
    },
    {
     "code": "ES",
-    "count": 41505
+    "count": 41525
    },
    {
     "code": "NL",
-    "count": 36901
+    "count": 36917
    },
    {
     "code": "GB",
-    "count": 29662
+    "count": 29663
    },
    {
     "code": "NO",
-    "count": 19868
+    "count": 19869
    },
    {
     "code": "FR",
-    "count": 18617
+    "count": 18618
    },
    {
     "code": "TW",
-    "count": 16235
+    "count": 16236
    },
    {
     "code": "PT",
-    "count": 11594
+    "count": 11596
    },
    {
     "code": "IN",
-    "count": 10567
+    "count": 10568
    }
   ]
  },

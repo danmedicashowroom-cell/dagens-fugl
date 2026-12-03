@@ -3,7 +3,7 @@
  "name": "Anser brachyrhynchus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:38.460Z",
- "gbifAt": "2026-11-26T04:06:38.460Z",
+ "gbifAt": "2026-12-03T21:28:16.096Z",
  "names": {
   "da": "Kortnæbbet Gås",
   "en": "Pink-footed goose",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 2498024,
-  "dkTotal": 65337,
+  "dkTotal": 65339,
   "dkMonths": [
    9538,
    8866,
@@ -183,33 +183,33 @@
    2223,
    104,
    139,
-   182,
+   183,
    3265,
    10266,
-   5877,
-   5291
+   5878,
+   5292
   ],
-  "worldTotal": 465174,
+  "worldTotal": 465311,
   "topCountries": [
    {
     "code": "SE",
-    "count": 114660
+    "count": 114731
    },
    {
     "code": "GB",
-    "count": 114496
+    "count": 114509
    },
    {
     "code": "NO",
-    "count": 102153
+    "count": 102180
    },
    {
     "code": "DK",
-    "count": 65337
+    "count": 65339
    },
    {
     "code": "NL",
-    "count": 11536
+    "count": 11552
    },
    {
     "code": "BE",
@@ -221,7 +221,7 @@
    },
    {
     "code": "IS",
-    "count": 9526
+    "count": 9527
    },
    {
     "code": "SJ",
@@ -229,15 +229,15 @@
    },
    {
     "code": "CA",
-    "count": 3809
+    "count": 3810
    },
    {
     "code": "DE",
-    "count": 3228
+    "count": 3230
    },
    {
     "code": "FI",
-    "count": 2056
+    "count": 2057
    }
   ]
  },

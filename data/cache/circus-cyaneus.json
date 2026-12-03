@@ -3,7 +3,7 @@
  "name": "Circus cyaneus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:14.288Z",
- "gbifAt": "2026-11-26T04:56:14.288Z",
+ "gbifAt": "2026-12-03T21:29:02.869Z",
  "names": {
   "da": "Blå kærhøg",
   "en": "Hen Harrier",
@@ -214,11 +214,11 @@
  },
  "gbif": {
   "key": 2480487,
-  "dkTotal": 212040,
+  "dkTotal": 212046,
   "dkMonths": [
-   23664,
+   23666,
    19905,
-   21678,
+   21679,
    35767,
    13588,
    752,
@@ -226,58 +226,58 @@
    2638,
    15928,
    38724,
-   22195,
+   22201,
    17112
   ],
-  "worldTotal": 4611498,
+  "worldTotal": 4612553,
   "topCountries": [
    {
     "code": "US",
-    "count": 2886294
+    "count": 2886590
    },
    {
     "code": "CA",
-    "count": 550824
+    "count": 550869
    },
    {
     "code": "SE",
-    "count": 302216
+    "count": 302318
    },
    {
     "code": "DK",
-    "count": 212040
+    "count": 212046
    },
    {
     "code": "FR",
-    "count": 168222
+    "count": 168246
    },
    {
     "code": "NL",
-    "count": 102783
+    "count": 103211
    },
    {
     "code": "BE",
-    "count": 59474
+    "count": 59475
    },
    {
     "code": "ES",
-    "count": 42253
+    "count": 42255
    },
    {
     "code": "NO",
-    "count": 31342
+    "count": 31371
    },
    {
     "code": "GB",
-    "count": 30154
+    "count": 30158
    },
    {
     "code": "DE",
-    "count": 28571
+    "count": 28590
    },
    {
     "code": "RU",
-    "count": 25178
+    "count": 25208
    }
   ]
  },

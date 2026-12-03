@@ -3,7 +3,7 @@
  "name": "Gavia arctica",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:05.645Z",
- "gbifAt": "2026-11-26T04:10:05.645Z",
+ "gbifAt": "2026-12-03T21:28:42.753Z",
  "names": {
   "da": "Sortstrubet lom",
   "en": "Black-throated loon",
@@ -194,7 +194,7 @@
  },
  "gbif": {
   "key": 2481959,
-  "dkTotal": 43790,
+  "dkTotal": 43792,
   "dkMonths": [
    2083,
    1619,
@@ -204,36 +204,36 @@
    1485,
    1235,
    2434,
-   5551,
+   5552,
    6424,
-   3963,
+   3964,
    2032
   ],
-  "worldTotal": 702556,
+  "worldTotal": 702724,
   "topCountries": [
    {
     "code": "SE",
-    "count": 430644
+    "count": 430676
    },
    {
     "code": "NO",
-    "count": 98874
+    "count": 98909
    },
    {
     "code": "DK",
-    "count": 43790
+    "count": 43792
    },
    {
     "code": "FI",
-    "count": 33486
+    "count": 33517
    },
    {
     "code": "GB",
-    "count": 17190
+    "count": 17193
    },
    {
     "code": "NL",
-    "count": 14493
+    "count": 14495
    },
    {
     "code": "EE",
@@ -245,19 +245,19 @@
    },
    {
     "code": "DE",
-    "count": 5135
+    "count": 5139
    },
    {
     "code": "RU",
-    "count": 5056
+    "count": 5088
    },
    {
     "code": "US",
-    "count": 3453
+    "count": 3454
    },
    {
     "code": "PL",
-    "count": 3403
+    "count": 3404
    }
   ]
  },

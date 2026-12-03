@@ -3,7 +3,7 @@
  "name": "Spatula clypeata",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:13.577Z",
- "gbifAt": "2026-11-26T04:08:13.577Z",
+ "gbifAt": "2026-12-03T21:28:27.964Z",
  "names": {
   "da": "Skeand",
   "en": "Northern Shoveler",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 8332393,
-  "dkTotal": 209168,
+  "dkTotal": 209175,
   "dkMonths": [
    3687,
    3389,
    19552,
    50479,
-   31651,
+   31652,
    18028,
    9475,
-   17857,
-   20203,
-   19672,
-   10851,
-   4216
+   17861,
+   20205,
+   19673,
+   10857,
+   4217
   ],
-  "worldTotal": 6143704,
+  "worldTotal": 6145018,
   "topCountries": [
    {
     "code": "US",
-    "count": 3033593
+    "count": 3033927
    },
    {
     "code": "CA",
-    "count": 472541
+    "count": 472613
    },
    {
     "code": "NL",
-    "count": 465123
+    "count": 465594
    },
    {
     "code": "SE",
-    "count": 438587
+    "count": 438660
    },
    {
     "code": "GB",
-    "count": 399402
+    "count": 399466
    },
    {
     "code": "DK",
-    "count": 209168
+    "count": 209175
    },
    {
     "code": "ES",
-    "count": 179557
+    "count": 179598
    },
    {
     "code": "FR",
-    "count": 158641
+    "count": 158672
    },
    {
     "code": "BE",
-    "count": 140514
+    "count": 140516
    },
    {
     "code": "IN",
-    "count": 81502
+    "count": 81516
    },
    {
     "code": "TW",
-    "count": 67409
+    "count": 67420
    },
    {
     "code": "DE",
-    "count": 65093
+    "count": 65124
    }
   ]
  },

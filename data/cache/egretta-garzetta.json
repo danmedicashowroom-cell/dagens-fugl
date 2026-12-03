@@ -3,7 +3,7 @@
  "name": "Egretta garzetta",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:49.072Z",
- "gbifAt": "2026-11-26T04:11:49.072Z",
+ "gbifAt": "2026-12-03T21:28:55.104Z",
  "names": {
   "da": "Silkehejre",
   "en": "Little Egret",
@@ -229,55 +229,55 @@
    250,
    218
   ],
-  "worldTotal": 3885022,
+  "worldTotal": 3887077,
   "topCountries": [
    {
     "code": "GB",
-    "count": 523600
+    "count": 523677
    },
    {
     "code": "IN",
-    "count": 456612
+    "count": 456647
    },
    {
     "code": "TW",
-    "count": 451687
+    "count": 452331
    },
    {
     "code": "ES",
-    "count": 378669
+    "count": 378797
    },
    {
     "code": "FR",
-    "count": 371236
+    "count": 371357
    },
    {
     "code": "NL",
-    "count": 236981
+    "count": 237501
    },
    {
     "code": "AU",
-    "count": 217244
+    "count": 217276
    },
    {
     "code": "PT",
-    "count": 135751
+    "count": 135773
    },
    {
     "code": "ZA",
-    "count": 129659
+    "count": 129688
    },
    {
     "code": "CN",
-    "count": 88569
+    "count": 88654
    },
    {
     "code": "IT",
-    "count": 85933
+    "count": 85957
    },
    {
     "code": "TH",
-    "count": 72062
+    "count": 72074
    }
   ]
  },

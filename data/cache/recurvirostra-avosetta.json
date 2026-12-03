@@ -3,7 +3,7 @@
  "name": "Recurvirostra avosetta",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:28.920Z",
- "gbifAt": "2026-11-26T04:58:28.920Z",
+ "gbifAt": "2026-12-03T21:29:19.979Z",
  "names": {
   "da": "Klyde",
   "en": "Pied Avocet",
@@ -214,54 +214,54 @@
  },
  "gbif": {
   "key": 2480259,
-  "dkTotal": 130812,
+  "dkTotal": 130815,
   "dkMonths": [
    103,
    261,
    11579,
-   26957,
+   26958,
    31243,
-   21361,
-   19677,
+   21362,
+   19678,
    11656,
    4308,
    2479,
    775,
    79
   ],
-  "worldTotal": 1286680,
+  "worldTotal": 1286968,
   "topCountries": [
    {
     "code": "NL",
-    "count": 367197
+    "count": 367285
    },
    {
     "code": "SE",
-    "count": 175584
+    "count": 175610
    },
    {
     "code": "GB",
-    "count": 142945
+    "count": 142964
    },
    {
     "code": "DK",
-    "count": 130812
+    "count": 130815
    },
    {
     "code": "FR",
-    "count": 96731
+    "count": 96755
    },
    {
     "code": "ES",
-    "count": 82750
+    "count": 82772
    },
    {
     "code": "TW",
-    "count": 44000
+    "count": 44004
    },
    {
     "code": "ZA",
-    "count": 42877
+    "count": 42882
    },
    {
     "code": "BE",
@@ -269,15 +269,15 @@
    },
    {
     "code": "PT",
-    "count": 27594
+    "count": 27603
    },
    {
     "code": "IN",
-    "count": 16274
+    "count": 16277
    },
    {
     "code": "CN",
-    "count": 12909
+    "count": 12951
    }
   ]
  },

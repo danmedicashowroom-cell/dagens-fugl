@@ -3,7 +3,7 @@
  "name": "Scolopax rusticola",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:17.247Z",
- "gbifAt": "2026-11-26T05:00:17.247Z",
+ "gbifAt": "2026-12-03T21:29:34.867Z",
  "names": {
   "da": "Skovsneppe",
   "en": "Eurasian Woodcock",
@@ -215,27 +215,27 @@
    1011,
    223,
    328,
-   3456,
+   3459,
    4675,
    3288
   ],
-  "worldTotal": 686754,
+  "worldTotal": 687052,
   "topCountries": [
    {
     "code": "SE",
-    "count": 216436
+    "count": 216485
    },
    {
     "code": "FR",
-    "count": 143202
+    "count": 143208
    },
    {
     "code": "NO",
-    "count": 73396
+    "count": 73475
    },
    {
     "code": "GB",
-    "count": 49660
+    "count": 49666
    },
    {
     "code": "DK",
@@ -243,11 +243,11 @@
    },
    {
     "code": "FI",
-    "count": 28697
+    "count": 28726
    },
    {
     "code": "BE",
-    "count": 27955
+    "count": 27956
    },
    {
     "code": "PT",
@@ -255,7 +255,7 @@
    },
    {
     "code": "NL",
-    "count": 15816
+    "count": 15864
    },
    {
     "code": "ES",
@@ -267,7 +267,7 @@
    },
    {
     "code": "DE",
-    "count": 8818
+    "count": 8825
    }
   ]
  },

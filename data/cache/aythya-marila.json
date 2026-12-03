@@ -3,7 +3,7 @@
  "name": "Aythya marila",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:34.954Z",
- "gbifAt": "2026-11-26T04:08:34.954Z",
+ "gbifAt": "2026-12-03T21:28:30.284Z",
  "names": {
   "da": "Bjergand",
   "en": "Greater Scaup",
@@ -194,7 +194,7 @@
  },
  "gbif": {
   "key": 2498265,
-  "dkTotal": 47165,
+  "dkTotal": 47168,
   "dkMonths": [
    8386,
    7140,
@@ -206,30 +206,30 @@
    546,
    1207,
    4683,
-   5578,
-   4888
+   5583,
+   4889
   ],
-  "worldTotal": 1469392,
+  "worldTotal": 1469826,
   "topCountries": [
    {
     "code": "US",
-    "count": 769316
+    "count": 769356
    },
    {
     "code": "CA",
-    "count": 294923
+    "count": 294964
    },
    {
     "code": "SE",
-    "count": 146158
+    "count": 146309
    },
    {
     "code": "NO",
-    "count": 48607
+    "count": 48698
    },
    {
     "code": "DK",
-    "count": 47165
+    "count": 47168
    },
    {
     "code": "GB",
@@ -237,11 +237,11 @@
    },
    {
     "code": "JP",
-    "count": 20453
+    "count": 20456
    },
    {
     "code": "NL",
-    "count": 15063
+    "count": 15088
    },
    {
     "code": "EE",
@@ -249,15 +249,15 @@
    },
    {
     "code": "IS",
-    "count": 10183
-   },
-   {
-    "code": "FR",
-    "count": 7425
+    "count": 10184
    },
    {
     "code": "RU",
-    "count": 7411
+    "count": 7433
+   },
+   {
+    "code": "FR",
+    "count": 7429
    }
   ]
  },

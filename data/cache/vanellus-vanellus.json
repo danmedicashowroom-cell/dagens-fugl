@@ -3,7 +3,7 @@
  "name": "Vanellus vanellus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:56.552Z",
- "gbifAt": "2026-11-26T04:58:56.552Z",
+ "gbifAt": "2026-12-03T21:29:25.516Z",
  "names": {
   "da": "Vibe",
   "en": "Northern Lapwing",
@@ -214,62 +214,62 @@
  },
  "gbif": {
   "key": 2480242,
-  "dkTotal": 535623,
+  "dkTotal": 535632,
   "dkMonths": [
    10649,
    27318,
    78925,
    77784,
-   73848,
-   48339,
-   50539,
-   49152,
-   42438,
-   41985,
-   24103,
+   73849,
+   48341,
+   50540,
+   49163,
+   42457,
+   41993,
+   24112,
    10420
   ],
-  "worldTotal": 4653381,
+  "worldTotal": 4654758,
   "topCountries": [
    {
     "code": "SE",
-    "count": 921004
+    "count": 921160
    },
    {
     "code": "NL",
-    "count": 824656
+    "count": 825512
    },
    {
     "code": "GB",
-    "count": 703715
+    "count": 703782
    },
    {
     "code": "DK",
-    "count": 535623
+    "count": 535632
    },
    {
     "code": "NO",
-    "count": 292459
+    "count": 292468
    },
    {
     "code": "FR",
-    "count": 279313
+    "count": 279367
    },
    {
     "code": "BE",
-    "count": 243199
+    "count": 243203
    },
    {
     "code": "ES",
-    "count": 143219
+    "count": 143233
    },
    {
     "code": "DE",
-    "count": 139061
+    "count": 139083
    },
    {
     "code": "FI",
-    "count": 130666
+    "count": 130706
    },
    {
     "code": "EE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "PL",
-    "count": 49623
+    "count": 49630
    }
   ]
  },

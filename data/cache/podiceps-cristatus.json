@@ -3,7 +3,7 @@
  "name": "Podiceps cristatus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:28.198Z",
- "gbifAt": "2026-11-26T04:10:28.198Z",
+ "gbifAt": "2026-12-03T21:28:45.242Z",
  "names": {
   "da": "Toppet lappedykker",
   "en": "Great Crested Grebe",
@@ -204,70 +204,70 @@
  },
  "gbif": {
   "key": 2482054,
-  "dkTotal": 318229,
+  "dkTotal": 318232,
   "dkMonths": [
    22897,
    19607,
    39593,
    43215,
-   35056,
+   35057,
    26190,
    24471,
    23540,
    20741,
    25242,
-   21146,
+   21148,
    16447
   ],
-  "worldTotal": 3936409,
+  "worldTotal": 3938058,
   "topCountries": [
    {
     "code": "NL",
-    "count": 799337
+    "count": 800223
    },
    {
     "code": "SE",
-    "count": 614045
+    "count": 614208
    },
    {
     "code": "GB",
-    "count": 478682
+    "count": 478718
    },
    {
     "code": "FR",
-    "count": 334210
+    "count": 334312
    },
    {
     "code": "DK",
-    "count": 318229
+    "count": 318232
    },
    {
     "code": "BE",
-    "count": 202417
+    "count": 202418
    },
    {
     "code": "DE",
-    "count": 177271
+    "count": 177299
    },
    {
     "code": "ES",
-    "count": 146463
+    "count": 146516
    },
    {
     "code": "CH",
-    "count": 123482
+    "count": 123506
    },
    {
     "code": "NO",
-    "count": 106859
+    "count": 106895
    },
    {
     "code": "AU",
-    "count": 87846
+    "count": 87901
    },
    {
     "code": "IT",
-    "count": 55184
+    "count": 55205
    }
   ]
  },

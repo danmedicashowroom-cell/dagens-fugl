@@ -3,7 +3,7 @@
  "name": "Aythya ferina",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:24.620Z",
- "gbifAt": "2026-11-26T04:08:24.620Z",
+ "gbifAt": "2026-12-03T21:28:29.384Z",
  "names": {
   "da": "Taffeland",
   "en": "Common Pochard",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2498255,
-  "dkTotal": 192527,
+  "dkTotal": 192534,
   "dkMonths": [
    20257,
    18743,
@@ -222,62 +222,62 @@
    24460,
    20699,
    13646,
-   10384,
+   10385,
    10105,
-   10348,
+   10349,
    13349,
-   12594,
+   12600,
    11651
   ],
-  "worldTotal": 1925436,
+  "worldTotal": 1926289,
   "topCountries": [
    {
     "code": "NL",
-    "count": 315569
+    "count": 316071
    },
    {
     "code": "GB",
-    "count": 278025
+    "count": 278044
    },
    {
     "code": "SE",
-    "count": 265004
+    "count": 265094
    },
    {
     "code": "DK",
-    "count": 192527
+    "count": 192534
    },
    {
     "code": "FR",
-    "count": 173118
+    "count": 173145
    },
    {
     "code": "ES",
-    "count": 129288
+    "count": 129310
    },
    {
     "code": "BE",
-    "count": 124782
+    "count": 124784
    },
    {
     "code": "DE",
-    "count": 94113
+    "count": 94135
    },
    {
     "code": "JP",
-    "count": 42862
+    "count": 42888
    },
    {
     "code": "IN",
-    "count": 30311
+    "count": 30314
    },
    {
     "code": "PL",
-    "count": 23727
+    "count": 23748
    },
    {
     "code": "CZ",
-    "count": 22541
+    "count": 22542
    }
   ]
  },

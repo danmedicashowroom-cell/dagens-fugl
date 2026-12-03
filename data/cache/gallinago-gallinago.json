@@ -3,7 +3,7 @@
  "name": "Gallinago gallinago",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:06.008Z",
- "gbifAt": "2026-11-26T05:00:06.008Z",
+ "gbifAt": "2026-12-03T21:29:33.842Z",
  "names": {
   "da": "Dobbeltbekkasin",
   "en": null,
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2481819,
-  "dkTotal": 196391,
+  "dkTotal": 196393,
   "dkMonths": [
    6406,
    4704,
@@ -193,61 +193,61 @@
    13913,
    8302,
    13235,
-   37149,
-   33101,
-   27866,
-   12233,
+   37152,
+   33113,
+   27877,
+   12235,
    4971
   ],
-  "worldTotal": 2426593,
+  "worldTotal": 2427505,
   "topCountries": [
    {
     "code": "SE",
-    "count": 563201
+    "count": 563274
    },
    {
     "code": "GB",
-    "count": 291052
+    "count": 291082
    },
    {
     "code": "NL",
-    "count": 269199
+    "count": 269628
    },
    {
     "code": "DK",
-    "count": 196391
+    "count": 196393
    },
    {
     "code": "NO",
-    "count": 185505
+    "count": 185609
    },
    {
     "code": "FR",
-    "count": 154478
+    "count": 154524
    },
    {
     "code": "ES",
-    "count": 111184
+    "count": 111209
    },
    {
     "code": "BE",
-    "count": 95697
+    "count": 95698
    },
    {
     "code": "FI",
-    "count": 62327
+    "count": 62422
    },
    {
     "code": "DE",
-    "count": 50242
+    "count": 50253
    },
    {
     "code": "TW",
-    "count": 46525
+    "count": 46553
    },
    {
     "code": "IS",
-    "count": 41363
+    "count": 41366
    }
   ]
  },

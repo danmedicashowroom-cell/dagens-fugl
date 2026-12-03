@@ -3,7 +3,7 @@
  "name": "Calidris alba",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:08.576Z",
- "gbifAt": "2026-11-26T04:59:08.576Z",
+ "gbifAt": "2026-12-03T21:29:26.572Z",
  "names": {
   "da": "Sandløber",
   "en": "Sanderling",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2481748,
-  "dkTotal": 74795,
+  "dkTotal": 74803,
   "dkMonths": [
    4609,
    4035,
@@ -224,60 +224,60 @@
    1080,
    6904,
    15024,
-   12432,
+   12435,
    9056,
-   4888,
+   4894,
    3251
   ],
-  "worldTotal": 1939569,
+  "worldTotal": 1940436,
   "topCountries": [
    {
     "code": "US",
-    "count": 1120330
+    "count": 1120621
    },
    {
     "code": "CA",
-    "count": 118883
+    "count": 118898
    },
    {
     "code": "GB",
-    "count": 78591
+    "count": 78614
    },
    {
     "code": "DK",
-    "count": 74795
+    "count": 74803
    },
    {
     "code": "ES",
-    "count": 67791
+    "count": 67850
    },
    {
     "code": "NL",
-    "count": 66309
+    "count": 66598
    },
    {
     "code": "SE",
-    "count": 61148
+    "count": 61192
    },
    {
     "code": "PT",
-    "count": 48074
+    "count": 48087
    },
    {
     "code": "FR",
-    "count": 35569
+    "count": 35612
    },
    {
     "code": "NO",
-    "count": 27699
+    "count": 27701
    },
    {
     "code": "MX",
-    "count": 23622
+    "count": 23644
    },
    {
     "code": "AU",
-    "count": 17128
+    "count": 17133
    }
   ]
  },

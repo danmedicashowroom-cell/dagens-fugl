@@ -3,7 +3,7 @@
  "name": "Circus pygargus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:20.290Z",
- "gbifAt": "2026-11-26T04:56:20.290Z",
+ "gbifAt": "2026-12-03T21:29:03.440Z",
  "names": {
   "da": "Hedehøg",
   "en": "Montagu's Harrier",
@@ -229,15 +229,15 @@
    3,
    0
   ],
-  "worldTotal": 531483,
+  "worldTotal": 531582,
   "topCountries": [
    {
     "code": "FR",
-    "count": 110175
+    "count": 110183
    },
    {
     "code": "ES",
-    "count": 87543
+    "count": 87546
    },
    {
     "code": "ML",
@@ -249,11 +249,11 @@
    },
    {
     "code": "NL",
-    "count": 31547
+    "count": 31568
    },
    {
     "code": "GE",
-    "count": 25575
+    "count": 25576
    },
    {
     "code": "DK",
@@ -265,11 +265,11 @@
    },
    {
     "code": "IN",
-    "count": 16541
+    "count": 16550
    },
    {
     "code": "RU",
-    "count": 10431
+    "count": 10444
    },
    {
     "code": "MR",
@@ -277,7 +277,7 @@
    },
    {
     "code": "PT",
-    "count": 9006
+    "count": 9015
    }
   ]
  },

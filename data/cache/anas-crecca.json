@@ -3,7 +3,7 @@
  "name": "Anas crecca",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:50.749Z",
- "gbifAt": "2026-11-26T04:07:50.749Z",
+ "gbifAt": "2026-12-03T21:28:23.634Z",
  "names": {
   "da": "Krikand",
   "en": "Eurasian Teal",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 8214667,
-  "dkTotal": 390287,
+  "dkTotal": 390300,
   "dkMonths": [
    22933,
    21552,
@@ -223,61 +223,61 @@
    22319,
    19495,
    19855,
-   37810,
-   41975,
-   38394,
-   24317,
+   37821,
+   41999,
+   38409,
+   24331,
    16709
   ],
-  "worldTotal": 7540667,
+  "worldTotal": 7542273,
   "topCountries": [
    {
     "code": "US",
-    "count": 2812990
+    "count": 2813187
    },
    {
     "code": "SE",
-    "count": 886155
+    "count": 886383
    },
    {
     "code": "CA",
-    "count": 706064
+    "count": 706141
    },
    {
     "code": "GB",
-    "count": 555635
+    "count": 555752
    },
    {
     "code": "NL",
-    "count": 454668
+    "count": 455097
    },
    {
     "code": "DK",
-    "count": 390287
+    "count": 390300
    },
    {
     "code": "NO",
-    "count": 305967
+    "count": 306089
    },
    {
     "code": "FR",
-    "count": 218348
+    "count": 218412
    },
    {
     "code": "BE",
-    "count": 175492
+    "count": 175495
    },
    {
     "code": "ES",
-    "count": 138611
+    "count": 138636
    },
    {
     "code": "DE",
-    "count": 112007
+    "count": 112061
    },
    {
     "code": "JP",
-    "count": 100338
+    "count": 100364
    }
   ]
  },
