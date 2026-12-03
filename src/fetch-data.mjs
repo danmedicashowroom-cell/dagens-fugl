@@ -295,12 +295,21 @@ async function xenoCantoSound(sciName, region, key) {
   return main;
 }
 
-async function findSound(sciName, region, key) {
-  let s;
-  try { s = await xenoCantoSound(sciName, region, key); } catch (e) { s = undefined; console.log(`    xeno-canto ${sciName}: ${e.message}`); }
-  if (s) return s;
-  const c = await commonsSound(sciName);
-  return c ? { ...c, via: 'Wikimedia Commons' } : null;
+// Prøver flere navne: arter flyttet til ny slægt (fx gærdesmutte → Nannus) står ofte stadig under
+// det gamle navn hos xeno-canto og på Commons, så både det nye og det gamle navn prøves.
+async function findSound(sciNames, region, key) {
+  const names = [...new Set([].concat(sciNames).filter(Boolean))];
+  let failed = false;
+  for (const n of names) {
+    let s;
+    try { s = await xenoCantoSound(n, region, key); } catch (e) { s = undefined; failed = true; console.log(`    xeno-canto ${n}: ${e.message}`); }
+    if (s) return s;
+  }
+  for (const n of names) {
+    const c = await commonsSound(n);
+    if (c) return { ...c, via: 'Wikimedia Commons' };
+  }
+  return failed ? undefined : null;
 }
 const SOUND_VERSION = XC_KEY ? 4 : 1; // 4: både bedste sang og bedste kald (3: bedste kvalitetsklasse)
 
@@ -387,7 +396,7 @@ async function fetchSpecies(sp, old) {
   }
 
   const gbif = gKey ? await step('gbif statistik', () => gbifStats(gKey)) : undefined;
-  const sound = await step('lyd', () => findSound(taxon?.name || sp.name, sp.region, sp.key));
+  const sound = await step('lyd', () => findSound([taxon?.name, sp.name, old?.names?.accepted], sp.region, sp.key));
 
   // Hvis et trin fejlede, behold de gamle data for netop det felt.
   const keep = (val, oldVal) => (val === undefined ? (oldVal ?? null) : val);
@@ -405,6 +414,7 @@ async function fetchSpecies(sp, old) {
     gbif: gbif ? { key: gKey, ...gbif } : old?.gbif || null,
     sound: sound === undefined ? (old?.sound ?? null) : sound,
     soundVersion: SOUND_VERSION,
+    soundCheckedAt: sound === undefined ? (old?.soundCheckedAt ?? null) : new Date().toISOString(),
     photoVersion: PHOTO_VERSION,
     refetchedFor: REFETCH[sp.key] || old?.refetchedFor || null,
     warnings: warn,
@@ -456,14 +466,19 @@ async function main() {
   console.log(`Færdig: ${ok}/${due.length} uden advarsler.`);
 
   // Hent lyd til arter, der endnu ikke har været tjekket (let – kun ét kald pr. art).
+  // Arter uden lyd prøves igen efter en uge (eller med det samme, hvis de aldrig er prøvet med flere navne)
+  const lydSkalProevesIgen = (d) => !d.sound?.src?.length && (!d.soundCheckedAt || Date.now() - Date.parse(d.soundCheckedAt) > 7 * 864e5);
   const SOUND_FETCH = Number(process.env.SOUND_FETCH || 700);
-  const noSound = list.map((sp) => ({ sp, d: readCache(sp.key) })).filter(({ sp, d }) => d && ((d.soundVersion || 0) < SOUND_VERSION || lydFravalgt(d.sound) || lydValgtMangler(sp.key, d.sound))).slice(0, SOUND_FETCH);
+  const noSound = list.map((sp) => ({ sp, d: readCache(sp.key) })).filter(({ sp, d }) => d && ((d.soundVersion || 0) < SOUND_VERSION || lydFravalgt(d.sound) || lydValgtMangler(sp.key, d.sound) || lydSkalProevesIgen(d))).slice(0, SOUND_FETCH);
   if (!XC_KEY) console.log('Ingen XC_KEY – bruger kun Wikimedia Commons til lyd.');
   let found = 0;
   for (const { sp, d } of noSound) {
     try {
-      d.sound = await findSound(d.names?.accepted || sp.name, sp.region, sp.key);
+      const snd = await findSound([d.names?.accepted, sp.name], sp.region, sp.key);
+      if (snd === undefined) continue; // xeno-canto svarede ikke – behold det gamle og prøv igen næste nat
+      d.sound = snd;
       d.soundVersion = SOUND_VERSION;
+      d.soundCheckedAt = new Date().toISOString();
       if (d.sound) found++;
       writeJson(cachePath(sp.key), d);
     } catch (e) { console.log(`    lyd ${sp.name}: ${e.message}`); }

@@ -788,7 +788,7 @@ function main() {
     return `<section class="quiz" id="quiz">
   <p class="kicker">Dagens fugl #${no} · <time datetime="${iso}">${esc(capFirst(longDate(iso)))}</time></p>
   <h1>Hvilken fugl er det?</h1>
-  <p class="lede">Tre gæt: først hører du fuglen, så ser du den, og til sidst får du nogle fakta. Når du er færdig, kan du læse alt om den.</p>
+  <p class="lede">${steps.some((x) => x.t === 'lyd') ? 'Tre gæt: først hører du fuglen, så ser du den, og til sidst får du nogle fakta.' : 'To gæt: først ser du fuglen, og så får du nogle fakta. I dag har vi ingen lydoptagelse af den.'} Når du er færdig, kan du læse alt om den.</p>
   <ol class="quiz-steps" id="quiz-steps"></ol>
   <p class="quiz-step-label" id="quiz-step-label"></p>
   <div class="quiz-stage">
