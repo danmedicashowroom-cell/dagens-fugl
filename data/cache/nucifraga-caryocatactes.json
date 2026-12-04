@@ -3,7 +3,7 @@
  "name": "Nucifraga caryocatactes",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:50.852Z",
- "gbifAt": "2026-11-27T04:56:50.852Z",
+ "gbifAt": "2026-12-04T11:00:32.056Z",
  "names": {
   "da": "Nøddekrige",
   "en": "Northern Nutcracker",
@@ -113,38 +113,38 @@
  },
  "gbif": {
   "key": 2482613,
-  "dkTotal": 5661,
+  "dkTotal": 5673,
   "dkMonths": [
    309,
    356,
    192,
    148,
    93,
-   98,
+   99,
    174,
-   281,
+   280,
    1046,
-   1953,
-   750,
-   209
+   1951,
+   765,
+   210
   ],
-  "worldTotal": 404578,
+  "worldTotal": 404789,
   "topCountries": [
    {
     "code": "SE",
-    "count": 167867
+    "count": 167968
    },
    {
     "code": "NO",
-    "count": 56558
+    "count": 56604
    },
    {
     "code": "CH",
-    "count": 39397
+    "count": 39394
    },
    {
     "code": "FI",
-    "count": 31576
+    "count": 31625
    },
    {
     "code": "FR",
@@ -156,11 +156,11 @@
    },
    {
     "code": "IT",
-    "count": 9565
+    "count": 9566
    },
    {
     "code": "RU",
-    "count": 9091
+    "count": 9099
    },
    {
     "code": "EE",
@@ -168,11 +168,11 @@
    },
    {
     "code": "DE",
-    "count": 6127
+    "count": 6128
    },
    {
     "code": "DK",
-    "count": 5661
+    "count": 5673
    },
    {
     "code": "NL",

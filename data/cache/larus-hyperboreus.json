@@ -3,7 +3,7 @@
  "name": "Larus hyperboreus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:45.476Z",
- "gbifAt": "2026-11-27T04:10:45.476Z",
+ "gbifAt": "2026-12-04T10:59:53.315Z",
  "names": {
   "da": "Gråmåge",
   "en": "Glaucous Gull",
@@ -128,7 +128,7 @@
    159,
    416
   ],
-  "worldTotal": 386121,
+  "worldTotal": 386183,
   "topCountries": [
    {
     "code": "US",
@@ -140,7 +140,7 @@
    },
    {
     "code": "IS",
-    "count": 27940
+    "count": 27945
    },
    {
     "code": "SJ",
@@ -148,15 +148,15 @@
    },
    {
     "code": "NO",
-    "count": 17882
+    "count": 17892
    },
    {
     "code": "NL",
-    "count": 15454
+    "count": 15492
    },
    {
     "code": "SE",
-    "count": 15404
+    "count": 15405
    },
    {
     "code": "GB",
@@ -164,7 +164,7 @@
    },
    {
     "code": "GL",
-    "count": 6109
+    "count": 6110
    },
    {
     "code": "DK",
@@ -176,7 +176,7 @@
    },
    {
     "code": "RU",
-    "count": 2679
+    "count": 2680
    }
   ]
  },

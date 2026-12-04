@@ -3,7 +3,7 @@
  "name": "Tringa glareola",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:37.898Z",
- "gbifAt": "2026-11-27T04:08:37.898Z",
+ "gbifAt": "2026-12-04T10:59:37.492Z",
  "names": {
   "da": "Tinksmed",
   "en": "Wood Sandpiper",
@@ -184,62 +184,62 @@
  },
  "gbif": {
   "key": 2481713,
-  "dkTotal": 102962,
+  "dkTotal": 102975,
   "dkMonths": [
    3,
    1,
    2,
    7429,
-   25524,
-   9839,
-   29756,
-   29314,
+   25526,
+   9841,
+   29757,
+   29323,
    854,
    78,
    4,
    1
   ],
-  "worldTotal": 1575015,
+  "worldTotal": 1575500,
   "topCountries": [
    {
     "code": "SE",
-    "count": 476827
+    "count": 476837
    },
    {
     "code": "IN",
-    "count": 156436
+    "count": 156438
    },
    {
     "code": "DK",
-    "count": 102962
+    "count": 102975
    },
    {
     "code": "TW",
-    "count": 85882
+    "count": 85968
    },
    {
     "code": "FI",
-    "count": 82467
+    "count": 82681
    },
    {
     "code": "NO",
-    "count": 77070
+    "count": 77159
    },
    {
     "code": "ZA",
-    "count": 58336
+    "count": 58339
    },
    {
     "code": "FR",
-    "count": 46644
+    "count": 46645
    },
    {
     "code": "ES",
-    "count": 40811
+    "count": 40812
    },
    {
     "code": "NL",
-    "count": 32737
+    "count": 32747
    },
    {
     "code": "DE",

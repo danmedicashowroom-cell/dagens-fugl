@@ -3,7 +3,7 @@
  "name": "Picus viridis",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:55:38.707Z",
- "gbifAt": "2026-11-27T04:55:38.707Z",
+ "gbifAt": "2026-12-04T11:00:23.712Z",
  "names": {
   "da": "Grønspætte",
   "en": "European Green Woodpecker",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2478523,
-  "dkTotal": 60493,
+  "dkTotal": 60548,
   "dkMonths": [
    3206,
    5055,
@@ -193,21 +193,21 @@
    5649,
    3020,
    4501,
-   4329,
+   4330,
    3682,
    4319,
-   2681,
+   2735,
    1861
   ],
-  "worldTotal": 2838176,
+  "worldTotal": 2839206,
   "topCountries": [
    {
     "code": "FR",
-    "count": 581930
+    "count": 581990
    },
    {
     "code": "SE",
-    "count": 518373
+    "count": 518582
    },
    {
     "code": "GB",
@@ -215,15 +215,15 @@
    },
    {
     "code": "DE",
-    "count": 319026
+    "count": 319076
    },
    {
     "code": "CH",
-    "count": 237155
+    "count": 237170
    },
    {
     "code": "NL",
-    "count": 204614
+    "count": 205184
    },
    {
     "code": "BE",
@@ -231,7 +231,7 @@
    },
    {
     "code": "NO",
-    "count": 113019
+    "count": 113071
    },
    {
     "code": "IT",
@@ -239,7 +239,7 @@
    },
    {
     "code": "DK",
-    "count": 60493
+    "count": 60548
    },
    {
     "code": "CZ",

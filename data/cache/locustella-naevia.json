@@ -3,7 +3,7 @@
  "name": "Locustella naevia",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:40.699Z",
- "gbifAt": "2026-11-27T05:00:40.699Z",
+ "gbifAt": "2026-12-04T11:01:00.109Z",
  "names": {
   "da": "Græshoppesanger",
   "en": "Common Grasshopper Warbler",
@@ -153,14 +153,14 @@
  },
  "gbif": {
   "key": 2493548,
-  "dkTotal": 34568,
+  "dkTotal": 34574,
   "dkMonths": [
    0,
    0,
    0,
    1608,
-   19014,
-   9043,
+   19018,
+   9045,
    3732,
    784,
    330,
@@ -168,11 +168,11 @@
    1,
    3
   ],
-  "worldTotal": 432745,
+  "worldTotal": 432755,
   "topCountries": [
    {
     "code": "SE",
-    "count": 133117
+    "count": 133118
    },
    {
     "code": "GB",
@@ -184,11 +184,11 @@
    },
    {
     "code": "NL",
-    "count": 34886
+    "count": 34889
    },
    {
     "code": "DK",
-    "count": 34568
+    "count": 34574
    },
    {
     "code": "BE",
@@ -204,11 +204,11 @@
    },
    {
     "code": "NO",
-    "count": 11717
+    "count": 11716
    },
    {
     "code": "CH",
-    "count": 10039
+    "count": 10040
    },
    {
     "code": "FI",

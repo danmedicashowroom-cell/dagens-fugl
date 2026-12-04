@@ -3,7 +3,7 @@
  "name": "Cyanistes caeruleus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:46.243Z",
- "gbifAt": "2026-11-27T04:57:46.243Z",
+ "gbifAt": "2026-12-04T11:00:39.508Z",
  "names": {
   "da": "Blåmejse",
   "en": "Eurasian blue tit",
@@ -184,58 +184,58 @@
  },
  "gbif": {
   "key": 2487879,
-  "dkTotal": 459614,
+  "dkTotal": 460377,
   "dkMonths": [
    55944,
-   47142,
-   59398,
-   56930,
-   38195,
-   23610,
+   47144,
+   59405,
+   56937,
+   38197,
+   23612,
    16988,
-   21295,
-   29776,
-   41346,
-   34705,
-   34221
+   21296,
+   29778,
+   41345,
+   35444,
+   34222
   ],
-  "worldTotal": 11975596,
+  "worldTotal": 11982359,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1996769
+    "count": 1997745
    },
    {
     "code": "GB",
-    "count": 1642392
+    "count": 1642400
    },
    {
     "code": "FR",
-    "count": 1472375
+    "count": 1472474
    },
    {
     "code": "FI",
-    "count": 1255883
+    "count": 1258342
    },
    {
     "code": "NL",
-    "count": 1180130
+    "count": 1181637
    },
    {
     "code": "DE",
-    "count": 827180
+    "count": 827309
    },
    {
     "code": "NO",
-    "count": 777121
+    "count": 777725
    },
    {
     "code": "ES",
-    "count": 670215
+    "count": 670230
    },
    {
     "code": "DK",
-    "count": 459614
+    "count": 460377
    },
    {
     "code": "BE",
@@ -247,7 +247,7 @@
    },
    {
     "code": "CH",
-    "count": 226553
+    "count": 226604
    }
   ]
  },

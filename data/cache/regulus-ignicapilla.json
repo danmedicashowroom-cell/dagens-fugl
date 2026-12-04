@@ -3,7 +3,7 @@
  "name": "Regulus ignicapilla",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:34.303Z",
- "gbifAt": "2026-11-27T04:57:34.303Z",
+ "gbifAt": "2026-12-04T11:00:36.086Z",
  "names": {
   "da": "Rødtoppet fuglekonge",
   "en": null,
@@ -204,7 +204,7 @@
  },
  "gbif": {
   "key": 6093527,
-  "dkTotal": 20169,
+  "dkTotal": 20178,
   "dkMonths": [
    684,
    476,
@@ -216,26 +216,26 @@
    279,
    1134,
    4035,
-   1191,
+   1200,
    612
   ],
-  "worldTotal": 1036638,
+  "worldTotal": 1036921,
   "topCountries": [
    {
     "code": "FR",
-    "count": 242343
+    "count": 242351
    },
    {
     "code": "ES",
-    "count": 204585
+    "count": 204591
    },
    {
     "code": "NL",
-    "count": 142574
+    "count": 142777
    },
    {
     "code": "CH",
-    "count": 122495
+    "count": 122502
    },
    {
     "code": "PT",
@@ -243,11 +243,11 @@
    },
    {
     "code": "DE",
-    "count": 46815
+    "count": 46817
    },
    {
     "code": "SE",
-    "count": 44463
+    "count": 44478
    },
    {
     "code": "GB",
@@ -263,7 +263,7 @@
    },
    {
     "code": "DK",
-    "count": 20169
+    "count": 20178
    },
    {
     "code": "PL",

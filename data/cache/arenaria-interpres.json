@@ -3,7 +3,7 @@
  "name": "Arenaria interpres",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:55.239Z",
- "gbifAt": "2026-11-27T04:08:55.239Z",
+ "gbifAt": "2026-12-04T10:59:39.118Z",
  "names": {
   "da": "Stenvender",
   "en": "Ruddy Turnstone",
@@ -214,22 +214,22 @@
  },
  "gbif": {
   "key": 2481776,
-  "dkTotal": 59263,
+  "dkTotal": 59326,
   "dkMonths": [
    4142,
    2658,
    2013,
    1504,
-   6841,
-   912,
-   6884,
-   16128,
-   8433,
+   6842,
+   913,
+   6889,
+   16154,
+   8440,
    4541,
-   2673,
+   2712,
    2476
   ],
-  "worldTotal": 2054512,
+  "worldTotal": 2054974,
   "topCountries": [
    {
     "code": "US",
@@ -237,15 +237,15 @@
    },
    {
     "code": "NL",
-    "count": 191031
+    "count": 191337
    },
    {
     "code": "GB",
-    "count": 174422
+    "count": 174423
    },
    {
     "code": "SE",
-    "count": 96628
+    "count": 96638
    },
    {
     "code": "CA",
@@ -253,31 +253,31 @@
    },
    {
     "code": "ES",
-    "count": 76771
+    "count": 76788
    },
    {
     "code": "AU",
-    "count": 66224
+    "count": 66227
    },
    {
     "code": "PT",
-    "count": 63694
+    "count": 63699
    },
    {
     "code": "DK",
-    "count": 59263
+    "count": 59326
    },
    {
     "code": "FR",
-    "count": 53478
+    "count": 53494
    },
    {
     "code": "NO",
-    "count": 47434
+    "count": 47442
    },
    {
     "code": "TW",
-    "count": 25719
+    "count": 25721
    }
   ]
  },

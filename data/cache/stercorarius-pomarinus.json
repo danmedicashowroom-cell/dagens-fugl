@@ -3,7 +3,7 @@
  "name": "Stercorarius pomarinus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:14.248Z",
- "gbifAt": "2026-11-27T04:09:14.248Z",
+ "gbifAt": "2026-12-04T10:59:40.881Z",
  "names": {
   "da": "Mellemkjove",
   "en": "Pomarine Skua",
@@ -164,7 +164,7 @@
  },
  "gbif": {
   "key": 2481609,
-  "dkTotal": 3860,
+  "dkTotal": 3861,
   "dkMonths": [
    102,
    13,
@@ -173,13 +173,13 @@
    295,
    19,
    77,
-   232,
-   886,
+   233,
+   885,
    1429,
-   637,
+   638,
    120
   ],
-  "worldTotal": 125622,
+  "worldTotal": 125639,
   "topCountries": [
    {
     "code": "US",
@@ -187,7 +187,7 @@
    },
    {
     "code": "SE",
-    "count": 17004
+    "count": 17013
    },
    {
     "code": "GB",
@@ -207,15 +207,15 @@
    },
    {
     "code": "ES",
-    "count": 4225
+    "count": 4229
    },
    {
     "code": "DK",
-    "count": 3860
+    "count": 3861
    },
    {
     "code": "NL",
-    "count": 2676
+    "count": 2677
    },
    {
     "code": "BE",

@@ -3,7 +3,7 @@
  "name": "Streptopelia decaocto",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:38.305Z",
- "gbifAt": "2026-11-27T04:12:38.305Z",
+ "gbifAt": "2026-12-04T11:00:07.991Z",
  "names": {
   "da": "Tyrkerdue",
   "en": "Eurasian Collared Dove",
@@ -189,54 +189,54 @@
  },
  "gbif": {
   "key": 2495696,
-  "dkTotal": 147819,
+  "dkTotal": 148055,
   "dkMonths": [
    14319,
    10837,
-   13885,
-   17745,
-   19367,
-   12770,
-   11827,
-   12473,
+   13905,
+   17760,
+   19368,
+   12804,
+   11870,
+   12488,
    10648,
    8850,
-   7103,
-   7944
+   7210,
+   7945
   ],
-  "worldTotal": 9547291,
+  "worldTotal": 9548513,
   "topCountries": [
    {
     "code": "US",
-    "count": 3975131
+    "count": 3975134
    },
    {
     "code": "FR",
-    "count": 1020378
+    "count": 1020399
    },
    {
     "code": "GB",
-    "count": 625694
+    "count": 625695
    },
    {
     "code": "ES",
-    "count": 600570
+    "count": 600628
    },
    {
     "code": "NL",
-    "count": 435676
+    "count": 436239
    },
    {
     "code": "IN",
-    "count": 305732
+    "count": 305733
    },
    {
     "code": "PT",
-    "count": 270084
+    "count": 270199
    },
    {
     "code": "SE",
-    "count": 223754
+    "count": 223848
    },
    {
     "code": "CA",
@@ -244,7 +244,7 @@
    },
    {
     "code": "DE",
-    "count": 216687
+    "count": 216695
    },
    {
     "code": "BE",

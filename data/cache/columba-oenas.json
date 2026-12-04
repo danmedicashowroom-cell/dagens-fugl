@@ -3,7 +3,7 @@
  "name": "Columba oenas",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:25.469Z",
- "gbifAt": "2026-11-27T04:12:25.469Z",
+ "gbifAt": "2026-12-04T11:00:06.780Z",
  "names": {
   "da": "Huldue",
   "en": "Stock Dove",
@@ -184,22 +184,22 @@
  },
  "gbif": {
   "key": 2495471,
-  "dkTotal": 109213,
+  "dkTotal": 109251,
   "dkMonths": [
-   2844,
-   6414,
-   22079,
-   19593,
+   2845,
+   6415,
+   22082,
+   19602,
    14219,
-   7958,
+   7959,
    6610,
-   6876,
+   6878,
    7887,
-   11312,
-   2161,
+   11317,
+   2186,
    1213
   ],
-  "worldTotal": 1659480,
+  "worldTotal": 1659864,
   "topCountries": [
    {
     "code": "GB",
@@ -207,15 +207,15 @@
    },
    {
     "code": "SE",
-    "count": 367812
+    "count": 367843
    },
    {
     "code": "NL",
-    "count": 257436
+    "count": 257701
    },
    {
     "code": "DK",
-    "count": 109213
+    "count": 109251
    },
    {
     "code": "BE",
@@ -223,15 +223,15 @@
    },
    {
     "code": "FR",
-    "count": 93664
+    "count": 93686
    },
    {
     "code": "DE",
-    "count": 57688
+    "count": 57691
    },
    {
     "code": "NO",
-    "count": 44816
+    "count": 44825
    },
    {
     "code": "ES",
@@ -239,11 +239,11 @@
    },
    {
     "code": "FI",
-    "count": 38602
+    "count": 38616
    },
    {
     "code": "CH",
-    "count": 38537
+    "count": 38538
    },
    {
     "code": "PL",

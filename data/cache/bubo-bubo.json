@@ -3,7 +3,7 @@
  "name": "Bubo bubo",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:10.609Z",
- "gbifAt": "2026-11-27T04:13:10.609Z",
+ "gbifAt": "2026-12-04T11:00:10.539Z",
  "names": {
   "da": "Stor hornugle",
   "en": "Eurasian Eagle-owl",
@@ -214,26 +214,26 @@
  },
  "gbif": {
   "key": 5959092,
-  "dkTotal": 4837,
+  "dkTotal": 4841,
   "dkMonths": [
    554,
    788,
    923,
-   703,
-   597,
+   704,
+   598,
    341,
    222,
    132,
    117,
    137,
-   145,
+   147,
    129
   ],
-  "worldTotal": 193191,
+  "worldTotal": 193157,
   "topCountries": [
    {
     "code": "FR",
-    "count": 39765
+    "count": 39766
    },
    {
     "code": "ES",
@@ -241,23 +241,23 @@
    },
    {
     "code": "FI",
-    "count": 30309
+    "count": 30234
    },
    {
     "code": "SE",
-    "count": 24243
+    "count": 24252
    },
    {
     "code": "NL",
-    "count": 14780
+    "count": 14786
    },
    {
     "code": "DE",
-    "count": 9403
+    "count": 9406
    },
    {
     "code": "DK",
-    "count": 4837
+    "count": 4841
    },
    {
     "code": "RU",
@@ -269,11 +269,11 @@
    },
    {
     "code": "IL",
-    "count": 2901
+    "count": 2904
    },
    {
     "code": "CH",
-    "count": 2897
+    "count": 2903
    },
    {
     "code": "PT",

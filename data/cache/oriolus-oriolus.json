@@ -3,7 +3,7 @@
  "name": "Oriolus oriolus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:32.590Z",
- "gbifAt": "2026-11-27T04:56:32.590Z",
+ "gbifAt": "2026-12-04T11:00:28.443Z",
  "names": {
   "da": "Pirol",
   "en": "Eurasian Golden Oriole",
@@ -229,11 +229,11 @@
    0,
    0
   ],
-  "worldTotal": 736078,
+  "worldTotal": 736110,
   "topCountries": [
    {
     "code": "FR",
-    "count": 195192
+    "count": 195198
    },
    {
     "code": "ES",
@@ -241,11 +241,11 @@
    },
    {
     "code": "CH",
-    "count": 54185
+    "count": 54187
    },
    {
     "code": "NL",
-    "count": 53831
+    "count": 53836
    },
    {
     "code": "DE",
@@ -257,7 +257,7 @@
    },
    {
     "code": "PT",
-    "count": 26781
+    "count": 26792
    },
    {
     "code": "PL",
@@ -277,7 +277,7 @@
    },
    {
     "code": "RU",
-    "count": 11412
+    "count": 11411
    }
   ]
  },

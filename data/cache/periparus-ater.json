@@ -3,7 +3,7 @@
  "name": "Periparus ater",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:04.683Z",
- "gbifAt": "2026-11-27T04:58:04.683Z",
+ "gbifAt": "2026-12-04T11:00:41.176Z",
  "names": {
   "da": "Sortmejse",
   "en": "Coal tit",
@@ -214,38 +214,38 @@
  },
  "gbif": {
   "key": 2487871,
-  "dkTotal": 126646,
+  "dkTotal": 126767,
   "dkMonths": [
    11132,
-   11520,
-   17329,
-   19248,
+   11521,
+   17330,
+   19250,
    13164,
-   6971,
-   5468,
-   6758,
+   6972,
+   5469,
+   6760,
    10562,
-   12341,
-   6157,
+   12342,
+   6271,
    5946
   ],
-  "worldTotal": 2868693,
+  "worldTotal": 2870197,
   "topCountries": [
    {
     "code": "GB",
-    "count": 481536
+    "count": 481537
    },
    {
     "code": "SE",
-    "count": 458231
+    "count": 458507
    },
    {
     "code": "FI",
-    "count": 264026
+    "count": 264813
    },
    {
     "code": "FR",
-    "count": 241651
+    "count": 241664
    },
    {
     "code": "ES",
@@ -253,19 +253,19 @@
    },
    {
     "code": "NO",
-    "count": 221512
+    "count": 221704
    },
    {
     "code": "CH",
-    "count": 218468
+    "count": 218520
    },
    {
     "code": "DK",
-    "count": 126646
+    "count": 126767
    },
    {
     "code": "DE",
-    "count": 126006
+    "count": 126020
    },
    {
     "code": "PT",

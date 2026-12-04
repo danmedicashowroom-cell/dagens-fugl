@@ -3,7 +3,7 @@
  "name": "Dryobates minor",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:07.347Z",
- "gbifAt": "2026-11-27T04:56:07.347Z",
+ "gbifAt": "2026-12-04T11:00:26.072Z",
  "names": {
   "da": "Lille flagspætte",
   "en": "Lesser Spotted Woodpecker",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 9015784,
-  "dkTotal": 12674,
+  "dkTotal": 12677,
   "dkMonths": [
    407,
    1093,
@@ -186,26 +186,26 @@
    525,
    581,
    529,
-   334,
+   337,
    247
   ],
-  "worldTotal": 761913,
+  "worldTotal": 762343,
   "topCountries": [
    {
     "code": "SE",
-    "count": 303546
+    "count": 303584
    },
    {
     "code": "FR",
-    "count": 94372
+    "count": 94374
    },
    {
     "code": "NO",
-    "count": 53946
+    "count": 53965
    },
    {
     "code": "NL",
-    "count": 46344
+    "count": 46658
    },
    {
     "code": "ES",
@@ -221,15 +221,15 @@
    },
    {
     "code": "FI",
-    "count": 25512
+    "count": 25555
    },
    {
     "code": "DE",
-    "count": 21798
+    "count": 21801
    },
    {
     "code": "RU",
-    "count": 18836
+    "count": 18840
    },
    {
     "code": "GB",
@@ -237,7 +237,7 @@
    },
    {
     "code": "DK",
-    "count": 12674
+    "count": 12677
    }
   ]
  },

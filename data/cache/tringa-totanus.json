@@ -3,7 +3,7 @@
  "name": "Tringa totanus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:11.592Z",
- "gbifAt": "2026-11-27T04:08:11.592Z",
+ "gbifAt": "2026-12-04T10:59:35.092Z",
  "names": {
   "da": "Rødben",
   "en": "Common Redshank",
@@ -123,50 +123,50 @@
  },
  "gbif": {
   "key": 2481714,
-  "dkTotal": 281804,
+  "dkTotal": 281953,
   "dkMonths": [
    13846,
-   9241,
-   16523,
-   48666,
-   46043,
-   26962,
-   37621,
-   39896,
-   16833,
-   10321,
-   7725,
-   8014
+   9242,
+   16526,
+   48678,
+   46046,
+   26971,
+   37630,
+   39942,
+   16841,
+   10325,
+   7816,
+   8015
   ],
-  "worldTotal": 2931717,
+  "worldTotal": 2932328,
   "topCountries": [
    {
     "code": "NL",
-    "count": 561516
+    "count": 561753
    },
    {
     "code": "SE",
-    "count": 521491
+    "count": 521542
    },
    {
     "code": "GB",
-    "count": 462108
+    "count": 462111
    },
    {
     "code": "DK",
-    "count": 281804
+    "count": 281953
    },
    {
     "code": "NO",
-    "count": 239094
+    "count": 239186
    },
    {
     "code": "ES",
-    "count": 123746
+    "count": 123759
    },
    {
     "code": "FR",
-    "count": 112843
+    "count": 112856
    },
    {
     "code": "BE",
@@ -174,19 +174,19 @@
    },
    {
     "code": "IN",
-    "count": 55341
+    "count": 55342
    },
    {
     "code": "TW",
-    "count": 54579
+    "count": 54594
    },
    {
     "code": "PT",
-    "count": 54570
+    "count": 54573
    },
    {
     "code": "IS",
-    "count": 47017
+    "count": 47019
    }
   ]
  },

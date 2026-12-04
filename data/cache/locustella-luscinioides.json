@@ -3,7 +3,7 @@
  "name": "Locustella luscinioides",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:51.770Z",
- "gbifAt": "2026-11-27T05:00:51.770Z",
+ "gbifAt": "2026-12-04T11:01:01.082Z",
  "names": {
   "da": "Savisanger",
   "en": null,
@@ -163,13 +163,13 @@
  },
  "gbif": {
   "key": 2493551,
-  "dkTotal": 4743,
+  "dkTotal": 4744,
   "dkMonths": [
    1,
    0,
    0,
    830,
-   1942,
+   1943,
    1254,
    590,
    60,
@@ -178,7 +178,7 @@
    0,
    0
   ],
-  "worldTotal": 209889,
+  "worldTotal": 210299,
   "topCountries": [
    {
     "code": "ES",
@@ -186,7 +186,7 @@
    },
    {
     "code": "SE",
-    "count": 25335
+    "count": 25336
    },
    {
     "code": "CH",
@@ -194,11 +194,11 @@
    },
    {
     "code": "NL",
-    "count": 20889
+    "count": 21295
    },
    {
     "code": "FR",
-    "count": 19468
+    "count": 19470
    },
    {
     "code": "PL",
@@ -226,7 +226,7 @@
    },
    {
     "code": "DK",
-    "count": 4743
+    "count": 4744
    }
   ]
  },

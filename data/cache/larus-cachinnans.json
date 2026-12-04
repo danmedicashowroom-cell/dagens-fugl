@@ -3,7 +3,7 @@
  "name": "Larus cachinnans",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:33.891Z",
- "gbifAt": "2026-11-27T04:10:33.891Z",
+ "gbifAt": "2026-12-04T10:59:52.396Z",
  "names": {
   "da": "Kaspisk måge",
   "en": "Caspian Gull",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2481181,
-  "dkTotal": 26737,
+  "dkTotal": 26766,
   "dkMonths": [
    3323,
    2102,
@@ -226,18 +226,18 @@
    2628,
    3421,
    4486,
-   3278,
+   3307,
    2433
   ],
-  "worldTotal": 384948,
+  "worldTotal": 385132,
   "topCountries": [
    {
     "code": "SE",
-    "count": 52956
+    "count": 52988
    },
    {
     "code": "NL",
-    "count": 48607
+    "count": 48716
    },
    {
     "code": "PL",
@@ -249,19 +249,19 @@
    },
    {
     "code": "ES",
-    "count": 29916
+    "count": 29918
    },
    {
     "code": "DK",
-    "count": 26737
+    "count": 26766
    },
    {
     "code": "UA",
-    "count": 23195
+    "count": 23196
    },
    {
     "code": "DE",
-    "count": 17208
+    "count": 17215
    },
    {
     "code": "GB",
@@ -277,7 +277,7 @@
    },
    {
     "code": "FR",
-    "count": 9452
+    "count": 9456
    }
   ]
  },

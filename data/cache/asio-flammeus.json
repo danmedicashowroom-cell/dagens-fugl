@@ -3,7 +3,7 @@
  "name": "Asio flammeus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:38.206Z",
- "gbifAt": "2026-11-27T04:13:38.206Z",
+ "gbifAt": "2026-12-04T11:00:15.329Z",
  "names": {
   "da": "Mosehornugle",
   "en": "Short-eared Owl",
@@ -184,22 +184,22 @@
  },
  "gbif": {
   "key": 2497295,
-  "dkTotal": 27702,
+  "dkTotal": 27726,
   "dkMonths": [
    2227,
    2807,
-   3447,
-   5237,
-   4601,
+   3448,
+   5238,
+   4602,
    883,
    379,
    183,
    884,
-   4016,
-   1758,
-   1169
+   4017,
+   1779,
+   1170
   ],
-  "worldTotal": 509241,
+  "worldTotal": 509407,
   "topCountries": [
    {
     "code": "US",
@@ -207,7 +207,7 @@
    },
    {
     "code": "SE",
-    "count": 69267
+    "count": 69279
    },
    {
     "code": "GB",
@@ -219,15 +219,15 @@
    },
    {
     "code": "NL",
-    "count": 32935
+    "count": 33020
    },
    {
     "code": "DK",
-    "count": 27702
+    "count": 27726
    },
    {
     "code": "NO",
-    "count": 21961
+    "count": 21979
    },
    {
     "code": "BE",
@@ -235,11 +235,11 @@
    },
    {
     "code": "FI",
-    "count": 16498
+    "count": 16520
    },
    {
     "code": "FR",
-    "count": 12128
+    "count": 12129
    },
    {
     "code": "ES",

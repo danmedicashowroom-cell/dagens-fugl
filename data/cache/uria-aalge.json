@@ -3,7 +3,7 @@
  "name": "Uria aalge",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:51.781Z",
- "gbifAt": "2026-11-27T04:11:51.781Z",
+ "gbifAt": "2026-12-04T11:00:01.655Z",
  "names": {
   "da": "Lomvie",
   "en": "Common Murre",
@@ -194,7 +194,7 @@
  },
  "gbif": {
   "key": 2481342,
-  "dkTotal": 57263,
+  "dkTotal": 57317,
   "dkMonths": [
    4492,
    3786,
@@ -202,14 +202,14 @@
    4049,
    3630,
    1857,
-   2871,
+   2872,
    3133,
-   5763,
-   12488,
-   9176,
+   5762,
+   12489,
+   9230,
    2940
   ],
-  "worldTotal": 1461690,
+  "worldTotal": 1461911,
   "topCountries": [
    {
     "code": "GB",
@@ -221,15 +221,15 @@
    },
    {
     "code": "SE",
-    "count": 167717
+    "count": 167737
    },
    {
     "code": "NL",
-    "count": 109328
+    "count": 109437
    },
    {
     "code": "NO",
-    "count": 84751
+    "count": 84783
    },
    {
     "code": "CA",
@@ -237,7 +237,7 @@
    },
    {
     "code": "DK",
-    "count": 57263
+    "count": 57317
    },
    {
     "code": "IE",
@@ -253,11 +253,11 @@
    },
    {
     "code": "DE",
-    "count": 23781
+    "count": 23784
    },
    {
     "code": "IS",
-    "count": 9590
+    "count": 9589
    }
   ]
  },

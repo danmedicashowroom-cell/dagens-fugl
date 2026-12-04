@@ -3,7 +3,7 @@
  "name": "Columba livia",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:20.167Z",
- "gbifAt": "2026-11-27T04:12:20.167Z",
+ "gbifAt": "2026-12-04T11:00:06.285Z",
  "names": {
   "da": "Klippedue",
   "en": "Rock Dove",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2495414,
-  "dkTotal": 48115,
+  "dkTotal": 48184,
   "dkMonths": [
    5889,
    3519,
@@ -223,17 +223,17 @@
    4889,
    3854,
    4253,
-   4470,
-   4023,
+   4471,
+   4026,
    3382,
-   2613,
+   2678,
    2651
   ],
-  "worldTotal": 15344495,
+  "worldTotal": 15345660,
   "topCountries": [
    {
     "code": "US",
-    "count": 6631670
+    "count": 6631675
    },
    {
     "code": "CA",
@@ -241,39 +241,39 @@
    },
    {
     "code": "IN",
-    "count": 1036367
+    "count": 1036369
    },
    {
     "code": "GB",
-    "count": 677215
+    "count": 677271
    },
    {
     "code": "ES",
-    "count": 555670
+    "count": 555715
    },
    {
     "code": "AU",
-    "count": 489886
+    "count": 489925
    },
    {
     "code": "SE",
-    "count": 355916
+    "count": 356148
    },
    {
     "code": "PT",
-    "count": 255591
+    "count": 255647
    },
    {
     "code": "FR",
-    "count": 253289
+    "count": 253295
    },
    {
     "code": "DE",
-    "count": 190158
+    "count": 190180
    },
    {
     "code": "AR",
-    "count": 151103
+    "count": 151105
    },
    {
     "code": "BR",

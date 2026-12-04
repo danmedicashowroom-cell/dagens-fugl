@@ -3,7 +3,7 @@
  "name": "Fratercula arctica",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:13.744Z",
- "gbifAt": "2026-11-27T04:12:13.744Z",
+ "gbifAt": "2026-12-04T11:00:05.742Z",
  "names": {
   "da": "Lunde",
   "en": "Atlantic Puffin",
@@ -163,7 +163,7 @@
  },
  "gbif": {
   "key": 2481353,
-  "dkTotal": 1514,
+  "dkTotal": 1515,
   "dkMonths": [
    75,
    138,
@@ -175,14 +175,14 @@
    262,
    83,
    438,
-   153,
+   154,
    62
   ],
-  "worldTotal": 295346,
+  "worldTotal": 295362,
   "topCountries": [
    {
     "code": "GB",
-    "count": 145824
+    "count": 145825
    },
    {
     "code": "US",
@@ -190,7 +190,7 @@
    },
    {
     "code": "NO",
-    "count": 24851
+    "count": 24858
    },
    {
     "code": "CA",
@@ -198,7 +198,7 @@
    },
    {
     "code": "IS",
-    "count": 20301
+    "count": 20303
    },
    {
     "code": "FO",
@@ -206,7 +206,7 @@
    },
    {
     "code": "SE",
-    "count": 6306
+    "count": 6309
    },
    {
     "code": "IE",

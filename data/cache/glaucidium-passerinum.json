@@ -3,7 +3,7 @@
  "name": "Glaucidium passerinum",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:48.983Z",
- "gbifAt": "2026-11-27T04:13:48.983Z",
+ "gbifAt": "2026-12-04T11:00:16.680Z",
  "names": {
   "da": "Spurveugle",
   "en": "Eurasian Pygmy Owlet",
@@ -204,10 +204,10 @@
  },
  "gbif": {
   "key": 5232162,
-  "dkTotal": 1931,
+  "dkTotal": 1932,
   "dkMonths": [
    262,
-   280,
+   281,
    563,
    99,
    1,
@@ -219,19 +219,19 @@
    496,
    195
   ],
-  "worldTotal": 226845,
+  "worldTotal": 227091,
   "topCountries": [
    {
     "code": "SE",
-    "count": 88730
+    "count": 88833
    },
    {
     "code": "FI",
-    "count": 83829
+    "count": 83933
    },
    {
     "code": "NO",
-    "count": 17229
+    "count": 17259
    },
    {
     "code": "FR",
@@ -247,11 +247,11 @@
    },
    {
     "code": "RU",
-    "count": 2842
+    "count": 2847
    },
    {
     "code": "DK",
-    "count": 1931
+    "count": 1932
    },
    {
     "code": "DE",
