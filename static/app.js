@@ -464,6 +464,8 @@
       if (k === answer) finish(true);
       else if (day.guesses.length >= MAX) finish(false);
       qSave(s); render();
+      // Stop quizlyden, når dagens fugl er gættet (eller forsøgene er brugt)
+      if (day.done && audio) { audio.pause(); audio.currentTime = 0; }
       if (day.done) document.dispatchEvent(new CustomEvent('df:quizdone', { detail: { won: day.won } }));
     }
     skip.addEventListener('click', function () {
