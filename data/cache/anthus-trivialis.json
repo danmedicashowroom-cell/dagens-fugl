@@ -3,7 +3,7 @@
  "name": "Anthus trivialis",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:53.013Z",
- "gbifAt": "2026-11-28T03:53:53.013Z",
+ "gbifAt": "2026-12-05T04:13:24.973Z",
  "names": {
   "da": "Skovpiber",
   "en": "Tree Pipit",
@@ -214,50 +214,50 @@
  },
  "gbif": {
   "key": 2490246,
-  "dkTotal": 105589,
+  "dkTotal": 105602,
   "dkMonths": [
    1,
    0,
    5,
-   18180,
-   32671,
-   14134,
-   5721,
-   14687,
-   18623,
+   18181,
+   32675,
+   14136,
+   5724,
+   14689,
+   18624,
    1455,
    12,
    2
   ],
-  "worldTotal": 1752781,
+  "worldTotal": 1753306,
   "topCountries": [
    {
     "code": "SE",
-    "count": 467756
+    "count": 467835
    },
    {
     "code": "FI",
-    "count": 207268
+    "count": 207587
    },
    {
     "code": "FR",
-    "count": 174261
+    "count": 174266
    },
    {
     "code": "NL",
-    "count": 172581
+    "count": 172607
    },
    {
     "code": "CH",
-    "count": 111076
+    "count": 111081
    },
    {
     "code": "DK",
-    "count": 105589
+    "count": 105602
    },
    {
     "code": "NO",
-    "count": 96687
+    "count": 96693
    },
    {
     "code": "GB",
@@ -273,11 +273,11 @@
    },
    {
     "code": "RU",
-    "count": 41574
+    "count": 41624
    },
    {
     "code": "DE",
-    "count": 37402
+    "count": 37404
    }
   ]
  },

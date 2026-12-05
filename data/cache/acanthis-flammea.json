@@ -3,7 +3,7 @@
  "name": "Acanthis flammea",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:50.667Z",
- "gbifAt": "2026-11-28T03:55:50.667Z",
+ "gbifAt": "2026-12-05T04:13:41.445Z",
  "names": {
   "da": "Gråsisken",
   "en": "Redpoll",
@@ -214,62 +214,62 @@
  },
  "gbif": {
   "key": 5231630,
-  "dkTotal": 125347,
+  "dkTotal": 125644,
   "dkMonths": [
    11147,
    8231,
-   12508,
-   17162,
-   13898,
-   7362,
-   6387,
-   3051,
-   4505,
+   12509,
+   17164,
+   13900,
+   7363,
+   6390,
+   3052,
+   4506,
    15764,
-   15528,
+   15814,
    9753
   ],
-  "worldTotal": 3312717,
+  "worldTotal": 3318242,
   "topCountries": [
    {
     "code": "SE",
-    "count": 899657
+    "count": 900357
    },
    {
     "code": "FI",
-    "count": 600136
+    "count": 600516
    },
    {
     "code": "CA",
-    "count": 504756
+    "count": 504786
    },
    {
     "code": "US",
-    "count": 395413
+    "count": 395414
    },
    {
     "code": "NO",
-    "count": 308812
+    "count": 309187
    },
    {
     "code": "GB",
-    "count": 131467
+    "count": 131469
    },
    {
     "code": "DK",
-    "count": 125347
+    "count": 125644
    },
    {
     "code": "NZ",
-    "count": 57480
+    "count": 60981
    },
    {
     "code": "AX",
-    "count": 41998
+    "count": 42000
    },
    {
     "code": "NL",
-    "count": 38601
+    "count": 38671
    },
    {
     "code": "IS",
@@ -277,7 +277,7 @@
    },
    {
     "code": "RU",
-    "count": 36010
+    "count": 36163
    }
   ]
  },

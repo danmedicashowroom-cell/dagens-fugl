@@ -3,7 +3,7 @@
  "name": "Turdus iliacus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:48.752Z",
- "gbifAt": "2026-11-28T03:51:48.752Z",
+ "gbifAt": "2026-12-05T04:13:09.385Z",
  "names": {
   "da": "Vindrossel",
   "en": "Redwing",
@@ -164,70 +164,70 @@
  },
  "gbif": {
   "key": 2490781,
-  "dkTotal": 130161,
+  "dkTotal": 130380,
   "dkMonths": [
-   15920,
+   15928,
    7062,
    12649,
-   17815,
-   1402,
+   17816,
+   1403,
    157,
    10,
    12,
-   2025,
+   2026,
    37439,
-   22094,
+   22302,
    13568
   ],
-  "worldTotal": 2266302,
+  "worldTotal": 2267867,
   "topCountries": [
    {
     "code": "SE",
-    "count": 494605
+    "count": 494755
    },
    {
     "code": "NO",
-    "count": 339387
+    "count": 339513
    },
    {
     "code": "GB",
-    "count": 338273
+    "count": 338364
    },
    {
     "code": "FI",
-    "count": 337457
+    "count": 337616
    },
    {
     "code": "NL",
-    "count": 178597
+    "count": 179253
    },
    {
     "code": "DK",
-    "count": 130161
+    "count": 130380
    },
    {
     "code": "FR",
-    "count": 109072
+    "count": 109116
    },
    {
     "code": "IS",
-    "count": 72970
+    "count": 72987
    },
    {
     "code": "BE",
-    "count": 66193
+    "count": 66195
    },
    {
     "code": "DE",
-    "count": 43362
+    "count": 43402
    },
    {
     "code": "ES",
-    "count": 34688
+    "count": 34697
    },
    {
     "code": "RU",
-    "count": 26371
+    "count": 26398
    }
   ]
  },

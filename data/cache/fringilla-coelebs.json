@@ -3,7 +3,7 @@
  "name": "Fringilla coelebs",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:59.431Z",
- "gbifAt": "2026-11-28T03:54:59.431Z",
+ "gbifAt": "2026-12-05T04:13:34.070Z",
  "names": {
   "da": "Bogfinke",
   "en": "Eurasian Chaffinch",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 2494422,
-  "dkTotal": 542109,
+  "dkTotal": 542854,
   "dkMonths": [
    44985,
-   38044,
-   77572,
-   82666,
-   73721,
-   50312,
-   25041,
-   14312,
+   38045,
+   77586,
+   82673,
+   73728,
+   50319,
+   25044,
+   14314,
    30922,
-   44942,
-   30599,
-   28905
+   44941,
+   31302,
+   28907
   ],
-  "worldTotal": 11279161,
+  "worldTotal": 11292019,
   "topCountries": [
    {
     "code": "FR",
-    "count": 1822230
+    "count": 1822400
    },
    {
     "code": "SE",
-    "count": 1327014
+    "count": 1327556
    },
    {
     "code": "NL",
-    "count": 1152002
+    "count": 1153506
    },
    {
     "code": "GB",
-    "count": 1096051
+    "count": 1096151
    },
    {
     "code": "ES",
-    "count": 838722
+    "count": 838884
    },
    {
     "code": "DE",
-    "count": 681223
+    "count": 681361
    },
    {
     "code": "FI",
-    "count": 627079
+    "count": 627962
    },
    {
     "code": "CH",
-    "count": 579284
+    "count": 579399
    },
    {
     "code": "NO",
-    "count": 564674
+    "count": 564856
    },
    {
     "code": "DK",
-    "count": 542109
+    "count": 542854
    },
    {
     "code": "BE",
-    "count": 364814
+    "count": 364816
    },
    {
     "code": "NZ",
-    "count": 258209
+    "count": 266133
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Acrocephalus arundinaceus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:50:43.644Z",
- "gbifAt": "2026-11-28T03:50:43.644Z",
+ "gbifAt": "2026-12-05T04:13:02.888Z",
  "names": {
   "da": "Drosselrørsanger",
   "en": "Great Reed Warbler",
@@ -179,7 +179,7 @@
    0,
    1
   ],
-  "worldTotal": 480558,
+  "worldTotal": 480584,
   "topCountries": [
    {
     "code": "ES",
@@ -187,7 +187,7 @@
    },
    {
     "code": "SE",
-    "count": 66536
+    "count": 66538
    },
    {
     "code": "FR",
@@ -195,7 +195,7 @@
    },
    {
     "code": "PL",
-    "count": 40281
+    "count": 40284
    },
    {
     "code": "CH",
@@ -203,11 +203,11 @@
    },
    {
     "code": "NL",
-    "count": 24226
+    "count": 24231
    },
    {
     "code": "DE",
-    "count": 20692
+    "count": 20695
    },
    {
     "code": "IL",
@@ -227,7 +227,7 @@
    },
    {
     "code": "GR",
-    "count": 8293
+    "count": 8296
    }
   ]
  },

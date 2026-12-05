@@ -3,7 +3,7 @@
  "name": "Hippolais icterina",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:50:49.060Z",
- "gbifAt": "2026-11-28T03:50:49.060Z",
+ "gbifAt": "2026-12-05T04:13:03.558Z",
  "names": {
   "da": "Gulbug",
   "en": null,
@@ -153,38 +153,38 @@
  },
  "gbif": {
   "key": 2493220,
-  "dkTotal": 74403,
+  "dkTotal": 74413,
   "dkMonths": [
    0,
    0,
    0,
-   4,
-   31231,
-   28830,
-   9060,
-   4897,
+   3,
+   31233,
+   28835,
+   9061,
+   4900,
    316,
    1,
    0,
    2
   ],
-  "worldTotal": 541397,
+  "worldTotal": 541430,
   "topCountries": [
    {
     "code": "SE",
-    "count": 230576
+    "count": 230583
    },
    {
     "code": "DK",
-    "count": 74403
+    "count": 74413
    },
    {
     "code": "NL",
-    "count": 48056
+    "count": 48060
    },
    {
     "code": "NO",
-    "count": 44435
+    "count": 44437
    },
    {
     "code": "BE",
@@ -196,11 +196,11 @@
    },
    {
     "code": "FI",
-    "count": 16830
+    "count": 16832
    },
    {
     "code": "PL",
-    "count": 13954
+    "count": 13955
    },
    {
     "code": "EE",
@@ -208,11 +208,11 @@
    },
    {
     "code": "RU",
-    "count": 8871
+    "count": 8874
    },
    {
     "code": "FR",
-    "count": 7630
+    "count": 7634
    },
    {
     "code": "CZ",

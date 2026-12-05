@@ -3,7 +3,7 @@
  "name": "Turdus merula",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:53.917Z",
- "gbifAt": "2026-11-28T03:51:53.917Z",
+ "gbifAt": "2026-12-05T04:13:10.394Z",
  "names": {
   "da": "Solsort",
   "en": "Common Blackbird",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 2490719,
-  "dkTotal": 698539,
+  "dkTotal": 699617,
   "dkMonths": [
-   76935,
-   57689,
-   73889,
-   84189,
-   89667,
-   68049,
-   50064,
-   29331,
+   76937,
+   57693,
+   73899,
+   84204,
+   89675,
+   68065,
+   50088,
+   29336,
    24948,
    46870,
-   47990,
+   48984,
    48823
   ],
-  "worldTotal": 14604805,
+  "worldTotal": 14615702,
   "topCountries": [
    {
     "code": "FR",
-    "count": 2096737
+    "count": 2096897
    },
    {
     "code": "GB",
-    "count": 1837900
+    "count": 1838062
    },
    {
     "code": "SE",
-    "count": 1439242
+    "count": 1440150
    },
    {
     "code": "NL",
-    "count": 1394094
+    "count": 1395959
    },
    {
     "code": "ES",
-    "count": 1257056
+    "count": 1257153
    },
    {
     "code": "DE",
-    "count": 981682
+    "count": 981846
    },
    {
     "code": "AU",
-    "count": 738339
+    "count": 738497
    },
    {
     "code": "NO",
-    "count": 734468
+    "count": 734925
    },
    {
     "code": "DK",
-    "count": 698539
+    "count": 699617
    },
    {
     "code": "CH",
-    "count": 469024
+    "count": 469093
    },
    {
     "code": "PT",
-    "count": 465061
+    "count": 465133
    },
    {
     "code": "BE",
-    "count": 419183
+    "count": 419186
    }
   ]
  },

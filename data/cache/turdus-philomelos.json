@@ -3,7 +3,7 @@
  "name": "Turdus philomelos",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:43.686Z",
- "gbifAt": "2026-11-28T03:51:43.686Z",
+ "gbifAt": "2026-12-05T04:13:08.896Z",
  "names": {
   "da": "Sangdrossel",
   "en": "Song Thrush",
@@ -194,66 +194,66 @@
  },
  "gbif": {
   "key": 7901064,
-  "dkTotal": 239710,
+  "dkTotal": 239738,
   "dkMonths": [
    1279,
-   1432,
-   38589,
-   66051,
-   41724,
-   27418,
-   14355,
+   1433,
+   38591,
+   66057,
+   41729,
+   27419,
+   14359,
    4120,
-   14185,
+   14188,
    26602,
-   2988,
+   2994,
    892
   ],
-  "worldTotal": 4963043,
+  "worldTotal": 4965623,
   "topCountries": [
    {
     "code": "GB",
-    "count": 695079
+    "count": 695122
    },
    {
     "code": "SE",
-    "count": 639560
+    "count": 639671
    },
    {
     "code": "FR",
-    "count": 633945
+    "count": 634012
    },
    {
     "code": "NL",
-    "count": 632596
+    "count": 632933
    },
    {
     "code": "ES",
-    "count": 333660
+    "count": 333679
    },
    {
     "code": "NO",
-    "count": 245811
+    "count": 245855
    },
    {
     "code": "DK",
-    "count": 239710
+    "count": 239738
    },
    {
     "code": "DE",
-    "count": 226053
+    "count": 226070
    },
    {
     "code": "FI",
-    "count": 214255
+    "count": 214444
    },
    {
     "code": "NZ",
-    "count": 207619
+    "count": 209196
    },
    {
     "code": "CH",
-    "count": 177569
+    "count": 177610
    },
    {
     "code": "BE",

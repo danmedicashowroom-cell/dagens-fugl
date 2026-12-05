@@ -3,7 +3,7 @@
  "name": "Pyrrhula pyrrhula",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:16.599Z",
- "gbifAt": "2026-11-28T03:55:16.599Z",
+ "gbifAt": "2026-12-05T04:13:35.525Z",
  "names": {
   "da": "Dompap",
   "en": "Eurasian Bullfinch",
@@ -214,66 +214,66 @@
  },
  "gbif": {
   "key": 2494543,
-  "dkTotal": 266758,
+  "dkTotal": 267180,
   "dkMonths": [
-   35104,
+   35105,
    32690,
-   38067,
-   27879,
-   18581,
-   11897,
-   9955,
+   38073,
+   27881,
+   18583,
+   11898,
+   9956,
    11070,
-   9259,
-   22656,
-   25135,
+   9260,
+   22657,
+   25542,
    24384
   ],
-  "worldTotal": 3092760,
+  "worldTotal": 3095366,
   "topCountries": [
    {
     "code": "SE",
-    "count": 824510
+    "count": 825305
    },
    {
     "code": "FI",
-    "count": 399332
+    "count": 399774
    },
    {
     "code": "NO",
-    "count": 375626
+    "count": 375982
    },
    {
     "code": "GB",
-    "count": 289928
+    "count": 289951
    },
    {
     "code": "DK",
-    "count": 266758
+    "count": 267180
    },
    {
     "code": "DE",
-    "count": 196402
+    "count": 196431
    },
    {
     "code": "FR",
-    "count": 186961
+    "count": 186976
    },
    {
     "code": "NL",
-    "count": 147670
+    "count": 147783
    },
    {
     "code": "RU",
-    "count": 103057
+    "count": 103370
    },
    {
     "code": "ES",
-    "count": 42112
+    "count": 42114
    },
    {
     "code": "CH",
-    "count": 39276
+    "count": 39317
    },
    {
     "code": "EE",

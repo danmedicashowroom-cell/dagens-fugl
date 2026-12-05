@@ -3,7 +3,7 @@
  "name": "Carpodacus erythrinus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:23.263Z",
- "gbifAt": "2026-11-28T03:55:23.263Z",
+ "gbifAt": "2026-12-05T04:13:36.242Z",
  "names": {
   "da": "Karmindompap",
   "en": "Common Rosefinch",
@@ -184,14 +184,14 @@
  },
  "gbif": {
   "key": 2494459,
-  "dkTotal": 19841,
+  "dkTotal": 19844,
   "dkMonths": [
    0,
    19,
    3,
    5,
-   9199,
-   8273,
+   9200,
+   8275,
    1410,
    747,
    93,
@@ -199,31 +199,31 @@
    4,
    4
   ],
-  "worldTotal": 420909,
+  "worldTotal": 420952,
   "topCountries": [
    {
     "code": "SE",
-    "count": 162552
+    "count": 162562
    },
    {
     "code": "FI",
-    "count": 69678
+    "count": 69685
    },
    {
     "code": "IN",
-    "count": 33080
+    "count": 33083
    },
    {
     "code": "RU",
-    "count": 27355
+    "count": 27370
    },
    {
     "code": "NO",
-    "count": 22689
+    "count": 22690
    },
    {
     "code": "DK",
-    "count": 19841
+    "count": 19844
    },
    {
     "code": "EE",
@@ -231,19 +231,19 @@
    },
    {
     "code": "PL",
-    "count": 11490
+    "count": 11492
    },
    {
     "code": "NL",
-    "count": 9969
+    "count": 9968
    },
    {
     "code": "CN",
-    "count": 6337
+    "count": 6336
    },
    {
     "code": "CH",
-    "count": 3427
+    "count": 3428
    },
    {
     "code": "TR",

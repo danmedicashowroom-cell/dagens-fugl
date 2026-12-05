@@ -3,7 +3,7 @@
  "name": "Luscinia svecica",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:32.897Z",
- "gbifAt": "2026-11-28T03:52:32.897Z",
+ "gbifAt": "2026-12-05T04:13:14.489Z",
  "names": {
   "da": "Blåhals",
   "en": "Bluethroat",
@@ -164,12 +164,12 @@
  },
  "gbif": {
   "key": 4408732,
-  "dkTotal": 38271,
+  "dkTotal": 38272,
   "dkMonths": [
    1,
    0,
    1448,
-   18501,
+   18502,
    10944,
    4698,
    1508,
@@ -179,23 +179,23 @@
    2,
    6
   ],
-  "worldTotal": 1088521,
+  "worldTotal": 1088708,
   "topCountries": [
    {
     "code": "NL",
-    "count": 306682
+    "count": 306730
    },
    {
     "code": "SE",
-    "count": 163032
+    "count": 163033
    },
    {
     "code": "FR",
-    "count": 85439
+    "count": 85447
    },
    {
     "code": "ES",
-    "count": 82190
+    "count": 82192
    },
    {
     "code": "BE",
@@ -203,27 +203,27 @@
    },
    {
     "code": "NO",
-    "count": 63911
+    "count": 63929
    },
    {
     "code": "FI",
-    "count": 62556
+    "count": 62591
    },
    {
     "code": "IN",
-    "count": 39251
+    "count": 39257
    },
    {
     "code": "DK",
-    "count": 38271
+    "count": 38272
    },
    {
     "code": "RU",
-    "count": 35935
+    "count": 35975
    },
    {
     "code": "IL",
-    "count": 33283
+    "count": 33284
    },
    {
     "code": "DE",

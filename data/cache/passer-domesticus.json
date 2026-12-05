@@ -3,7 +3,7 @@
  "name": "Passer domesticus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:36.831Z",
- "gbifAt": "2026-11-28T03:53:36.831Z",
+ "gbifAt": "2026-12-05T04:13:23.014Z",
  "names": {
   "da": "Gråspurv",
   "en": "House Sparrow",
@@ -204,70 +204,70 @@
  },
  "gbif": {
   "key": 5231190,
-  "dkTotal": 156110,
+  "dkTotal": 156282,
   "dkMonths": [
    16361,
    11763,
    14646,
-   16591,
-   18562,
-   15813,
-   13384,
-   11848,
-   9688,
+   16592,
+   18563,
+   15818,
+   13385,
+   11851,
+   9691,
    10744,
-   8127,
+   8285,
    8497
   ],
-  "worldTotal": 26521553,
+  "worldTotal": 26525204,
   "topCountries": [
    {
     "code": "US",
-    "count": 13500953
+    "count": 13501569
    },
    {
     "code": "CA",
-    "count": 2053559
+    "count": 2053705
    },
    {
     "code": "ES",
-    "count": 1325405
+    "count": 1325581
    },
    {
     "code": "FR",
-    "count": 1280877
+    "count": 1280966
    },
    {
     "code": "GB",
-    "count": 990143
+    "count": 990187
    },
    {
     "code": "NL",
-    "count": 731242
+    "count": 731843
    },
    {
     "code": "AU",
-    "count": 676926
+    "count": 677069
    },
    {
     "code": "DE",
-    "count": 599849
+    "count": 599946
    },
    {
     "code": "IN",
-    "count": 472768
+    "count": 472799
    },
    {
     "code": "PT",
-    "count": 446870
+    "count": 446947
    },
    {
     "code": "SE",
-    "count": 421400
+    "count": 421616
    },
    {
     "code": "NO",
-    "count": 420710
+    "count": 421038
    }
   ]
  },
