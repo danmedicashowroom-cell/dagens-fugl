@@ -3,7 +3,7 @@
  "name": "Gyps africanus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:46:30.999Z",
- "gbifAt": "2026-11-28T04:46:30.999Z",
+ "gbifAt": "2026-12-05T23:08:36.980Z",
  "names": {
   "da": "Hvidrygget grib",
   "en": "White-backed Vulture",
@@ -158,31 +158,31 @@
    0,
    0
   ],
-  "worldTotal": 143742,
+  "worldTotal": 143832,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 69138
+    "count": 69166
    },
    {
     "code": "KE",
-    "count": 16062
+    "count": 16073
    },
    {
     "code": "TZ",
-    "count": 10745
+    "count": 10758
    },
    {
     "code": "NA",
-    "count": 10250
+    "count": 10256
    },
    {
     "code": "BW",
-    "count": 9032
+    "count": 9042
    },
    {
     "code": "ZW",
-    "count": 7749
+    "count": 7751
    },
    {
     "code": "ZM",
@@ -190,23 +190,23 @@
    },
    {
     "code": "UG",
-    "count": 4774
+    "count": 4785
    },
    {
     "code": "ET",
-    "count": 2942
+    "count": 2944
    },
    {
     "code": "GM",
-    "count": 1507
+    "count": 1509
    },
    {
     "code": "SZ",
-    "count": 1233
+    "count": 1235
    },
    {
     "code": "SN",
-    "count": 1040
+    "count": 1043
    }
   ]
  },

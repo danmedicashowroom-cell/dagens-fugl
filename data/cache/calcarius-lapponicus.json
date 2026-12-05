@@ -3,7 +3,7 @@
  "name": "Calcarius lapponicus",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:26.196Z",
- "gbifAt": "2026-11-28T04:41:26.196Z",
+ "gbifAt": "2026-12-05T23:07:53.745Z",
  "names": {
   "da": "Lapværling",
   "en": "Lapland Longspur",
@@ -229,27 +229,27 @@
    999,
    280
   ],
-  "worldTotal": 415029,
+  "worldTotal": 416579,
   "topCountries": [
    {
     "code": "US",
-    "count": 207228
+    "count": 207240
    },
    {
     "code": "CA",
-    "count": 70722
+    "count": 70727
    },
    {
     "code": "SE",
-    "count": 60944
+    "count": 60953
    },
    {
     "code": "NO",
-    "count": 26840
+    "count": 28265
    },
    {
     "code": "FI",
-    "count": 9871
+    "count": 9899
    },
    {
     "code": "DK",
@@ -261,11 +261,11 @@
    },
    {
     "code": "NL",
-    "count": 6187
+    "count": 6246
    },
    {
     "code": "RU",
-    "count": 3139
+    "count": 3147
    },
    {
     "code": "BE",
@@ -273,11 +273,11 @@
    },
    {
     "code": "FR",
-    "count": 2155
+    "count": 2157
    },
    {
     "code": "GL",
-    "count": 1886
+    "count": 1888
    }
   ]
  },

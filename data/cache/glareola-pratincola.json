@@ -3,7 +3,7 @@
  "name": "Glareola pratincola",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:43:23.454Z",
- "gbifAt": "2026-11-28T04:43:23.454Z",
+ "gbifAt": "2026-12-05T23:08:09.052Z",
  "names": {
   "da": "Rødvinget Braksvale",
   "en": "Collared Pratincole",
@@ -128,15 +128,15 @@
    0,
    0
   ],
-  "worldTotal": 94818,
+  "worldTotal": 94833,
   "topCountries": [
    {
     "code": "ES",
-    "count": 30020
+    "count": 30021
    },
    {
     "code": "ZA",
-    "count": 6030
+    "count": 6032
    },
    {
     "code": "FR",
@@ -156,7 +156,7 @@
    },
    {
     "code": "GR",
-    "count": 2787
+    "count": 2789
    },
    {
     "code": "IN",
@@ -172,11 +172,11 @@
    },
    {
     "code": "KE",
-    "count": 2312
+    "count": 2313
    },
    {
     "code": "TZ",
-    "count": 1869
+    "count": 1871
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Aquila heliaca",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:42:20.581Z",
- "gbifAt": "2026-11-28T04:42:20.581Z",
+ "gbifAt": "2026-12-05T23:08:00.161Z",
  "names": {
   "da": "Kejserørn",
   "en": "Eastern Imperial Eagle",
@@ -229,7 +229,7 @@
    0,
    9
   ],
-  "worldTotal": 55569,
+  "worldTotal": 55589,
   "topCountries": [
    {
     "code": "IN",
@@ -237,11 +237,11 @@
    },
    {
     "code": "RU",
-    "count": 8193
+    "count": 8203
    },
    {
     "code": "IL",
-    "count": 6183
+    "count": 6186
    },
    {
     "code": "HU",
@@ -253,11 +253,11 @@
    },
    {
     "code": "TR",
-    "count": 2349
+    "count": 2350
    },
    {
     "code": "AT",
-    "count": 2130
+    "count": 2131
    },
    {
     "code": "SE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "KZ",
-    "count": 1476
+    "count": 1477
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Tetrastes bonasia",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:43:51.920Z",
- "gbifAt": "2026-11-28T04:43:51.920Z",
+ "gbifAt": "2026-12-05T23:08:13.758Z",
  "names": {
   "da": "Hjerpe",
   "en": "Hazel Grouse",
@@ -179,23 +179,23 @@
    1,
    0
   ],
-  "worldTotal": 176768,
+  "worldTotal": 176911,
   "topCountries": [
    {
     "code": "SE",
-    "count": 68311
+    "count": 68347
    },
    {
     "code": "FI",
-    "count": 45937
+    "count": 45992
    },
    {
     "code": "NO",
-    "count": 12122
+    "count": 12138
    },
    {
     "code": "FR",
-    "count": 10674
+    "count": 10678
    },
    {
     "code": "EE",
@@ -203,15 +203,15 @@
    },
    {
     "code": "RU",
-    "count": 9645
+    "count": 9665
    },
    {
     "code": "CH",
-    "count": 7665
+    "count": 7667
    },
    {
     "code": "AT",
-    "count": 1964
+    "count": 1965
    },
    {
     "code": "KR",
@@ -223,11 +223,11 @@
    },
    {
     "code": "UA",
-    "count": 943
+    "count": 944
    },
    {
     "code": "DE",
-    "count": 762
+    "count": 766
    }
   ]
  },

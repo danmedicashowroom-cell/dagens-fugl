@@ -3,7 +3,7 @@
  "name": "Prunella collaris",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:44:49.567Z",
- "gbifAt": "2026-11-28T04:44:49.567Z",
+ "gbifAt": "2026-12-05T23:08:22.460Z",
  "names": {
   "da": "Alpejernspurv",
   "en": "Alpine Accentor",
@@ -189,27 +189,27 @@
    1,
    1
   ],
-  "worldTotal": 98313,
+  "worldTotal": 98351,
   "topCountries": [
    {
     "code": "CH",
-    "count": 29352
+    "count": 29355
    },
    {
     "code": "FR",
-    "count": 24840
+    "count": 24847
    },
    {
     "code": "ES",
-    "count": 13680
+    "count": 13692
    },
    {
     "code": "IT",
-    "count": 4697
+    "count": 4700
    },
    {
     "code": "AT",
-    "count": 4202
+    "count": 4206
    },
    {
     "code": "IN",
@@ -217,15 +217,15 @@
    },
    {
     "code": "TW",
-    "count": 2574
+    "count": 2576
    },
    {
     "code": "CN",
-    "count": 1409
+    "count": 1410
    },
    {
     "code": "DE",
-    "count": 1093
+    "count": 1095
    },
    {
     "code": "NP",
@@ -237,7 +237,7 @@
    },
    {
     "code": "PT",
-    "count": 866
+    "count": 868
    }
   ]
  },

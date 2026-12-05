@@ -3,7 +3,7 @@
  "name": "Spinus spinus",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:19.672Z",
- "gbifAt": "2026-11-28T04:41:19.672Z",
+ "gbifAt": "2026-12-05T23:07:53.214Z",
  "names": {
   "da": "Grønsisken",
   "en": null,
@@ -174,62 +174,62 @@
  },
  "gbif": {
   "key": 6092830,
-  "dkTotal": 216156,
+  "dkTotal": 216478,
   "dkMonths": [
-   23225,
-   23467,
-   35832,
-   23421,
+   23226,
+   23470,
+   35834,
+   23424,
    8282,
    2616,
    2126,
    2191,
    23438,
-   37446,
-   18807,
+   37447,
+   19119,
    15260
   ],
-  "worldTotal": 3295820,
+  "worldTotal": 3307938,
   "topCountries": [
    {
     "code": "SE",
-    "count": 988517
+    "count": 988888
    },
    {
     "code": "FI",
-    "count": 418938
+    "count": 419428
    },
    {
     "code": "NO",
-    "count": 376075
+    "count": 386615
    },
    {
     "code": "GB",
-    "count": 240384
+    "count": 240398
    },
    {
     "code": "DK",
-    "count": 216156
+    "count": 216478
    },
    {
     "code": "FR",
-    "count": 195223
+    "count": 195247
    },
    {
     "code": "DE",
-    "count": 140588
+    "count": 140596
    },
    {
     "code": "NL",
-    "count": 138124
+    "count": 138247
    },
    {
     "code": "ES",
-    "count": 132418
+    "count": 132423
    },
    {
     "code": "PL",
-    "count": 69240
+    "count": 69245
    },
    {
     "code": "BE",
@@ -237,7 +237,7 @@
    },
    {
     "code": "RU",
-    "count": 39457
+    "count": 39560
    }
   ]
  },

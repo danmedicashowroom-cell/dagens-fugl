@@ -3,7 +3,7 @@
  "name": "Emberiza cia",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:44:44.293Z",
- "gbifAt": "2026-11-28T04:44:44.293Z",
+ "gbifAt": "2026-12-05T23:08:19.769Z",
  "names": {
   "da": "Klippeværling",
   "en": "Rock Bunting",
@@ -219,11 +219,11 @@
    0,
    0
   ],
-  "worldTotal": 269299,
+  "worldTotal": 269325,
   "topCountries": [
    {
     "code": "ES",
-    "count": 115509
+    "count": 115519
    },
    {
     "code": "FR",
@@ -231,15 +231,15 @@
    },
    {
     "code": "CH",
-    "count": 31537
+    "count": 31538
    },
    {
     "code": "PT",
-    "count": 24368
+    "count": 24369
    },
    {
     "code": "IN",
-    "count": 14494
+    "count": 14495
    },
    {
     "code": "IT",
@@ -263,11 +263,11 @@
    },
    {
     "code": "DE",
-    "count": 2571
+    "count": 2572
    },
    {
     "code": "IR",
-    "count": 2358
+    "count": 2360
    }
   ]
  },

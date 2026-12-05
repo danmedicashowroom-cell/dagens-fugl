@@ -3,7 +3,7 @@
  "name": "Ardeola ralloides",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:44:38.748Z",
- "gbifAt": "2026-11-28T04:44:38.748Z",
+ "gbifAt": "2026-12-05T23:08:19.339Z",
  "names": {
   "da": "Tophejre",
   "en": "Squacco Heron",
@@ -199,15 +199,15 @@
    255,
    0
   ],
-  "worldTotal": 279403,
+  "worldTotal": 279491,
   "topCountries": [
    {
     "code": "ES",
-    "count": 40604
+    "count": 40612
    },
    {
     "code": "ZA",
-    "count": 35733
+    "count": 35737
    },
    {
     "code": "IL",
@@ -215,11 +215,11 @@
    },
    {
     "code": "FR",
-    "count": 19403
+    "count": 19404
    },
    {
     "code": "GR",
-    "count": 10706
+    "count": 10724
    },
    {
     "code": "TR",
@@ -227,7 +227,7 @@
    },
    {
     "code": "BW",
-    "count": 8189
+    "count": 8190
    },
    {
     "code": "KE",
@@ -235,7 +235,7 @@
    },
    {
     "code": "AE",
-    "count": 7004
+    "count": 7006
    },
    {
     "code": "NL",
@@ -247,7 +247,7 @@
    },
    {
     "code": "GM",
-    "count": 6244
+    "count": 6253
    }
   ]
  },
