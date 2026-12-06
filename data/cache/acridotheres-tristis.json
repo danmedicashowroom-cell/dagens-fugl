@@ -3,7 +3,7 @@
  "name": "Acridotheres tristis",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:02:40.015Z",
- "gbifAt": "2026-11-29T03:02:40.015Z",
+ "gbifAt": "2026-12-06T03:10:22.785Z",
  "names": {
   "da": "Maina",
   "en": "Common myna",
@@ -219,55 +219,55 @@
    0,
    0
   ],
-  "worldTotal": 3498146,
+  "worldTotal": 3498741,
   "topCountries": [
    {
     "code": "IN",
-    "count": 1232546
+    "count": 1232608
    },
    {
     "code": "AU",
-    "count": 886679
+    "count": 886743
    },
    {
     "code": "TW",
-    "count": 253437
+    "count": 253499
    },
    {
     "code": "ZA",
-    "count": 213907
+    "count": 213918
    },
    {
     "code": "US",
-    "count": 185292
+    "count": 185334
    },
    {
     "code": "IL",
-    "count": 117719
+    "count": 117725
    },
    {
     "code": "TH",
-    "count": 116406
+    "count": 116461
    },
    {
     "code": "NZ",
-    "count": 110681
+    "count": 110839
    },
    {
     "code": "LK",
-    "count": 58201
+    "count": 58238
    },
    {
     "code": "AE",
-    "count": 51020
+    "count": 51030
    },
    {
     "code": "NP",
-    "count": 36836
+    "count": 36839
    },
    {
     "code": "KH",
-    "count": 21250
+    "count": 21254
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Halcyon smyrnensis",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:02:16.656Z",
- "gbifAt": "2026-11-29T03:02:16.656Z",
+ "gbifAt": "2026-12-06T03:10:20.747Z",
  "names": {
   "da": "Smyrnaisfugl",
   "en": "White-throated Kingfisher",
@@ -219,39 +219,39 @@
    0,
    0
   ],
-  "worldTotal": 1261355,
+  "worldTotal": 1261566,
   "topCountries": [
    {
     "code": "IN",
-    "count": 917708
+    "count": 917780
    },
    {
     "code": "IL",
-    "count": 84256
+    "count": 84271
    },
    {
     "code": "LK",
-    "count": 52131
+    "count": 52158
    },
    {
     "code": "TH",
-    "count": 52004
+    "count": 52030
    },
    {
     "code": "SG",
-    "count": 25480
+    "count": 25505
    },
    {
     "code": "NP",
-    "count": 23392
+    "count": 23396
    },
    {
     "code": "MY",
-    "count": 23037
+    "count": 23050
    },
    {
     "code": "HK",
-    "count": 13490
+    "count": 13494
    },
    {
     "code": "TW",
@@ -263,11 +263,11 @@
    },
    {
     "code": "CN",
-    "count": 7989
+    "count": 7997
    },
    {
     "code": "VN",
-    "count": 7189
+    "count": 7195
    }
   ]
  },

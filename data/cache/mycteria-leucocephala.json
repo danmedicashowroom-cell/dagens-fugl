@@ -3,7 +3,7 @@
  "name": "Mycteria leucocephala",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:05:09.587Z",
- "gbifAt": "2026-11-29T03:05:09.587Z",
+ "gbifAt": "2026-12-06T03:10:38.275Z",
  "names": {
   "da": "Indisk Skovstork",
   "en": "Painted Stork",
@@ -158,19 +158,19 @@
    0,
    0
   ],
-  "worldTotal": 204619,
+  "worldTotal": 204668,
   "topCountries": [
    {
     "code": "IN",
-    "count": 163781
+    "count": 163813
    },
    {
     "code": "TH",
-    "count": 15575
+    "count": 15577
    },
    {
     "code": "LK",
-    "count": 14900
+    "count": 14913
    },
    {
     "code": "KH",
@@ -178,7 +178,7 @@
    },
    {
     "code": "MY",
-    "count": 2828
+    "count": 2830
    },
    {
     "code": "SG",

@@ -3,7 +3,7 @@
  "name": "Corvus splendens",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:03:34.844Z",
- "gbifAt": "2026-11-29T03:03:34.845Z",
+ "gbifAt": "2026-12-06T03:10:29.112Z",
  "names": {
   "da": "Huskrage",
   "en": "House Crow",
@@ -199,31 +199,31 @@
    0,
    0
   ],
-  "worldTotal": 1418238,
+  "worldTotal": 1418367,
   "topCountries": [
    {
     "code": "IN",
-    "count": 1138645
+    "count": 1138700
    },
    {
     "code": "LK",
-    "count": 48453
+    "count": 48465
    },
    {
     "code": "NP",
-    "count": 44731
+    "count": 44734
    },
    {
     "code": "SG",
-    "count": 39783
+    "count": 39804
    },
    {
     "code": "AE",
-    "count": 30793
+    "count": 30800
    },
    {
     "code": "MY",
-    "count": 19002
+    "count": 19010
    },
    {
     "code": "BD",
@@ -231,7 +231,7 @@
    },
    {
     "code": "IL",
-    "count": 14150
+    "count": 14151
    },
    {
     "code": "KE",
@@ -239,15 +239,15 @@
    },
    {
     "code": "PK",
-    "count": 9473
+    "count": 9474
    },
    {
     "code": "TZ",
-    "count": 7710
+    "count": 7715
    },
    {
     "code": "OM",
-    "count": 6471
+    "count": 6473
    }
   ]
  },

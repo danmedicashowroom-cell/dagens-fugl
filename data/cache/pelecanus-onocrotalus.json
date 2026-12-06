@@ -3,7 +3,7 @@
  "name": "Pelecanus onocrotalus",
  "region": "verden",
  "fetchedAt": "2026-11-29T02:59:18.700Z",
- "gbifAt": "2026-11-29T02:59:18.700Z",
+ "gbifAt": "2026-12-06T03:09:55.660Z",
  "names": {
   "da": "Hvid pelikan",
   "en": "Great White Pelican",
@@ -209,15 +209,15 @@
    0,
    19
   ],
-  "worldTotal": 132408,
+  "worldTotal": 132449,
   "topCountries": [
    {
     "code": "IL",
-    "count": 27070
+    "count": 27076
    },
    {
     "code": "ZA",
-    "count": 25351
+    "count": 25354
    },
    {
     "code": "IN",
@@ -225,15 +225,15 @@
    },
    {
     "code": "KE",
-    "count": 9955
+    "count": 9957
    },
    {
     "code": "RO",
-    "count": 6143
+    "count": 6142
    },
    {
     "code": "NA",
-    "count": 5930
+    "count": 5932
    },
    {
     "code": "TR",
@@ -241,7 +241,7 @@
    },
    {
     "code": "GR",
-    "count": 4495
+    "count": 4498
    },
    {
     "code": "NL",
@@ -249,7 +249,7 @@
    },
    {
     "code": "TZ",
-    "count": 4067
+    "count": 4069
    },
    {
     "code": "BG",
@@ -257,7 +257,7 @@
    },
    {
     "code": "SN",
-    "count": 3282
+    "count": 3288
    }
   ]
  },

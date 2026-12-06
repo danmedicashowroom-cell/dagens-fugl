@@ -3,7 +3,7 @@
  "name": "Threskiornis aethiopicus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:00:32.026Z",
- "gbifAt": "2026-11-29T03:00:32.026Z",
+ "gbifAt": "2026-12-06T03:10:01.680Z",
  "names": {
   "da": "Hellig ibis",
   "en": "African Sacred Ibis",
@@ -168,35 +168,35 @@
    5,
    66
   ],
-  "worldTotal": 439323,
+  "worldTotal": 439403,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 267141
+    "count": 267181
    },
    {
     "code": "TW",
-    "count": 39966
+    "count": 39964
    },
    {
     "code": "KE",
-    "count": 34300
+    "count": 34307
    },
    {
     "code": "IT",
-    "count": 24099
+    "count": 24110
    },
    {
     "code": "TZ",
-    "count": 9426
+    "count": 9429
    },
    {
     "code": "FR",
-    "count": 7368
+    "count": 7370
    },
    {
     "code": "BW",
-    "count": 7307
+    "count": 7308
    },
    {
     "code": "ZW",
@@ -204,11 +204,11 @@
    },
    {
     "code": "UG",
-    "count": 5704
+    "count": 5708
    },
    {
     "code": "ET",
-    "count": 5324
+    "count": 5325
    },
    {
     "code": "AE",
@@ -216,7 +216,7 @@
    },
    {
     "code": "ZM",
-    "count": 4249
+    "count": 4250
    }
   ]
  },

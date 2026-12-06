@@ -3,7 +3,7 @@
  "name": "Terpsiphone paradisi",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:03:05.352Z",
- "gbifAt": "2026-11-29T03:03:05.352Z",
+ "gbifAt": "2026-12-06T03:10:25.999Z",
  "names": {
   "da": "Asiatisk Paradismonark",
   "en": "Indian paradise flycatcher",
@@ -189,23 +189,23 @@
    0,
    0
   ],
-  "worldTotal": 196977,
+  "worldTotal": 197024,
   "topCountries": [
    {
     "code": "IN",
-    "count": 152560
+    "count": 152581
    },
    {
     "code": "LK",
-    "count": 16904
+    "count": 16921
    },
    {
     "code": "TH",
-    "count": 7067
+    "count": 7070
    },
    {
     "code": "MY",
-    "count": 5968
+    "count": 5971
    },
    {
     "code": "CN",
@@ -233,11 +233,11 @@
    },
    {
     "code": "VN",
-    "count": 785
+    "count": 786
    },
    {
     "code": "TW",
-    "count": 720
+    "count": 723
    }
   ]
  },
