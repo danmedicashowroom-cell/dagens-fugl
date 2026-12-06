@@ -3,7 +3,7 @@
  "name": "Pygoscelis papua",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:42:20.401Z",
- "gbifAt": "2026-11-29T03:42:20.401Z",
+ "gbifAt": "2026-12-06T03:50:30.351Z",
  "names": {
   "da": "Æselpingvin",
   "en": "Gentoo Penguin",
@@ -189,19 +189,19 @@
    1,
    0
   ],
-  "worldTotal": 29065,
+  "worldTotal": 29167,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 16796
+    "count": 16836
    },
    {
     "code": "FK",
-    "count": 4843
+    "count": 4865
    },
    {
     "code": "GS",
-    "count": 4019
+    "count": 4057
    },
    {
     "code": "AR",
@@ -217,7 +217,7 @@
    },
    {
     "code": "CL",
-    "count": 403
+    "count": 405
    },
    {
     "code": "HM",

@@ -3,7 +3,7 @@
  "name": "Dromaius novaehollandiae",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:39:23.596Z",
- "gbifAt": "2026-11-29T03:39:23.596Z",
+ "gbifAt": "2026-12-06T03:50:12.613Z",
  "names": {
   "da": "Emu",
   "en": "Emu",
@@ -229,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 168581,
+  "worldTotal": 168707,
   "topCountries": [
    {
     "code": "AU",
-    "count": 167139
+    "count": 167265
    },
    {
     "code": "NZ",
-    "count": 171
+    "count": 172
    },
    {
     "code": "US",
-    "count": 165
+    "count": 166
    },
    {
     "code": "ZZ",
@@ -261,14 +261,14 @@
    },
    {
     "code": "ZA",
-    "count": 20
-   },
-   {
-    "code": "AE",
-    "count": 15
+    "count": 19
    },
    {
     "code": "NL",
+    "count": 16
+   },
+   {
+    "code": "AE",
     "count": 15
    },
    {
