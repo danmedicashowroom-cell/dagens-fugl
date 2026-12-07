@@ -365,8 +365,9 @@ async function fetchSpecies(sp, old) {
   const warn = [];
   const step = async (label, fn) => { try { return await fn(); } catch (e) { warn.push(`${label}: ${e.message}`); return undefined; } };
 
-  const wd = await step('wikidata', () => wikidata(sp.name));
   const inatName = INAT_NAVNE[sp.key];
+  // Findes arten ikke under listens navn på Wikidata, prøv iNaturalist-navnet (fx Sarcogrammus indicus = Vanellus indicus).
+  const wd = (await step('wikidata', () => wikidata(sp.name))) || (inatName ? await step('wikidata (iNat-navn)', () => wikidata(inatName)) : null);
   const taxon = await step('inaturalist taxon', () => (inatName ? inatTaxon(inatName, null) : inatTaxon(sp.name, wd?.inat)));
   const gKey = await step('gbif match', () => gbifKey(sp.name, wd?.gbif, taxon?.name !== sp.name ? taxon?.name : null));
 
