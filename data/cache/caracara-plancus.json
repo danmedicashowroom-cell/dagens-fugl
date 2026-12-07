@@ -3,7 +3,7 @@
  "name": "Caracara plancus",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:08:51.551Z",
- "gbifAt": "2026-11-30T04:08:51.551Z",
+ "gbifAt": "2026-12-07T04:10:23.256Z",
  "names": {
   "da": "Caracara",
   "en": "Crested Caracara",
@@ -219,39 +219,39 @@
    0,
    0
   ],
-  "worldTotal": 1194697,
+  "worldTotal": 1195079,
   "topCountries": [
    {
     "code": "US",
-    "count": 423780
+    "count": 423826
    },
    {
     "code": "AR",
-    "count": 206136
+    "count": 206192
    },
    {
     "code": "BR",
-    "count": 187915
+    "count": 187969
    },
    {
     "code": "CR",
-    "count": 85517
+    "count": 85545
    },
    {
     "code": "MX",
-    "count": 72476
+    "count": 72505
    },
    {
     "code": "CO",
-    "count": 55007
+    "count": 55132
    },
    {
     "code": "CL",
-    "count": 35556
+    "count": 35571
    },
    {
     "code": "UY",
-    "count": 19418
+    "count": 19420
    },
    {
     "code": "VE",
@@ -259,15 +259,15 @@
    },
    {
     "code": "PA",
-    "count": 15012
+    "count": 15016
    },
    {
     "code": "PY",
-    "count": 10127
+    "count": 10128
    },
    {
     "code": "BO",
-    "count": 8658
+    "count": 8665
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Egretta thula",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:21:45.760Z",
- "gbifAt": "2026-11-30T03:21:45.760Z",
+ "gbifAt": "2026-12-07T04:09:34.152Z",
  "names": {
   "da": "Snehejre",
   "en": "Snowy Egret",
@@ -179,39 +179,39 @@
    0,
    0
   ],
-  "worldTotal": 4205268,
+  "worldTotal": 4205831,
   "topCountries": [
    {
     "code": "US",
-    "count": 3464379
+    "count": 3464761
    },
    {
     "code": "MX",
-    "count": 147682
+    "count": 147756
    },
    {
     "code": "BR",
-    "count": 94286
+    "count": 94318
    },
    {
     "code": "AR",
-    "count": 68779
+    "count": 68791
    },
    {
     "code": "CR",
-    "count": 63695
+    "count": 63703
    },
    {
     "code": "CO",
-    "count": 53595
+    "count": 53596
    },
    {
     "code": "CL",
-    "count": 52850
+    "count": 52859
    },
    {
     "code": "PE",
-    "count": 37233
+    "count": 37250
    },
    {
     "code": "BZ",
@@ -219,15 +219,15 @@
    },
    {
     "code": "EC",
-    "count": 20251
+    "count": 20257
    },
    {
     "code": "PA",
-    "count": 18747
+    "count": 18750
    },
    {
     "code": "PR",
-    "count": 16824
+    "count": 16823
    }
   ]
  },

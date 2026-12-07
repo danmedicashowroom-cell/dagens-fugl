@@ -3,7 +3,7 @@
  "name": "Cathartes aura",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:21:52.091Z",
- "gbifAt": "2026-11-30T03:21:52.091Z",
+ "gbifAt": "2026-12-07T04:09:35.031Z",
  "names": {
   "da": "Kalkungrib",
   "en": "Turkey Vulture",
@@ -189,39 +189,39 @@
    1,
    0
   ],
-  "worldTotal": 16070150,
+  "worldTotal": 16071299,
   "topCountries": [
    {
     "code": "US",
-    "count": 13307866
+    "count": 13308533
    },
    {
     "code": "CA",
-    "count": 1238496
+    "count": 1238589
    },
    {
     "code": "MX",
-    "count": 288320
+    "count": 288406
    },
    {
     "code": "CR",
-    "count": 282439
+    "count": 282460
    },
    {
     "code": "CO",
-    "count": 118051
+    "count": 118164
    },
    {
     "code": "PA",
-    "count": 99931
+    "count": 99982
    },
    {
     "code": "BR",
-    "count": 94362
+    "count": 94385
    },
    {
     "code": "CL",
-    "count": 92551
+    "count": 92561
    },
    {
     "code": "BZ",
@@ -229,15 +229,15 @@
    },
    {
     "code": "EC",
-    "count": 61835
+    "count": 61853
    },
    {
     "code": "PE",
-    "count": 59056
+    "count": 59066
    },
    {
     "code": "AR",
-    "count": 54142
+    "count": 54160
    }
   ]
  },

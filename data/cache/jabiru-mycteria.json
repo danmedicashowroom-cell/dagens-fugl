@@ -3,7 +3,7 @@
  "name": "Jabiru mycteria",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:06:49.096Z",
- "gbifAt": "2026-11-30T04:06:49.096Z",
+ "gbifAt": "2026-12-07T04:10:08.295Z",
  "names": {
   "da": "Jabiru",
   "en": "Jabiru",
@@ -168,19 +168,19 @@
    0,
    0
   ],
-  "worldTotal": 49040,
+  "worldTotal": 49062,
   "topCountries": [
    {
     "code": "BR",
-    "count": 19208
+    "count": 19214
    },
    {
     "code": "CR",
-    "count": 6402
+    "count": 6403
    },
    {
     "code": "AR",
-    "count": 5366
+    "count": 5370
    },
    {
     "code": "BZ",
@@ -188,11 +188,11 @@
    },
    {
     "code": "CO",
-    "count": 2941
+    "count": 2944
    },
    {
     "code": "BO",
-    "count": 2527
+    "count": 2531
    },
    {
     "code": "PE",
@@ -200,11 +200,11 @@
    },
    {
     "code": "GY",
-    "count": 1420
+    "count": 1421
    },
    {
     "code": "PY",
-    "count": 1365
+    "count": 1367
    },
    {
     "code": "VE",
@@ -212,7 +212,7 @@
    },
    {
     "code": "MX",
-    "count": 699
+    "count": 700
    },
    {
     "code": "GT",

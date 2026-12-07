@@ -3,7 +3,7 @@
  "name": "Crotophaga ani",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:09:03.735Z",
- "gbifAt": "2026-11-30T04:09:03.735Z",
+ "gbifAt": "2026-12-07T04:10:24.504Z",
  "names": {
   "da": "Ani",
   "en": "Smooth-billed Ani",
@@ -199,19 +199,19 @@
    0,
    0
   ],
-  "worldTotal": 573922,
+  "worldTotal": 574047,
   "topCountries": [
    {
     "code": "CO",
-    "count": 146879
+    "count": 146950
    },
    {
     "code": "BR",
-    "count": 138016
+    "count": 138041
    },
    {
     "code": "EC",
-    "count": 46879
+    "count": 46889
    },
    {
     "code": "PA",
@@ -219,7 +219,7 @@
    },
    {
     "code": "PR",
-    "count": 26149
+    "count": 26144
    },
    {
     "code": "PE",
@@ -235,11 +235,11 @@
    },
    {
     "code": "AR",
-    "count": 18105
+    "count": 18107
    },
    {
     "code": "CR",
-    "count": 14892
+    "count": 14893
    },
    {
     "code": "BS",
@@ -247,7 +247,7 @@
    },
    {
     "code": "TT",
-    "count": 10572
+    "count": 10574
    }
   ]
  },

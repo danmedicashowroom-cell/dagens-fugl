@@ -3,7 +3,7 @@
  "name": "Pheucticus ludovicianus",
  "region": "dk",
  "fetchedAt": "2026-11-30T03:24:04.879Z",
- "gbifAt": "2026-11-30T03:24:04.879Z",
+ "gbifAt": "2026-12-07T04:09:50.367Z",
  "names": {
   "da": "Rosenbrystet Kernebider",
   "en": null,
@@ -219,27 +219,27 @@
    0,
    0
   ],
-  "worldTotal": 2684066,
+  "worldTotal": 2684104,
   "topCountries": [
    {
     "code": "US",
-    "count": 2100752
+    "count": 2100775
    },
    {
     "code": "CA",
-    "count": 488894
+    "count": 488896
    },
    {
     "code": "CR",
-    "count": 20262
+    "count": 20266
    },
    {
     "code": "MX",
-    "count": 19307
+    "count": 19314
    },
    {
     "code": "CO",
-    "count": 16756
+    "count": 16757
    },
    {
     "code": "GT",
@@ -251,7 +251,7 @@
    },
    {
     "code": "PA",
-    "count": 6363
+    "count": 6365
    },
    {
     "code": "HN",
@@ -267,7 +267,7 @@
    },
    {
     "code": "EC",
-    "count": 1391
+    "count": 1392
    }
   ]
  },

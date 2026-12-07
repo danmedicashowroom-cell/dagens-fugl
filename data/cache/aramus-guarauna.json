@@ -3,7 +3,7 @@
  "name": "Aramus guarauna",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:06:38.066Z",
- "gbifAt": "2026-11-30T04:06:38.066Z",
+ "gbifAt": "2026-12-07T04:10:06.718Z",
  "names": {
   "da": "Riksetrane",
   "en": null,
@@ -229,27 +229,27 @@
    0,
    0
   ],
-  "worldTotal": 507870,
+  "worldTotal": 507976,
   "topCountries": [
    {
     "code": "US",
-    "count": 329548
+    "count": 329597
    },
    {
     "code": "AR",
-    "count": 38962
+    "count": 38972
    },
    {
     "code": "BR",
-    "count": 34366
+    "count": 34385
    },
    {
     "code": "MX",
-    "count": 15359
+    "count": 15365
    },
    {
     "code": "CO",
-    "count": 15174
+    "count": 15177
    },
    {
     "code": "BZ",
@@ -257,11 +257,11 @@
    },
    {
     "code": "CR",
-    "count": 8715
+    "count": 8717
    },
    {
     "code": "EC",
-    "count": 6057
+    "count": 6058
    },
    {
     "code": "PY",
@@ -269,15 +269,15 @@
    },
    {
     "code": "PE",
-    "count": 5305
+    "count": 5309
    },
    {
     "code": "CU",
-    "count": 4977
+    "count": 4978
    },
    {
     "code": "UY",
-    "count": 4702
+    "count": 4704
    }
   ]
  },

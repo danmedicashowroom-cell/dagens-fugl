@@ -3,7 +3,7 @@
  "name": "Aix sponsa",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:21:17.166Z",
- "gbifAt": "2026-11-30T03:21:17.166Z",
+ "gbifAt": "2026-12-07T04:09:31.371Z",
  "names": {
   "da": "Brudeand",
   "en": "Wood duck",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2498387,
-  "dkTotal": 687,
+  "dkTotal": 688,
   "dkMonths": [
    76,
    60,
@@ -226,22 +226,22 @@
    8,
    8,
    65,
-   56,
+   57,
    142
   ],
-  "worldTotal": 6245491,
+  "worldTotal": 6245764,
   "topCountries": [
    {
     "code": "US",
-    "count": 5485548
+    "count": 5485693
    },
    {
     "code": "CA",
-    "count": 732275
+    "count": 732339
    },
    {
     "code": "NL",
-    "count": 5585
+    "count": 5622
    },
    {
     "code": "BE",
@@ -253,15 +253,15 @@
    },
    {
     "code": "MX",
-    "count": 1943
+    "count": 1951
    },
    {
     "code": "FR",
-    "count": 1869
+    "count": 1871
    },
    {
     "code": "GB",
-    "count": 1215
+    "count": 1217
    },
    {
     "code": "SE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "DK",
-    "count": 687
+    "count": 688
    }
   ]
  },

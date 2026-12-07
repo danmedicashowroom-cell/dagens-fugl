@@ -3,7 +3,7 @@
  "name": "Platalea ajaja",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:07:34.001Z",
- "gbifAt": "2026-11-30T04:07:34.001Z",
+ "gbifAt": "2026-12-07T04:10:12.565Z",
  "names": {
   "da": "Rosaskestork",
   "en": "Roseate Spoonbill",
@@ -199,31 +199,31 @@
    0,
    2
   ],
-  "worldTotal": 680182,
+  "worldTotal": 680296,
   "topCountries": [
    {
     "code": "US",
-    "count": 537904
+    "count": 537975
    },
    {
     "code": "MX",
-    "count": 26592
+    "count": 26598
    },
    {
     "code": "CR",
-    "count": 24533
+    "count": 24534
    },
    {
     "code": "BR",
-    "count": 19610
+    "count": 19620
    },
    {
     "code": "AR",
-    "count": 18600
+    "count": 18608
    },
    {
     "code": "CO",
-    "count": 12242
+    "count": 12243
    },
    {
     "code": "BZ",
@@ -231,7 +231,7 @@
    },
    {
     "code": "EC",
-    "count": 5682
+    "count": 5689
    },
    {
     "code": "CU",
@@ -243,11 +243,11 @@
    },
    {
     "code": "PE",
-    "count": 3041
+    "count": 3042
    },
    {
     "code": "VE",
-    "count": 2635
+    "count": 2636
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Dumetella carolinensis",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:20:29.264Z",
- "gbifAt": "2026-11-30T03:20:29.264Z",
+ "gbifAt": "2026-12-07T04:09:25.588Z",
  "names": {
   "da": "Kattedrossel",
   "en": null,
@@ -229,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 9163366,
+  "worldTotal": 9163464,
   "topCountries": [
    {
     "code": "US",
-    "count": 8158725
+    "count": 8158800
    },
    {
     "code": "CA",
-    "count": 852098
+    "count": 852108
    },
    {
     "code": "BZ",
@@ -245,7 +245,7 @@
    },
    {
     "code": "MX",
-    "count": 40203
+    "count": 40212
    },
    {
     "code": "GT",
@@ -257,11 +257,11 @@
    },
    {
     "code": "BS",
-    "count": 9522
+    "count": 9524
    },
    {
     "code": "CU",
-    "count": 9150
+    "count": 9151
    },
    {
     "code": "HN",

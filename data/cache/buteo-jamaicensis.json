@@ -3,7 +3,7 @@
  "name": "Buteo jamaicensis",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:22:10.761Z",
- "gbifAt": "2026-11-30T03:22:10.761Z",
+ "gbifAt": "2026-12-07T04:09:36.808Z",
  "names": {
   "da": "Rødhalet Våge",
   "en": "Red-tailed Hawk",
@@ -229,27 +229,27 @@
    0,
    1
   ],
-  "worldTotal": 11321967,
+  "worldTotal": 11323431,
   "topCountries": [
    {
     "code": "US",
-    "count": 10189810
+    "count": 10191138
    },
    {
     "code": "CA",
-    "count": 988441
+    "count": 988534
    },
    {
     "code": "MX",
-    "count": 69949
+    "count": 69987
    },
    {
     "code": "PR",
-    "count": 29146
+    "count": 29148
    },
    {
     "code": "CR",
-    "count": 15164
+    "count": 15166
    },
    {
     "code": "GT",
@@ -277,7 +277,7 @@
    },
    {
     "code": "PA",
-    "count": 1953
+    "count": 1954
    }
   ]
  },
