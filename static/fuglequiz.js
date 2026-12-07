@@ -279,7 +279,7 @@
   var DRAGT = { han: 'Han', hun: 'Hun', ungfugl: 'Ungfugl', sommer: 'Sommerdragt', vinter: 'Vinterdragt' };
   // Teksten efter svaret skal passe til det, man lige har hørt eller set:
   // lyd → kun om stemmen (og kun om kald, når det var et kald); billede → kun kendetegn for netop den dragt,
-  // og kun når teksten har en kilde. Sammenligninger: lyd-delen ved lyd, udseende-delen ved billeder.
+  // og kun når teksten har en kilde; ellers artens generelle kendetegn fra artssiden. Sammenligninger: lyd-delen ved lyd, udseende-delen ved billeder.
   function learn(q, ok, picked) {
     var sp = q.sp;
     var box = el('div', 'fq-learn');
@@ -300,6 +300,11 @@
         p2.appendChild(document.createTextNode(dk.t + ' '));
         var src = el('a', 'fq-src', 'Kilde: ' + dk.n); src.href = dk.u; src.target = '_blank'; src.rel = 'noopener';
         p2.appendChild(src); box.appendChild(p2);
+      } else if (sp.kt) {
+        // Ingen kildebaseret tekst for netop denne dragt: vis artens generelle kendetegn fra artssiden
+        var p3 = el('p'); p3.appendChild(el('b', null, 'Kendetegn: ')); p3.appendChild(document.createTextNode(sp.kt + ' '));
+        var more = el('a', 'fq-src', 'Læs mere om ' + sp.n.toLowerCase()); more.href = sp.u; more.target = '_blank'; more.rel = 'noopener';
+        p3.appendChild(more); box.appendChild(p3);
       }
     }
     var other = picked && picked.k !== sp.k ? picked : null;

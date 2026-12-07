@@ -1122,7 +1122,7 @@ ${CF_BEACON ? `<li><strong>Cloudflare Web Analytics</strong> (Cloudflare Inc., U
       const dkt = DRAGT_KT[d.key] && Object.fromEntries(Object.entries(DRAGT_KT[d.key]).filter(([, v]) => v?.t && v?.u && v?.n));
       const s = d.sound?.src?.[0]?.u ? sx(d.sound) : null;
       const snds = (d.sound?.kinds || []).filter((x) => x.src?.[0]?.u).map(sx);
-      return { k: d.key, n: displayName(d), a: akaNames(d), sci: d.names.accepted, l: level(d), f: d.taxon?.family || d.names.accepted.split(' ')[0], g: d.names.accepted.split(' ')[0], u: url(speciesUrl(d)), p: photos, ...(s ? { snd: s } : {}), ...(snds.length ? { snds } : {}), ...(d.taxon?.order === 'Passeriformes' ? { pas: 1 } : {}), ...(d.tekst?.stemme ? { st: d.tekst.stemme } : {}), ...(dkt && Object.keys(dkt).length ? { dk: dkt } : {}) };
+      return { k: d.key, n: displayName(d), a: akaNames(d), sci: d.names.accepted, l: level(d), f: d.taxon?.family || d.names.accepted.split(' ')[0], g: d.names.accepted.split(' ')[0], u: url(speciesUrl(d)), p: photos, ...(s ? { snd: s } : {}), ...(snds.length ? { snds } : {}), ...(d.taxon?.order === 'Passeriformes' ? { pas: 1 } : {}), ...(d.tekst?.stemme ? { st: d.tekst.stemme } : {}), ...(d.tekst?.kendetegn ? { kt: d.tekst.kendetegn } : {}), ...(dkt && Object.keys(dkt).length ? { dk: dkt } : {}) };
     }).filter((x) => x.p.length);
     // Forvekslingspar (fra sammenligningssiderne) – vises efter svaret: »sådan kender du dem fra hinanden«
     const inQuiz = new Set(qdata.map((x) => x.k));
