@@ -2,19 +2,218 @@
  "key": "sarcogrammus-indicus",
  "name": "Sarcogrammus indicus",
  "region": "verden",
- "fetchedAt": "2026-11-29T03:39:07.973Z",
- "gbifAt": "2026-12-02T23:07:56.697Z",
+ "fetchedAt": "2026-12-07T09:28:45.334Z",
+ "gbifAt": "2026-12-07T09:28:45.334Z",
  "names": {
-  "da": null,
-  "en": null,
-  "accepted": "Sarcogrammus indicus"
+  "da": "Indisk Vibe",
+  "en": "Red-wattled Lapwing",
+  "accepted": "Vanellus indicus"
  },
- "wikidata": null,
- "wiki": null,
- "inat": null,
- "photos": null,
+ "wikidata": {
+  "id": "Q752398"
+ },
+ "wiki": {
+  "lang": "en",
+  "title": "Red-wattled lapwing",
+  "extract": "The red-wattled lapwing is an Asian lapwing or large plover, a wader in the family Charadriidae. Like other lapwings they are ground birds that are incapable of perching. Their characteristic loud alarm calls are indicators of human or animal movements and the sounds have been variously rendered as did he do it or pity to do it leading to the colloquial name of did-he-do-it bird. Usually seen in pairs or small groups not far from water, they sometimes form large aggregations in the non-breeding season (winter). They nest in a ground scrape laying three to four camouflaged eggs. Adults near the nest fly around, diving at potential predators while calling noisily. The cryptically patterned chicks hatch and immediately follow their parents to feed, hiding by lying low on the ground or in the grass when threatened.",
+  "url": "https://en.wikipedia.org/wiki/Red-wattled_lapwing"
+ },
+ "inat": {
+  "id": 4871,
+  "observations": 18855
+ },
+ "photos": {
+  "male": [
+   {
+    "id": 121296257,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/121296257/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/121296257/large.jpeg",
+    "attribution": "(c) saboor, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/74229003",
+    "place": "Dera Ismail Khan, Khyber Pakhtunkhwa, Pakistan",
+    "date": "2021-04-17"
+   },
+   {
+    "id": 591772744,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/591772744/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/591772744/large.jpg",
+    "attribution": "(c) Floyd E. Hayes, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/326716844",
+    "place": "Kandy, Sri Lanka",
+    "date": "2025-07-13"
+   },
+   {
+    "id": 182697161,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/182697161/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/182697161/large.jpg",
+    "attribution": "(c) Marcia Morris, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/108504612",
+    "place": "Qurm, Muscat, Oman",
+    "date": "2022-03-01"
+   }
+  ],
+  "female": [
+   {
+    "id": 183534880,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/183534880/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/183534880/large.jpg",
+    "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/108949132",
+    "place": "Lam Luk Ka District, Pathum Thani, Thailand",
+    "date": "2022-03-19"
+   },
+   {
+    "id": 160096297,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/160096297/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/160096297/large.jpg",
+    "attribution": "(c) Sumedha Milroy, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/96373936",
+    "place": "Negombo, Sri Lanka",
+    "date": "2021-07-23"
+   },
+   {
+    "id": 688490873,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/688490873/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/688490873/large.jpg",
+    "attribution": "(c) nissankaw, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/376549943",
+    "place": "Jogging Track, Dehiwala-Mount Lavinia, Western Province, LK",
+    "date": "2025-07-27"
+   }
+  ],
+  "juvenile": [
+   {
+    "id": 496453393,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/496453393/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/496453393/large.jpeg",
+    "attribution": "(c) Penhtah Mahakayi, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/276451344",
+    "place": "ตึกวิทยบริการ Tambon Khlong Nung, Amphoe Khlong Luang, Chang Wat Pathum Thani 12120, Thailand",
+    "date": "2025-04-29"
+   },
+   {
+    "id": 597165929,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/597165929/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/597165929/large.jpg",
+    "attribution": "(c) kishani_bst21051, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/329437634",
+    "place": "Dampe - Pitipana Rd, කොළඹ, Sri Lanka",
+    "date": "2025-11-25"
+   },
+   {
+    "id": 521752500,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/521752500/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/521752500/large.jpg",
+    "attribution": "(c) Baizul hafsyam Badli sham, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/observations/290053318",
+    "place": "Kampung Tanjung Buai, Ayer Tawar 2, Johore, MY",
+    "date": "2025-05-21"
+   }
+  ],
+  "curated": [
+   {
+    "id": 355435204,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/355435204/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/355435204/large.jpeg",
+    "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/355435204",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 528109299,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/528109299/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/528109299/large.jpg",
+    "attribution": "(c) Dhruva Punde, some rights reserved (CC BY-NC), uploaded by Dhruva Punde",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/528109299",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 628391336,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/628391336/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/628391336/large.jpg",
+    "attribution": "(c) Sarapai Praharnkhasuk, some rights reserved (CC BY-NC), uploaded by Sarapai Praharnkhasuk",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/628391336",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 177250210,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/177250210/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/177250210/large.jpg",
+    "attribution": "(c) amolmm, some rights reserved (CC BY-NC), uploaded by amolmm",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/177250210",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 355435157,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/355435157/medium.jpeg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/355435157/large.jpeg",
+    "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/355435157",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 51784709,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/51784709/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/51784709/large.jpg",
+    "attribution": "(c) Paul Fenwick, some rights reserved (CC BY-NC), uploaded by Paul Fenwick",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/51784709",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 574963141,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/574963141/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/574963141/large.jpg",
+    "attribution": "(c) shashikantfand, some rights reserved (CC BY-NC), uploaded by shashikantfand",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/574963141",
+    "place": null,
+    "date": null
+   },
+   {
+    "id": 8869166,
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/8869166/medium.jpg",
+    "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/8869166/large.jpg",
+    "attribution": "(c) Saurabh Agrawal, some rights reserved (CC BY-NC), uploaded by Saurabh Agrawal",
+    "license": "cc-by-nc",
+    "source": "https://www.inaturalist.org/photos/8869166",
+    "place": null,
+    "date": null
+   }
+  ],
+  "hero": {
+   "id": 355435204,
+   "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/355435204/medium.jpeg",
+   "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/355435204/large.jpeg",
+   "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain",
+   "license": "cc-by-nc",
+   "source": "https://www.inaturalist.org/photos/355435204",
+   "place": null,
+   "date": null
+  }
+ },
  "gbif": {
-  "key": 4849932,
+  "key": 5229131,
   "dkTotal": 0,
   "dkMonths": [
    0,
@@ -30,24 +229,116 @@
    0,
    0
   ],
-  "worldTotal": 1,
+  "worldTotal": 882552,
   "topCountries": [
    {
+    "code": "IN",
+    "count": 699703
+   },
+   {
+    "code": "TH",
+    "count": 57776
+   },
+   {
+    "code": "AE",
+    "count": 43939
+   },
+   {
+    "code": "LK",
+    "count": 36013
+   },
+   {
+    "code": "NP",
+    "count": 10204
+   },
+   {
+    "code": "MY",
+    "count": 6914
+   },
+   {
+    "code": "SG",
+    "count": 5425
+   },
+   {
+    "code": "OM",
+    "count": 4061
+   },
+   {
     "code": "PK",
-    "count": 1
+    "count": 3907
+   },
+   {
+    "code": "BD",
+    "count": 2678
+   },
+   {
+    "code": "KH",
+    "count": 2307
+   },
+   {
+    "code": "IR",
+    "count": 1818
    }
   ]
  },
- "sound": null,
+ "sound": {
+  "src": [
+   {
+    "u": "https://xeno-canto.org/992240/download",
+    "type": "audio/mpeg"
+   }
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "artist": "Feather V",
+  "page": "https://xeno-canto.org/992240",
+  "type": "call, song",
+  "q": "A",
+  "via": "xeno-canto",
+  "kinds": [
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/992240/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Feather V",
+    "page": "https://xeno-canto.org/992240",
+    "type": "call, song",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "sang"
+   },
+   {
+    "src": [
+     {
+      "u": "https://xeno-canto.org/1189224/download",
+      "type": "audio/mpeg"
+     }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "artist": "Rojin Maharjan",
+    "page": "https://xeno-canto.org/1189224",
+    "type": "call, flight call",
+    "q": "A",
+    "via": "xeno-canto",
+    "kind": "kald"
+   }
+  ]
+ },
  "soundVersion": 4,
+ "soundCheckedAt": "2026-12-07T09:28:45.334Z",
  "photoVersion": 4,
- "refetchedFor": null,
+ "refetchedFor": "2026-12-07",
  "warnings": [],
  "taxon": {
   "family": "Charadriidae",
   "familyKey": 2480210,
   "familyDa": "Brokfugle",
   "order": "Charadriiformes"
- },
- "soundCheckedAt": "2026-12-03T07:35:11.918Z"
+ }
 }

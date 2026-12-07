@@ -3,7 +3,7 @@
  "name": "Pyrocephalus rubinus",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:09:49.882Z",
- "gbifAt": "2026-11-30T04:09:49.882Z",
+ "gbifAt": "2026-12-07T09:28:49.073Z",
  "names": {
   "da": "Rubintyran",
   "en": "Scarlet Flycatcher",
@@ -229,27 +229,27 @@
    0,
    0
   ],
-  "worldTotal": 1008132,
+  "worldTotal": 1008461,
   "topCountries": [
    {
     "code": "US",
-    "count": 579541
+    "count": 579635
    },
    {
     "code": "MX",
-    "count": 175261
+    "count": 175399
    },
    {
     "code": "CO",
-    "count": 73457
+    "count": 73475
    },
    {
     "code": "PE",
-    "count": 42555
+    "count": 42561
    },
    {
     "code": "AR",
-    "count": 36132
+    "count": 36155
    },
    {
     "code": "BZ",
@@ -257,15 +257,15 @@
    },
    {
     "code": "EC",
-    "count": 23105
+    "count": 23145
    },
    {
     "code": "BR",
-    "count": 18992
+    "count": 18999
    },
    {
     "code": "UY",
-    "count": 8332
+    "count": 8334
    },
    {
     "code": "VE",
@@ -273,7 +273,7 @@
    },
    {
     "code": "BO",
-    "count": 4459
+    "count": 4460
    },
    {
     "code": "CL",

@@ -3,7 +3,7 @@
  "name": "Melanitta americana",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:11:16.478Z",
- "gbifAt": "2026-11-30T04:11:16.478Z",
+ "gbifAt": "2026-12-07T09:28:58.664Z",
  "names": {
   "da": "Amerikansk Sortand",
   "en": "Black Scoter",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2498250,
-  "dkTotal": 2908,
+  "dkTotal": 2912,
   "dkMonths": [
    513,
    470,
@@ -226,26 +226,26 @@
    32,
    243,
    621,
-   261,
+   265,
    143
   ],
-  "worldTotal": 509242,
+  "worldTotal": 509332,
   "topCountries": [
    {
     "code": "US",
-    "count": 386666
+    "count": 386733
    },
    {
     "code": "CA",
-    "count": 108684
+    "count": 108699
    },
    {
     "code": "JP",
-    "count": 6074
+    "count": 6075
    },
    {
     "code": "DK",
-    "count": 2908
+    "count": 2912
    },
    {
     "code": "SE",
@@ -253,7 +253,7 @@
    },
    {
     "code": "RU",
-    "count": 715
+    "count": 716
    },
    {
     "code": "GB",
