@@ -244,30 +244,30 @@
  "sound": {
   "src": [
    {
-    "u": "https://xeno-canto.org/1085631/download",
+    "u": "https://xeno-canto.org/1005084/download",
     "type": "audio/mpeg"
    }
   ],
-  "license": "CC BY-NC-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-  "artist": "Lars Edenius",
-  "page": "https://xeno-canto.org/1085631",
-  "type": "song",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "artist": "Ulf Elman",
+  "page": "https://xeno-canto.org/1005084",
+  "type": "call, song",
   "q": "A",
   "via": "xeno-canto",
   "kinds": [
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1085631/download",
+      "u": "https://xeno-canto.org/1005084/download",
       "type": "audio/mpeg"
      }
     ],
-    "license": "CC BY-NC-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Lars Edenius",
-    "page": "https://xeno-canto.org/1085631",
-    "type": "song",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Ulf Elman",
+    "page": "https://xeno-canto.org/1005084",
+    "type": "call, song",
     "q": "A",
     "via": "xeno-canto",
     "kind": "sang"
@@ -275,14 +275,14 @@
    {
     "src": [
      {
-      "u": "https://xeno-canto.org/1195245/download",
+      "u": "https://xeno-canto.org/1061243/download",
       "type": "audio/mpeg"
      }
     ],
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "artist": "Alistair Shuttleworth",
-    "page": "https://xeno-canto.org/1195245",
+    "artist": "Lars Edenius",
+    "page": "https://xeno-canto.org/1061243",
     "type": "call",
     "q": "A",
     "via": "xeno-canto",
@@ -299,5 +299,6 @@
   "familyKey": 5227,
   "familyDa": "Træløbere",
   "order": "Passeriformes"
- }
+ },
+ "soundCheckedAt": "2026-12-07T09:14:01.396Z"
 }
