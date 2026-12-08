@@ -3,7 +3,7 @@
  "name": "Oenanthe pleschanka",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:46:47.674Z",
- "gbifAt": "2026-12-01T11:46:47.674Z",
+ "gbifAt": "2026-12-08T23:09:24.432Z",
  "names": {
   "da": "Nonnestenpikker",
   "en": "Pied Wheatear",
@@ -204,22 +204,22 @@
  },
  "gbif": {
   "key": 5231233,
-  "dkTotal": 989,
+  "dkTotal": 991,
   "dkMonths": [
    78,
    55,
    6,
    0,
-   24,
+   25,
    1,
    0,
    265,
    78,
    131,
    240,
-   110
+   111
   ],
-  "worldTotal": 41878,
+  "worldTotal": 41897,
   "topCountries": [
    {
     "code": "AE",
@@ -239,7 +239,7 @@
    },
    {
     "code": "KZ",
-    "count": 2206
+    "count": 2209
    },
    {
     "code": "KW",
@@ -247,11 +247,11 @@
    },
    {
     "code": "RU",
-    "count": 2139
+    "count": 2143
    },
    {
     "code": "NL",
-    "count": 1978
+    "count": 1979
    },
    {
     "code": "MN",

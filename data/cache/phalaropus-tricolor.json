@@ -3,7 +3,7 @@
  "name": "Phalaropus tricolor",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:46:51.536Z",
- "gbifAt": "2026-12-01T10:46:51.536Z",
+ "gbifAt": "2026-12-08T23:08:15.437Z",
  "names": {
   "da": "Amerikansk svømmesneppe",
   "en": "Wilson's Phalarope",
@@ -229,23 +229,23 @@
    48,
    0
   ],
-  "worldTotal": 438225,
+  "worldTotal": 438257,
   "topCountries": [
    {
     "code": "US",
-    "count": 340199
+    "count": 340221
    },
    {
     "code": "CA",
-    "count": 63444
+    "count": 63447
    },
    {
     "code": "AR",
-    "count": 7098
+    "count": 7099
    },
    {
     "code": "MX",
-    "count": 6201
+    "count": 6202
    },
    {
     "code": "PE",
@@ -253,7 +253,7 @@
    },
    {
     "code": "CL",
-    "count": 3112
+    "count": 3113
    },
    {
     "code": "EC",
@@ -261,7 +261,7 @@
    },
    {
     "code": "NL",
-    "count": 1624
+    "count": 1622
    },
    {
     "code": "GB",
@@ -273,11 +273,11 @@
    },
    {
     "code": "BO",
-    "count": 806
+    "count": 808
    },
    {
     "code": "PY",
-    "count": 565
+    "count": 566
    }
   ]
  },

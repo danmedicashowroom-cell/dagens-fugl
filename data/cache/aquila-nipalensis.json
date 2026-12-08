@@ -3,7 +3,7 @@
  "name": "Aquila nipalensis",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:42:09.653Z",
- "gbifAt": "2026-12-01T11:42:09.653Z",
+ "gbifAt": "2026-12-08T23:08:50.700Z",
  "names": {
   "da": "Steppeørn",
   "en": "Steppe eagle",
@@ -219,19 +219,19 @@
    29,
    1
   ],
-  "worldTotal": 91422,
+  "worldTotal": 91433,
   "topCountries": [
    {
     "code": "IN",
-    "count": 24068
+    "count": 24069
    },
    {
     "code": "IL",
-    "count": 9758
+    "count": 9759
    },
    {
     "code": "RU",
-    "count": 6174
+    "count": 6177
    },
    {
     "code": "NP",
@@ -251,11 +251,11 @@
    },
    {
     "code": "KE",
-    "count": 3476
+    "count": 3480
    },
    {
     "code": "MN",
-    "count": 3068
+    "count": 3070
    },
    {
     "code": "OM",
@@ -267,7 +267,7 @@
    },
    {
     "code": "IR",
-    "count": 1963
+    "count": 1964
    }
   ]
  },

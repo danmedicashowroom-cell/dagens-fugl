@@ -3,7 +3,7 @@
  "name": "Cisticola juncidis",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:43:18.277Z",
- "gbifAt": "2026-12-01T11:43:18.277Z",
+ "gbifAt": "2026-12-08T23:08:58.305Z",
  "names": {
   "da": "Cistussanger",
   "en": null,
@@ -179,35 +179,35 @@
    0,
    0
   ],
-  "worldTotal": 1171582,
+  "worldTotal": 1171798,
   "topCountries": [
    {
     "code": "ES",
-    "count": 330043
+    "count": 330109
    },
    {
     "code": "PT",
-    "count": 201298
+    "count": 201312
    },
    {
     "code": "FR",
-    "count": 156219
+    "count": 156238
    },
    {
     "code": "ZA",
-    "count": 119654
+    "count": 119657
    },
    {
     "code": "IN",
-    "count": 100550
+    "count": 100555
    },
    {
     "code": "TW",
-    "count": 48630
+    "count": 48633
    },
    {
     "code": "IT",
-    "count": 26027
+    "count": 26032
    },
    {
     "code": "JP",
@@ -215,19 +215,19 @@
    },
    {
     "code": "NL",
-    "count": 14108
+    "count": 14115
    },
    {
     "code": "TH",
-    "count": 13974
+    "count": 13976
    },
    {
     "code": "IL",
-    "count": 13158
+    "count": 13159
    },
    {
     "code": "GR",
-    "count": 9180
+    "count": 9183
    }
   ]
  },

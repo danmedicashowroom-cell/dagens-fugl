@@ -3,7 +3,7 @@
  "name": "Phylloscopus ibericus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:40.556Z",
- "gbifAt": "2026-12-01T11:44:40.556Z",
+ "gbifAt": "2026-12-08T23:09:08.564Z",
  "names": {
   "da": "Iberisk Gransanger",
   "en": "Iberian Chiffchaff",
@@ -174,13 +174,13 @@
  },
  "gbif": {
   "key": 7341585,
-  "dkTotal": 328,
+  "dkTotal": 329,
   "dkMonths": [
    0,
    0,
    0,
    65,
-   194,
+   195,
    57,
    10,
    1,
@@ -189,11 +189,11 @@
    0,
    0
   ],
-  "worldTotal": 105335,
+  "worldTotal": 105337,
   "topCountries": [
    {
     "code": "ES",
-    "count": 66357
+    "count": 66358
    },
    {
     "code": "PT",
@@ -225,7 +225,7 @@
    },
    {
     "code": "DK",
-    "count": 328
+    "count": 329
    },
    {
     "code": "GI",

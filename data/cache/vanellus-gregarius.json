@@ -3,7 +3,7 @@
  "name": "Vanellus gregarius",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:45:59.234Z",
- "gbifAt": "2026-12-01T10:45:59.234Z",
+ "gbifAt": "2026-12-08T23:08:09.654Z",
  "names": {
   "da": "Steppevibe",
   "en": "Sociable Lapwing",
@@ -118,11 +118,11 @@
    0,
    0
   ],
-  "worldTotal": 10585,
+  "worldTotal": 10598,
   "topCountries": [
    {
     "code": "NL",
-    "count": 3037
+    "count": 3038
    },
    {
     "code": "SE",
@@ -130,11 +130,11 @@
    },
    {
     "code": "AE",
-    "count": 1043
+    "count": 1045
    },
    {
     "code": "ES",
-    "count": 845
+    "count": 846
    },
    {
     "code": "IL",
@@ -142,7 +142,7 @@
    },
    {
     "code": "FR",
-    "count": 525
+    "count": 526
    },
    {
     "code": "GB",
@@ -150,15 +150,15 @@
    },
    {
     "code": "KZ",
-    "count": 367
+    "count": 368
+   },
+   {
+    "code": "OM",
+    "count": 334
    },
    {
     "code": "BE",
     "count": 332
-   },
-   {
-    "code": "OM",
-    "count": 330
    },
    {
     "code": "DE",
@@ -166,7 +166,7 @@
    },
    {
     "code": "PT",
-    "count": 197
+    "count": 198
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Gavia pacifica",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:44:34.374Z",
- "gbifAt": "2026-12-01T10:44:34.374Z",
+ "gbifAt": "2026-12-08T23:07:56.023Z",
  "names": {
   "da": "Stillehavslom",
   "en": "Pacific Diver",
@@ -199,15 +199,15 @@
    8,
    241
   ],
-  "worldTotal": 299272,
+  "worldTotal": 299313,
   "topCountries": [
    {
     "code": "US",
-    "count": 228485
+    "count": 228520
    },
    {
     "code": "CA",
-    "count": 61419
+    "count": 61422
    },
    {
     "code": "MX",
@@ -235,11 +235,11 @@
    },
    {
     "code": "NO",
-    "count": 467
+    "count": 468
    },
    {
     "code": "RU",
-    "count": 351
+    "count": 352
    },
    {
     "code": "SE",

@@ -3,7 +3,7 @@
  "name": "Larus delawarensis",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:49:20.384Z",
- "gbifAt": "2026-12-01T10:49:20.384Z",
+ "gbifAt": "2026-12-08T23:08:32.964Z",
  "names": {
   "da": "Ringnæbbet Måge",
   "en": "Ring-billed Gull",
@@ -209,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 10440789,
+  "worldTotal": 10441401,
   "topCountries": [
    {
     "code": "US",
-    "count": 7686089
+    "count": 7686476
    },
    {
     "code": "CA",
-    "count": 2696206
+    "count": 2696422
    },
    {
     "code": "MX",
-    "count": 30653
+    "count": 30659
    },
    {
     "code": "BM",
@@ -237,7 +237,7 @@
    },
    {
     "code": "ES",
-    "count": 2456
+    "count": 2459
    },
    {
     "code": "BS",
@@ -245,7 +245,7 @@
    },
    {
     "code": "NL",
-    "count": 2008
+    "count": 2007
    },
    {
     "code": "PT",
@@ -253,7 +253,7 @@
    },
    {
     "code": "NO",
-    "count": 1469
+    "count": 1472
    },
    {
     "code": "IE",

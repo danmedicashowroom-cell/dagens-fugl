@@ -3,7 +3,7 @@
  "name": "Calidris bairdii",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:47:34.348Z",
- "gbifAt": "2026-12-01T10:47:34.348Z",
+ "gbifAt": "2026-12-08T23:08:19.419Z",
  "names": {
   "da": "Bairdsryle",
   "en": "Baird's Sandpiper",
@@ -128,23 +128,23 @@
    0,
    0
   ],
-  "worldTotal": 327545,
+  "worldTotal": 327575,
   "topCountries": [
    {
     "code": "US",
-    "count": 222410
+    "count": 222422
    },
    {
     "code": "CA",
-    "count": 51642
+    "count": 51643
    },
    {
     "code": "CL",
-    "count": 19301
+    "count": 19302
    },
    {
     "code": "AR",
-    "count": 16098
+    "count": 16101
    },
    {
     "code": "PE",
@@ -152,11 +152,11 @@
    },
    {
     "code": "MX",
-    "count": 3248
+    "count": 3250
    },
    {
     "code": "EC",
-    "count": 1753
+    "count": 1756
    },
    {
     "code": "NL",
@@ -164,7 +164,7 @@
    },
    {
     "code": "BO",
-    "count": 1319
+    "count": 1323
    },
    {
     "code": "GB",

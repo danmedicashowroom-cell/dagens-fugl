@@ -3,7 +3,7 @@
  "name": "Ficedula albicilla",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:46:32.125Z",
- "gbifAt": "2026-12-01T11:46:32.125Z",
+ "gbifAt": "2026-12-08T23:09:22.983Z",
  "names": {
   "da": "Tajgafluesnapper",
   "en": "Taiga Flycatcher",
@@ -179,19 +179,19 @@
    34,
    0
   ],
-  "worldTotal": 142664,
+  "worldTotal": 142713,
   "topCountries": [
    {
     "code": "IN",
-    "count": 54174
+    "count": 54182
    },
    {
     "code": "TH",
-    "count": 43534
+    "count": 43552
    },
    {
     "code": "CN",
-    "count": 11371
+    "count": 11385
    },
    {
     "code": "NP",
@@ -207,7 +207,7 @@
    },
    {
     "code": "HK",
-    "count": 2374
+    "count": 2376
    },
    {
     "code": "MN",
@@ -215,7 +215,7 @@
    },
    {
     "code": "VN",
-    "count": 2115
+    "count": 2117
    },
    {
     "code": "LA",
@@ -227,7 +227,7 @@
    },
    {
     "code": "RU",
-    "count": 1668
+    "count": 1671
    }
   ]
  },

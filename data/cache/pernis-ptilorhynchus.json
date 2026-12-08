@@ -3,7 +3,7 @@
  "name": "Pernis ptilorhynchus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:42:03.522Z",
- "gbifAt": "2026-12-01T11:42:03.522Z",
+ "gbifAt": "2026-12-08T23:08:49.944Z",
  "names": {
   "da": "Indisk hvepsevåge",
   "en": "Crested Honey Buzzard",
@@ -199,39 +199,39 @@
    0,
    0
   ],
-  "worldTotal": 205381,
+  "worldTotal": 205476,
   "topCountries": [
    {
     "code": "IN",
-    "count": 107720
+    "count": 107739
    },
    {
     "code": "TW",
-    "count": 25016
+    "count": 25022
    },
    {
     "code": "TH",
-    "count": 14472
+    "count": 14476
    },
    {
     "code": "SG",
-    "count": 12519
+    "count": 12534
    },
    {
     "code": "CN",
-    "count": 7211
+    "count": 7219
    },
    {
     "code": "MY",
-    "count": 6789
+    "count": 6797
    },
    {
     "code": "LK",
-    "count": 5796
+    "count": 5802
    },
    {
     "code": "NP",
-    "count": 3544
+    "count": 3545
    },
    {
     "code": "AE",
@@ -239,15 +239,15 @@
    },
    {
     "code": "ID",
-    "count": 2581
+    "count": 2588
    },
    {
     "code": "PH",
-    "count": 1732
+    "count": 1734
    },
    {
     "code": "IL",
-    "count": 1588
+    "count": 1589
    }
   ]
  },
