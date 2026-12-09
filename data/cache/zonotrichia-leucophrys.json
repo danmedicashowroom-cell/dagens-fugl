@@ -3,7 +3,7 @@
  "name": "Zonotrichia leucophrys",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:40:24.788Z",
- "gbifAt": "2026-12-02T17:40:24.788Z",
+ "gbifAt": "2026-12-09T23:08:03.016Z",
  "names": {
   "da": "Hvidkronet Spurv",
   "en": null,
@@ -229,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 6286044,
+  "worldTotal": 6286445,
   "topCountries": [
    {
     "code": "US",
-    "count": 5411890
+    "count": 5412255
    },
    {
     "code": "CA",
-    "count": 846837
+    "count": 846874
    },
    {
     "code": "MX",
-    "count": 25818
+    "count": 25824
    },
    {
     "code": "GB",
@@ -257,7 +257,7 @@
    },
    {
     "code": "CU",
-    "count": 79
+    "count": 80
    },
    {
     "code": "AR",

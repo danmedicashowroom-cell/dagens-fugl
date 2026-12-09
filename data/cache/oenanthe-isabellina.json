@@ -3,7 +3,7 @@
  "name": "Oenanthe isabellina",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:25:16.618Z",
- "gbifAt": "2026-12-02T17:25:16.618Z",
+ "gbifAt": "2026-12-09T23:07:54.580Z",
  "names": {
   "da": "Isabellastenpikker",
   "en": "Isabelline Wheatear",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 5231245,
-  "dkTotal": 380,
+  "dkTotal": 509,
   "dkMonths": [
    0,
    0,
@@ -225,11 +225,11 @@
    0,
    0,
    8,
-   304,
+   433,
    67,
    0
   ],
-  "worldTotal": 117898,
+  "worldTotal": 118044,
   "topCountries": [
    {
     "code": "IL",
@@ -245,27 +245,27 @@
    },
    {
     "code": "IN",
-    "count": 9015
+    "count": 9017
    },
    {
     "code": "KE",
-    "count": 5862
+    "count": 5863
    },
    {
     "code": "MN",
-    "count": 4601
+    "count": 4602
    },
    {
     "code": "KW",
     "count": 3444
    },
    {
-    "code": "OM",
-    "count": 3349
+    "code": "RU",
+    "count": 3350
    },
    {
-    "code": "RU",
-    "count": 3346
+    "code": "OM",
+    "count": 3349
    },
    {
     "code": "IR",

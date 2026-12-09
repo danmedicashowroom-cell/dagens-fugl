@@ -3,7 +3,7 @@
  "name": "Emberiza rustica",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:44:47.150Z",
- "gbifAt": "2026-12-02T17:44:47.150Z",
+ "gbifAt": "2026-12-09T23:08:15.768Z",
  "names": {
   "da": "Pileværling",
   "en": "Rustic Bunting",
@@ -209,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 119800,
+  "worldTotal": 119887,
   "topCountries": [
    {
     "code": "FI",
-    "count": 41717
+    "count": 41720
    },
    {
     "code": "SE",
@@ -221,43 +221,43 @@
    },
    {
     "code": "KR",
-    "count": 10266
+    "count": 10267
    },
    {
     "code": "JP",
-    "count": 9543
+    "count": 9545
    },
    {
     "code": "CN",
-    "count": 7104
+    "count": 7153
    },
    {
     "code": "RU",
-    "count": 3573
+    "count": 3574
    },
    {
     "code": "NL",
-    "count": 1979
+    "count": 1983
    },
    {
     "code": "TW",
-    "count": 1704
+    "count": 1706
    },
    {
     "code": "US",
-    "count": 1664
+    "count": 1670
    },
    {
     "code": "GB",
-    "count": 963
+    "count": 964
    },
    {
     "code": "NO",
-    "count": 789
+    "count": 801
    },
    {
     "code": "HK",
-    "count": 387
+    "count": 392
    }
   ]
  },

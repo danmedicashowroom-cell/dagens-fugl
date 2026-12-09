@@ -3,7 +3,7 @@
  "name": "Prunella montanella",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:29:07.449Z",
- "gbifAt": "2026-12-02T17:29:07.449Z",
+ "gbifAt": "2026-12-09T23:07:56.128Z",
  "names": {
   "da": "Sibirisk Jernspurv",
   "en": "Siberian Accentor",
@@ -153,7 +153,7 @@
  },
  "gbif": {
   "key": 5231759,
-  "dkTotal": 628,
+  "dkTotal": 629,
   "dkMonths": [
    133,
    13,
@@ -165,14 +165,14 @@
    0,
    0,
    97,
-   251,
+   252,
    132
   ],
-  "worldTotal": 9965,
+  "worldTotal": 9967,
   "topCountries": [
    {
     "code": "CN",
-    "count": 2859
+    "count": 2858
    },
    {
     "code": "SE",
@@ -188,11 +188,11 @@
    },
    {
     "code": "DK",
-    "count": 628
+    "count": 629
    },
    {
     "code": "RU",
-    "count": 609
+    "count": 610
    },
    {
     "code": "MN",
@@ -208,7 +208,7 @@
    },
    {
     "code": "NO",
-    "count": 182
+    "count": 183
    },
    {
     "code": "FI",

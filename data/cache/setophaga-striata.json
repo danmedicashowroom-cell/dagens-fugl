@@ -3,7 +3,7 @@
  "name": "Setophaga striata",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:41:39.757Z",
- "gbifAt": "2026-12-02T17:41:39.757Z",
+ "gbifAt": "2026-12-09T23:08:03.572Z",
  "names": {
   "da": "Stribet Sanger",
   "en": "Blackpoll Warbler",
@@ -199,19 +199,19 @@
    0,
    0
   ],
-  "worldTotal": 994111,
+  "worldTotal": 994155,
   "topCountries": [
    {
     "code": "US",
-    "count": 786621
+    "count": 786633
    },
    {
     "code": "CA",
-    "count": 174916
+    "count": 174923
    },
    {
     "code": "CO",
-    "count": 13203
+    "count": 13213
    },
    {
     "code": "BM",
@@ -247,7 +247,7 @@
    },
    {
     "code": "CW",
-    "count": 569
+    "count": 570
    }
   ]
  },

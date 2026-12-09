@@ -3,7 +3,7 @@
  "name": "Rallus aquaticus",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:43:33.949Z",
- "gbifAt": "2026-12-02T17:43:33.949Z",
+ "gbifAt": "2026-12-09T23:08:06.552Z",
  "names": {
   "da": "Vandrikse",
   "en": "Brown-cheeked rail",
@@ -194,22 +194,22 @@
  },
  "gbif": {
   "key": 2474831,
-  "dkTotal": 119853,
+  "dkTotal": 119938,
   "dkMonths": [
-   6923,
+   6922,
    5740,
-   11272,
-   19598,
-   17402,
-   8749,
-   7353,
+   11273,
+   19601,
+   17405,
+   8750,
+   7354,
    10770,
    10246,
-   9745,
-   6721,
+   9748,
+   6794,
    5264
   ],
-  "worldTotal": 1114162,
+  "worldTotal": 1114704,
   "topCountries": [
    {
     "code": "SE",
@@ -217,23 +217,23 @@
    },
    {
     "code": "NL",
-    "count": 153132
+    "count": 153408
    },
    {
     "code": "GB",
-    "count": 129456
+    "count": 129470
    },
    {
     "code": "DK",
-    "count": 119853
+    "count": 119938
    },
    {
     "code": "FR",
-    "count": 105351
+    "count": 105353
    },
    {
     "code": "ES",
-    "count": 88074
+    "count": 88086
    },
    {
     "code": "BE",
@@ -241,23 +241,23 @@
    },
    {
     "code": "CH",
-    "count": 36844
+    "count": 36849
    },
    {
     "code": "DE",
-    "count": 34749
+    "count": 34756
    },
    {
     "code": "NO",
-    "count": 33602
+    "count": 33721
    },
    {
     "code": "IT",
-    "count": 19633
+    "count": 19640
    },
    {
     "code": "PT",
-    "count": 13965
+    "count": 13967
    }
   ]
  },

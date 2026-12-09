@@ -3,7 +3,7 @@
  "name": "Sitta neumayer",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:47:08.765Z",
- "gbifAt": "2026-12-02T17:47:08.765Z",
+ "gbifAt": "2026-12-09T23:08:30.736Z",
  "names": {
   "da": "Klippespætmejse",
   "en": "Western Rock Nuthatch",
@@ -168,19 +168,19 @@
    0,
    0
   ],
-  "worldTotal": 29975,
+  "worldTotal": 29990,
   "topCountries": [
    {
     "code": "TR",
-    "count": 12120
+    "count": 12128
    },
    {
     "code": "GR",
-    "count": 8699
+    "count": 8702
    },
    {
     "code": "IR",
-    "count": 1735
+    "count": 1736
    },
    {
     "code": "AM",
@@ -211,12 +211,12 @@
     "count": 465
    },
    {
-    "code": "ME",
+    "code": "AL",
     "count": 272
    },
    {
-    "code": "AL",
-    "count": 271
+    "code": "ME",
+    "count": 272
    }
   ]
  },
