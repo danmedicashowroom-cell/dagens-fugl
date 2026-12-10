@@ -3,7 +3,7 @@
  "name": "Anser albifrons",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:44.774Z",
- "gbifAt": "2026-12-03T21:28:16.499Z",
+ "gbifAt": "2026-12-10T23:07:59.001Z",
  "names": {
   "da": "Blisgås",
   "en": "Greater white-fronted goose",
@@ -204,26 +204,26 @@
  },
  "gbif": {
   "key": 2498017,
-  "dkTotal": 122579,
+  "dkTotal": 122693,
   "dkMonths": [
    20633,
-   24602,
+   24604,
    30875,
-   5507,
+   5509,
    1647,
    324,
    287,
    221,
    1919,
-   17549,
-   9118,
-   9889
+   17550,
+   9223,
+   9893
   ],
-  "worldTotal": 1696049,
+  "worldTotal": 1696823,
   "topCountries": [
    {
     "code": "US",
-    "count": 706111
+    "count": 706158
    },
    {
     "code": "SE",
@@ -231,15 +231,15 @@
    },
    {
     "code": "NL",
-    "count": 244298
+    "count": 244604
    },
    {
     "code": "DK",
-    "count": 122579
+    "count": 122693
    },
    {
     "code": "CA",
-    "count": 65892
+    "count": 65907
    },
    {
     "code": "BE",
@@ -247,19 +247,19 @@
    },
    {
     "code": "DE",
-    "count": 51640
+    "count": 51665
    },
    {
     "code": "RU",
-    "count": 28756
+    "count": 28774
    },
    {
     "code": "GB",
-    "count": 25920
+    "count": 25933
    },
    {
     "code": "NO",
-    "count": 22447
+    "count": 22603
    },
    {
     "code": "EE",
@@ -267,7 +267,7 @@
    },
    {
     "code": "PL",
-    "count": 15378
+    "count": 15384
    }
   ]
  },

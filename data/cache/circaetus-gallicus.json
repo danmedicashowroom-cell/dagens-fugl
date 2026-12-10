@@ -3,7 +3,7 @@
  "name": "Circaetus gallicus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:02.539Z",
- "gbifAt": "2026-12-03T21:29:01.751Z",
+ "gbifAt": "2026-12-10T23:08:46.178Z",
  "names": {
   "da": "Slangeørn",
   "en": "Short-toed Snake Eagle",
@@ -184,13 +184,13 @@
  },
  "gbif": {
   "key": 2480666,
-  "dkTotal": 1544,
+  "dkTotal": 1545,
   "dkMonths": [
    0,
    0,
    0,
    26,
-   271,
+   272,
    153,
    408,
    495,
@@ -199,39 +199,39 @@
    0,
    0
   ],
-  "worldTotal": 488305,
+  "worldTotal": 488330,
   "topCountries": [
    {
     "code": "FR",
-    "count": 153683
+    "count": 153685
    },
    {
     "code": "ES",
-    "count": 124919
+    "count": 124924
    },
    {
     "code": "IL",
-    "count": 55327
+    "count": 55328
    },
    {
     "code": "PT",
-    "count": 29425
+    "count": 29427
    },
    {
     "code": "IN",
-    "count": 24876
+    "count": 24882
    },
    {
     "code": "NL",
-    "count": 16068
+    "count": 16066
    },
    {
     "code": "GE",
-    "count": 14816
+    "count": 14818
    },
    {
     "code": "TR",
-    "count": 12325
+    "count": 12326
    },
    {
     "code": "GR",

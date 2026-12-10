@@ -3,7 +3,7 @@
  "name": "Spatula querquedula",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:07.748Z",
- "gbifAt": "2026-12-03T21:28:27.186Z",
+ "gbifAt": "2026-12-10T23:08:09.122Z",
  "names": {
   "da": "Atlingand",
   "en": "Garganey",
@@ -214,26 +214,26 @@
  },
  "gbif": {
   "key": 9274012,
-  "dkTotal": 51814,
+  "dkTotal": 51817,
   "dkMonths": [
    13,
    3,
    2737,
-   17395,
+   17396,
    19294,
-   6895,
+   6896,
    1901,
-   2529,
+   2530,
    942,
    44,
    2,
    2
   ],
-  "worldTotal": 761747,
+  "worldTotal": 762175,
   "topCountries": [
    {
     "code": "NL",
-    "count": 146514
+    "count": 146513
    },
    {
     "code": "SE",
@@ -241,15 +241,15 @@
    },
    {
     "code": "IN",
-    "count": 61227
+    "count": 61229
    },
    {
     "code": "DK",
-    "count": 51814
+    "count": 51817
    },
    {
     "code": "FR",
-    "count": 48690
+    "count": 48687
    },
    {
     "code": "BE",
@@ -257,27 +257,27 @@
    },
    {
     "code": "GB",
-    "count": 35792
+    "count": 35794
    },
    {
     "code": "DE",
-    "count": 25338
+    "count": 25339
    },
    {
     "code": "RU",
-    "count": 17865
+    "count": 17876
    },
    {
     "code": "ES",
-    "count": 17207
+    "count": 17208
    },
    {
     "code": "NO",
-    "count": 16137
+    "count": 16507
    },
    {
     "code": "TW",
-    "count": 14918
+    "count": 14919
    }
   ]
  },

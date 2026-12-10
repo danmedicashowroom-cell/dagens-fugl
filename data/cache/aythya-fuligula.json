@@ -3,7 +3,7 @@
  "name": "Aythya fuligula",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:29.798Z",
- "gbifAt": "2026-12-03T21:28:29.799Z",
+ "gbifAt": "2026-12-10T23:08:11.601Z",
  "names": {
   "da": "Troldand",
   "en": "Tufted Duck",
@@ -204,70 +204,70 @@
  },
  "gbif": {
   "key": 2498261,
-  "dkTotal": 414400,
+  "dkTotal": 414785,
   "dkMonths": [
-   46640,
-   42962,
-   61924,
-   62541,
-   37388,
-   23114,
+   46644,
+   42963,
+   61927,
+   62551,
+   37391,
+   23117,
    22358,
-   19704,
+   19708,
    19148,
-   25487,
-   25756,
-   27307
+   25491,
+   26099,
+   27316
   ],
-  "worldTotal": 4145625,
+  "worldTotal": 4149673,
   "topCountries": [
    {
     "code": "NL",
-    "count": 875341
+    "count": 876370
    },
    {
     "code": "SE",
-    "count": 800676
+    "count": 800677
    },
    {
     "code": "GB",
-    "count": 652017
+    "count": 652110
    },
    {
     "code": "DK",
-    "count": 414400
+    "count": 414785
    },
    {
     "code": "NO",
-    "count": 272868
+    "count": 275005
    },
    {
     "code": "BE",
-    "count": 217180
+    "count": 217184
    },
    {
     "code": "DE",
-    "count": 201199
+    "count": 201250
    },
    {
     "code": "FR",
-    "count": 154597
+    "count": 154632
    },
    {
     "code": "FI",
-    "count": 60373
+    "count": 60388
    },
    {
     "code": "JP",
-    "count": 46986
+    "count": 47005
    },
    {
     "code": "RU",
-    "count": 41103
+    "count": 41232
    },
    {
     "code": "CH",
-    "count": 36202
+    "count": 36232
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Alopochen aegyptiaca",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:28.042Z",
- "gbifAt": "2026-12-03T21:28:21.024Z",
+ "gbifAt": "2026-12-10T23:08:03.012Z",
  "names": {
   "da": "Nilgås",
   "en": "Egyptian Goose",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2498252,
-  "dkTotal": 19126,
+  "dkTotal": 19131,
   "dkMonths": [
    832,
    988,
    1928,
    3566,
    4188,
-   2312,
+   2313,
    1910,
    1356,
    707,
    443,
-   418,
+   422,
    473
   ],
-  "worldTotal": 2337488,
+  "worldTotal": 2338562,
   "topCountries": [
    {
     "code": "NL",
-    "count": 565641
+    "count": 566074
    },
    {
     "code": "ZA",
-    "count": 482243
+    "count": 482308
    },
    {
     "code": "BE",
-    "count": 384254
+    "count": 384525
    },
    {
     "code": "DE",
-    "count": 215190
+    "count": 215277
    },
    {
     "code": "GB",
-    "count": 205157
+    "count": 205217
    },
    {
     "code": "US",
-    "count": 176129
+    "count": 176202
    },
    {
     "code": "ES",
-    "count": 45959
+    "count": 45970
    },
    {
     "code": "KE",
-    "count": 40611
+    "count": 40615
    },
    {
     "code": "FR",
-    "count": 28565
+    "count": 28571
    },
    {
     "code": "PT",
-    "count": 19211
+    "count": 19218
    },
    {
     "code": "DK",
-    "count": 19126
+    "count": 19131
    },
    {
     "code": "AE",
-    "count": 14915
+    "count": 14917
    }
   ]
  },

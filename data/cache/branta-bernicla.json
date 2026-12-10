@@ -3,7 +3,7 @@
  "name": "Branta bernicla",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:09.451Z",
- "gbifAt": "2026-12-03T21:28:19.189Z",
+ "gbifAt": "2026-12-10T23:08:00.895Z",
  "names": {
   "da": "Knortegås",
   "en": "Ensis (bird)",
@@ -214,34 +214,34 @@
  },
  "gbif": {
   "key": 5232446,
-  "dkTotal": 129109,
+  "dkTotal": 129205,
   "dkMonths": [
    8971,
-   7249,
+   7247,
    11605,
-   15558,
+   15565,
    16390,
    2934,
    1030,
    907,
    15638,
-   31129,
-   12321,
-   5358
+   31130,
+   12408,
+   5359
   ],
-  "worldTotal": 1440133,
+  "worldTotal": 1441859,
   "topCountries": [
    {
     "code": "US",
-    "count": 685406
+    "count": 685517
    },
    {
     "code": "NL",
-    "count": 195740
+    "count": 195862
    },
    {
     "code": "DK",
-    "count": 129109
+    "count": 129205
    },
    {
     "code": "SE",
@@ -249,27 +249,27 @@
    },
    {
     "code": "GB",
-    "count": 114009
+    "count": 114033
    },
    {
     "code": "CA",
-    "count": 66508
+    "count": 66532
    },
    {
     "code": "FR",
-    "count": 40830
-   },
-   {
-    "code": "IE",
-    "count": 13943
+    "count": 40838
    },
    {
     "code": "NO",
-    "count": 13461
+    "count": 14750
+   },
+   {
+    "code": "IE",
+    "count": 13958
    },
    {
     "code": "DE",
-    "count": 10639
+    "count": 10645
    },
    {
     "code": "BE",

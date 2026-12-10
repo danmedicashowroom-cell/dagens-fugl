@@ -3,7 +3,7 @@
  "name": "Crex crex",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:59.863Z",
- "gbifAt": "2026-12-03T21:29:17.108Z",
+ "gbifAt": "2026-12-10T23:09:00.112Z",
  "names": {
   "da": "Engsnarre",
   "en": "Corn Crake",
@@ -183,13 +183,13 @@
  },
  "gbif": {
   "key": 4408498,
-  "dkTotal": 10488,
+  "dkTotal": 10489,
   "dkMonths": [
    4,
    0,
    0,
    7,
-   2162,
+   2163,
    5702,
    2296,
    189,
@@ -198,11 +198,11 @@
    2,
    0
   ],
-  "worldTotal": 295246,
+  "worldTotal": 295296,
   "topCountries": [
    {
     "code": "GB",
-    "count": 93284
+    "count": 93285
    },
    {
     "code": "SE",
@@ -214,19 +214,19 @@
    },
    {
     "code": "FI",
-    "count": 11528
+    "count": 11530
    },
    {
     "code": "NO",
-    "count": 11373
+    "count": 11411
    },
    {
     "code": "RU",
-    "count": 11002
+    "count": 11007
    },
    {
     "code": "DK",
-    "count": 10488
+    "count": 10489
    },
    {
     "code": "NL",
@@ -234,7 +234,7 @@
    },
    {
     "code": "PL",
-    "count": 6682
+    "count": 6681
    },
    {
     "code": "FR",
@@ -246,7 +246,7 @@
    },
    {
     "code": "UA",
-    "count": 3753
+    "count": 3756
    }
   ]
  },

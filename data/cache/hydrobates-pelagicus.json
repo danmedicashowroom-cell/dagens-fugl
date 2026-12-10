@@ -3,7 +3,7 @@
  "name": "Hydrobates pelagicus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:13.177Z",
- "gbifAt": "2026-12-03T21:28:49.315Z",
+ "gbifAt": "2026-12-10T23:08:33.865Z",
  "names": {
   "da": "Lille stormsvale",
   "en": "European Storm Petrel",
@@ -145,15 +145,15 @@
    40,
    138,
    88,
-   153,
+   152,
    42,
    12
   ],
-  "worldTotal": 112494,
+  "worldTotal": 112635,
   "topCountries": [
    {
     "code": "ES",
-    "count": 39907
+    "count": 39911
    },
    {
     "code": "GB",
@@ -165,15 +165,15 @@
    },
    {
     "code": "FR",
-    "count": 6569
+    "count": 6571
    },
    {
     "code": "PT",
-    "count": 6238
+    "count": 6239
    },
    {
     "code": "NO",
-    "count": 5642
+    "count": 5775
    },
    {
     "code": "FO",

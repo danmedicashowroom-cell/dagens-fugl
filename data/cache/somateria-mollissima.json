@@ -3,7 +3,7 @@
  "name": "Somateria mollissima",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:46.123Z",
- "gbifAt": "2026-12-03T21:28:31.680Z",
+ "gbifAt": "2026-12-10T23:08:13.242Z",
  "names": {
   "da": "Ederfugl",
   "en": "Common Eider",
@@ -214,66 +214,66 @@
  },
  "gbif": {
   "key": 2498352,
-  "dkTotal": 352771,
+  "dkTotal": 353117,
   "dkMonths": [
-   40263,
-   34188,
-   37131,
-   32995,
-   31379,
-   20156,
-   21513,
-   22197,
+   40265,
+   34189,
+   37139,
+   33002,
+   31383,
+   20167,
+   21524,
+   22203,
    25132,
-   41700,
-   27254,
-   18553
+   41701,
+   27537,
+   18563
   ],
-  "worldTotal": 2713948,
+  "worldTotal": 2728824,
   "topCountries": [
    {
     "code": "US",
-    "count": 548169
+    "count": 548222
    },
    {
     "code": "NO",
-    "count": 484782
+    "count": 499015
    },
    {
     "code": "SE",
-    "count": 474811
+    "count": 474812
    },
    {
     "code": "DK",
-    "count": 352771
+    "count": 353117
    },
    {
     "code": "CA",
-    "count": 278944
+    "count": 278960
    },
    {
     "code": "NL",
-    "count": 147568
+    "count": 147743
    },
    {
     "code": "GB",
-    "count": 115346
+    "count": 115364
    },
    {
     "code": "FI",
-    "count": 105700
+    "count": 105701
    },
    {
     "code": "IS",
-    "count": 64235
+    "count": 64243
    },
    {
     "code": "DE",
-    "count": 42571
+    "count": 42566
    },
    {
     "code": "SJ",
-    "count": 20751
+    "count": 20752
    },
    {
     "code": "EE",

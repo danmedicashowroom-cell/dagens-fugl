@@ -3,7 +3,7 @@
  "name": "Clanga clanga",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:55.320Z",
- "gbifAt": "2026-12-03T21:29:08.580Z",
+ "gbifAt": "2026-12-10T23:08:51.961Z",
  "names": {
   "da": "Stor Skrigeørn",
   "en": "Greater Spotted Eagle",
@@ -194,13 +194,13 @@
  },
  "gbif": {
   "key": 2480509,
-  "dkTotal": 1643,
+  "dkTotal": 1644,
   "dkMonths": [
    44,
    25,
    41,
    626,
-   363,
+   364,
    8,
    0,
    131,
@@ -209,11 +209,11 @@
    78,
    30
   ],
-  "worldTotal": 238666,
+  "worldTotal": 238690,
   "topCountries": [
    {
     "code": "IN",
-    "count": 30313
+    "count": 30320
    },
    {
     "code": "GR",
@@ -225,15 +225,15 @@
    },
    {
     "code": "TR",
-    "count": 19002
+    "count": 19003
    },
    {
     "code": "IL",
-    "count": 14888
+    "count": 14896
    },
    {
     "code": "EG",
-    "count": 12583
+    "count": 12582
    },
    {
     "code": "ES",
@@ -257,7 +257,7 @@
    },
    {
     "code": "AE",
-    "count": 7320
+    "count": 7322
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Morus bassanus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:18.976Z",
- "gbifAt": "2026-12-03T21:28:49.911Z",
+ "gbifAt": "2026-12-10T23:08:34.529Z",
  "names": {
   "da": "Sule",
   "en": "Northern Gannet",
@@ -154,46 +154,46 @@
  },
  "gbif": {
   "key": 2480964,
-  "dkTotal": 136857,
+  "dkTotal": 137068,
   "dkMonths": [
    4956,
    3144,
    8742,
-   12985,
+   12987,
    11922,
-   3634,
-   10359,
-   13833,
+   3635,
+   10360,
+   13842,
    22639,
-   27603,
-   12191,
-   4821
+   27604,
+   12387,
+   4822
   ],
-  "worldTotal": 2142590,
+  "worldTotal": 2151944,
   "topCountries": [
    {
     "code": "CA",
-    "count": 503531
+    "count": 503535
    },
    {
     "code": "US",
-    "count": 432727
+    "count": 432757
    },
    {
     "code": "GB",
-    "count": 427870
+    "count": 427898
    },
    {
     "code": "DK",
-    "count": 136857
+    "count": 137068
    },
    {
     "code": "FR",
-    "count": 106278
+    "count": 106294
    },
    {
     "code": "NO",
-    "count": 84138
+    "count": 93069
    },
    {
     "code": "SE",
@@ -201,19 +201,19 @@
    },
    {
     "code": "PT",
-    "count": 73986
+    "count": 74009
    },
    {
     "code": "IE",
-    "count": 73472
+    "count": 73481
    },
    {
     "code": "ES",
-    "count": 72892
+    "count": 72924
    },
    {
     "code": "NL",
-    "count": 60773
+    "count": 60836
    },
    {
     "code": "BE",

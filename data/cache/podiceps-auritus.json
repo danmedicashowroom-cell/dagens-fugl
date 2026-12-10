@@ -3,7 +3,7 @@
  "name": "Podiceps auritus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:38.606Z",
- "gbifAt": "2026-12-03T21:28:46.558Z",
+ "gbifAt": "2026-12-10T23:08:28.653Z",
  "names": {
   "da": "Nordisk lappedykker",
   "en": "Horned Grebe",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2482059,
-  "dkTotal": 13154,
+  "dkTotal": 13163,
   "dkMonths": [
    1820,
    1278,
@@ -226,14 +226,14 @@
    247,
    536,
    1907,
-   1694,
+   1703,
    1044
   ],
-  "worldTotal": 1738237,
+  "worldTotal": 1739129,
   "topCountries": [
    {
     "code": "US",
-    "count": 1015996
+    "count": 1016066
    },
    {
     "code": "SE",
@@ -241,23 +241,23 @@
    },
    {
     "code": "CA",
-    "count": 250306
+    "count": 250345
    },
    {
     "code": "NO",
-    "count": 107432
+    "count": 108117
    },
    {
     "code": "GB",
-    "count": 21081
+    "count": 21083
    },
    {
     "code": "NL",
-    "count": 14064
+    "count": 14107
    },
    {
     "code": "DK",
-    "count": 13154
+    "count": 13163
    },
    {
     "code": "IS",
@@ -265,15 +265,15 @@
    },
    {
     "code": "FI",
-    "count": 9294
+    "count": 9298
    },
    {
     "code": "FR",
-    "count": 8005
+    "count": 8010
    },
    {
     "code": "RU",
-    "count": 5721
+    "count": 5744
    },
    {
     "code": "EE",

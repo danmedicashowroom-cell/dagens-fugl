@@ -3,7 +3,7 @@
  "name": "Ardea alba",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:01.984Z",
- "gbifAt": "2026-12-03T21:28:55.731Z",
+ "gbifAt": "2026-12-10T23:08:38.244Z",
  "names": {
   "da": "Sølvhejre",
   "en": "Great Egret",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 9752617,
-  "dkTotal": 159843,
+  "dkTotal": 160210,
   "dkMonths": [
    14194,
    12118,
@@ -183,45 +183,45 @@
    7000,
    4686,
    9356,
-   16836,
+   16837,
    20784,
    23463,
-   15660,
-   11524
+   16018,
+   11532
   ],
-  "worldTotal": 12234864,
+  "worldTotal": 12239355,
   "topCountries": [
    {
     "code": "US",
-    "count": 6708941
+    "count": 6709625
    },
    {
     "code": "NL",
-    "count": 1169018
+    "count": 1170927
    },
    {
     "code": "AU",
-    "count": 464566
+    "count": 464725
    },
    {
     "code": "FR",
-    "count": 340516
+    "count": 340569
    },
    {
     "code": "TW",
-    "count": 255478
+    "count": 255518
    },
    {
     "code": "CA",
-    "count": 247644
+    "count": 247645
    },
    {
     "code": "IN",
-    "count": 237887
+    "count": 237922
    },
    {
     "code": "DE",
-    "count": 194770
+    "count": 194859
    },
    {
     "code": "SE",
@@ -229,15 +229,15 @@
    },
    {
     "code": "MX",
-    "count": 178576
+    "count": 178663
    },
    {
     "code": "DK",
-    "count": 159843
+    "count": 160210
    },
    {
     "code": "BE",
-    "count": 147694
+    "count": 147701
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Cygnus cygnus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:06.832Z",
- "gbifAt": "2026-12-03T21:28:13.105Z",
+ "gbifAt": "2026-12-10T23:07:55.355Z",
  "names": {
   "da": "Sangsvane",
   "en": "Whooper Swan",
@@ -214,66 +214,66 @@
  },
  "gbif": {
   "key": 2498347,
-  "dkTotal": 337499,
+  "dkTotal": 338307,
   "dkMonths": [
    85954,
-   61090,
-   53462,
-   11232,
+   61095,
+   53465,
+   11240,
    3882,
-   2398,
+   2399,
    1823,
    2150,
    2185,
-   13220,
-   45873,
-   54125
+   13221,
+   46647,
+   54141
   ],
-  "worldTotal": 2252594,
+  "worldTotal": 2254373,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1193869
+    "count": 1193871
    },
    {
     "code": "DK",
-    "count": 337499
+    "count": 338307
    },
    {
     "code": "NO",
-    "count": 265300
+    "count": 266002
    },
    {
     "code": "FI",
-    "count": 120331
+    "count": 120387
    },
    {
     "code": "GB",
-    "count": 64631
+    "count": 64645
    },
    {
     "code": "NL",
-    "count": 57628
+    "count": 57712
    },
    {
     "code": "IS",
-    "count": 43932
+    "count": 43938
    },
    {
     "code": "EE",
-    "count": 34957
+    "count": 34958
    },
    {
     "code": "DE",
-    "count": 21915
+    "count": 21921
    },
    {
     "code": "RU",
-    "count": 21060
+    "count": 21099
    },
    {
     "code": "JP",
-    "count": 19824
+    "count": 19828
    },
    {
     "code": "PL",

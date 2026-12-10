@@ -3,7 +3,7 @@
  "name": "Anser anser",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:18.728Z",
- "gbifAt": "2026-12-03T21:28:14.033Z",
+ "gbifAt": "2026-12-10T23:07:56.688Z",
  "names": {
   "da": "Grågås",
   "en": "Greylag Goose",
@@ -204,70 +204,70 @@
  },
  "gbif": {
   "key": 2498036,
-  "dkTotal": 788953,
+  "dkTotal": 789531,
   "dkMonths": [
-   73266,
-   76057,
-   119349,
-   115243,
-   84016,
-   38130,
-   47097,
-   44891,
-   51878,
-   58434,
-   40632,
-   39793
+   73267,
+   76058,
+   119358,
+   115254,
+   84022,
+   38132,
+   47098,
+   44897,
+   51880,
+   58439,
+   41147,
+   39812
   ],
-  "worldTotal": 5122221,
+  "worldTotal": 5133903,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1202292
+    "count": 1202293
    },
    {
     "code": "NL",
-    "count": 1004730
+    "count": 1005784
    },
    {
     "code": "DK",
-    "count": 788953
+    "count": 789531
    },
    {
     "code": "GB",
-    "count": 586638
+    "count": 586739
    },
    {
     "code": "NO",
-    "count": 412551
+    "count": 422226
    },
    {
     "code": "DE",
-    "count": 310158
+    "count": 310218
    },
    {
     "code": "BE",
-    "count": 198298
+    "count": 198328
    },
    {
     "code": "ES",
-    "count": 82516
+    "count": 82531
    },
    {
     "code": "FR",
-    "count": 78161
+    "count": 78179
    },
    {
     "code": "US",
-    "count": 60338
+    "count": 60350
    },
    {
     "code": "PL",
-    "count": 48076
+    "count": 48085
    },
    {
     "code": "IS",
-    "count": 46633
+    "count": 46636
    }
   ]
  },

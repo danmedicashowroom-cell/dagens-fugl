@@ -3,7 +3,7 @@
  "name": "Calidris canutus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:02.357Z",
- "gbifAt": "2026-12-03T21:29:26.050Z",
+ "gbifAt": "2026-12-10T23:09:09.518Z",
  "names": {
   "da": "Islandsk ryle",
   "en": "Red Knot",
@@ -184,26 +184,26 @@
  },
  "gbif": {
   "key": 2481765,
-  "dkTotal": 84989,
+  "dkTotal": 85036,
   "dkMonths": [
    1727,
-   1396,
+   1397,
    1543,
    1923,
    5013,
    1532,
-   15883,
-   32083,
-   16399,
+   15887,
+   32106,
+   16402,
    4824,
-   1710,
+   1725,
    945
   ],
-  "worldTotal": 751093,
+  "worldTotal": 754673,
   "topCountries": [
    {
     "code": "US",
-    "count": 167832
+    "count": 167847
    },
    {
     "code": "SE",
@@ -211,31 +211,31 @@
    },
    {
     "code": "DK",
-    "count": 84989
+    "count": 85036
    },
    {
     "code": "GB",
-    "count": 78214
+    "count": 78219
    },
    {
     "code": "NO",
-    "count": 47436
+    "count": 50869
    },
    {
     "code": "AU",
-    "count": 36180
+    "count": 36182
    },
    {
     "code": "CA",
-    "count": 33273
+    "count": 33274
    },
    {
     "code": "NL",
-    "count": 27324
+    "count": 27383
    },
    {
     "code": "FR",
-    "count": 21638
+    "count": 21640
    },
    {
     "code": "ES",
@@ -243,11 +243,11 @@
    },
    {
     "code": "NZ",
-    "count": 10690
+    "count": 10692
    },
    {
     "code": "PT",
-    "count": 8552
+    "count": 8554
    }
   ]
  },

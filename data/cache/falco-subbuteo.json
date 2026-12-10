@@ -3,7 +3,7 @@
  "name": "Falco subbuteo",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:36.582Z",
- "gbifAt": "2026-12-03T21:29:14.974Z",
+ "gbifAt": "2026-12-10T23:08:57.674Z",
  "names": {
   "da": "Lærkefalk",
   "en": "Eurasian Hobby",
@@ -194,22 +194,22 @@
  },
  "gbif": {
   "key": 2481035,
-  "dkTotal": 52544,
+  "dkTotal": 52551,
   "dkMonths": [
    1,
    0,
    0,
    4284,
-   23927,
-   6013,
-   1845,
+   23931,
+   6014,
+   1846,
    3987,
-   12239,
+   12240,
    170,
    0,
    0
   ],
-  "worldTotal": 933270,
+  "worldTotal": 933867,
   "topCountries": [
    {
     "code": "SE",
@@ -221,11 +221,11 @@
    },
    {
     "code": "NL",
-    "count": 94952
+    "count": 94957
    },
    {
     "code": "GB",
-    "count": 93225
+    "count": 93226
    },
    {
     "code": "BE",
@@ -233,31 +233,31 @@
    },
    {
     "code": "DK",
-    "count": 52544
+    "count": 52551
    },
    {
     "code": "ES",
-    "count": 28892
+    "count": 28891
    },
    {
     "code": "CH",
-    "count": 28853
+    "count": 28857
    },
    {
     "code": "FI",
-    "count": 24513
+    "count": 24518
    },
    {
     "code": "DE",
-    "count": 22385
+    "count": 22387
    },
    {
     "code": "NO",
-    "count": 19010
+    "count": 19531
    },
    {
     "code": "RU",
-    "count": 13213
+    "count": 13226
    }
   ]
  },

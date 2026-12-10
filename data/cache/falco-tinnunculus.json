@@ -3,7 +3,7 @@
  "name": "Falco tinnunculus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:18.776Z",
- "gbifAt": "2026-12-03T21:29:13.341Z",
+ "gbifAt": "2026-12-10T23:08:56.267Z",
  "names": {
   "da": "Tårnfalk",
   "en": "Common Kestrel",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9616058,
-  "dkTotal": 526061,
+  "dkTotal": 526621,
   "dkMonths": [
-   42702,
-   33880,
-   40692,
-   59566,
-   55396,
-   29995,
-   35363,
-   49360,
-   67684,
-   49429,
-   31486,
-   30438
+   42710,
+   33883,
+   40699,
+   59578,
+   55405,
+   30003,
+   35389,
+   49374,
+   67687,
+   49431,
+   31939,
+   30452
   ],
-  "worldTotal": 6119932,
+  "worldTotal": 6126690,
   "topCountries": [
    {
     "code": "NL",
-    "count": 892704
+    "count": 894150
    },
    {
     "code": "SE",
-    "count": 685042
+    "count": 685043
    },
    {
     "code": "FR",
-    "count": 600650
+    "count": 600718
    },
    {
     "code": "GB",
-    "count": 571544
+    "count": 571620
    },
    {
     "code": "ES",
-    "count": 547814
+    "count": 547978
    },
    {
     "code": "DK",
-    "count": 526061
+    "count": 526621
    },
    {
     "code": "FI",
-    "count": 362256
+    "count": 362270
    },
    {
     "code": "DE",
-    "count": 359473
+    "count": 359588
    },
    {
     "code": "BE",
-    "count": 215285
+    "count": 215289
    },
    {
     "code": "CH",
-    "count": 141782
+    "count": 141808
    },
    {
     "code": "PT",
-    "count": 122907
+    "count": 122943
    },
    {
     "code": "IT",
-    "count": 119548
+    "count": 119585
    }
   ]
  },

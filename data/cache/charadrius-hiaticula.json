@@ -3,7 +3,7 @@
  "name": "Charadrius hiaticula",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:39.987Z",
- "gbifAt": "2026-12-03T21:29:21.278Z",
+ "gbifAt": "2026-12-10T23:09:07.399Z",
  "names": {
   "da": "Stor præstekrave",
   "en": "Common Ringed Plover",
@@ -174,70 +174,70 @@
  },
  "gbif": {
   "key": 9566659,
-  "dkTotal": 215615,
+  "dkTotal": 215691,
   "dkMonths": [
    493,
-   4571,
-   23328,
-   23573,
-   32644,
-   19884,
-   36227,
-   46029,
+   4574,
+   23334,
+   23584,
+   32650,
+   19893,
+   36238,
+   46054,
    22535,
-   5518,
-   511,
+   5519,
+   515,
    228
   ],
-  "worldTotal": 1882102,
+  "worldTotal": 1892733,
   "topCountries": [
    {
     "code": "SE",
-    "count": 465125
-   },
-   {
-    "code": "DK",
-    "count": 215615
-   },
-   {
-    "code": "GB",
-    "count": 214823
+    "count": 465131
    },
    {
     "code": "NO",
-    "count": 213930
+    "count": 224257
+   },
+   {
+    "code": "DK",
+    "count": 215691
+   },
+   {
+    "code": "GB",
+    "count": 214842
    },
    {
     "code": "NL",
-    "count": 190847
+    "count": 190915
    },
    {
     "code": "ES",
-    "count": 125572
+    "count": 125605
    },
    {
     "code": "FR",
-    "count": 79035
+    "count": 79067
    },
    {
     "code": "PT",
-    "count": 56842
+    "count": 56862
    },
    {
     "code": "FI",
-    "count": 37355
+    "count": 37357
    },
    {
     "code": "ZA",
-    "count": 29621
+    "count": 29627
    },
    {
     "code": "IL",
-    "count": 25325
+    "count": 25327
    },
    {
     "code": "DE",
-    "count": 23059
+    "count": 23060
    }
   ]
  },

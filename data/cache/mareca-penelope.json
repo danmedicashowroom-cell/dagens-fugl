@@ -3,7 +3,7 @@
  "name": "Mareca penelope",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:38.565Z",
- "gbifAt": "2026-12-03T21:28:22.267Z",
+ "gbifAt": "2026-12-10T23:08:04.069Z",
  "names": {
   "da": "Pibeand",
   "en": "Eurasian Wigeon",
@@ -214,46 +214,46 @@
  },
  "gbif": {
   "key": 8000602,
-  "dkTotal": 376225,
+  "dkTotal": 376764,
   "dkMonths": [
    37088,
-   33369,
-   53007,
-   44121,
-   12545,
+   33375,
+   53014,
+   44130,
+   12548,
    8028,
-   6756,
-   14118,
-   48016,
-   58271,
-   35172,
-   25656
+   6758,
+   14121,
+   48017,
+   58278,
+   35662,
+   25667
   ],
-  "worldTotal": 2997509,
+  "worldTotal": 3004804,
   "topCountries": [
    {
     "code": "SE",
-    "count": 670869
+    "count": 670870
    },
    {
     "code": "GB",
-    "count": 402202
+    "count": 402280
    },
    {
     "code": "NL",
-    "count": 395562
+    "count": 396132
    },
    {
     "code": "DK",
-    "count": 376225
+    "count": 376764
    },
    {
     "code": "NO",
-    "count": 227929
+    "count": 233751
    },
    {
     "code": "US",
-    "count": 130810
+    "count": 130824
    },
    {
     "code": "BE",
@@ -261,23 +261,23 @@
    },
    {
     "code": "FR",
-    "count": 85479
+    "count": 85500
    },
    {
     "code": "JP",
-    "count": 73798
+    "count": 73813
    },
    {
     "code": "DE",
-    "count": 61213
+    "count": 61234
    },
    {
     "code": "CA",
-    "count": 48980
+    "count": 48993
    },
    {
     "code": "TW",
-    "count": 47937
+    "count": 47944
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Circus aeruginosus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:08.556Z",
- "gbifAt": "2026-12-03T21:29:02.370Z",
+ "gbifAt": "2026-12-10T23:08:47.137Z",
  "names": {
   "da": "Rørhøg",
   "en": "Western Marsh Harrier",
@@ -194,22 +194,22 @@
  },
  "gbif": {
   "key": 2480482,
-  "dkTotal": 419272,
+  "dkTotal": 419291,
   "dkMonths": [
    296,
    321,
    13622,
-   100184,
-   88943,
-   42900,
-   40919,
-   67656,
+   100189,
+   88947,
+   42902,
+   40922,
+   67662,
    52995,
    10343,
-   546,
+   545,
    237
   ],
-  "worldTotal": 3514181,
+  "worldTotal": 3516874,
   "topCountries": [
    {
     "code": "SE",
@@ -217,19 +217,19 @@
    },
    {
     "code": "NL",
-    "count": 452823
+    "count": 452852
    },
    {
     "code": "DK",
-    "count": 419272
+    "count": 419291
    },
    {
     "code": "ES",
-    "count": 329308
+    "count": 329378
    },
    {
     "code": "GB",
-    "count": 221298
+    "count": 221332
    },
    {
     "code": "BE",
@@ -237,27 +237,27 @@
    },
    {
     "code": "FR",
-    "count": 192414
+    "count": 192429
    },
    {
     "code": "IN",
-    "count": 86456
+    "count": 86468
    },
    {
     "code": "DE",
-    "count": 78889
+    "count": 78894
    },
    {
     "code": "GE",
-    "count": 64490
+    "count": 64491
    },
    {
     "code": "SN",
-    "count": 61204
+    "count": 61205
    },
    {
     "code": "NO",
-    "count": 56786
+    "count": 59164
    }
   ]
  },

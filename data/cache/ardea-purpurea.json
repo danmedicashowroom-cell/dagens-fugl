@@ -3,7 +3,7 @@
  "name": "Ardea purpurea",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:14.220Z",
- "gbifAt": "2026-12-03T21:28:57.088Z",
+ "gbifAt": "2026-12-10T23:08:39.136Z",
  "names": {
   "da": "Purpurhejre",
   "en": "Purple Heron",
@@ -199,19 +199,19 @@
    2,
    0
   ],
-  "worldTotal": 814503,
+  "worldTotal": 814651,
   "topCountries": [
    {
     "code": "IN",
-    "count": 242951
+    "count": 242972
    },
    {
     "code": "ES",
-    "count": 83291
+    "count": 83294
    },
    {
     "code": "NL",
-    "count": 74528
+    "count": 74530
    },
    {
     "code": "FR",
@@ -219,35 +219,35 @@
    },
    {
     "code": "ZA",
-    "count": 60128
+    "count": 60131
    },
    {
     "code": "PT",
-    "count": 18950
+    "count": 18951
    },
    {
     "code": "LK",
-    "count": 18588
+    "count": 18601
    },
    {
     "code": "TH",
-    "count": 17712
+    "count": 17719
    },
    {
     "code": "IL",
-    "count": 17693
+    "count": 17694
    },
    {
     "code": "MY",
-    "count": 15338
+    "count": 15342
    },
    {
     "code": "TW",
-    "count": 15121
+    "count": 15129
    },
    {
     "code": "SG",
-    "count": 11266
+    "count": 11271
    }
   ]
  },

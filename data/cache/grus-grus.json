@@ -3,7 +3,7 @@
  "name": "Grus grus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:16.466Z",
- "gbifAt": "2026-12-03T21:29:18.887Z",
+ "gbifAt": "2026-12-10T23:09:03.928Z",
  "names": {
   "da": "Trane",
   "en": "Common Crane",
@@ -154,22 +154,22 @@
  },
  "gbif": {
   "key": 2474950,
-  "dkTotal": 222615,
+  "dkTotal": 222723,
   "dkMonths": [
    4088,
    10811,
    53841,
    48024,
-   36143,
-   11191,
-   10895,
-   13812,
+   36146,
+   11192,
+   10896,
+   13813,
    13557,
-   13517,
-   4099,
-   2529
+   13518,
+   4199,
+   2530
   ],
-  "worldTotal": 2575239,
+  "worldTotal": 2576988,
   "topCountries": [
    {
     "code": "SE",
@@ -177,19 +177,19 @@
    },
    {
     "code": "DE",
-    "count": 269118
+    "count": 269148
    },
    {
     "code": "DK",
-    "count": 222615
+    "count": 222723
    },
    {
     "code": "NO",
-    "count": 160172
+    "count": 161420
    },
    {
     "code": "FR",
-    "count": 155103
+    "count": 155135
    },
    {
     "code": "EE",
@@ -197,23 +197,23 @@
    },
    {
     "code": "NL",
-    "count": 111058
+    "count": 111198
    },
    {
     "code": "ES",
-    "count": 99623
+    "count": 99651
    },
    {
     "code": "FI",
-    "count": 86536
+    "count": 86562
    },
    {
     "code": "PL",
-    "count": 77808
+    "count": 77819
    },
    {
     "code": "HU",
-    "count": 64469
+    "count": 64471
    },
    {
     "code": "ET",
