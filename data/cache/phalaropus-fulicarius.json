@@ -3,7 +3,7 @@
  "name": "Phalaropus fulicarius",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:06.755Z",
- "gbifAt": "2026-12-04T10:59:40.475Z",
+ "gbifAt": "2026-12-11T11:31:17.300Z",
  "names": {
   "da": "Thorshane",
   "en": "Red Phalarope",
@@ -199,19 +199,19 @@
    489,
    484
   ],
-  "worldTotal": 175511,
+  "worldTotal": 175656,
   "topCountries": [
    {
     "code": "US",
-    "count": 106115
+    "count": 106155
    },
    {
     "code": "NL",
-    "count": 16960
+    "count": 17000
    },
    {
     "code": "CA",
-    "count": 10226
+    "count": 10231
    },
    {
     "code": "SE",
@@ -219,7 +219,7 @@
    },
    {
     "code": "GB",
-    "count": 6104
+    "count": 6109
    },
    {
     "code": "SJ",
@@ -227,7 +227,7 @@
    },
    {
     "code": "ES",
-    "count": 3983
+    "count": 3988
    },
    {
     "code": "DK",
@@ -235,7 +235,7 @@
    },
    {
     "code": "FR",
-    "count": 2654
+    "count": 2666
    },
    {
     "code": "BE",

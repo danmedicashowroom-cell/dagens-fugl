@@ -3,7 +3,7 @@
  "name": "Aegolius funereus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:43.744Z",
- "gbifAt": "2026-12-04T11:00:15.927Z",
+ "gbifAt": "2026-12-11T11:31:52.058Z",
  "names": {
   "da": "Perleugle",
   "en": "Boreal Owl",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 5739298,
-  "dkTotal": 956,
+  "dkTotal": 961,
   "dkMonths": [
    26,
    125,
@@ -195,15 +195,15 @@
    11,
    2,
    4,
-   52,
-   44,
+   56,
+   45,
    10
   ],
-  "worldTotal": 305501,
+  "worldTotal": 306103,
   "topCountries": [
    {
     "code": "FI",
-    "count": 165831
+    "count": 165833
    },
    {
     "code": "SE",
@@ -211,11 +211,11 @@
    },
    {
     "code": "NO",
-    "count": 17028
+    "count": 17613
    },
    {
     "code": "FR",
-    "count": 12979
+    "count": 12980
    },
    {
     "code": "CA",
@@ -247,7 +247,7 @@
    },
    {
     "code": "DK",
-    "count": 956
+    "count": 961
    }
   ]
  },

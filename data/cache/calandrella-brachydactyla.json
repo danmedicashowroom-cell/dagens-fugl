@@ -3,7 +3,7 @@
  "name": "Calandrella brachydactyla",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:30.663Z",
- "gbifAt": "2026-12-04T11:00:43.374Z",
+ "gbifAt": "2026-12-11T11:32:19.238Z",
  "names": {
   "da": "Korttået Lærke",
   "en": "Greater Short-toed Lark",
@@ -118,15 +118,15 @@
    16,
    0
   ],
-  "worldTotal": 130453,
+  "worldTotal": 130541,
   "topCountries": [
    {
     "code": "ES",
-    "count": 45663
+    "count": 45666
    },
    {
     "code": "IN",
-    "count": 15663
+    "count": 15667
    },
    {
     "code": "PT",
@@ -142,7 +142,7 @@
    },
    {
     "code": "TR",
-    "count": 5573
+    "count": 5574
    },
    {
     "code": "SE",
@@ -150,7 +150,7 @@
    },
    {
     "code": "MA",
-    "count": 3172
+    "count": 3175
    },
    {
     "code": "GR",
@@ -166,7 +166,7 @@
    },
    {
     "code": "GE",
-    "count": 1720
+    "count": 1722
    }
   ]
  },

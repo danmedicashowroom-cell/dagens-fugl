@@ -3,7 +3,7 @@
  "name": "Tringa stagnatilis",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:18.983Z",
- "gbifAt": "2026-12-04T10:59:35.505Z",
+ "gbifAt": "2026-12-11T11:31:12.758Z",
  "names": {
   "da": "Damklire",
   "en": "Marsh Sandpiper",
@@ -199,35 +199,35 @@
    0,
    0
   ],
-  "worldTotal": 308667,
+  "worldTotal": 308851,
   "topCountries": [
    {
     "code": "TW",
-    "count": 56642
+    "count": 56645
    },
    {
     "code": "IN",
-    "count": 43083
+    "count": 43096
    },
    {
     "code": "AU",
-    "count": 38755
+    "count": 38758
    },
    {
     "code": "ZA",
-    "count": 21197
+    "count": 21201
    },
    {
     "code": "IL",
-    "count": 19043
+    "count": 19044
    },
    {
     "code": "TH",
-    "count": 10727
+    "count": 10732
    },
    {
     "code": "NL",
-    "count": 10193
+    "count": 10195
    },
    {
     "code": "SE",
@@ -235,19 +235,19 @@
    },
    {
     "code": "CN",
-    "count": 8137
+    "count": 8234
    },
    {
     "code": "HK",
-    "count": 6088
+    "count": 6095
    },
    {
     "code": "RU",
-    "count": 5948
+    "count": 5953
    },
    {
     "code": "LK",
-    "count": 5544
+    "count": 5554
    }
   ]
  },

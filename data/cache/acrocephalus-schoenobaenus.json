@@ -3,7 +3,7 @@
  "name": "Acrocephalus schoenobaenus",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:01:04.591Z",
- "gbifAt": "2026-12-04T11:01:02.141Z",
+ "gbifAt": "2026-12-11T11:32:37.667Z",
  "names": {
   "da": "Sivsanger",
   "en": null,
@@ -214,38 +214,38 @@
  },
  "gbif": {
   "key": 2493129,
-  "dkTotal": 62444,
+  "dkTotal": 62455,
   "dkMonths": [
    0,
    0,
    1,
-   6513,
-   30965,
+   6514,
+   30967,
    13024,
-   7256,
-   3397,
+   7263,
+   3398,
    1201,
    22,
    1,
    4
   ],
-  "worldTotal": 1979379,
+  "worldTotal": 1982568,
   "topCountries": [
    {
     "code": "FI",
-    "count": 479302
+    "count": 479311
    },
    {
     "code": "SE",
-    "count": 389371
+    "count": 389372
    },
    {
     "code": "NL",
-    "count": 353774
+    "count": 353786
    },
    {
     "code": "GB",
-    "count": 191406
+    "count": 191410
    },
    {
     "code": "FR",
@@ -253,19 +253,19 @@
    },
    {
     "code": "DK",
-    "count": 62444
+    "count": 62455
    },
    {
     "code": "PL",
-    "count": 59180
+    "count": 59190
+   },
+   {
+    "code": "NO",
+    "count": 57804
    },
    {
     "code": "ES",
     "count": 55717
-   },
-   {
-    "code": "NO",
-    "count": 54701
    },
    {
     "code": "BE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "DE",
-    "count": 18901
+    "count": 18904
    }
   ]
  },

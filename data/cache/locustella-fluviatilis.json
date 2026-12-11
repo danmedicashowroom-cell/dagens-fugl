@@ -3,7 +3,7 @@
  "name": "Locustella fluviatilis",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:46.317Z",
- "gbifAt": "2026-12-04T11:01:00.584Z",
+ "gbifAt": "2026-12-11T11:32:35.798Z",
  "names": {
   "da": "Flodsanger",
   "en": null,
@@ -137,7 +137,7 @@
    0,
    0
   ],
-  "worldTotal": 80202,
+  "worldTotal": 80211,
   "topCountries": [
    {
     "code": "SE",
@@ -149,11 +149,11 @@
    },
    {
     "code": "RU",
-    "count": 5505
+    "count": 5508
    },
    {
     "code": "PL",
-    "count": 4295
+    "count": 4296
    },
    {
     "code": "EE",
@@ -161,7 +161,7 @@
    },
    {
     "code": "FI",
-    "count": 3536
+    "count": 3539
    },
    {
     "code": "DK",
@@ -185,7 +185,7 @@
    },
    {
     "code": "AT",
-    "count": 795
+    "count": 796
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Sterna paradisaea",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:29.350Z",
- "gbifAt": "2026-12-04T10:59:57.115Z",
+ "gbifAt": "2026-12-11T11:31:34.434Z",
  "names": {
   "da": "Havterne",
   "en": "Arctic Tern",
@@ -154,58 +154,58 @@
  },
  "gbif": {
   "key": 5229230,
-  "dkTotal": 79833,
+  "dkTotal": 79883,
   "dkMonths": [
    21,
    3,
    50,
-   10743,
-   19500,
-   13039,
-   21402,
-   11190,
+   10746,
+   19507,
+   13043,
+   21413,
+   11194,
    2827,
-   508,
-   180,
+   509,
+   200,
    8
   ],
-  "worldTotal": 803500,
+  "worldTotal": 805418,
   "topCountries": [
    {
     "code": "SE",
-    "count": 219093
+    "count": 219094
    },
    {
     "code": "FI",
-    "count": 133844
+    "count": 133846
    },
    {
     "code": "US",
-    "count": 112999
+    "count": 113084
    },
    {
     "code": "DK",
-    "count": 79833
+    "count": 79883
    },
    {
     "code": "NO",
-    "count": 56088
+    "count": 57794
    },
    {
     "code": "GB",
-    "count": 50997
+    "count": 51006
    },
    {
     "code": "IS",
-    "count": 47579
+    "count": 47586
    },
    {
     "code": "CA",
-    "count": 31198
+    "count": 31213
    },
    {
     "code": "SJ",
-    "count": 11830
+    "count": 11837
    },
    {
     "code": "EE",
@@ -213,11 +213,11 @@
    },
    {
     "code": "NL",
-    "count": 7556
+    "count": 7558
    },
    {
     "code": "DE",
-    "count": 6966
+    "count": 6968
    }
   ]
  },

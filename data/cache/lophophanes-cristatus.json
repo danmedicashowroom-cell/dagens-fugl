@@ -3,7 +3,7 @@
  "name": "Lophophanes cristatus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:58.221Z",
- "gbifAt": "2026-12-04T11:00:40.757Z",
+ "gbifAt": "2026-12-11T11:32:15.704Z",
  "names": {
   "da": "Topmejse",
   "en": "European Crested Tit",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 2487883,
-  "dkTotal": 51848,
+  "dkTotal": 51895,
   "dkMonths": [
    4854,
-   4291,
+   4292,
    5812,
    5950,
    4741,
-   2895,
-   3020,
-   3151,
+   2899,
+   3025,
+   3152,
    3905,
-   6257,
-   3839,
-   3097
+   6259,
+   3867,
+   3103
   ],
-  "worldTotal": 1404768,
+  "worldTotal": 1406700,
   "topCountries": [
    {
     "code": "SE",
-    "count": 293832
+    "count": 293834
    },
    {
     "code": "FR",
-    "count": 222176
+    "count": 222202
    },
    {
     "code": "ES",
-    "count": 143736
+    "count": 143752
    },
    {
     "code": "NL",
-    "count": 136681
+    "count": 136842
    },
    {
     "code": "FI",
-    "count": 134738
+    "count": 134794
    },
    {
     "code": "DE",
-    "count": 84604
+    "count": 84623
    },
    {
     "code": "NO",
-    "count": 74520
+    "count": 76034
    },
    {
     "code": "CH",
-    "count": 62299
+    "count": 62301
    },
    {
     "code": "DK",
-    "count": 51848
+    "count": 51895
    },
    {
     "code": "BE",
-    "count": 45431
+    "count": 45432
    },
    {
     "code": "PT",
-    "count": 39121
+    "count": 39123
    },
    {
     "code": "PL",
-    "count": 33575
+    "count": 33577
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Curruca communis",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:28.599Z",
- "gbifAt": "2026-12-04T11:00:58.858Z",
+ "gbifAt": "2026-12-11T11:32:34.139Z",
  "names": {
   "da": "Tornsanger",
   "en": null,
@@ -194,22 +194,22 @@
  },
  "gbif": {
   "key": 2492943,
-  "dkTotal": 235878,
+  "dkTotal": 235904,
   "dkMonths": [
    0,
    0,
    4,
    4360,
-   97630,
-   68169,
-   36215,
-   22126,
+   97641,
+   68173,
+   36222,
+   22130,
    7210,
    82,
    9,
    8
   ],
-  "worldTotal": 2496575,
+  "worldTotal": 2503854,
   "topCountries": [
    {
     "code": "SE",
@@ -217,47 +217,47 @@
    },
    {
     "code": "NL",
-    "count": 361245
+    "count": 361267
    },
    {
     "code": "GB",
-    "count": 317139
+    "count": 317150
    },
    {
     "code": "FR",
-    "count": 287042
+    "count": 287044
    },
    {
     "code": "DK",
-    "count": 235878
+    "count": 235904
    },
    {
     "code": "BE",
-    "count": 119499
+    "count": 119501
    },
    {
     "code": "FI",
-    "count": 116329
+    "count": 116331
    },
    {
     "code": "NO",
-    "count": 104645
+    "count": 111767
    },
    {
     "code": "ES",
-    "count": 96519
+    "count": 96521
    },
    {
     "code": "DE",
-    "count": 91254
+    "count": 91260
    },
    {
     "code": "RU",
-    "count": 35090
+    "count": 35131
    },
    {
     "code": "PL",
-    "count": 33291
+    "count": 33293
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Caprimulgus europaeus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:54.816Z",
- "gbifAt": "2026-12-04T11:00:17.260Z",
+ "gbifAt": "2026-12-11T11:31:53.693Z",
  "names": {
   "da": "Natravn",
   "en": "European Nightjar",
@@ -194,14 +194,14 @@
  },
  "gbif": {
   "key": 8109681,
-  "dkTotal": 16047,
+  "dkTotal": 16049,
   "dkMonths": [
    3,
    0,
    2,
    29,
    3940,
-   7528,
+   7530,
    2983,
    1002,
    351,
@@ -209,7 +209,7 @@
    1,
    3
   ],
-  "worldTotal": 305901,
+  "worldTotal": 306191,
   "topCountries": [
    {
     "code": "SE",
@@ -217,31 +217,31 @@
    },
    {
     "code": "FR",
-    "count": 45744
+    "count": 45745
    },
    {
     "code": "ES",
-    "count": 27075
+    "count": 27076
    },
    {
     "code": "GB",
-    "count": 17200
+    "count": 17199
    },
    {
     "code": "FI",
-    "count": 16752
+    "count": 16758
    },
    {
     "code": "DK",
-    "count": 16047
+    "count": 16049
    },
    {
     "code": "NL",
-    "count": 15236
+    "count": 15232
    },
    {
     "code": "NO",
-    "count": 14640
+    "count": 14914
    },
    {
     "code": "PT",
@@ -257,7 +257,7 @@
    },
    {
     "code": "ZA",
-    "count": 3039
+    "count": 3040
    }
   ]
  },

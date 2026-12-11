@@ -3,7 +3,7 @@
  "name": "Tyto alba",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:56.341Z",
- "gbifAt": "2026-12-04T11:00:09.451Z",
+ "gbifAt": "2026-12-11T11:31:44.555Z",
  "names": {
   "da": "Slørugle",
   "en": "Western Barn Owl",
@@ -164,42 +164,42 @@
  },
  "gbif": {
   "key": 2497921,
-  "dkTotal": 5250,
+  "dkTotal": 5258,
   "dkMonths": [
    376,
    293,
    445,
-   418,
+   419,
    448,
-   717,
+   720,
    723,
    445,
    321,
-   439,
+   442,
    325,
    244
   ],
-  "worldTotal": 466642,
+  "worldTotal": 466795,
   "topCountries": [
    {
     "code": "FR",
-    "count": 104233
+    "count": 104247
    },
    {
     "code": "GB",
-    "count": 101347
+    "count": 101370
    },
    {
     "code": "NL",
-    "count": 82644
+    "count": 82713
    },
    {
     "code": "ES",
-    "count": 44210
+    "count": 44215
    },
    {
     "code": "ZA",
-    "count": 33309
+    "count": 33317
    },
    {
     "code": "BE",
@@ -219,7 +219,7 @@
    },
    {
     "code": "DE",
-    "count": 6591
+    "count": 6599
    },
    {
     "code": "US",
@@ -227,7 +227,7 @@
    },
    {
     "code": "DK",
-    "count": 5250
+    "count": 5258
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Panurus biarmicus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:24.972Z",
- "gbifAt": "2026-12-04T11:00:42.908Z",
+ "gbifAt": "2026-12-11T11:32:18.801Z",
  "names": {
   "da": "Skægmejse",
   "en": "Bearded Reeding",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2493367,
-  "dkTotal": 81248,
+  "dkTotal": 81269,
   "dkMonths": [
    4451,
    2748,
@@ -222,14 +222,14 @@
    9513,
    8520,
    6694,
-   7831,
-   6720,
+   7832,
+   6722,
    6480,
-   13175,
-   6809,
-   3598
+   13176,
+   6823,
+   3601
   ],
-  "worldTotal": 589651,
+  "worldTotal": 589986,
   "topCountries": [
    {
     "code": "SE",
@@ -237,23 +237,23 @@
    },
    {
     "code": "NL",
-    "count": 143265
+    "count": 143366
    },
    {
     "code": "DK",
-    "count": 81248
+    "count": 81269
    },
    {
     "code": "GB",
-    "count": 43306
+    "count": 43307
    },
    {
     "code": "FR",
-    "count": 27284
+    "count": 27289
    },
    {
     "code": "PL",
-    "count": 18277
+    "count": 18281
    },
    {
     "code": "ES",
@@ -261,7 +261,7 @@
    },
    {
     "code": "FI",
-    "count": 13534
+    "count": 13537
    },
    {
     "code": "BE",
@@ -269,11 +269,11 @@
    },
    {
     "code": "DE",
-    "count": 12141
+    "count": 12146
    },
    {
     "code": "NO",
-    "count": 10276
+    "count": 10439
    },
    {
     "code": "CH",

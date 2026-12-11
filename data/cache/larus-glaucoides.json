@@ -3,7 +3,7 @@
  "name": "Larus glaucoides",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:39.613Z",
- "gbifAt": "2026-12-04T10:59:52.801Z",
+ "gbifAt": "2026-12-11T11:31:29.236Z",
  "names": {
   "da": "Hvidvinget måge",
   "en": "Iceland Gull",
@@ -168,15 +168,15 @@
    117,
    291
   ],
-  "worldTotal": 457167,
+  "worldTotal": 457325,
   "topCountries": [
    {
     "code": "CA",
-    "count": 198325
+    "count": 198355
    },
    {
     "code": "US",
-    "count": 172830
+    "count": 172862
    },
    {
     "code": "IS",
@@ -188,11 +188,11 @@
    },
    {
     "code": "NO",
-    "count": 14681
+    "count": 14773
    },
    {
     "code": "GB",
-    "count": 11475
+    "count": 11477
    },
    {
     "code": "SE",
@@ -204,7 +204,7 @@
    },
    {
     "code": "GL",
-    "count": 3045
+    "count": 3046
    },
    {
     "code": "ES",

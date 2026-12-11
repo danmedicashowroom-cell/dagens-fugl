@@ -3,7 +3,7 @@
  "name": "Pica pica",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:44.976Z",
- "gbifAt": "2026-12-04T11:00:29.480Z",
+ "gbifAt": "2026-12-11T11:32:06.459Z",
  "names": {
   "da": "Husskade",
   "en": "Eurasian Magpie",
@@ -174,70 +174,70 @@
  },
  "gbif": {
   "key": 5229490,
-  "dkTotal": 370425,
+  "dkTotal": 370987,
   "dkMonths": [
-   44574,
+   44575,
    35428,
    42910,
    39302,
-   33861,
-   24385,
-   19223,
-   19806,
-   23708,
-   30109,
-   28641,
-   28405
+   33866,
+   24386,
+   19225,
+   19807,
+   23717,
+   30131,
+   29039,
+   28528
   ],
-  "worldTotal": 8848741,
+  "worldTotal": 8863748,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1605481
+    "count": 1605712
    },
    {
     "code": "FR",
-    "count": 1103802
+    "count": 1103937
    },
    {
     "code": "SE",
-    "count": 986354
+    "count": 986364
    },
    {
     "code": "NL",
-    "count": 943686
+    "count": 945480
    },
    {
     "code": "ES",
-    "count": 730372
+    "count": 730526
    },
    {
     "code": "NO",
-    "count": 681450
+    "count": 692253
    },
    {
     "code": "DE",
-    "count": 606493
+    "count": 606696
    },
    {
     "code": "DK",
-    "count": 370425
+    "count": 370987
    },
    {
     "code": "FI",
-    "count": 289686
+    "count": 289750
    },
    {
     "code": "BE",
-    "count": 237096
+    "count": 237105
    },
    {
     "code": "IT",
-    "count": 163426
+    "count": 163465
    },
    {
     "code": "CH",
-    "count": 122427
+    "count": 122432
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Surnia ulula",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:20.944Z",
- "gbifAt": "2026-12-04T11:00:13.557Z",
+ "gbifAt": "2026-12-11T11:31:47.224Z",
  "names": {
   "da": "Høgeugle",
   "en": "Hawk Owl",
@@ -214,11 +214,11 @@
  },
  "gbif": {
   "key": 2497894,
-  "dkTotal": 4146,
+  "dkTotal": 4147,
   "dkMonths": [
    1008,
    717,
-   331,
+   332,
    272,
    32,
    19,
@@ -229,7 +229,7 @@
    750,
    771
   ],
-  "worldTotal": 98343,
+  "worldTotal": 98430,
   "topCountries": [
    {
     "code": "SE",
@@ -237,15 +237,15 @@
    },
    {
     "code": "NO",
-    "count": 24944
+    "count": 24995
    },
    {
     "code": "FI",
-    "count": 9804
+    "count": 9814
    },
    {
     "code": "DK",
-    "count": 4146
+    "count": 4147
    },
    {
     "code": "NL",
@@ -253,15 +253,15 @@
    },
    {
     "code": "CA",
-    "count": 2073
+    "count": 2077
    },
    {
     "code": "RU",
-    "count": 1835
+    "count": 1850
    },
    {
     "code": "US",
-    "count": 1636
+    "count": 1641
    },
    {
     "code": "EE",
@@ -269,7 +269,7 @@
    },
    {
     "code": "DE",
-    "count": 203
+    "count": 204
    },
    {
     "code": "AX",

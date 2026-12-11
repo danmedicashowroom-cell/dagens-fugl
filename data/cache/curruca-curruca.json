@@ -3,7 +3,7 @@
  "name": "Curruca curruca",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:23.000Z",
- "gbifAt": "2026-12-04T11:00:56.159Z",
+ "gbifAt": "2026-12-11T11:32:32.617Z",
  "names": {
   "da": "Gærdesanger",
   "en": null,
@@ -184,34 +184,34 @@
  },
  "gbif": {
   "key": 2492960,
-  "dkTotal": 164338,
+  "dkTotal": 164363,
   "dkMonths": [
    4,
    1,
    0,
    28959,
-   70769,
-   30772,
-   11496,
-   14411,
+   70784,
+   30773,
+   11498,
+   14417,
    7160,
    541,
-   93,
+   94,
    28
   ],
-  "worldTotal": 1451926,
+  "worldTotal": 1460580,
   "topCountries": [
    {
     "code": "SE",
-    "count": 447880
+    "count": 447881
    },
    {
     "code": "DK",
-    "count": 164338
+    "count": 164363
    },
    {
     "code": "FI",
-    "count": 129747
+    "count": 129753
    },
    {
     "code": "GB",
@@ -219,35 +219,35 @@
    },
    {
     "code": "NO",
-    "count": 77539
+    "count": 86033
    },
    {
     "code": "IN",
-    "count": 76271
+    "count": 76285
    },
    {
     "code": "IL",
-    "count": 54996
+    "count": 54998
    },
    {
     "code": "DE",
-    "count": 54873
+    "count": 54877
    },
    {
     "code": "NL",
-    "count": 49586
+    "count": 49639
    },
    {
     "code": "FR",
-    "count": 45663
+    "count": 45664
    },
    {
     "code": "CH",
-    "count": 43204
+    "count": 43205
    },
    {
     "code": "PL",
-    "count": 32064
+    "count": 32065
    }
   ]
  },

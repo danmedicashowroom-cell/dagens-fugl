@@ -3,7 +3,7 @@
  "name": "Larus canus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:09.787Z",
- "gbifAt": "2026-12-04T10:59:47.730Z",
+ "gbifAt": "2026-12-11T11:31:26.104Z",
  "names": {
   "da": "Stormmåge",
   "en": "Common Gull",
@@ -204,58 +204,58 @@
  },
  "gbif": {
   "key": 7982160,
-  "dkTotal": 449155,
+  "dkTotal": 449547,
   "dkMonths": [
-   53686,
+   53687,
    44425,
    52966,
-   42572,
-   32239,
-   39409,
-   31059,
-   29218,
-   27864,
-   32856,
-   28808,
-   33838
+   42576,
+   32245,
+   39412,
+   31064,
+   29223,
+   27865,
+   32859,
+   29078,
+   33932
   ],
-  "worldTotal": 3553505,
+  "worldTotal": 3568001,
   "topCountries": [
    {
     "code": "SE",
-    "count": 976668
+    "count": 976674
    },
    {
     "code": "NO",
-    "count": 637039
+    "count": 650460
    },
    {
     "code": "DK",
-    "count": 449155
+    "count": 449547
    },
    {
     "code": "GB",
-    "count": 442698
+    "count": 442776
    },
    {
     "code": "FI",
-    "count": 288277
+    "count": 288316
    },
    {
     "code": "NL",
-    "count": 211441
+    "count": 211652
    },
    {
     "code": "BE",
-    "count": 107353
+    "count": 107357
    },
    {
     "code": "DE",
-    "count": 97681
+    "count": 97695
    },
    {
     "code": "RU",
-    "count": 60163
+    "count": 60428
    },
    {
     "code": "EE",
@@ -263,11 +263,11 @@
    },
    {
     "code": "FR",
-    "count": 45641
+    "count": 45657
    },
    {
     "code": "PL",
-    "count": 33621
+    "count": 33637
    }
   ]
  },

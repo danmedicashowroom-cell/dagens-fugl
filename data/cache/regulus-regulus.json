@@ -3,7 +3,7 @@
  "name": "Regulus regulus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:28.102Z",
- "gbifAt": "2026-12-04T11:00:35.614Z",
+ "gbifAt": "2026-12-11T11:32:12.483Z",
  "names": {
   "da": "Fuglekonge",
   "en": "Goldcrest",
@@ -164,22 +164,22 @@
  },
  "gbif": {
   "key": 2484596,
-  "dkTotal": 174960,
+  "dkTotal": 175071,
   "dkMonths": [
-   16125,
-   11478,
+   16126,
+   11479,
    18943,
-   18899,
+   18902,
    9386,
    5510,
-   3510,
-   4809,
-   15603,
-   39750,
-   18584,
-   12296
+   3513,
+   4810,
+   15604,
+   39758,
+   18653,
+   12320
   ],
-  "worldTotal": 4243903,
+  "worldTotal": 4258697,
   "topCountries": [
    {
     "code": "SE",
@@ -187,31 +187,31 @@
    },
    {
     "code": "FI",
-    "count": 562315
+    "count": 562361
    },
    {
     "code": "GB",
-    "count": 464706
+    "count": 464753
    },
    {
     "code": "PL",
-    "count": 322807
+    "count": 322811
    },
    {
     "code": "NL",
-    "count": 279186
+    "count": 279489
    },
    {
     "code": "NO",
-    "count": 200789
+    "count": 214805
    },
    {
     "code": "DK",
-    "count": 174960
+    "count": 175071
    },
    {
     "code": "FR",
-    "count": 170315
+    "count": 170345
    },
    {
     "code": "AX",
@@ -219,15 +219,15 @@
    },
    {
     "code": "DE",
-    "count": 90331
+    "count": 90367
    },
    {
     "code": "BE",
-    "count": 88064
+    "count": 88075
    },
    {
     "code": "CH",
-    "count": 87467
+    "count": 87469
    }
   ]
  },

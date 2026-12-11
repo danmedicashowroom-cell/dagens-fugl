@@ -3,7 +3,7 @@
  "name": "Delichon urbicum",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:12.646Z",
- "gbifAt": "2026-12-04T11:00:49.719Z",
+ "gbifAt": "2026-12-11T11:32:24.284Z",
  "names": {
   "da": "Bysvale",
   "en": "Common House Martin",
@@ -143,30 +143,30 @@
  },
  "gbif": {
   "key": 2489214,
-  "dkTotal": 199775,
+  "dkTotal": 199799,
   "dkMonths": [
    1,
    1,
    35,
    13571,
-   49199,
-   38566,
-   34302,
-   41379,
-   22543,
+   49206,
+   38569,
+   34309,
+   41385,
+   22544,
    55,
    69,
    1
   ],
-  "worldTotal": 2787523,
+  "worldTotal": 2793688,
   "topCountries": [
    {
     "code": "ES",
-    "count": 421104
+    "count": 421111
    },
    {
     "code": "GB",
-    "count": 362995
+    "count": 363007
    },
    {
     "code": "SE",
@@ -174,27 +174,27 @@
    },
    {
     "code": "FR",
-    "count": 280978
+    "count": 280986
    },
    {
     "code": "DK",
-    "count": 199775
+    "count": 199799
    },
    {
     "code": "DE",
-    "count": 195925
+    "count": 195929
    },
    {
     "code": "PT",
-    "count": 128085
+    "count": 128104
    },
    {
     "code": "NO",
-    "count": 116156
+    "count": 122136
    },
    {
     "code": "NL",
-    "count": 110559
+    "count": 110573
    },
    {
     "code": "CH",

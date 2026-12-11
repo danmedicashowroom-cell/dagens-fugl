@@ -3,7 +3,7 @@
  "name": "Sylvia atricapilla",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:09.780Z",
- "gbifAt": "2026-12-04T11:00:55.222Z",
+ "gbifAt": "2026-12-11T11:32:31.154Z",
  "names": {
   "da": "Munk",
   "en": null,
@@ -204,70 +204,70 @@
  },
  "gbif": {
   "key": 2492956,
-  "dkTotal": 293808,
+  "dkTotal": 293836,
   "dkMonths": [
    1322,
    1415,
    1597,
-   52750,
-   99917,
-   60154,
+   52755,
+   99922,
+   60155,
    37535,
    12267,
    13454,
-   10576,
-   1898,
-   855
+   10579,
+   1908,
+   859
   ],
-  "worldTotal": 7203130,
+  "worldTotal": 7217123,
   "topCountries": [
    {
     "code": "ES",
-    "count": 1294948
+    "count": 1295064
    },
    {
     "code": "FR",
-    "count": 1259685
+    "count": 1259728
    },
    {
     "code": "SE",
-    "count": 753420
+    "count": 753425
    },
    {
     "code": "NL",
-    "count": 667543
+    "count": 667624
    },
    {
     "code": "GB",
-    "count": 557258
+    "count": 557281
    },
    {
     "code": "CH",
-    "count": 480537
+    "count": 480540
    },
    {
     "code": "DE",
-    "count": 333927
+    "count": 333950
    },
    {
     "code": "DK",
-    "count": 293808
+    "count": 293836
    },
    {
     "code": "PT",
-    "count": 271947
+    "count": 271975
    },
    {
     "code": "NO",
-    "count": 235837
+    "count": 249363
    },
    {
     "code": "BE",
-    "count": 218976
+    "count": 218979
    },
    {
     "code": "PL",
-    "count": 110659
+    "count": 110665
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Gelochelidon nilotica",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:57.524Z",
- "gbifAt": "2026-12-04T10:59:54.322Z",
+ "gbifAt": "2026-12-11T11:31:31.147Z",
  "names": {
   "da": "Sandterne",
   "en": "Gull-billed Tern",
@@ -178,11 +178,11 @@
    0,
    1
   ],
-  "worldTotal": 364025,
+  "worldTotal": 364209,
   "topCountries": [
    {
     "code": "US",
-    "count": 112858
+    "count": 112860
    },
    {
     "code": "ES",
@@ -190,15 +190,15 @@
    },
    {
     "code": "IN",
-    "count": 29186
+    "count": 29194
    },
    {
     "code": "FR",
-    "count": 20180
+    "count": 20181
    },
    {
     "code": "AU",
-    "count": 18146
+    "count": 18149
    },
    {
     "code": "NL",
@@ -206,7 +206,7 @@
    },
    {
     "code": "MX",
-    "count": 7126
+    "count": 7129
    },
    {
     "code": "AE",
@@ -214,19 +214,19 @@
    },
    {
     "code": "KE",
-    "count": 6514
+    "count": 6518
    },
    {
     "code": "CN",
-    "count": 6407
+    "count": 6508
    },
    {
     "code": "LK",
-    "count": 6376
+    "count": 6386
    },
    {
     "code": "TW",
-    "count": 6315
+    "count": 6317
    }
   ]
  },

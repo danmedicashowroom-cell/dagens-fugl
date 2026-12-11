@@ -3,7 +3,7 @@
  "name": "Phylloscopus trochiloides",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:51.445Z",
- "gbifAt": "2026-12-04T11:00:53.221Z",
+ "gbifAt": "2026-12-11T11:32:28.726Z",
  "names": {
   "da": "Lundsanger",
   "en": "Greenish Warbler",
@@ -139,11 +139,11 @@
    0,
    0
   ],
-  "worldTotal": 218103,
+  "worldTotal": 218164,
   "topCountries": [
    {
     "code": "IN",
-    "count": 150057
+    "count": 150061
    },
    {
     "code": "SE",
@@ -151,7 +151,7 @@
    },
    {
     "code": "RU",
-    "count": 9691
+    "count": 9692
    },
    {
     "code": "NP",
@@ -159,11 +159,11 @@
    },
    {
     "code": "FI",
-    "count": 5206
+    "count": 5207
    },
    {
     "code": "CN",
-    "count": 3979
+    "count": 3980
    },
    {
     "code": "NL",
@@ -187,7 +187,7 @@
    },
    {
     "code": "TH",
-    "count": 1699
+    "count": 1700
    }
   ]
  },

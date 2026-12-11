@@ -3,7 +3,7 @@
  "name": "Alcedo atthis",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:55:08.415Z",
- "gbifAt": "2026-12-04T11:00:18.672Z",
+ "gbifAt": "2026-12-11T11:31:55.188Z",
  "names": {
   "da": "Isfugl",
   "en": "Common Kingfisher",
@@ -184,46 +184,46 @@
  },
  "gbif": {
   "key": 2475532,
-  "dkTotal": 100432,
+  "dkTotal": 100473,
   "dkMonths": [
-   12514,
+   12515,
    8025,
    7920,
-   6760,
+   6761,
    5450,
    4062,
    5111,
-   8354,
+   8355,
    11254,
    11432,
-   10355,
-   9133
+   10381,
+   9145
   ],
-  "worldTotal": 2674425,
+  "worldTotal": 2676070,
   "topCountries": [
    {
     "code": "NL",
-    "count": 498197
+    "count": 498918
    },
    {
     "code": "FR",
-    "count": 297537
+    "count": 297596
    },
    {
     "code": "IN",
-    "count": 242277
+    "count": 242353
    },
    {
     "code": "ES",
-    "count": 219797
+    "count": 219834
    },
    {
     "code": "GB",
-    "count": 212856
+    "count": 212933
    },
    {
     "code": "TW",
-    "count": 153909
+    "count": 153946
    },
    {
     "code": "SE",
@@ -231,23 +231,23 @@
    },
    {
     "code": "DE",
-    "count": 121379
+    "count": 121473
    },
    {
     "code": "BE",
-    "count": 106936
+    "count": 106946
    },
    {
     "code": "DK",
-    "count": 100432
+    "count": 100473
    },
    {
     "code": "PT",
-    "count": 64200
+    "count": 64213
    },
    {
     "code": "CH",
-    "count": 52258
+    "count": 52276
    }
   ]
  },

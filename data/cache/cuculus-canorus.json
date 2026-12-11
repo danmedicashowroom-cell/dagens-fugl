@@ -3,7 +3,7 @@
  "name": "Cuculus canorus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:50.573Z",
- "gbifAt": "2026-12-04T11:00:08.987Z",
+ "gbifAt": "2026-12-11T11:31:44.117Z",
  "names": {
   "da": "Gøg",
   "en": "Common Cuckoo",
@@ -204,22 +204,22 @@
  },
  "gbif": {
   "key": 5231918,
-  "dkTotal": 169516,
+  "dkTotal": 169540,
   "dkMonths": [
    1,
    0,
    5,
    2643,
-   95755,
-   54865,
-   11961,
-   4040,
-   130,
+   95765,
+   54872,
+   11966,
+   4041,
+   131,
    41,
    3,
    1
   ],
-  "worldTotal": 2257266,
+  "worldTotal": 2259889,
   "topCountries": [
    {
     "code": "SE",
@@ -227,39 +227,39 @@
    },
    {
     "code": "NL",
-    "count": 316259
+    "count": 316224
    },
    {
     "code": "FR",
-    "count": 306602
+    "count": 306607
    },
    {
     "code": "DK",
-    "count": 169516
+    "count": 169540
    },
    {
     "code": "CH",
-    "count": 153951
+    "count": 153953
    },
    {
     "code": "GB",
-    "count": 126236
+    "count": 126241
    },
    {
     "code": "DE",
-    "count": 117175
+    "count": 117178
    },
    {
     "code": "ES",
-    "count": 102581
+    "count": 102585
    },
    {
     "code": "FI",
-    "count": 89359
+    "count": 89362
    },
    {
     "code": "NO",
-    "count": 80397
+    "count": 82899
    },
    {
     "code": "BE",
@@ -267,7 +267,7 @@
    },
    {
     "code": "RU",
-    "count": 31049
+    "count": 31081
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Remiz pendulinus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:40.814Z",
- "gbifAt": "2026-12-04T11:00:36.585Z",
+ "gbifAt": "2026-12-11T11:32:13.789Z",
  "names": {
   "da": "Pungmejse",
   "en": "Eurasian Penduline Tit",
@@ -184,13 +184,13 @@
  },
  "gbif": {
   "key": 2487385,
-  "dkTotal": 5668,
+  "dkTotal": 5669,
   "dkMonths": [
    7,
    5,
    46,
    1355,
-   2230,
+   2231,
    875,
    303,
    256,
@@ -199,15 +199,15 @@
    14,
    18
   ],
-  "worldTotal": 271280,
+  "worldTotal": 271330,
   "topCountries": [
    {
     "code": "ES",
-    "count": 98708
+    "count": 98710
    },
    {
     "code": "FR",
-    "count": 32134
+    "count": 32138
    },
    {
     "code": "SE",
@@ -215,19 +215,19 @@
    },
    {
     "code": "PL",
-    "count": 15261
+    "count": 15264
    },
    {
     "code": "RU",
-    "count": 7498
+    "count": 7514
    },
    {
     "code": "TR",
-    "count": 7460
+    "count": 7461
    },
    {
     "code": "NL",
-    "count": 7249
+    "count": 7248
    },
    {
     "code": "DE",
@@ -239,15 +239,15 @@
    },
    {
     "code": "DK",
-    "count": 5668
+    "count": 5669
    },
    {
     "code": "IT",
-    "count": 5543
+    "count": 5546
    },
    {
     "code": "UA",
-    "count": 4885
+    "count": 4888
    }
   ]
  },

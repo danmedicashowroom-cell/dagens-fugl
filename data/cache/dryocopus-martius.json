@@ -3,7 +3,7 @@
  "name": "Dryocopus martius",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:55:47.690Z",
- "gbifAt": "2026-12-04T11:00:24.120Z",
+ "gbifAt": "2026-12-11T11:31:59.105Z",
  "names": {
   "da": "Sortspætte",
   "en": "Black Woodpecker",
@@ -174,70 +174,70 @@
  },
  "gbif": {
   "key": 2477872,
-  "dkTotal": 45474,
+  "dkTotal": 45506,
   "dkMonths": [
-   3136,
-   4109,
-   8317,
+   3137,
+   4110,
+   8320,
    7791,
-   5979,
+   5980,
    2481,
    1490,
    2069,
    2698,
-   2809,
-   2268,
-   1988
+   2811,
+   2288,
+   1992
   ],
-  "worldTotal": 1307851,
+  "worldTotal": 1309089,
   "topCountries": [
    {
     "code": "SE",
-    "count": 475080
+    "count": 475082
    },
    {
     "code": "NL",
-    "count": 157835
+    "count": 157980
    },
    {
     "code": "FR",
-    "count": 157302
-   },
-   {
-    "code": "DE",
-    "count": 76165
-   },
-   {
-    "code": "FI",
-    "count": 75779
+    "count": 157314
    },
    {
     "code": "NO",
-    "count": 75520
+    "count": 76307
+   },
+   {
+    "code": "DE",
+    "count": 76182
+   },
+   {
+    "code": "FI",
+    "count": 75827
    },
    {
     "code": "CH",
-    "count": 45673
+    "count": 45674
    },
    {
     "code": "DK",
-    "count": 45474
+    "count": 45506
    },
    {
     "code": "BE",
-    "count": 38083
+    "count": 38090
    },
    {
     "code": "RU",
-    "count": 23562
+    "count": 23687
    },
    {
     "code": "CZ",
-    "count": 21309
+    "count": 21314
    },
    {
     "code": "PL",
-    "count": 20919
+    "count": 20929
    }
   ]
  },

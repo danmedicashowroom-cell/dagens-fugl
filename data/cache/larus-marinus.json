@@ -3,7 +3,7 @@
  "name": "Larus marinus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:52.060Z",
- "gbifAt": "2026-12-04T10:59:53.815Z",
+ "gbifAt": "2026-12-11T11:31:30.360Z",
  "names": {
   "da": "Svartbag",
   "en": "Great Black-backed Gull",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2481172,
-  "dkTotal": 307783,
+  "dkTotal": 308024,
   "dkMonths": [
    33788,
    24576,
    27455,
-   24502,
-   22987,
-   20195,
-   25074,
-   31131,
-   26942,
-   27730,
-   22574,
-   20747
+   24506,
+   22993,
+   20204,
+   25090,
+   31142,
+   26948,
+   27737,
+   22710,
+   20793
   ],
-  "worldTotal": 4773870,
+  "worldTotal": 4788804,
   "topCountries": [
    {
     "code": "US",
-    "count": 1826521
+    "count": 1826724
    },
    {
     "code": "CA",
-    "count": 726593
+    "count": 726655
    },
    {
     "code": "NO",
-    "count": 473376
+    "count": 487589
    },
    {
     "code": "SE",
-    "count": 471668
+    "count": 471669
    },
    {
     "code": "GB",
-    "count": 462692
+    "count": 462739
    },
    {
     "code": "DK",
-    "count": 307783
+    "count": 308024
    },
    {
     "code": "FI",
-    "count": 71196
+    "count": 71202
    },
    {
     "code": "FR",
-    "count": 70495
+    "count": 70527
    },
    {
     "code": "NL",
-    "count": 68018
+    "count": 68093
    },
    {
     "code": "IE",
-    "count": 46370
+    "count": 46385
    },
    {
     "code": "IS",
-    "count": 44579
+    "count": 44581
    },
    {
     "code": "BE",
-    "count": 44068
+    "count": 44071
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Stercorarius parasiticus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:20.406Z",
- "gbifAt": "2026-12-04T10:59:41.384Z",
+ "gbifAt": "2026-12-11T11:31:18.512Z",
  "names": {
   "da": "Almindelig kjove",
   "en": "Parasitic Jaeger",
@@ -133,22 +133,22 @@
  },
  "gbif": {
   "key": 2481621,
-  "dkTotal": 54072,
+  "dkTotal": 54076,
   "dkMonths": [
    13,
    5,
    164,
    5067,
-   8286,
+   8287,
    1650,
    4465,
-   12394,
+   12395,
    16088,
-   5795,
+   5797,
    103,
    32
   ],
-  "worldTotal": 468713,
+  "worldTotal": 469948,
   "topCountries": [
    {
     "code": "SE",
@@ -156,27 +156,27 @@
    },
    {
     "code": "US",
-    "count": 84029
+    "count": 84032
    },
    {
     "code": "DK",
-    "count": 54072
+    "count": 54076
    },
    {
     "code": "NO",
-    "count": 45119
+    "count": 46314
    },
    {
     "code": "GB",
-    "count": 45059
+    "count": 45060
    },
    {
     "code": "CA",
-    "count": 24391
+    "count": 24393
    },
    {
     "code": "IS",
-    "count": 18289
+    "count": 18291
    },
    {
     "code": "FI",
@@ -184,19 +184,19 @@
    },
    {
     "code": "SJ",
-    "count": 12193
+    "count": 12198
    },
    {
     "code": "NL",
-    "count": 9944
+    "count": 9951
    },
    {
     "code": "AU",
-    "count": 8456
+    "count": 8457
    },
    {
     "code": "ES",
-    "count": 7742
+    "count": 7747
    }
   ]
  },
