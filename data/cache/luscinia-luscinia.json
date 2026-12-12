@@ -3,7 +3,7 @@
  "name": "Luscinia luscinia",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:21.527Z",
- "gbifAt": "2026-12-05T04:13:13.250Z",
+ "gbifAt": "2026-12-12T11:48:44.448Z",
  "names": {
   "da": "Nattergal",
   "en": "Thrush Nightingale",
@@ -204,14 +204,14 @@
  },
  "gbif": {
   "key": 2492542,
-  "dkTotal": 85763,
+  "dkTotal": 85771,
   "dkMonths": [
    2,
    1,
    3,
    617,
-   57001,
-   26146,
+   57004,
+   26151,
    1532,
    297,
    97,
@@ -219,7 +219,7 @@
    2,
    4
   ],
-  "worldTotal": 542996,
+  "worldTotal": 544722,
   "topCountries": [
    {
     "code": "SE",
@@ -227,19 +227,19 @@
    },
    {
     "code": "DK",
-    "count": 85763
+    "count": 85771
    },
    {
     "code": "FI",
-    "count": 38425
+    "count": 38426
    },
    {
     "code": "RU",
-    "count": 28261
+    "count": 28326
    },
    {
     "code": "NO",
-    "count": 23898
+    "count": 25540
    },
    {
     "code": "EE",
@@ -255,11 +255,11 @@
    },
    {
     "code": "UA",
-    "count": 6394
+    "count": 6403
    },
    {
     "code": "NL",
-    "count": 3506
+    "count": 3505
    },
    {
     "code": "DE",

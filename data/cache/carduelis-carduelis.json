@@ -3,7 +3,7 @@
  "name": "Carduelis carduelis",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:56:23.607Z",
- "gbifAt": "2026-12-05T04:13:44.335Z",
+ "gbifAt": "2026-12-12T11:49:17.646Z",
  "names": {
   "da": "Stillids",
   "en": "European Goldfinch",
@@ -184,70 +184,70 @@
  },
  "gbif": {
   "key": 2494686,
-  "dkTotal": 260378,
+  "dkTotal": 260584,
   "dkMonths": [
    18156,
-   14987,
+   14988,
    25826,
-   37356,
-   30727,
-   19945,
-   20385,
-   19030,
-   18864,
-   26294,
-   16379,
-   12375
+   37358,
+   30731,
+   19948,
+   20391,
+   19037,
+   18865,
+   26301,
+   16503,
+   12426
   ],
-  "worldTotal": 6960222,
+  "worldTotal": 6968082,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1254719
+    "count": 1254771
    },
    {
     "code": "ES",
-    "count": 1051975
+    "count": 1052084
    },
    {
     "code": "FR",
-    "count": 811531
+    "count": 811577
    },
    {
     "code": "SE",
-    "count": 736028
+    "count": 736030
    },
    {
     "code": "NL",
-    "count": 569577
+    "count": 569992
    },
    {
     "code": "DE",
-    "count": 359551
+    "count": 359624
    },
    {
     "code": "DK",
-    "count": 260378
+    "count": 260584
    },
    {
     "code": "PT",
-    "count": 250035
+    "count": 250066
    },
    {
     "code": "AU",
-    "count": 243539
+    "count": 243558
    },
    {
     "code": "NO",
-    "count": 201873
+    "count": 208481
    },
    {
     "code": "NZ",
-    "count": 174476
+    "count": 174500
    },
    {
     "code": "CH",
-    "count": 164889
+    "count": 164893
    }
   ]
  },

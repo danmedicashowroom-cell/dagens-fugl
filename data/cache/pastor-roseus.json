@@ -3,7 +3,7 @@
  "name": "Pastor roseus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:24.595Z",
- "gbifAt": "2026-12-05T04:13:07.315Z",
+ "gbifAt": "2026-12-12T11:48:36.766Z",
  "names": {
   "da": "Rosenstær",
   "en": "Rosy Starling",
@@ -189,11 +189,11 @@
    14,
    0
   ],
-  "worldTotal": 138734,
+  "worldTotal": 138897,
   "topCountries": [
    {
     "code": "IN",
-    "count": 94029
+    "count": 94037
    },
    {
     "code": "NL",
@@ -205,15 +205,15 @@
    },
    {
     "code": "LK",
-    "count": 3301
+    "count": 3309
    },
    {
     "code": "GB",
-    "count": 2924
+    "count": 2926
    },
    {
     "code": "NO",
-    "count": 2283
+    "count": 2419
    },
    {
     "code": "TR",
@@ -237,7 +237,7 @@
    },
    {
     "code": "RU",
-    "count": 1195
+    "count": 1198
    }
   ]
  },

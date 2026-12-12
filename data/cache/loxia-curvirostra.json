@@ -3,7 +3,7 @@
  "name": "Loxia curvirostra",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:56:07.880Z",
- "gbifAt": "2026-12-05T04:13:42.853Z",
+ "gbifAt": "2026-12-12T11:49:13.928Z",
  "names": {
   "da": "Lille korsnæb",
   "en": "Red Crossbill",
@@ -214,9 +214,9 @@
  },
  "gbif": {
   "key": 9629160,
-  "dkTotal": 101373,
+  "dkTotal": 101424,
   "dkMonths": [
-   7452,
+   7453,
    7961,
    9891,
    8121,
@@ -224,16 +224,16 @@
    4882,
    6100,
    7530,
-   8838,
-   18781,
-   9352,
-   5375
+   8839,
+   18784,
+   9386,
+   5387
   ],
-  "worldTotal": 1528565,
+  "worldTotal": 1530040,
   "topCountries": [
    {
     "code": "US",
-    "count": 460493
+    "count": 460566
    },
    {
     "code": "SE",
@@ -241,31 +241,31 @@
    },
    {
     "code": "CA",
-    "count": 170159
+    "count": 170184
    },
    {
     "code": "DK",
-    "count": 101373
+    "count": 101424
    },
    {
     "code": "NO",
-    "count": 92062
+    "count": 96659
    },
    {
     "code": "ES",
-    "count": 79167
+    "count": 79170
    },
    {
     "code": "FI",
-    "count": 68325
+    "count": 64953
    },
    {
     "code": "FR",
-    "count": 54606
+    "count": 54611
    },
    {
     "code": "GB",
-    "count": 40272
+    "count": 40277
    },
    {
     "code": "CH",
@@ -277,7 +277,7 @@
    },
    {
     "code": "DE",
-    "count": 17517
+    "count": 17522
    }
   ]
  },

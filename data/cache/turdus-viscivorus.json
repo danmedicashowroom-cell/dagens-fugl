@@ -3,7 +3,7 @@
  "name": "Turdus viscivorus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:37.427Z",
- "gbifAt": "2026-12-05T04:13:08.381Z",
+ "gbifAt": "2026-12-12T11:48:37.668Z",
  "names": {
   "da": "Misteldrossel",
   "en": "Mistle Thrush",
@@ -184,22 +184,22 @@
  },
  "gbif": {
   "key": 2490774,
-  "dkTotal": 107581,
+  "dkTotal": 107601,
   "dkMonths": [
    3738,
    6297,
-   26796,
+   26797,
    23945,
-   11760,
+   11761,
    5195,
    2748,
    1563,
-   4498,
-   15186,
-   3513,
-   2294
+   4499,
+   15188,
+   3524,
+   2298
   ],
-  "worldTotal": 1878933,
+  "worldTotal": 1880784,
   "topCountries": [
    {
     "code": "SE",
@@ -207,35 +207,35 @@
    },
    {
     "code": "FR",
-    "count": 349225
+    "count": 349253
    },
    {
     "code": "GB",
-    "count": 282451
+    "count": 282475
    },
    {
     "code": "ES",
-    "count": 130265
+    "count": 130280
    },
    {
     "code": "NL",
-    "count": 114137
+    "count": 114182
    },
    {
     "code": "CH",
-    "count": 113897
+    "count": 113898
    },
    {
     "code": "DK",
-    "count": 107581
+    "count": 107601
    },
    {
     "code": "DE",
-    "count": 73549
+    "count": 73574
    },
    {
     "code": "NO",
-    "count": 60026
+    "count": 61634
    },
    {
     "code": "BE",
@@ -243,11 +243,11 @@
    },
    {
     "code": "FI",
-    "count": 41526
+    "count": 41539
    },
    {
     "code": "IE",
-    "count": 24371
+    "count": 24373
    }
   ]
  },

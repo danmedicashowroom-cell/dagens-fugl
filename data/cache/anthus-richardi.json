@@ -3,7 +3,7 @@
  "name": "Anthus richardi",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:31.477Z",
- "gbifAt": "2026-12-05T04:13:30.708Z",
+ "gbifAt": "2026-12-12T11:49:01.520Z",
  "names": {
   "da": "Storpiber",
   "en": "Richard's Pipit",
@@ -103,7 +103,7 @@
  },
  "gbif": {
   "key": 9465111,
-  "dkTotal": 1494,
+  "dkTotal": 1504,
   "dkMonths": [
    146,
    8,
@@ -114,11 +114,11 @@
    0,
    0,
    241,
-   802,
-   158,
+   810,
+   160,
    68
   ],
-  "worldTotal": 84567,
+  "worldTotal": 84817,
   "topCountries": [
    {
     "code": "TW",
@@ -126,7 +126,7 @@
    },
    {
     "code": "CN",
-    "count": 8238
+    "count": 8239
    },
    {
     "code": "NL",
@@ -138,19 +138,19 @@
    },
    {
     "code": "HK",
-    "count": 5784
+    "count": 5785
    },
    {
     "code": "TH",
-    "count": 4774
+    "count": 4776
    },
    {
     "code": "IN",
-    "count": 4201
+    "count": 4202
    },
    {
     "code": "NO",
-    "count": 3794
+    "count": 4017
    },
    {
     "code": "FR",

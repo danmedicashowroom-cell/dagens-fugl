@@ -3,7 +3,7 @@
  "name": "Bombycilla garrulus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:50:56.086Z",
- "gbifAt": "2026-12-05T04:13:04.126Z",
+ "gbifAt": "2026-12-12T11:48:33.950Z",
  "names": {
   "da": "Silkehale",
   "en": "Bohemian Waxwing",
@@ -204,11 +204,11 @@
  },
  "gbif": {
   "key": 2484605,
-  "dkTotal": 73816,
+  "dkTotal": 73990,
   "dkMonths": [
-   13870,
-   9573,
-   7237,
+   13873,
+   9576,
+   7238,
    4138,
    1021,
    2,
@@ -216,46 +216,46 @@
    2,
    0,
    6205,
-   19200,
-   12529
+   19324,
+   12572
   ],
-  "worldTotal": 1165536,
+  "worldTotal": 1167439,
   "topCountries": [
    {
     "code": "SE",
-    "count": 422192
+    "count": 422197
    },
    {
     "code": "CA",
-    "count": 184728
+    "count": 184741
    },
    {
     "code": "FI",
-    "count": 169556
+    "count": 169596
    },
    {
     "code": "NO",
-    "count": 97920
+    "count": 99224
    },
    {
     "code": "US",
-    "count": 77802
+    "count": 77817
    },
    {
     "code": "DK",
-    "count": 73816
+    "count": 73990
    },
    {
     "code": "RU",
-    "count": 39161
+    "count": 39323
    },
    {
     "code": "NL",
-    "count": 32497
+    "count": 32626
    },
    {
     "code": "GB",
-    "count": 21020
+    "count": 21040
    },
    {
     "code": "EE",
@@ -263,11 +263,11 @@
    },
    {
     "code": "DE",
-    "count": 7166
+    "count": 7173
    },
    {
     "code": "BE",
-    "count": 3827
+    "count": 3828
    }
   ]
  },

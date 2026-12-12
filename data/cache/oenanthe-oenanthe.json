@@ -3,7 +3,7 @@
  "name": "Oenanthe oenanthe",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:24.836Z",
- "gbifAt": "2026-12-05T04:13:21.608Z",
+ "gbifAt": "2026-12-12T11:48:52.600Z",
  "names": {
   "da": "Stenpikker",
   "en": "Northern Wheatear",
@@ -214,50 +214,50 @@
  },
  "gbif": {
   "key": 5231240,
-  "dkTotal": 112576,
+  "dkTotal": 112623,
   "dkMonths": [
    0,
    18,
    615,
-   16878,
-   36431,
+   16879,
+   36443,
    2559,
-   2544,
-   19529,
-   26503,
-   7391,
+   2554,
+   19541,
+   26513,
+   7393,
    48,
    3
   ],
-  "worldTotal": 1895971,
+  "worldTotal": 1907608,
   "topCountries": [
    {
     "code": "SE",
-    "count": 427829
+    "count": 427831
    },
    {
     "code": "NL",
-    "count": 235334
+    "count": 235354
    },
    {
     "code": "NO",
-    "count": 214022
+    "count": 225523
    },
    {
     "code": "GB",
-    "count": 178066
+    "count": 178068
    },
    {
     "code": "FR",
-    "count": 131291
+    "count": 131301
    },
    {
     "code": "ES",
-    "count": 119532
+    "count": 119536
    },
    {
     "code": "DK",
-    "count": 112576
+    "count": 112623
    },
    {
     "code": "CH",
@@ -265,19 +265,19 @@
    },
    {
     "code": "FI",
-    "count": 55553
+    "count": 55559
    },
    {
     "code": "BE",
-    "count": 45840
+    "count": 45841
    },
    {
     "code": "DE",
-    "count": 30030
+    "count": 30031
    },
    {
     "code": "PT",
-    "count": 24327
+    "count": 24328
    }
   ]
  },

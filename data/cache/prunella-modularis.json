@@ -3,7 +3,7 @@
  "name": "Prunella modularis",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:30.509Z",
- "gbifAt": "2026-12-05T04:13:22.396Z",
+ "gbifAt": "2026-12-12T11:48:53.174Z",
  "names": {
   "da": "Jernspurv",
   "en": "Dunnock",
@@ -204,30 +204,30 @@
  },
  "gbif": {
   "key": 5231763,
-  "dkTotal": 218582,
+  "dkTotal": 218667,
   "dkMonths": [
    8243,
-   6573,
-   35524,
-   56408,
-   31658,
-   16967,
-   7708,
-   5475,
+   6574,
+   35525,
+   56412,
+   31663,
+   16969,
+   7709,
+   5476,
    18525,
-   19420,
-   6737,
-   5283
+   19422,
+   6786,
+   5302
   ],
-  "worldTotal": 4275875,
+  "worldTotal": 4284311,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1090112
+    "count": 1090186
    },
    {
     "code": "FR",
-    "count": 542736
+    "count": 542771
    },
    {
     "code": "SE",
@@ -235,39 +235,39 @@
    },
    {
     "code": "NL",
-    "count": 502920
+    "count": 503410
    },
    {
     "code": "FI",
-    "count": 243089
+    "count": 243101
    },
    {
     "code": "DK",
-    "count": 218582
+    "count": 218667
    },
    {
     "code": "DE",
-    "count": 198071
+    "count": 198102
    },
    {
     "code": "BE",
-    "count": 194098
+    "count": 194102
    },
    {
     "code": "NO",
-    "count": 165633
+    "count": 173285
    },
    {
     "code": "ES",
-    "count": 131755
+    "count": 131761
    },
    {
     "code": "NZ",
-    "count": 115644
+    "count": 115651
    },
    {
     "code": "CH",
-    "count": 96725
+    "count": 96726
    }
   ]
  },

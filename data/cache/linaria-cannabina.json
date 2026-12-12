@@ -3,7 +3,7 @@
  "name": "Linaria cannabina",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:38.781Z",
- "gbifAt": "2026-12-05T04:13:38.155Z",
+ "gbifAt": "2026-12-12T11:49:11.836Z",
  "names": {
   "da": "Tornirisk",
   "en": "Common Linnet",
@@ -174,30 +174,30 @@
  },
  "gbif": {
   "key": 8104397,
-  "dkTotal": 244174,
+  "dkTotal": 244224,
   "dkMonths": [
    1009,
    1247,
    17448,
-   51579,
-   45126,
-   27528,
-   26475,
-   26112,
-   25631,
-   18771,
-   2354,
-   811
+   51585,
+   45134,
+   27532,
+   26481,
+   26122,
+   25634,
+   18775,
+   2357,
+   817
   ],
-  "worldTotal": 3245730,
+  "worldTotal": 3259678,
   "topCountries": [
    {
     "code": "ES",
-    "count": 511881
+    "count": 511905
    },
    {
     "code": "GB",
-    "count": 506932
+    "count": 506956
    },
    {
     "code": "SE",
@@ -205,31 +205,31 @@
    },
    {
     "code": "NL",
-    "count": 356332
+    "count": 356394
    },
    {
     "code": "FR",
-    "count": 349147
+    "count": 349164
    },
    {
     "code": "DK",
-    "count": 244174
+    "count": 244224
    },
    {
     "code": "NO",
-    "count": 147254
+    "count": 160898
    },
    {
     "code": "PT",
-    "count": 126888
+    "count": 126900
    },
    {
     "code": "DE",
-    "count": 115671
+    "count": 115677
    },
    {
     "code": "BE",
-    "count": 83597
+    "count": 83598
    },
    {
     "code": "CH",
@@ -237,7 +237,7 @@
    },
    {
     "code": "PL",
-    "count": 32038
+    "count": 32040
    }
   ]
  },

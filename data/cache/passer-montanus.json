@@ -3,7 +3,7 @@
  "name": "Passer montanus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:42.072Z",
- "gbifAt": "2026-12-05T04:13:23.612Z",
+ "gbifAt": "2026-12-12T11:48:54.532Z",
  "names": {
   "da": "Skovspurv",
   "en": "Eurasian Tree Sparrow",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 5231198,
-  "dkTotal": 222245,
+  "dkTotal": 222472,
   "dkMonths": [
    26273,
    19014,
@@ -192,62 +192,62 @@
    20429,
    20563,
    17069,
-   16105,
-   16296,
-   15142,
-   19476,
-   15217,
-   15241
+   16106,
+   16297,
+   15144,
+   19484,
+   15366,
+   15307
   ],
-  "worldTotal": 4518740,
+  "worldTotal": 4531285,
   "topCountries": [
    {
     "code": "SE",
-    "count": 694966
+    "count": 694970
    },
    {
     "code": "TW",
-    "count": 555913
+    "count": 555953
    },
    {
     "code": "NO",
-    "count": 336114
+    "count": 346983
    },
    {
     "code": "DE",
-    "count": 296388
+    "count": 296399
    },
    {
     "code": "ES",
-    "count": 284120
+    "count": 284130
    },
    {
     "code": "DK",
-    "count": 222245
+    "count": 222472
    },
    {
     "code": "FI",
-    "count": 162655
+    "count": 162689
    },
    {
     "code": "JP",
-    "count": 154639
+    "count": 154734
    },
    {
     "code": "NL",
-    "count": 146970
+    "count": 147081
    },
    {
     "code": "GB",
-    "count": 136520
+    "count": 136524
    },
    {
     "code": "RU",
-    "count": 129584
+    "count": 130099
    },
    {
     "code": "CN",
-    "count": 127935
+    "count": 128276
    }
   ]
  },

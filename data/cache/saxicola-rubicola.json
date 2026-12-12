@@ -3,7 +3,7 @@
  "name": "Saxicola rubicola",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:19.587Z",
- "gbifAt": "2026-12-05T04:13:21.180Z",
+ "gbifAt": "2026-12-12T11:48:52.080Z",
  "names": {
   "da": "Sortstrubet bynkefugl",
   "en": "European Stonechat",
@@ -204,58 +204,58 @@
  },
  "gbif": {
   "key": 4408759,
-  "dkTotal": 69942,
+  "dkTotal": 69965,
   "dkMonths": [
    1621,
    1673,
    7802,
    11968,
-   12416,
+   12417,
    7071,
    5919,
    5126,
-   5056,
+   5058,
    7943,
-   2141,
-   1148
+   2159,
+   1150
   ],
-  "worldTotal": 2553039,
+  "worldTotal": 2554672,
   "topCountries": [
    {
     "code": "NL",
-    "count": 729577
+    "count": 729748
    },
    {
     "code": "ES",
-    "count": 463672
+    "count": 463769
    },
    {
     "code": "GB",
-    "count": 291164
+    "count": 291238
    },
    {
     "code": "FR",
-    "count": 285507
+    "count": 285559
    },
    {
     "code": "PT",
-    "count": 204387
+    "count": 204441
    },
    {
     "code": "BE",
-    "count": 101065
+    "count": 101067
    },
    {
     "code": "DK",
-    "count": 69942
+    "count": 69965
    },
    {
     "code": "DE",
-    "count": 66397
+    "count": 66402
    },
    {
     "code": "IL",
-    "count": 51610
+    "count": 51618
    },
    {
     "code": "SE",
@@ -267,7 +267,7 @@
    },
    {
     "code": "IE",
-    "count": 28563
+    "count": 28566
    }
   ]
  },

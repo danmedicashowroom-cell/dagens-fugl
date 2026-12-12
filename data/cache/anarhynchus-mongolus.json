@@ -3,7 +3,7 @@
  "name": "Anarhynchus mongolus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:46:18.272Z",
- "gbifAt": "2026-12-05T04:13:45.283Z",
+ "gbifAt": "2026-12-12T11:49:18.556Z",
  "names": {
   "da": null,
   "en": "Siberian sand plover",
@@ -149,55 +149,55 @@
    0,
    0
   ],
-  "worldTotal": 827028,
+  "worldTotal": 827396,
   "topCountries": [
    {
     "code": "US",
-    "count": 295975
+    "count": 296100
    },
    {
     "code": "AU",
-    "count": 120325
+    "count": 120363
    },
    {
     "code": "NZ",
-    "count": 75232
+    "count": 75264
    },
    {
     "code": "IN",
-    "count": 31468
+    "count": 31472
    },
    {
     "code": "ZA",
-    "count": 28757
+    "count": 28783
    },
    {
     "code": "MX",
-    "count": 24149
+    "count": 24162
    },
    {
     "code": "AR",
-    "count": 21648
+    "count": 21657
    },
    {
     "code": "CL",
-    "count": 21298
+    "count": 21307
    },
    {
     "code": "TH",
-    "count": 13870
+    "count": 13875
    },
    {
     "code": "CR",
-    "count": 12080
+    "count": 12082
    },
    {
     "code": "BR",
-    "count": 9273
+    "count": 9277
    },
    {
     "code": "PE",
-    "count": 9152
+    "count": 9153
    }
   ]
  },

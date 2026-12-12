@@ -3,7 +3,7 @@
  "name": "Linaria flavirostris",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:45.291Z",
- "gbifAt": "2026-12-05T04:13:38.571Z",
+ "gbifAt": "2026-12-12T11:49:12.369Z",
  "names": {
   "da": "Bjergirisk",
   "en": "Twite",
@@ -134,22 +134,22 @@
  },
  "gbif": {
   "key": 7668711,
-  "dkTotal": 62160,
+  "dkTotal": 62247,
   "dkMonths": [
    9348,
    6015,
    6089,
-   4256,
+   4258,
    330,
    7,
    1,
    2,
    33,
-   16089,
-   12865,
-   7089
+   16097,
+   12931,
+   7100
   ],
-  "worldTotal": 324459,
+  "worldTotal": 327535,
   "topCountries": [
    {
     "code": "SE",
@@ -157,19 +157,19 @@
    },
    {
     "code": "NO",
-    "count": 70221
+    "count": 73113
    },
    {
     "code": "DK",
-    "count": 62160
+    "count": 62247
    },
    {
     "code": "GB",
-    "count": 29010
+    "count": 29015
    },
    {
     "code": "NL",
-    "count": 16014
+    "count": 16092
    },
    {
     "code": "CN",
@@ -181,7 +181,7 @@
    },
    {
     "code": "DE",
-    "count": 2538
+    "count": 2542
    },
    {
     "code": "BE",
@@ -189,11 +189,11 @@
    },
    {
     "code": "PL",
-    "count": 1700
+    "count": 1701
    },
    {
     "code": "FI",
-    "count": 1500
+    "count": 1502
    },
    {
     "code": "GE",

@@ -3,7 +3,7 @@
  "name": "Fringilla montifringilla",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:05.603Z",
- "gbifAt": "2026-12-05T04:13:34.511Z",
+ "gbifAt": "2026-12-12T11:49:08.428Z",
  "names": {
   "da": "Kvækerfinke",
   "en": "Brambling",
@@ -194,34 +194,34 @@
  },
  "gbif": {
   "key": 2494441,
-  "dkTotal": 121184,
+  "dkTotal": 121422,
   "dkMonths": [
-   19234,
-   15407,
+   19235,
+   15408,
    16248,
    15243,
-   2898,
+   2899,
    390,
    20,
    106,
    7179,
-   21902,
-   11782,
-   10744
+   21906,
+   11943,
+   10814
   ],
-  "worldTotal": 1818103,
+  "worldTotal": 1825803,
   "topCountries": [
    {
     "code": "SE",
-    "count": 591215
+    "count": 591216
    },
    {
     "code": "NO",
-    "count": 258751
+    "count": 265884
    },
    {
     "code": "FI",
-    "count": 201583
+    "count": 201609
    },
    {
     "code": "FR",
@@ -229,19 +229,19 @@
    },
    {
     "code": "DK",
-    "count": 121184
+    "count": 121422
    },
    {
     "code": "NL",
-    "count": 104565
+    "count": 104687
    },
    {
     "code": "DE",
-    "count": 68754
+    "count": 68769
    },
    {
     "code": "GB",
-    "count": 59706
+    "count": 59714
    },
    {
     "code": "BE",
@@ -249,7 +249,7 @@
    },
    {
     "code": "CN",
-    "count": 21212
+    "count": 21252
    },
    {
     "code": "ES",
@@ -257,7 +257,7 @@
    },
    {
     "code": "RU",
-    "count": 19689
+    "count": 19731
    }
   ]
  },
