@@ -3,7 +3,7 @@
  "name": "Psittacula krameri",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:02:34.520Z",
- "gbifAt": "2026-12-06T03:10:22.015Z",
+ "gbifAt": "2026-12-13T09:36:35.437Z",
  "names": {
   "da": "Alexanderparakit",
   "en": "Rose-ringed Parakeet",
@@ -219,55 +219,55 @@
    6,
    4
   ],
-  "worldTotal": 1962340,
+  "worldTotal": 1963093,
   "topCountries": [
    {
     "code": "IN",
-    "count": 943320
+    "count": 943384
    },
    {
     "code": "GB",
-    "count": 192880
+    "count": 192917
    },
    {
     "code": "BE",
-    "count": 128530
+    "count": 128827
    },
    {
     "code": "NL",
-    "count": 123341
+    "count": 123545
    },
    {
     "code": "IL",
-    "count": 91736
+    "count": 91741
    },
    {
     "code": "FR",
-    "count": 89146
+    "count": 89163
    },
    {
     "code": "ES",
-    "count": 59888
+    "count": 59920
    },
    {
     "code": "LK",
-    "count": 50953
+    "count": 50967
    },
    {
     "code": "DE",
-    "count": 35398
+    "count": 35434
    },
    {
     "code": "PT",
-    "count": 28785
+    "count": 28788
    },
    {
     "code": "ZA",
-    "count": 27174
+    "count": 27176
    },
    {
     "code": "IT",
-    "count": 24025
+    "count": 24040
    }
   ]
  },

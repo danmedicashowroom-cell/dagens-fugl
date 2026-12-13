@@ -3,7 +3,7 @@
  "name": "Pycnonotus barbatus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:00:43.855Z",
- "gbifAt": "2026-12-06T03:10:09.571Z",
+ "gbifAt": "2026-12-13T09:36:23.723Z",
  "names": {
   "da": "Berberbulbul",
   "en": "Common Bulbul",
@@ -168,15 +168,15 @@
    0,
    0
   ],
-  "worldTotal": 389736,
+  "worldTotal": 389839,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 115907
+    "count": 115942
    },
    {
     "code": "KE",
-    "count": 50832
+    "count": 50838
    },
    {
     "code": "UG",
@@ -184,27 +184,27 @@
    },
    {
     "code": "TZ",
-    "count": 26555
+    "count": 26560
    },
    {
     "code": "MA",
-    "count": 23177
+    "count": 23196
    },
    {
     "code": "ZM",
-    "count": 17887
+    "count": 17890
    },
    {
     "code": "ZW",
-    "count": 15237
+    "count": 15241
    },
    {
     "code": "GM",
-    "count": 11106
+    "count": 11118
    },
    {
     "code": "GH",
-    "count": 11046
+    "count": 11048
    },
    {
     "code": "RW",
@@ -212,11 +212,11 @@
    },
    {
     "code": "ET",
-    "count": 7054
+    "count": 7055
    },
    {
     "code": "SN",
-    "count": 7022
+    "count": 7024
    }
   ]
  },

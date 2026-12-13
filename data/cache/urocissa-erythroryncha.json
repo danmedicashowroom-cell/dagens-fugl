@@ -3,7 +3,7 @@
  "name": "Urocissa erythroryncha",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:05:03.650Z",
- "gbifAt": "2026-12-06T03:10:37.497Z",
+ "gbifAt": "2026-12-13T09:36:53.007Z",
  "names": {
   "da": "Rødnæbbet Kitta",
   "en": "Red-billed Blue Magpie",
@@ -169,11 +169,11 @@
    0,
    0
   ],
-  "worldTotal": 94266,
+  "worldTotal": 94301,
   "topCountries": [
    {
     "code": "CN",
-    "count": 35331
+    "count": 35348
    },
    {
     "code": "IN",
@@ -181,7 +181,7 @@
    },
    {
     "code": "HK",
-    "count": 19232
+    "count": 19245
    },
    {
     "code": "NP",
@@ -189,7 +189,7 @@
    },
    {
     "code": "TH",
-    "count": 4851
+    "count": 4855
    },
    {
     "code": "KH",
@@ -208,11 +208,11 @@
     "count": 107
    },
    {
-    "code": "MM",
-    "count": 88
+    "code": "VN",
+    "count": 89
    },
    {
-    "code": "VN",
+    "code": "MM",
     "count": 88
    },
    {

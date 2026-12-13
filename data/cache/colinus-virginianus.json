@@ -3,7 +3,7 @@
  "name": "Colinus virginianus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:45:15.092Z",
- "gbifAt": "2026-12-06T03:50:47.273Z",
+ "gbifAt": "2026-12-13T09:37:30.106Z",
  "names": {
   "da": "Bobwhite",
   "en": "Northern Bobwhite",
@@ -179,11 +179,11 @@
    0,
    0
   ],
-  "worldTotal": 476093,
+  "worldTotal": 476114,
   "topCountries": [
    {
     "code": "US",
-    "count": 459041
+    "count": 459059
    },
    {
     "code": "MX",
@@ -195,7 +195,7 @@
    },
    {
     "code": "CA",
-    "count": 1236
+    "count": 1237
    },
    {
     "code": "FR",

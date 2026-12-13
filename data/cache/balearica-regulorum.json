@@ -3,7 +3,7 @@
  "name": "Balearica regulorum",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:45:20.522Z",
- "gbifAt": "2026-12-05T23:08:26.119Z",
+ "gbifAt": "2026-12-13T09:35:59.013Z",
  "names": {
   "da": "Grå krontrane",
   "en": "Grey Crowned Crane",
@@ -198,27 +198,27 @@
    0,
    0
   ],
-  "worldTotal": 77085,
+  "worldTotal": 77104,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 33162
+    "count": 33168
    },
    {
     "code": "KE",
-    "count": 20495
+    "count": 20502
    },
    {
     "code": "UG",
-    "count": 8712
+    "count": 8713
    },
    {
     "code": "TZ",
-    "count": 7249
+    "count": 7250
    },
    {
     "code": "ZM",
-    "count": 1890
+    "count": 1891
    },
    {
     "code": "RW",
@@ -226,7 +226,7 @@
    },
    {
     "code": "ZW",
-    "count": 1227
+    "count": 1228
    },
    {
     "code": "AE",
@@ -246,7 +246,7 @@
    },
    {
     "code": "BW",
-    "count": 211
+    "count": 212
    }
   ]
  },

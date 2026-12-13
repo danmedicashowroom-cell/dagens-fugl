@@ -3,7 +3,7 @@
  "name": "Casuarius casuarius",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:39:29.838Z",
- "gbifAt": "2026-12-06T03:50:13.481Z",
+ "gbifAt": "2026-12-13T09:36:55.594Z",
  "names": {
   "da": "Hjelmkasuar",
   "en": "Southern cassowary",
@@ -219,11 +219,11 @@
    0,
    0
   ],
-  "worldTotal": 13435,
+  "worldTotal": 13450,
   "topCountries": [
    {
     "code": "AU",
-    "count": 12574
+    "count": 12590
    },
    {
     "code": "ID",
@@ -231,7 +231,7 @@
    },
    {
     "code": "PG",
-    "count": 122
+    "count": 121
    },
    {
     "code": "ZZ",

@@ -3,7 +3,7 @@
  "name": "Gallus gallus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:01:26.779Z",
- "gbifAt": "2026-12-06T03:10:15.771Z",
+ "gbifAt": "2026-12-13T09:36:28.059Z",
  "names": {
   "da": "Røde junglehøns",
   "en": "Red Junglefowl",
@@ -209,39 +209,39 @@
    93,
    3
   ],
-  "worldTotal": 299390,
+  "worldTotal": 299634,
   "topCountries": [
    {
     "code": "US",
-    "count": 83739
+    "count": 83798
    },
    {
     "code": "IN",
-    "count": 55141
+    "count": 55150
    },
    {
     "code": "SG",
-    "count": 35421
+    "count": 35455
    },
    {
     "code": "TH",
-    "count": 19459
+    "count": 19468
    },
    {
     "code": "CO",
-    "count": 17905
+    "count": 17951
    },
    {
     "code": "PR",
-    "count": 7002
+    "count": 7011
    },
    {
     "code": "MY",
-    "count": 6508
+    "count": 6510
    },
    {
     "code": "PH",
-    "count": 5599
+    "count": 5601
    },
    {
     "code": "NP",
@@ -249,15 +249,15 @@
    },
    {
     "code": "VN",
-    "count": 3418
+    "count": 3420
    },
    {
     "code": "ID",
-    "count": 3172
+    "count": 3193
    },
    {
     "code": "NL",
-    "count": 2945
+    "count": 2949
    }
   ]
  },

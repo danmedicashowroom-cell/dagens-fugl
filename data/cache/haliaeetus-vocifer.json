@@ -3,7 +3,7 @@
  "name": "Haliaeetus vocifer",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:46:20.405Z",
- "gbifAt": "2026-12-05T23:08:33.476Z",
+ "gbifAt": "2026-12-13T09:36:06.952Z",
  "names": {
   "da": "Afrikansk Flodørn",
   "en": "African Fish Eagle",
@@ -199,19 +199,19 @@
    0,
    0
   ],
-  "worldTotal": 252131,
+  "worldTotal": 252190,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 153144
+    "count": 153177
    },
    {
     "code": "KE",
-    "count": 25145
+    "count": 25149
    },
    {
     "code": "BW",
-    "count": 13586
+    "count": 13589
    },
    {
     "code": "UG",
@@ -219,19 +219,19 @@
    },
    {
     "code": "ZW",
-    "count": 8816
+    "count": 8818
    },
    {
     "code": "ZM",
-    "count": 8398
+    "count": 8399
    },
    {
     "code": "TZ",
-    "count": 7589
+    "count": 7592
    },
    {
     "code": "NA",
-    "count": 5903
+    "count": 5905
    },
    {
     "code": "ET",
@@ -239,15 +239,15 @@
    },
    {
     "code": "SN",
-    "count": 2520
+    "count": 2521
    },
    {
     "code": "RW",
-    "count": 1842
+    "count": 1843
    },
    {
     "code": "MW",
-    "count": 1692
+    "count": 1699
    }
   ]
  },

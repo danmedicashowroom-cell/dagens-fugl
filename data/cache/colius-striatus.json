@@ -3,7 +3,7 @@
  "name": "Colius striatus",
  "region": "verden",
  "fetchedAt": "2026-11-29T02:59:12.683Z",
- "gbifAt": "2026-12-06T03:09:55.056Z",
+ "gbifAt": "2026-12-13T09:36:13.868Z",
  "names": {
   "da": "Brun Musefugl",
   "en": "Speckled Mousebird",
@@ -209,15 +209,15 @@
    1,
    0
   ],
-  "worldTotal": 419221,
+  "worldTotal": 419257,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 291970
+    "count": 291993
    },
    {
     "code": "KE",
-    "count": 51948
+    "count": 51951
    },
    {
     "code": "UG",
@@ -225,7 +225,7 @@
    },
    {
     "code": "TZ",
-    "count": 17901
+    "count": 17903
    },
    {
     "code": "ET",
@@ -233,7 +233,7 @@
    },
    {
     "code": "RW",
-    "count": 6292
+    "count": 6294
    },
    {
     "code": "ZW",
@@ -245,11 +245,11 @@
    },
    {
     "code": "SZ",
-    "count": 3514
+    "count": 3516
    },
    {
     "code": "MZ",
-    "count": 2521
+    "count": 2522
    },
    {
     "code": "CD",

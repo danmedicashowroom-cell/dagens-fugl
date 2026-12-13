@@ -3,7 +3,7 @@
  "name": "Setophaga ruticilla",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:46:21.251Z",
- "gbifAt": "2026-12-06T03:50:55.205Z",
+ "gbifAt": "2026-12-13T09:37:40.175Z",
  "names": {
   "da": "Amerikansk Ildstjert",
   "en": "American Redstart",
@@ -229,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 3858154,
+  "worldTotal": 3858215,
   "topCountries": [
    {
     "code": "US",
-    "count": 2793946
+    "count": 2793977
    },
    {
     "code": "CA",
-    "count": 797196
+    "count": 797203
    },
    {
     "code": "MX",
-    "count": 51819
+    "count": 51826
    },
    {
     "code": "BZ",
@@ -249,7 +249,7 @@
    },
    {
     "code": "CO",
-    "count": 26238
+    "count": 26245
    },
    {
     "code": "CU",
@@ -257,11 +257,11 @@
    },
    {
     "code": "CR",
-    "count": 14908
+    "count": 14909
    },
    {
     "code": "VE",
-    "count": 14727
+    "count": 14728
    },
    {
     "code": "GT",
@@ -273,11 +273,11 @@
    },
    {
     "code": "BS",
-    "count": 10634
+    "count": 10636
    },
    {
     "code": "JM",
-    "count": 10213
+    "count": 10215
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Pyrrhocorax graculus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:42:46.268Z",
- "gbifAt": "2026-12-05T23:08:05.086Z",
+ "gbifAt": "2026-12-13T09:35:39.663Z",
  "names": {
   "da": "Alpeallike",
   "en": "Alpine Chough",
@@ -199,31 +199,31 @@
    0,
    0
   ],
-  "worldTotal": 136439,
+  "worldTotal": 136468,
   "topCountries": [
    {
     "code": "FR",
-    "count": 37051
+    "count": 37057
    },
    {
     "code": "CH",
-    "count": 34023
+    "count": 34028
    },
    {
     "code": "ES",
-    "count": 14646
+    "count": 14649
    },
    {
     "code": "AT",
-    "count": 12351
+    "count": 12353
    },
    {
     "code": "IT",
-    "count": 10766
+    "count": 10769
    },
    {
     "code": "IN",
-    "count": 5833
+    "count": 5836
    },
    {
     "code": "DE",
@@ -231,7 +231,7 @@
    },
    {
     "code": "MA",
-    "count": 2313
+    "count": 2315
    },
    {
     "code": "NP",
@@ -239,7 +239,7 @@
    },
    {
     "code": "GE",
-    "count": 1753
+    "count": 1754
    },
    {
     "code": "TR",
@@ -247,7 +247,7 @@
    },
    {
     "code": "CN",
-    "count": 1184
+    "count": 1185
    }
   ]
  },

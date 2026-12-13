@@ -3,7 +3,7 @@
  "name": "Meleagris gallopavo",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:45:06.674Z",
- "gbifAt": "2026-12-06T03:50:44.222Z",
+ "gbifAt": "2026-12-13T09:37:29.660Z",
  "names": {
   "da": "Kalkun",
   "en": "Wild Turkey",
@@ -219,23 +219,23 @@
    30,
    0
   ],
-  "worldTotal": 2758306,
+  "worldTotal": 2758806,
   "topCountries": [
    {
     "code": "US",
-    "count": 2452327
+    "count": 2452784
    },
    {
     "code": "CA",
-    "count": 291584
+    "count": 291619
    },
    {
     "code": "NZ",
-    "count": 6776
+    "count": 6779
    },
    {
     "code": "MX",
-    "count": 2855
+    "count": 2857
    },
    {
     "code": "AU",

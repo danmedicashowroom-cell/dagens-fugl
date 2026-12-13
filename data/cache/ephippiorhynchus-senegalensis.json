@@ -3,7 +3,7 @@
  "name": "Ephippiorhynchus senegalensis",
  "region": "verden",
  "fetchedAt": "2026-11-29T02:59:47.276Z",
- "gbifAt": "2026-12-06T03:09:57.956Z",
+ "gbifAt": "2026-12-13T09:36:18.919Z",
  "names": {
   "da": "Saddelnæb",
   "en": null,
@@ -229,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 49697,
+  "worldTotal": 49714,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 24310
+    "count": 24319
    },
    {
     "code": "BW",
-    "count": 4943
+    "count": 4946
    },
    {
     "code": "KE",
@@ -245,7 +245,7 @@
    },
    {
     "code": "TZ",
-    "count": 3749
+    "count": 3750
    },
    {
     "code": "ZM",
@@ -253,7 +253,7 @@
    },
    {
     "code": "UG",
-    "count": 2889
+    "count": 2891
    },
    {
     "code": "ZW",
@@ -261,7 +261,7 @@
    },
    {
     "code": "NA",
-    "count": 773
+    "count": 774
    },
    {
     "code": "MZ",
@@ -277,7 +277,7 @@
    },
    {
     "code": "MW",
-    "count": 286
+    "count": 287
    }
   ]
  },

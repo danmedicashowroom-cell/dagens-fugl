@@ -3,7 +3,7 @@
  "name": "Melopsittacus undulatus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:40:04.754Z",
- "gbifAt": "2026-12-06T03:50:16.431Z",
+ "gbifAt": "2026-12-13T09:37:00.550Z",
  "names": {
   "da": "Undulat",
   "en": "Budgerigar",
@@ -219,15 +219,15 @@
    9,
    4
   ],
-  "worldTotal": 115159,
+  "worldTotal": 115183,
   "topCountries": [
    {
     "code": "AU",
-    "count": 101973
+    "count": 101991
    },
    {
     "code": "US",
-    "count": 5290
+    "count": 5293
    },
    {
     "code": "BE",
@@ -263,7 +263,7 @@
    },
    {
     "code": "MX",
-    "count": 292
+    "count": 294
    },
    {
     "code": "PT",

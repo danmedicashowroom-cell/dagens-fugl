@@ -3,7 +3,7 @@
  "name": "Ploceus cucullatus",
  "region": "verden",
  "fetchedAt": "2026-11-29T02:58:56.482Z",
- "gbifAt": "2026-12-06T03:09:52.928Z",
+ "gbifAt": "2026-12-13T09:36:12.115Z",
  "names": {
   "da": "Stor Maskevæver",
   "en": "Village Weaver",
@@ -219,15 +219,15 @@
    0,
    0
   ],
-  "worldTotal": 236450,
+  "worldTotal": 236502,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 115815
+    "count": 115830
    },
    {
     "code": "KE",
-    "count": 20272
+    "count": 20277
    },
    {
     "code": "NG",
@@ -235,19 +235,19 @@
    },
    {
     "code": "UG",
-    "count": 12567
+    "count": 12568
    },
    {
     "code": "GM",
-    "count": 9279
+    "count": 9289
    },
    {
     "code": "ZW",
-    "count": 6110
+    "count": 6111
    },
    {
     "code": "GH",
-    "count": 5430
+    "count": 5431
    },
    {
     "code": "DO",
@@ -255,19 +255,19 @@
    },
    {
     "code": "SN",
-    "count": 4073
+    "count": 4076
    },
    {
     "code": "TZ",
-    "count": 3868
+    "count": 3871
    },
    {
     "code": "ZM",
-    "count": 3150
+    "count": 3151
    },
    {
     "code": "RE",
-    "count": 3122
+    "count": 3124
    }
   ]
  },

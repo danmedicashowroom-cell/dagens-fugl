@@ -3,7 +3,7 @@
  "name": "Cygnus atratus",
  "region": "dk",
  "fetchedAt": "2026-11-29T03:41:02.382Z",
- "gbifAt": "2026-12-06T03:50:21.952Z",
+ "gbifAt": "2026-12-13T09:37:07.121Z",
  "names": {
   "da": "Sortsvane",
   "en": "Black Swan",
@@ -229,43 +229,43 @@
    196,
    148
   ],
-  "worldTotal": 884140,
+  "worldTotal": 884413,
   "topCountries": [
    {
     "code": "AU",
-    "count": 680047
+    "count": 680199
    },
    {
     "code": "NZ",
-    "count": 81966
+    "count": 81995
    },
    {
     "code": "NL",
-    "count": 46400
+    "count": 46443
    },
    {
     "code": "BE",
-    "count": 15098
+    "count": 15112
    },
    {
     "code": "GB",
-    "count": 13071
+    "count": 13077
    },
    {
     "code": "FR",
-    "count": 12608
+    "count": 12610
    },
    {
     "code": "US",
-    "count": 7025
+    "count": 7032
    },
    {
     "code": "DE",
-    "count": 6130
+    "count": 6133
    },
    {
     "code": "CN",
-    "count": 3586
+    "count": 3596
    },
    {
     "code": "DK",
@@ -277,7 +277,7 @@
    },
    {
     "code": "SG",
-    "count": 1885
+    "count": 1888
    }
   ]
  },

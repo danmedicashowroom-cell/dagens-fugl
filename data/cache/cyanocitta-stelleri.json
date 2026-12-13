@@ -3,7 +3,7 @@
  "name": "Cyanocitta stelleri",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:44:00.530Z",
- "gbifAt": "2026-12-06T03:50:40.428Z",
+ "gbifAt": "2026-12-13T09:37:25.395Z",
  "names": {
   "da": "Fyrreskade",
   "en": "Steller's Jay",
@@ -219,15 +219,15 @@
    0,
    0
   ],
-  "worldTotal": 2635132,
+  "worldTotal": 2635335,
   "topCountries": [
    {
     "code": "US",
-    "count": 2293248
+    "count": 2293411
    },
    {
     "code": "CA",
-    "count": 306027
+    "count": 306065
    },
    {
     "code": "MX",
@@ -235,7 +235,7 @@
    },
    {
     "code": "GT",
-    "count": 14938
+    "count": 14940
    },
    {
     "code": "HN",

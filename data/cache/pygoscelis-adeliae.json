@@ -3,7 +3,7 @@
  "name": "Pygoscelis adeliae",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:42:11.448Z",
- "gbifAt": "2026-12-06T03:50:29.848Z",
+ "gbifAt": "2026-12-13T09:37:14.436Z",
  "names": {
   "da": "Adeliepingvin",
   "en": "Adelie penguin",
@@ -179,11 +179,11 @@
    0,
    0
   ],
-  "worldTotal": 197004,
+  "worldTotal": 197043,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 196028
+    "count": 196059
    },
    {
     "code": "AU",
@@ -195,7 +195,7 @@
    },
    {
     "code": "GS",
-    "count": 48
+    "count": 56
    },
    {
     "code": "AR",

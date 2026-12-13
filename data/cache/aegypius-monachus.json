@@ -3,7 +3,7 @@
  "name": "Aegypius monachus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:42:03.367Z",
- "gbifAt": "2026-12-05T23:07:58.215Z",
+ "gbifAt": "2026-12-13T09:35:34.409Z",
  "names": {
   "da": "Munkegrib",
   "en": "Cinereous Vulture",
@@ -178,7 +178,7 @@
    0,
    0
   ],
-  "worldTotal": 365811,
+  "worldTotal": 365882,
   "topCountries": [
    {
     "code": "MN",
@@ -186,19 +186,19 @@
    },
    {
     "code": "ES",
-    "count": 100440
+    "count": 100464
    },
    {
     "code": "KR",
-    "count": 48586
+    "count": 48591
    },
    {
     "code": "CN",
-    "count": 21978
+    "count": 21984
    },
    {
     "code": "FR",
-    "count": 10741
+    "count": 10743
    },
    {
     "code": "PT",
@@ -206,7 +206,7 @@
    },
    {
     "code": "IN",
-    "count": 5215
+    "count": 5217
    },
    {
     "code": "KP",
@@ -214,11 +214,11 @@
    },
    {
     "code": "RU",
-    "count": 3026
+    "count": 3036
    },
    {
     "code": "TR",
-    "count": 2567
+    "count": 2568
    },
    {
     "code": "IR",
@@ -226,7 +226,7 @@
    },
    {
     "code": "GE",
-    "count": 1667
+    "count": 1685
    }
   ]
  },

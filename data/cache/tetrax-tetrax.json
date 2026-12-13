@@ -3,7 +3,7 @@
  "name": "Tetrax tetrax",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:43:07.937Z",
- "gbifAt": "2026-12-05T23:08:07.077Z",
+ "gbifAt": "2026-12-13T09:35:42.231Z",
  "names": {
   "da": "Dværgtrappe",
   "en": "Little Bustard",
@@ -219,15 +219,15 @@
    4,
    6
   ],
-  "worldTotal": 99980,
+  "worldTotal": 99992,
   "topCountries": [
    {
     "code": "FR",
-    "count": 57799
+    "count": 57803
    },
    {
     "code": "ES",
-    "count": 24443
+    "count": 24446
    },
    {
     "code": "PT",
@@ -243,7 +243,7 @@
    },
    {
     "code": "RU",
-    "count": 1185
+    "count": 1189
    },
    {
     "code": "AZ",

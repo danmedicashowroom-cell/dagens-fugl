@@ -3,7 +3,7 @@
  "name": "Lagopus muta",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:43:41.306Z",
- "gbifAt": "2026-12-05T23:08:10.645Z",
+ "gbifAt": "2026-12-13T09:35:46.402Z",
  "names": {
   "da": "Fjeldrype",
   "en": "Rock Ptarmigan",
@@ -229,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 132374,
+  "worldTotal": 132393,
   "topCountries": [
    {
     "code": "FR",
-    "count": 21789
+    "count": 21790
    },
    {
     "code": "NO",
-    "count": 19996
+    "count": 20001
    },
    {
     "code": "IS",
-    "count": 19631
+    "count": 19636
    },
    {
     "code": "CH",
@@ -249,11 +249,11 @@
    },
    {
     "code": "SE",
-    "count": 14606
+    "count": 14607
    },
    {
     "code": "US",
-    "count": 13188
+    "count": 13189
    },
    {
     "code": "CA",
@@ -269,7 +269,7 @@
    },
    {
     "code": "AT",
-    "count": 3514
+    "count": 3516
    },
    {
     "code": "GL",
@@ -277,7 +277,7 @@
    },
    {
     "code": "RU",
-    "count": 1641
+    "count": 1642
    }
   ]
  },

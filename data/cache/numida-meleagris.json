@@ -3,7 +3,7 @@
  "name": "Numida meleagris",
  "region": "verden",
  "fetchedAt": "2026-11-29T02:58:43.936Z",
- "gbifAt": "2026-12-06T03:09:50.216Z",
+ "gbifAt": "2026-12-13T09:36:11.147Z",
  "names": {
   "da": "Perlehøne",
   "en": "Helmeted Guineafowl",
@@ -219,55 +219,55 @@
    0,
    0
   ],
-  "worldTotal": 505912,
+  "worldTotal": 506063,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 358744
+    "count": 358827
    },
    {
     "code": "KE",
-    "count": 26251
+    "count": 26259
    },
    {
     "code": "NA",
-    "count": 20032
+    "count": 20040
    },
    {
     "code": "TZ",
-    "count": 15246
+    "count": 15253
    },
    {
     "code": "ZW",
-    "count": 12482
+    "count": 12488
    },
    {
     "code": "BW",
-    "count": 10332
+    "count": 10336
    },
    {
     "code": "UG",
-    "count": 8468
+    "count": 8469
    },
    {
     "code": "AU",
-    "count": 8194
+    "count": 8202
    },
    {
     "code": "ZM",
-    "count": 8087
+    "count": 8088
    },
    {
     "code": "US",
-    "count": 7508
+    "count": 7518
    },
    {
     "code": "SZ",
-    "count": 2350
+    "count": 2355
    },
    {
     "code": "CU",
-    "count": 2249
+    "count": 2248
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Pelecanus conspicillatus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:41:12.716Z",
- "gbifAt": "2026-12-06T03:50:22.550Z",
+ "gbifAt": "2026-12-13T09:37:07.551Z",
  "names": {
   "da": "Australsk Pelikan",
   "en": "Australian Pelican",
@@ -209,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 704589,
+  "worldTotal": 704745,
   "topCountries": [
    {
     "code": "AU",
-    "count": 703553
+    "count": 703707
    },
    {
     "code": "TL",
@@ -221,7 +221,7 @@
    },
    {
     "code": "ID",
-    "count": 273
+    "count": 275
    },
    {
     "code": "BE",

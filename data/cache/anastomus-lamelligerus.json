@@ -3,7 +3,7 @@
  "name": "Anastomus lamelligerus",
  "region": "verden",
  "fetchedAt": "2026-11-29T02:59:41.603Z",
- "gbifAt": "2026-12-06T03:09:57.271Z",
+ "gbifAt": "2026-12-13T09:36:18.322Z",
  "names": {
   "da": "Afrikansk Gabenæb",
   "en": "African Openbill",
@@ -178,11 +178,11 @@
    0,
    0
   ],
-  "worldTotal": 60975,
+  "worldTotal": 60989,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 13456
+    "count": 13459
    },
    {
     "code": "UG",
@@ -190,19 +190,19 @@
    },
    {
     "code": "BW",
-    "count": 7165
+    "count": 7169
    },
    {
     "code": "KE",
-    "count": 6182
+    "count": 6183
    },
    {
     "code": "ZM",
-    "count": 4927
+    "count": 4929
    },
    {
     "code": "NA",
-    "count": 4472
+    "count": 4474
    },
    {
     "code": "TZ",
@@ -210,7 +210,7 @@
    },
    {
     "code": "ZW",
-    "count": 3628
+    "count": 3629
    },
    {
     "code": "MZ",
@@ -222,7 +222,7 @@
    },
    {
     "code": "MW",
-    "count": 1156
+    "count": 1158
    },
    {
     "code": "CD",

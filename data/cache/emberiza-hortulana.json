@@ -3,7 +3,7 @@
  "name": "Emberiza hortulana",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:47.982Z",
- "gbifAt": "2026-12-05T23:07:56.325Z",
+ "gbifAt": "2026-12-13T09:35:31.766Z",
  "names": {
   "da": "Hortulan",
   "en": "Ortolan Bunting",
@@ -209,7 +209,7 @@
    0,
    0
   ],
-  "worldTotal": 166047,
+  "worldTotal": 166093,
   "topCountries": [
    {
     "code": "SE",
@@ -221,7 +221,7 @@
    },
    {
     "code": "ES",
-    "count": 16985
+    "count": 16988
    },
    {
     "code": "FI",
@@ -233,7 +233,7 @@
    },
    {
     "code": "TR",
-    "count": 6485
+    "count": 6486
    },
    {
     "code": "BG",
@@ -241,23 +241,23 @@
    },
    {
     "code": "NL",
-    "count": 4592
+    "count": 4593
    },
    {
     "code": "RU",
-    "count": 4575
+    "count": 4581
    },
    {
     "code": "DE",
-    "count": 4239
+    "count": 4241
    },
    {
     "code": "UA",
-    "count": 2949
+    "count": 2954
    },
    {
     "code": "PL",
-    "count": 2601
+    "count": 2602
    }
   ]
  },

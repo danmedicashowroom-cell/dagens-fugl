@@ -3,7 +3,7 @@
  "name": "Sialia sialis",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:44:21.103Z",
- "gbifAt": "2026-12-06T03:50:41.444Z",
+ "gbifAt": "2026-12-13T09:37:26.398Z",
  "names": {
   "da": "Østlig Sialia",
   "en": null,
@@ -219,19 +219,19 @@
    0,
    0
   ],
-  "worldTotal": 7995489,
+  "worldTotal": 7995970,
   "topCountries": [
    {
     "code": "US",
-    "count": 7750575
+    "count": 7751046
    },
    {
     "code": "CA",
-    "count": 208265
+    "count": 208272
    },
    {
     "code": "MX",
-    "count": 13201
+    "count": 13204
    },
    {
     "code": "GT",
