@@ -3,7 +3,7 @@
  "name": "Coragyps atratus",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:21:58.117Z",
- "gbifAt": "2026-12-07T04:09:35.773Z",
+ "gbifAt": "2026-12-14T09:57:44.478Z",
  "names": {
   "da": "Ravnegrib",
   "en": "Black Vulture",
@@ -179,55 +179,55 @@
    0,
    0
   ],
-  "worldTotal": 5652990,
+  "worldTotal": 5653506,
   "topCountries": [
    {
     "code": "US",
-    "count": 3569329
+    "count": 3569521
    },
    {
     "code": "CR",
-    "count": 348916
+    "count": 348944
    },
    {
     "code": "BR",
-    "count": 334821
+    "count": 334878
    },
    {
     "code": "CO",
-    "count": 325812
+    "count": 325884
    },
    {
     "code": "MX",
-    "count": 216863
+    "count": 216913
    },
    {
     "code": "PA",
-    "count": 139420
+    "count": 139446
    },
    {
     "code": "EC",
-    "count": 98733
+    "count": 98746
    },
    {
     "code": "VE",
-    "count": 89656
+    "count": 89658
    },
    {
     "code": "PE",
-    "count": 80883
+    "count": 80897
    },
    {
     "code": "CL",
-    "count": 78772
+    "count": 78778
    },
    {
     "code": "AR",
-    "count": 75334
+    "count": 75350
    },
    {
     "code": "BZ",
-    "count": 68241
+    "count": 68242
    }
   ]
  },

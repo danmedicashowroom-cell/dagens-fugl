@@ -3,7 +3,7 @@
  "name": "Oxyura jamaicensis",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:10:53.078Z",
- "gbifAt": "2026-12-07T09:28:56.524Z",
+ "gbifAt": "2026-12-14T09:58:50.652Z",
  "names": {
   "da": "Amerikansk Skarveand",
   "en": "Ruddy Duck",
@@ -219,15 +219,15 @@
    107,
    78
   ],
-  "worldTotal": 2691134,
+  "worldTotal": 2691374,
   "topCountries": [
    {
     "code": "US",
-    "count": 2390324
+    "count": 2390540
    },
    {
     "code": "CA",
-    "count": 197269
+    "count": 197280
    },
    {
     "code": "GB",
@@ -235,7 +235,7 @@
    },
    {
     "code": "MX",
-    "count": 32472
+    "count": 32480
    },
    {
     "code": "FR",

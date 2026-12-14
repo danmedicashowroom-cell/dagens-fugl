@@ -3,7 +3,7 @@
  "name": "Corvus brachyrhynchos",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:21:10.843Z",
- "gbifAt": "2026-12-07T04:09:30.720Z",
+ "gbifAt": "2026-12-14T09:57:40.096Z",
  "names": {
   "da": "Amerikansk Krage",
   "en": "American Crow",
@@ -229,15 +229,15 @@
    0,
    0
   ],
-  "worldTotal": 28540561,
+  "worldTotal": 28541074,
   "topCountries": [
    {
     "code": "US",
-    "count": 23069000
+    "count": 23069392
    },
    {
     "code": "CA",
-    "count": 5453699
+    "count": 5453819
    },
    {
     "code": "BM",
@@ -245,7 +245,7 @@
    },
    {
     "code": "MX",
-    "count": 5380
+    "count": 5381
    },
    {
     "code": "PM",

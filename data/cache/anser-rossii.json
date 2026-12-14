@@ -3,7 +3,7 @@
  "name": "Anser rossii",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:11:05.572Z",
- "gbifAt": "2026-12-07T09:28:57.441Z",
+ "gbifAt": "2026-12-14T09:58:52.026Z",
  "names": {
   "da": "Dværgsnegås",
   "en": "Ross's goose",
@@ -178,15 +178,15 @@
    100,
    1
   ],
-  "worldTotal": 198643,
+  "worldTotal": 198679,
   "topCountries": [
    {
     "code": "US",
-    "count": 171217
+    "count": 171247
    },
    {
     "code": "CA",
-    "count": 17322
+    "count": 17324
    },
    {
     "code": "NL",
@@ -194,7 +194,7 @@
    },
    {
     "code": "GB",
-    "count": 1649
+    "count": 1653
    },
    {
     "code": "SE",

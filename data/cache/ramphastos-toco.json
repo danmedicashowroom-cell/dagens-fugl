@@ -3,7 +3,7 @@
  "name": "Ramphastos toco",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:24:22.879Z",
- "gbifAt": "2026-12-07T04:09:51.888Z",
+ "gbifAt": "2026-12-14T09:58:02.342Z",
  "names": {
   "da": "Kæmpetukan",
   "en": "Toco Toucan",
@@ -229,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 94808,
+  "worldTotal": 94830,
   "topCountries": [
    {
     "code": "BR",
-    "count": 72804
+    "count": 72821
    },
    {
     "code": "AR",
-    "count": 15844
+    "count": 15846
    },
    {
     "code": "BO",
-    "count": 3443
+    "count": 3447
    },
    {
     "code": "PY",
@@ -277,7 +277,7 @@
    },
    {
     "code": "PE",
-    "count": 10
+    "count": 9
    }
   ]
  },

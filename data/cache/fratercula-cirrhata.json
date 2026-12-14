@@ -3,7 +3,7 @@
  "name": "Fratercula cirrhata",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:22:47.457Z",
- "gbifAt": "2026-12-07T04:09:40.649Z",
+ "gbifAt": "2026-12-14T09:57:51.439Z",
  "names": {
   "da": "Toplunde",
   "en": "Tufted Puffin",
@@ -128,11 +128,11 @@
    0,
    0
   ],
-  "worldTotal": 55404,
+  "worldTotal": 55410,
   "topCountries": [
    {
     "code": "US",
-    "count": 50379
+    "count": 50380
    },
    {
     "code": "CA",
@@ -140,7 +140,7 @@
    },
    {
     "code": "RU",
-    "count": 1699
+    "count": 1704
    },
    {
     "code": "ZZ",

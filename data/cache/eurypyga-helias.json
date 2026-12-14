@@ -3,7 +3,7 @@
  "name": "Eurypyga helias",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:06:32.848Z",
- "gbifAt": "2026-12-07T04:10:04.117Z",
+ "gbifAt": "2026-12-14T09:58:15.284Z",
  "names": {
   "da": "Solrikse",
   "en": "Sunbittern",
@@ -179,23 +179,23 @@
    0,
    0
   ],
-  "worldTotal": 39087,
+  "worldTotal": 39096,
   "topCountries": [
    {
     "code": "CR",
-    "count": 9814
+    "count": 9815
    },
    {
     "code": "BR",
-    "count": 8495
+    "count": 8497
    },
    {
     "code": "CO",
-    "count": 6904
+    "count": 6906
    },
    {
     "code": "PE",
-    "count": 5413
+    "count": 5415
    },
    {
     "code": "EC",
@@ -211,7 +211,7 @@
    },
    {
     "code": "BO",
-    "count": 1054
+    "count": 1055
    },
    {
     "code": "GY",
@@ -227,7 +227,7 @@
    },
    {
     "code": "GF",
-    "count": 84
+    "count": 85
    }
   ]
  },

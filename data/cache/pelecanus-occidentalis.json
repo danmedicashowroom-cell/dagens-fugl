@@ -3,7 +3,7 @@
  "name": "Pelecanus occidentalis",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:21:28.439Z",
- "gbifAt": "2026-12-07T04:09:32.514Z",
+ "gbifAt": "2026-12-14T09:57:41.626Z",
  "names": {
   "da": "Brun Pelikan",
   "en": "Brown pelican",
@@ -229,43 +229,43 @@
    0,
    0
   ],
-  "worldTotal": 2509350,
+  "worldTotal": 2510129,
   "topCountries": [
    {
     "code": "US",
-    "count": 2037847
+    "count": 2038400
    },
    {
     "code": "MX",
-    "count": 143203
+    "count": 143323
    },
    {
     "code": "CR",
-    "count": 60217
+    "count": 60229
    },
    {
     "code": "EC",
-    "count": 40292
+    "count": 40319
    },
    {
     "code": "PR",
-    "count": 33382
+    "count": 33388
    },
    {
     "code": "PA",
-    "count": 30733
+    "count": 30739
    },
    {
     "code": "CO",
-    "count": 25556
+    "count": 25557
    },
    {
     "code": "BZ",
-    "count": 23303
+    "count": 23304
    },
    {
     "code": "CU",
-    "count": 12862
+    "count": 12863
    },
    {
     "code": "VE",
@@ -273,11 +273,11 @@
    },
    {
     "code": "AW",
-    "count": 8368
+    "count": 8370
    },
    {
     "code": "VI",
-    "count": 7782
+    "count": 7784
    }
   ]
  },

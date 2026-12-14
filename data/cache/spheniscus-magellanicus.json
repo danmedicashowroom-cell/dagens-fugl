@@ -3,7 +3,7 @@
  "name": "Spheniscus magellanicus",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:25:16.341Z",
- "gbifAt": "2026-12-07T04:09:58.358Z",
+ "gbifAt": "2026-12-14T09:58:09.765Z",
  "names": {
   "da": "Magellanpingvin",
   "en": "Magellanic Penguin",
@@ -189,19 +189,19 @@
    0,
    0
   ],
-  "worldTotal": 36073,
+  "worldTotal": 36116,
   "topCountries": [
    {
     "code": "AR",
-    "count": 12667
+    "count": 12691
    },
    {
     "code": "CL",
-    "count": 10170
+    "count": 10176
    },
    {
     "code": "FK",
-    "count": 6172
+    "count": 6183
    },
    {
     "code": "BR",
@@ -209,7 +209,7 @@
    },
    {
     "code": "UY",
-    "count": 878
+    "count": 879
    },
    {
     "code": "GB",
@@ -221,7 +221,7 @@
    },
    {
     "code": "US",
-    "count": 9
+    "count": 10
    },
    {
     "code": "AU",

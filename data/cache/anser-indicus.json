@@ -3,7 +3,7 @@
  "name": "Anser indicus",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:10:59.216Z",
- "gbifAt": "2026-12-07T09:28:56.909Z",
+ "gbifAt": "2026-12-14T09:58:51.149Z",
  "names": {
   "da": "Indisk Gås",
   "en": "Bar-headed goose",
@@ -178,19 +178,19 @@
    150,
    138
   ],
-  "worldTotal": 145361,
+  "worldTotal": 145411,
   "topCountries": [
    {
     "code": "IN",
-    "count": 40992
+    "count": 41001
    },
    {
     "code": "NL",
-    "count": 24432
+    "count": 24442
    },
    {
     "code": "BE",
-    "count": 21584
+    "count": 21595
    },
    {
     "code": "SE",
@@ -198,7 +198,7 @@
    },
    {
     "code": "DE",
-    "count": 7483
+    "count": 7484
    },
    {
     "code": "NO",
@@ -206,7 +206,7 @@
    },
    {
     "code": "FR",
-    "count": 4300
+    "count": 4301
    },
    {
     "code": "DK",
@@ -214,15 +214,15 @@
    },
    {
     "code": "CN",
-    "count": 3715
+    "count": 3718
    },
    {
     "code": "GB",
-    "count": 3534
+    "count": 3539
    },
    {
     "code": "MN",
-    "count": 2313
+    "count": 2314
    },
    {
     "code": "NP",

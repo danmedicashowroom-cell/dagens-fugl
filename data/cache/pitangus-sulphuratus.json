@@ -3,7 +3,7 @@
  "name": "Pitangus sulphuratus",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:25:33.727Z",
- "gbifAt": "2026-12-07T04:10:00.426Z",
+ "gbifAt": "2026-12-14T09:58:12.301Z",
  "names": {
   "da": "Kiskadie",
   "en": "Great Kiskadee",
@@ -169,47 +169,47 @@
    0,
    0
   ],
-  "worldTotal": 2443132,
+  "worldTotal": 2443557,
   "topCountries": [
    {
     "code": "BR",
-    "count": 530879
+    "count": 530989
    },
    {
     "code": "CR",
-    "count": 362459
+    "count": 362505
    },
    {
     "code": "AR",
-    "count": 278608
+    "count": 278667
    },
    {
     "code": "US",
-    "count": 266884
+    "count": 266907
    },
    {
     "code": "MX",
-    "count": 242592
+    "count": 242665
    },
    {
     "code": "CO",
-    "count": 240723
+    "count": 240787
    },
    {
     "code": "BZ",
-    "count": 94651
+    "count": 94654
    },
    {
     "code": "VE",
-    "count": 73270
+    "count": 73271
    },
    {
     "code": "PA",
-    "count": 61582
+    "count": 61592
    },
    {
     "code": "UY",
-    "count": 46660
+    "count": 46666
    },
    {
     "code": "HN",
@@ -217,7 +217,7 @@
    },
    {
     "code": "NI",
-    "count": 27994
+    "count": 27998
    }
   ]
  },

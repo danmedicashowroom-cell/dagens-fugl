@@ -3,7 +3,7 @@
  "name": "Steatornis caripensis",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:07:05.268Z",
- "gbifAt": "2026-12-07T04:10:09.886Z",
+ "gbifAt": "2026-12-14T09:58:19.245Z",
  "names": {
   "da": "Fedtfugl",
   "en": "Oilbird",
@@ -168,11 +168,11 @@
    0,
    0
   ],
-  "worldTotal": 10591,
+  "worldTotal": 10594,
   "topCountries": [
    {
     "code": "CO",
-    "count": 5397
+    "count": 5399
    },
    {
     "code": "EC",
@@ -184,7 +184,7 @@
    },
    {
     "code": "PE",
-    "count": 1061
+    "count": 1062
    },
    {
     "code": "VE",
