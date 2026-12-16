@@ -3,7 +3,7 @@
  "name": "Chlidonias hybrida",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:48:23.651Z",
- "gbifAt": "2026-12-08T23:08:27.195Z",
+ "gbifAt": "2026-12-16T09:47:09.229Z",
  "names": {
   "da": "Hvidskægget Terne",
   "en": "Whiskered Tern",
@@ -158,55 +158,55 @@
    2,
    2
   ],
-  "worldTotal": 585116,
+  "worldTotal": 585223,
   "topCountries": [
    {
     "code": "AU",
-    "count": 121255
+    "count": 121276
    },
    {
     "code": "IN",
-    "count": 80317
+    "count": 80320
    },
    {
     "code": "TW",
-    "count": 68095
+    "count": 68101
    },
    {
     "code": "ES",
-    "count": 52197
+    "count": 52202
    },
    {
     "code": "ZA",
-    "count": 35352
+    "count": 35355
    },
    {
     "code": "FR",
-    "count": 33249
+    "count": 33252
    },
    {
     "code": "NL",
-    "count": 23780
+    "count": 23783
    },
    {
     "code": "TH",
-    "count": 18946
+    "count": 18947
    },
    {
     "code": "LK",
-    "count": 13401
+    "count": 13417
    },
    {
     "code": "PH",
-    "count": 13316
+    "count": 13324
    },
    {
     "code": "PL",
-    "count": 9642
+    "count": 9643
    },
    {
     "code": "CN",
-    "count": 8818
+    "count": 8820
    }
   ]
  },

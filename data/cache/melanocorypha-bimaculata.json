@@ -3,7 +3,7 @@
  "name": "Melanocorypha bimaculata",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:43:13.317Z",
- "gbifAt": "2026-12-08T23:08:57.730Z",
+ "gbifAt": "2026-12-16T09:47:39.108Z",
  "names": {
   "da": "Østlig Kalanderlærke",
   "en": "Bimaculated Lark",
@@ -127,7 +127,7 @@
    0,
    0
   ],
-  "worldTotal": 6759,
+  "worldTotal": 6760,
   "topCountries": [
    {
     "code": "IN",
@@ -170,11 +170,11 @@
     "count": 122
    },
    {
-    "code": "OM",
-    "count": 93
+    "code": "UZ",
+    "count": 94
    },
    {
-    "code": "UZ",
+    "code": "OM",
     "count": 93
    }
   ]

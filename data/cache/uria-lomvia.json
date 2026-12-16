@@ -3,7 +3,7 @@
  "name": "Uria lomvia",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:48:12.475Z",
- "gbifAt": "2026-12-08T23:08:26.175Z",
+ "gbifAt": "2026-12-16T09:47:06.623Z",
  "names": {
   "da": "Polarlomvie",
   "en": "Thick-billed Murre",
@@ -199,7 +199,7 @@
    2,
    9
   ],
-  "worldTotal": 67572,
+  "worldTotal": 67583,
   "topCountries": [
    {
     "code": "US",
@@ -211,11 +211,11 @@
    },
    {
     "code": "SJ",
-    "count": 10414
+    "count": 10416
    },
    {
     "code": "NO",
-    "count": 3949
+    "count": 3952
    },
    {
     "code": "IS",
@@ -231,7 +231,7 @@
    },
    {
     "code": "RU",
-    "count": 1463
+    "count": 1469
    },
    {
     "code": "JP",

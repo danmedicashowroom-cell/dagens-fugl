@@ -3,7 +3,7 @@
  "name": "Muscicapa dauurica",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:46:16.259Z",
- "gbifAt": "2026-12-08T23:09:21.137Z",
+ "gbifAt": "2026-12-16T09:48:01.109Z",
  "names": {
   "da": "Brun Fluesnapper",
   "en": "Asian Brown Flycatcher",
@@ -159,55 +159,55 @@
    0,
    0
   ],
-  "worldTotal": 152383,
+  "worldTotal": 152458,
   "topCountries": [
    {
     "code": "IN",
-    "count": 37771
+    "count": 37774
    },
    {
     "code": "TH",
-    "count": 28060
+    "count": 28075
    },
    {
     "code": "SG",
-    "count": 14356
+    "count": 14359
    },
    {
     "code": "CN",
-    "count": 12189
+    "count": 12195
    },
    {
     "code": "TW",
-    "count": 10438
+    "count": 10440
    },
    {
     "code": "MY",
-    "count": 9465
+    "count": 9468
    },
    {
     "code": "KH",
-    "count": 7899
+    "count": 7901
    },
    {
     "code": "HK",
-    "count": 6469
+    "count": 6472
    },
    {
     "code": "JP",
-    "count": 6079
+    "count": 6081
    },
    {
     "code": "LK",
-    "count": 6013
+    "count": 6015
    },
    {
     "code": "KR",
-    "count": 4110
+    "count": 4136
    },
    {
     "code": "VN",
-    "count": 3880
+    "count": 3882
    }
   ]
  },

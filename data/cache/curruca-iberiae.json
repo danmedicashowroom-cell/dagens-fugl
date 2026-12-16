@@ -3,7 +3,7 @@
  "name": "Curruca iberiae",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:45:25.304Z",
- "gbifAt": "2026-12-08T23:09:13.374Z",
+ "gbifAt": "2026-12-16T09:47:55.697Z",
  "names": {
   "da": "Iberisk sanger",
   "en": null,
@@ -199,11 +199,11 @@
    0,
    0
   ],
-  "worldTotal": 86867,
+  "worldTotal": 86873,
   "topCountries": [
    {
     "code": "ES",
-    "count": 59834
+    "count": 59833
    },
    {
     "code": "PT",
@@ -215,15 +215,15 @@
    },
    {
     "code": "MA",
-    "count": 3877
+    "count": 3880
    },
    {
     "code": "SN",
-    "count": 1592
+    "count": 1594
    },
    {
     "code": "NL",
-    "count": 1522
+    "count": 1524
    },
    {
     "code": "GM",

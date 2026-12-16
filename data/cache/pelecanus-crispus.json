@@ -3,7 +3,7 @@
  "name": "Pelecanus crispus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:50:31.021Z",
- "gbifAt": "2026-12-08T23:08:41.970Z",
+ "gbifAt": "2026-12-16T09:47:22.902Z",
  "names": {
   "da": "Krøltoppet pelikan",
   "en": "Dalmatian Pelican",
@@ -188,35 +188,35 @@
    2,
    0
   ],
-  "worldTotal": 51802,
+  "worldTotal": 51823,
   "topCountries": [
    {
     "code": "GR",
-    "count": 11971
+    "count": 11976
    },
    {
     "code": "IN",
-    "count": 8892
+    "count": 8893
    },
    {
     "code": "BG",
-    "count": 6210
+    "count": 6211
    },
    {
     "code": "TR",
-    "count": 5623
+    "count": 5624
    },
    {
     "code": "RO",
-    "count": 4354
+    "count": 4359
    },
    {
     "code": "RU",
-    "count": 2190
+    "count": 2193
    },
    {
     "code": "AL",
-    "count": 1690
+    "count": 1691
    },
    {
     "code": "KZ",
@@ -236,7 +236,7 @@
    },
    {
     "code": "ME",
-    "count": 1003
+    "count": 1004
    }
   ]
  },

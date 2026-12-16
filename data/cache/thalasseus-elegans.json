@@ -3,7 +3,7 @@
  "name": "Thalasseus elegans",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:48:30.020Z",
- "gbifAt": "2026-12-08T23:08:27.748Z",
+ "gbifAt": "2026-12-16T09:47:09.655Z",
  "names": {
   "da": "Aztekerterne",
   "en": "Elegant Tern",
@@ -189,19 +189,19 @@
    0,
    0
   ],
-  "worldTotal": 172914,
+  "worldTotal": 172934,
   "topCountries": [
    {
     "code": "US",
-    "count": 132206
+    "count": 132223
    },
    {
     "code": "MX",
-    "count": 14705
+    "count": 14707
    },
    {
     "code": "CL",
-    "count": 10609
+    "count": 10611
    },
    {
     "code": "PE",
@@ -213,7 +213,7 @@
    },
    {
     "code": "ES",
-    "count": 1617
+    "count": 1616
    },
    {
     "code": "EC",

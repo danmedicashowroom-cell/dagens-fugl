@@ -3,7 +3,7 @@
  "name": "Phylloscopus humei",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:23.911Z",
- "gbifAt": "2026-12-08T23:09:06.473Z",
+ "gbifAt": "2026-12-16T09:47:46.761Z",
  "names": {
   "da": "Humes sanger",
   "en": "Hume’s Leaf Warbler",
@@ -117,15 +117,15 @@
    567,
    99
   ],
-  "worldTotal": 121033,
+  "worldTotal": 121080,
   "topCountries": [
    {
     "code": "IN",
-    "count": 68615
+    "count": 68616
    },
    {
     "code": "NL",
-    "count": 10465
+    "count": 10503
    },
    {
     "code": "NP",
@@ -137,7 +137,7 @@
    },
    {
     "code": "CN",
-    "count": 4077
+    "count": 4078
    },
    {
     "code": "TH",

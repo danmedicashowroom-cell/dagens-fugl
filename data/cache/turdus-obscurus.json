@@ -3,7 +3,7 @@
  "name": "Turdus obscurus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:46:11.276Z",
- "gbifAt": "2026-12-08T23:09:20.545Z",
+ "gbifAt": "2026-12-16T09:48:00.432Z",
  "names": {
   "da": "Gråstrubet Drossel",
   "en": "Eyebrowed Thrush",
@@ -179,23 +179,23 @@
    0,
    0
   ],
-  "worldTotal": 27026,
+  "worldTotal": 27098,
   "topCountries": [
    {
     "code": "TW",
-    "count": 6994
+    "count": 7014
    },
    {
     "code": "TH",
-    "count": 4064
+    "count": 4082
    },
    {
     "code": "CN",
-    "count": 3998
+    "count": 4006
    },
    {
     "code": "JP",
-    "count": 1682
+    "count": 1683
    },
    {
     "code": "PH",
@@ -203,11 +203,11 @@
    },
    {
     "code": "RU",
-    "count": 981
+    "count": 988
    },
    {
     "code": "KR",
-    "count": 958
+    "count": 967
    },
    {
     "code": "IN",
@@ -215,11 +215,11 @@
    },
    {
     "code": "HK",
-    "count": 909
+    "count": 911
    },
    {
     "code": "MY",
-    "count": 897
+    "count": 898
    },
    {
     "code": "US",
@@ -227,7 +227,7 @@
    },
    {
     "code": "NL",
-    "count": 640
+    "count": 642
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Pluvialis fulva",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:45:53.356Z",
- "gbifAt": "2026-12-08T23:08:09.223Z",
+ "gbifAt": "2026-12-16T09:46:48.062Z",
  "names": {
   "da": "Sibirisk tundrahjejle",
   "en": "Pacific Golden Plover",
@@ -229,23 +229,23 @@
    0,
    0
   ],
-  "worldTotal": 388211,
+  "worldTotal": 388357,
   "topCountries": [
    {
     "code": "US",
-    "count": 127155
+    "count": 127200
    },
    {
     "code": "TW",
-    "count": 70246
+    "count": 70266
    },
    {
     "code": "AU",
-    "count": 61931
+    "count": 61959
    },
    {
     "code": "IN",
-    "count": 25707
+    "count": 25723
    },
    {
     "code": "MN",
@@ -253,19 +253,19 @@
    },
    {
     "code": "TH",
-    "count": 10043
+    "count": 10044
    },
    {
     "code": "JP",
-    "count": 6660
+    "count": 6662
    },
    {
     "code": "CN",
-    "count": 5533
+    "count": 5537
    },
    {
     "code": "NZ",
-    "count": 4561
+    "count": 4565
    },
    {
     "code": "PH",
@@ -273,11 +273,11 @@
    },
    {
     "code": "LK",
-    "count": 4338
+    "count": 4340
    },
    {
     "code": "MY",
-    "count": 3842
+    "count": 3846
    }
   ]
  },

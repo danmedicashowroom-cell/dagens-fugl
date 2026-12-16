@@ -3,7 +3,7 @@
  "name": "Phylloscopus schwarzi",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:29.241Z",
- "gbifAt": "2026-12-08T23:09:07.454Z",
+ "gbifAt": "2026-12-16T09:47:47.181Z",
  "names": {
   "da": "Schwarz’ løvsanger",
   "en": "Radde’s Warbler",
@@ -97,15 +97,15 @@
    0,
    0
   ],
-  "worldTotal": 20016,
+  "worldTotal": 20031,
   "topCountries": [
    {
     "code": "TH",
-    "count": 6394
+    "count": 6395
    },
    {
     "code": "CN",
-    "count": 3615
+    "count": 3616
    },
    {
     "code": "SE",
@@ -113,11 +113,11 @@
    },
    {
     "code": "NL",
-    "count": 1639
+    "count": 1643
    },
    {
     "code": "RU",
-    "count": 1077
+    "count": 1084
    },
    {
     "code": "GB",

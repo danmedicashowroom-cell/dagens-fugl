@@ -3,7 +3,7 @@
  "name": "Turdus eunomus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:46:05.679Z",
- "gbifAt": "2026-12-08T23:09:20.125Z",
+ "gbifAt": "2026-12-16T09:47:59.994Z",
  "names": {
   "da": "Brundrossel",
   "en": "Dusky Thrush",
@@ -168,27 +168,27 @@
    150,
    402
   ],
-  "worldTotal": 88424,
+  "worldTotal": 88489,
   "topCountries": [
    {
     "code": "JP",
-    "count": 46660
+    "count": 46664
    },
    {
     "code": "TW",
-    "count": 16127
+    "count": 16130
    },
    {
     "code": "CN",
-    "count": 11647
+    "count": 11664
    },
    {
     "code": "KR",
-    "count": 8049
+    "count": 8073
    },
    {
     "code": "RU",
-    "count": 1103
+    "count": 1118
    },
    {
     "code": "DK",
@@ -200,7 +200,7 @@
    },
    {
     "code": "NL",
-    "count": 451
+    "count": 453
    },
    {
     "code": "MN",

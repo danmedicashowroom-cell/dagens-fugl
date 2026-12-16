@@ -3,7 +3,7 @@
  "name": "Pluvialis dominica",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:45:48.272Z",
- "gbifAt": "2026-12-08T23:08:08.552Z",
+ "gbifAt": "2026-12-16T09:46:47.572Z",
  "names": {
   "da": "Amerikansk hjejle",
   "en": "American Golden Plover",
@@ -219,31 +219,31 @@
    5,
    0
   ],
-  "worldTotal": 246294,
+  "worldTotal": 246333,
   "topCountries": [
    {
     "code": "US",
-    "count": 155558
+    "count": 155575
    },
    {
     "code": "CA",
-    "count": 50603
+    "count": 50612
    },
    {
     "code": "AR",
-    "count": 7365
+    "count": 7366
    },
    {
     "code": "BR",
-    "count": 3969
+    "count": 3974
    },
    {
     "code": "UY",
-    "count": 3684
+    "count": 3685
    },
    {
     "code": "NL",
-    "count": 3591
+    "count": 3593
    },
    {
     "code": "GB",
@@ -267,7 +267,7 @@
    },
    {
     "code": "MX",
-    "count": 853
+    "count": 852
    }
   ]
  },

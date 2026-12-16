@@ -3,7 +3,7 @@
  "name": "Phylloscopus plumbeitarsus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:51.062Z",
- "gbifAt": "2026-12-08T23:09:09.601Z",
+ "gbifAt": "2026-12-16T09:47:51.395Z",
  "names": {
   "da": "Østlig Lundsanger",
   "en": "Two-barred Warbler",
@@ -87,15 +87,15 @@
    0,
    0
   ],
-  "worldTotal": 21798,
+  "worldTotal": 21804,
   "topCountries": [
    {
     "code": "TH",
-    "count": 8540
+    "count": 8541
    },
    {
     "code": "CN",
-    "count": 3250
+    "count": 3251
    },
    {
     "code": "KH",
@@ -119,7 +119,7 @@
    },
    {
     "code": "RU",
-    "count": 601
+    "count": 605
    },
    {
     "code": "LA",

@@ -3,7 +3,7 @@
  "name": "Lanius cristatus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:43:02.409Z",
- "gbifAt": "2026-12-08T23:08:56.238Z",
+ "gbifAt": "2026-12-16T09:47:38.134Z",
  "names": {
   "da": "Brun Tornskade",
   "en": "Brown Shrike",
@@ -199,43 +199,43 @@
    323,
    5
   ],
-  "worldTotal": 484160,
+  "worldTotal": 484250,
   "topCountries": [
    {
     "code": "TW",
-    "count": 195669
+    "count": 195688
    },
    {
     "code": "IN",
-    "count": 120001
+    "count": 120012
    },
    {
     "code": "TH",
-    "count": 44923
+    "count": 44933
    },
    {
     "code": "PH",
-    "count": 31049
+    "count": 31064
    },
    {
     "code": "CN",
-    "count": 17337
+    "count": 17342
    },
    {
     "code": "LK",
-    "count": 13800
+    "count": 13803
    },
    {
     "code": "MY",
-    "count": 11386
+    "count": 11388
    },
    {
     "code": "KH",
-    "count": 9290
+    "count": 9293
    },
    {
     "code": "SG",
-    "count": 8202
+    "count": 8203
    },
    {
     "code": "BD",
@@ -247,7 +247,7 @@
    },
    {
     "code": "HK",
-    "count": 3186
+    "count": 3189
    }
   ]
  },

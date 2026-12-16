@@ -3,7 +3,7 @@
  "name": "Glareola nordmanni",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:48:06.148Z",
- "gbifAt": "2026-12-08T23:08:25.627Z",
+ "gbifAt": "2026-12-16T09:47:06.136Z",
  "names": {
   "da": "Sortvinget Braksvale",
   "en": "Black-winged Pratincole",
@@ -128,7 +128,7 @@
    0,
    0
   ],
-  "worldTotal": 15522,
+  "worldTotal": 15528,
   "topCountries": [
    {
     "code": "ZA",
@@ -136,14 +136,14 @@
    },
    {
     "code": "NL",
-    "count": 3489
-   },
-   {
-    "code": "KZ",
-    "count": 860
+    "count": 3491
    },
    {
     "code": "RU",
+    "count": 863
+   },
+   {
+    "code": "KZ",
     "count": 860
    },
    {
@@ -168,7 +168,7 @@
    },
    {
     "code": "NA",
-    "count": 235
+    "count": 236
    },
    {
     "code": "NO",

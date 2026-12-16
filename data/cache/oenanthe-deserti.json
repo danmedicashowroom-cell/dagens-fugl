@@ -3,7 +3,7 @@
  "name": "Oenanthe deserti",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:46:42.400Z",
- "gbifAt": "2026-12-08T23:09:23.901Z",
+ "gbifAt": "2026-12-16T09:48:07.271Z",
  "names": {
   "da": "Ørkenstenpikker",
   "en": "Desert Wheatear",
@@ -199,11 +199,11 @@
    296,
    42
   ],
-  "worldTotal": 75964,
+  "worldTotal": 75990,
   "topCountries": [
    {
     "code": "IN",
-    "count": 18084
+    "count": 18089
    },
    {
     "code": "AE",
@@ -211,11 +211,11 @@
    },
    {
     "code": "MA",
-    "count": 7828
+    "count": 7834
    },
    {
     "code": "OM",
-    "count": 7644
+    "count": 7645
    },
    {
     "code": "IL",
@@ -223,7 +223,7 @@
    },
    {
     "code": "NL",
-    "count": 3936
+    "count": 3939
    },
    {
     "code": "SE",
@@ -243,11 +243,11 @@
    },
    {
     "code": "GB",
-    "count": 1149
+    "count": 1150
    },
    {
     "code": "CN",
-    "count": 1062
+    "count": 1063
    }
   ]
  },

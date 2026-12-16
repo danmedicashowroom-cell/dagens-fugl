@@ -3,7 +3,7 @@
  "name": "Streptopelia orientalis",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:45:36.656Z",
- "gbifAt": "2026-12-08T23:07:59.799Z",
+ "gbifAt": "2026-12-16T09:46:46.500Z",
  "names": {
   "da": "Østlig Turteldue",
   "en": "Oriental Turtle Dove",
@@ -219,27 +219,27 @@
    0,
    1
   ],
-  "worldTotal": 540677,
+  "worldTotal": 541018,
   "topCountries": [
    {
     "code": "TW",
-    "count": 154737
+    "count": 154747
    },
    {
     "code": "JP",
-    "count": 115763
+    "count": 115808
    },
    {
     "code": "KR",
-    "count": 88241
+    "count": 88503
    },
    {
     "code": "IN",
-    "count": 72246
+    "count": 72251
    },
    {
     "code": "CN",
-    "count": 55358
+    "count": 55367
    },
    {
     "code": "NP",
@@ -251,7 +251,7 @@
    },
    {
     "code": "RU",
-    "count": 5866
+    "count": 5871
    },
    {
     "code": "SE",
@@ -267,7 +267,7 @@
    },
    {
     "code": "NL",
-    "count": 2833
+    "count": 2834
    }
   ]
  },

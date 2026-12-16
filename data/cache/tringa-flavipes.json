@@ -3,7 +3,7 @@
  "name": "Tringa flavipes",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:46:56.837Z",
- "gbifAt": "2026-12-08T23:08:15.897Z",
+ "gbifAt": "2026-12-16T09:46:55.922Z",
  "names": {
   "da": "Lille gulben",
   "en": "Lesser Yellowlegs",
@@ -148,19 +148,19 @@
    87,
    0
   ],
-  "worldTotal": 1903511,
+  "worldTotal": 1903583,
   "topCountries": [
    {
     "code": "US",
-    "count": 1358816
+    "count": 1358840
    },
    {
     "code": "CA",
-    "count": 331293
+    "count": 331303
    },
    {
     "code": "AR",
-    "count": 25020
+    "count": 25027
    },
    {
     "code": "CL",
@@ -168,7 +168,7 @@
    },
    {
     "code": "MX",
-    "count": 18371
+    "count": 18377
    },
    {
     "code": "PR",
@@ -176,15 +176,15 @@
    },
    {
     "code": "BR",
-    "count": 10895
+    "count": 10896
    },
    {
     "code": "CO",
-    "count": 10678
+    "count": 10684
    },
    {
     "code": "PE",
-    "count": 9426
+    "count": 9427
    },
    {
     "code": "CR",
@@ -192,11 +192,11 @@
    },
    {
     "code": "UY",
-    "count": 6365
+    "count": 6366
    },
    {
     "code": "NL",
-    "count": 6223
+    "count": 6227
    }
   ]
  },

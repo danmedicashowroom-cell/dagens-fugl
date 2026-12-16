@@ -3,7 +3,7 @@
  "name": "Ardenna gravis",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:49:51.469Z",
- "gbifAt": "2026-12-08T23:08:38.465Z",
+ "gbifAt": "2026-12-16T09:47:17.417Z",
  "names": {
   "da": "Storskråpe",
   "en": "Great Shearwater",
@@ -128,15 +128,15 @@
    0,
    0
   ],
-  "worldTotal": 165917,
+  "worldTotal": 165924,
   "topCountries": [
    {
     "code": "US",
-    "count": 98426
+    "count": 98431
    },
    {
     "code": "CA",
-    "count": 32934
+    "count": 32935
    },
    {
     "code": "PT",
@@ -152,7 +152,7 @@
    },
    {
     "code": "AR",
-    "count": 2483
+    "count": 2484
    },
    {
     "code": "IE",

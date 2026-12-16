@@ -3,7 +3,7 @@
  "name": "Phylloscopus borealis",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:56.597Z",
- "gbifAt": "2026-12-08T23:09:10.107Z",
+ "gbifAt": "2026-12-16T09:47:52.257Z",
  "names": {
   "da": "Nordsanger",
   "en": "Arctic Warbler",
@@ -157,7 +157,7 @@
    0,
    0
   ],
-  "worldTotal": 110052,
+  "worldTotal": 110072,
   "topCountries": [
    {
     "code": "TW",
@@ -165,7 +165,7 @@
    },
    {
     "code": "SG",
-    "count": 11998
+    "count": 12002
    },
    {
     "code": "US",
@@ -177,15 +177,15 @@
    },
    {
     "code": "PH",
-    "count": 6518
+    "count": 6522
    },
    {
     "code": "TH",
-    "count": 4839
+    "count": 4841
    },
    {
     "code": "MY",
-    "count": 4280
+    "count": 4281
    },
    {
     "code": "HK",
@@ -197,7 +197,7 @@
    },
    {
     "code": "KR",
-    "count": 2534
+    "count": 2538
    },
    {
     "code": "SE",
@@ -205,7 +205,7 @@
    },
    {
     "code": "NO",
-    "count": 1982
+    "count": 1985
    }
   ]
  },

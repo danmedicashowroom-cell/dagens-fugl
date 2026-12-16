@@ -3,7 +3,7 @@
  "name": "Cursorius cursor",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:47:53.589Z",
- "gbifAt": "2026-12-08T23:08:21.780Z",
+ "gbifAt": "2026-12-16T09:47:04.975Z",
  "names": {
   "da": "Ørkenløber",
   "en": "Cream-coloured Courser",
@@ -199,8 +199,12 @@
    2,
    0
   ],
-  "worldTotal": 19637,
+  "worldTotal": 24512,
   "topCountries": [
+   {
+    "code": "FI",
+    "count": 4872
+   },
    {
     "code": "ES",
     "count": 3612
@@ -211,7 +215,7 @@
    },
    {
     "code": "MA",
-    "count": 2832
+    "count": 2839
    },
    {
     "code": "AE",
@@ -227,7 +231,7 @@
    },
    {
     "code": "CV",
-    "count": 649
+    "count": 650
    },
    {
     "code": "EH",
@@ -244,10 +248,6 @@
    {
     "code": "KW",
     "count": 375
-   },
-   {
-    "code": "SA",
-    "count": 302
    }
   ]
  },

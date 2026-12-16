@@ -3,7 +3,7 @@
  "name": "Larus glaucescens",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:49:33.056Z",
- "gbifAt": "2026-12-08T23:08:35.394Z",
+ "gbifAt": "2026-12-16T09:47:15.795Z",
  "names": {
   "da": "Gråvinget Måge",
   "en": "Glaucous-winged Gull",
@@ -229,15 +229,15 @@
    13,
    11
   ],
-  "worldTotal": 1455868,
+  "worldTotal": 1455930,
   "topCountries": [
    {
     "code": "US",
-    "count": 862905
+    "count": 862937
    },
    {
     "code": "CA",
-    "count": 587683
+    "count": 587711
    },
    {
     "code": "JP",
@@ -261,7 +261,7 @@
    },
    {
     "code": "KR",
-    "count": 140
+    "count": 142
    },
    {
     "code": "UM",

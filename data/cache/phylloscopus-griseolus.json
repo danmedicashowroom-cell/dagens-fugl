@@ -3,7 +3,7 @@
  "name": "Phylloscopus griseolus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:35.592Z",
- "gbifAt": "2026-12-08T23:09:07.969Z",
+ "gbifAt": "2026-12-16T09:47:49.820Z",
  "names": {
   "da": "Sinkiangløvsanger",
   "en": "Sulphur-bellied Warbler",
@@ -148,11 +148,11 @@
    0,
    0
   ],
-  "worldTotal": 14843,
+  "worldTotal": 14846,
   "topCountries": [
    {
     "code": "IN",
-    "count": 13512
+    "count": 13513
    },
    {
     "code": "KZ",
@@ -171,11 +171,11 @@
     "count": 122
    },
    {
-    "code": "CN",
-    "count": 120
+    "code": "RU",
+    "count": 122
    },
    {
-    "code": "RU",
+    "code": "CN",
     "count": 120
    },
    {

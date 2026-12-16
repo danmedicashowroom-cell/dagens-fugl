@@ -3,7 +3,7 @@
  "name": "Ichthyaetus audouinii",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:49:14.508Z",
- "gbifAt": "2026-12-08T23:08:32.374Z",
+ "gbifAt": "2026-12-16T09:47:14.269Z",
  "names": {
   "da": "Audouinsmåge",
   "en": "Audouin's Gull",
@@ -148,23 +148,23 @@
    0,
    0
   ],
-  "worldTotal": 211998,
+  "worldTotal": 212051,
   "topCountries": [
    {
     "code": "ES",
-    "count": 167728
+    "count": 167745
    },
    {
     "code": "MA",
-    "count": 16093
+    "count": 16092
    },
    {
     "code": "PT",
-    "count": 15375
+    "count": 15398
    },
    {
     "code": "IT",
-    "count": 4286
+    "count": 4291
    },
    {
     "code": "FR",
@@ -176,7 +176,7 @@
    },
    {
     "code": "SN",
-    "count": 883
+    "count": 884
    },
    {
     "code": "TR",
@@ -196,7 +196,7 @@
    },
    {
     "code": "DZ",
-    "count": 259
+    "count": 267
    }
   ]
  },

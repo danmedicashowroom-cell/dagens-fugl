@@ -3,7 +3,7 @@
  "name": "Lanius phoenicuroides",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:42:50.591Z",
- "gbifAt": "2026-12-08T23:08:54.986Z",
+ "gbifAt": "2026-12-16T09:47:37.183Z",
  "names": {
   "da": "Turkestantornskade",
   "en": "Rufous-tailed Shrike",
@@ -229,7 +229,7 @@
    356,
    0
   ],
-  "worldTotal": 25876,
+  "worldTotal": 25890,
   "topCountries": [
    {
     "code": "AE",
@@ -237,7 +237,7 @@
    },
    {
     "code": "KZ",
-    "count": 1793
+    "count": 1794
    },
    {
     "code": "KE",
@@ -249,7 +249,7 @@
    },
    {
     "code": "NL",
-    "count": 1585
+    "count": 1589
    },
    {
     "code": "KW",
@@ -257,7 +257,7 @@
    },
    {
     "code": "CN",
-    "count": 1305
+    "count": 1307
    },
    {
     "code": "KG",
@@ -265,7 +265,7 @@
    },
    {
     "code": "IN",
-    "count": 1046
+    "count": 1048
    },
    {
     "code": "SA",
@@ -277,7 +277,7 @@
    },
    {
     "code": "UZ",
-    "count": 635
+    "count": 638
    }
   ]
  },

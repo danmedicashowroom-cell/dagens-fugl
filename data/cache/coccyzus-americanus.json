@@ -3,7 +3,7 @@
  "name": "Coccyzus americanus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:44:51.477Z",
- "gbifAt": "2026-12-08T23:07:57.981Z",
+ "gbifAt": "2026-12-16T09:46:44.760Z",
  "names": {
   "da": "Gulnæbbet Gøg",
   "en": "Yellow-billed Cuckoo",
@@ -168,11 +168,11 @@
    0,
    0
   ],
-  "worldTotal": 1238755,
+  "worldTotal": 1238782,
   "topCountries": [
    {
     "code": "US",
-    "count": 1183889
+    "count": 1183906
    },
    {
     "code": "CA",
@@ -180,11 +180,11 @@
    },
    {
     "code": "CO",
-    "count": 8223
+    "count": 8226
    },
    {
     "code": "MX",
-    "count": 5624
+    "count": 5629
    },
    {
     "code": "CU",
