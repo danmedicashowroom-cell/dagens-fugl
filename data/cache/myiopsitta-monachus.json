@@ -3,7 +3,7 @@
  "name": "Myiopsitta monachus",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:47:45.611Z",
- "gbifAt": "2026-12-09T23:08:35.938Z",
+ "gbifAt": "2026-12-17T02:16:22.347Z",
  "names": {
   "da": "Munkeparakit",
   "en": "Monk Parakeet",
@@ -169,55 +169,55 @@
    1,
    2
   ],
-  "worldTotal": 812607,
+  "worldTotal": 812923,
   "topCountries": [
    {
     "code": "AR",
-    "count": 227108
+    "count": 227152
    },
    {
     "code": "US",
-    "count": 181460
+    "count": 181507
    },
    {
     "code": "ES",
-    "count": 155700
+    "count": 155775
    },
    {
     "code": "BR",
-    "count": 44958
+    "count": 44972
    },
    {
     "code": "CL",
-    "count": 43177
+    "count": 43193
    },
    {
     "code": "UY",
-    "count": 40233
+    "count": 40236
    },
    {
     "code": "MX",
-    "count": 31567
+    "count": 31636
    },
    {
     "code": "IL",
-    "count": 30775
+    "count": 30787
    },
    {
     "code": "PR",
-    "count": 17832
+    "count": 17836
    },
    {
     "code": "PY",
-    "count": 14701
+    "count": 14705
    },
    {
     "code": "IT",
-    "count": 8851
+    "count": 8872
    },
    {
     "code": "GR",
-    "count": 4611
+    "count": 4615
    }
   ]
  },

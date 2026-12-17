@@ -3,7 +3,7 @@
  "name": "Passer hispaniolensis",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:30:22.437Z",
- "gbifAt": "2026-12-09T23:07:56.633Z",
+ "gbifAt": "2026-12-17T02:15:47.065Z",
  "names": {
   "da": "Spansk Spurv",
   "en": "Spanish Sparrow",
@@ -189,19 +189,19 @@
    0,
    0
   ],
-  "worldTotal": 321041,
+  "worldTotal": 321120,
   "topCountries": [
    {
     "code": "ES",
-    "count": 181277
+    "count": 181328
    },
    {
     "code": "IL",
-    "count": 34547
+    "count": 34549
    },
    {
     "code": "PT",
-    "count": 27628
+    "count": 27631
    },
    {
     "code": "TR",
@@ -217,15 +217,15 @@
    },
    {
     "code": "IT",
-    "count": 6854
+    "count": 6857
    },
    {
     "code": "CY",
-    "count": 5848
+    "count": 5849
    },
    {
     "code": "MT",
-    "count": 4683
+    "count": 4691
    },
    {
     "code": "MA",
@@ -233,7 +233,7 @@
    },
    {
     "code": "TN",
-    "count": 2943
+    "count": 2944
    },
    {
     "code": "IR",

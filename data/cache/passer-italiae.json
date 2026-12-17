@@ -3,7 +3,7 @@
  "name": "Passer italiae",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:46:50.494Z",
- "gbifAt": "2026-12-09T23:08:29.222Z",
+ "gbifAt": "2026-12-17T02:16:16.884Z",
  "names": {
   "da": "Italiensk Spurv",
   "en": "Italian Sparrow",
@@ -219,19 +219,19 @@
    0,
    0
   ],
-  "worldTotal": 159979,
+  "worldTotal": 160052,
   "topCountries": [
    {
     "code": "IT",
-    "count": 128623
+    "count": 128702
    },
    {
     "code": "CH",
-    "count": 16457
+    "count": 16459
    },
    {
     "code": "FR",
-    "count": 9021
+    "count": 9027
    },
    {
     "code": "GR",
@@ -239,19 +239,19 @@
    },
    {
     "code": "VA",
-    "count": 589
+    "count": 590
    },
    {
     "code": "SI",
     "count": 180
    },
    {
-    "code": "MT",
-    "count": 102
-   },
-   {
     "code": "SM",
     "count": 94
+   },
+   {
+    "code": "MT",
+    "count": 87
    },
    {
     "code": "AT",

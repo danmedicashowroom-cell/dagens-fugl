@@ -3,7 +3,7 @@
  "name": "Emberiza cirlus",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:37:54.784Z",
- "gbifAt": "2026-12-09T23:08:00.709Z",
+ "gbifAt": "2026-12-17T02:15:50.257Z",
  "names": {
   "da": "Gærdeværling",
   "en": "Cirl Bunting",
@@ -209,23 +209,23 @@
    28,
    2
   ],
-  "worldTotal": 613992,
+  "worldTotal": 614032,
   "topCountries": [
    {
     "code": "FR",
-    "count": 273572
+    "count": 273580
    },
    {
     "code": "ES",
-    "count": 187149
+    "count": 187164
    },
    {
     "code": "PT",
-    "count": 38605
+    "count": 38607
    },
    {
     "code": "CH",
-    "count": 29216
+    "count": 29218
    },
    {
     "code": "IT",
@@ -233,11 +233,11 @@
    },
    {
     "code": "GR",
-    "count": 18850
+    "count": 18854
    },
    {
     "code": "TR",
-    "count": 9314
+    "count": 9315
    },
    {
     "code": "GB",
@@ -245,7 +245,7 @@
    },
    {
     "code": "DE",
-    "count": 5922
+    "count": 5923
    },
    {
     "code": "BG",
@@ -257,7 +257,7 @@
    },
    {
     "code": "MA",
-    "count": 3007
+    "count": 3008
    }
   ]
  },

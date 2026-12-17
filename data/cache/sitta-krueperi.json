@@ -3,7 +3,7 @@
  "name": "Sitta krueperi",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:47:23.472Z",
- "gbifAt": "2026-12-09T23:08:31.805Z",
+ "gbifAt": "2026-12-17T02:16:19.885Z",
  "names": {
   "da": "Krüpers Spætmejse",
   "en": null,
@@ -169,7 +169,7 @@
    0,
    0
   ],
-  "worldTotal": 8047,
+  "worldTotal": 8055,
   "topCountries": [
    {
     "code": "TR",
@@ -177,11 +177,11 @@
    },
    {
     "code": "GR",
-    "count": 1516
+    "count": 1517
    },
    {
     "code": "GE",
-    "count": 993
+    "count": 1000
    },
    {
     "code": "RU",

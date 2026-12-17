@@ -3,7 +3,7 @@
  "name": "Curruca conspicillata",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:46:14.418Z",
- "gbifAt": "2026-12-09T23:08:23.965Z",
+ "gbifAt": "2026-12-17T02:16:10.689Z",
  "names": {
   "da": "Brillesanger",
   "en": null,
@@ -169,11 +169,11 @@
    0,
    0
   ],
-  "worldTotal": 49295,
+  "worldTotal": 49306,
   "topCountries": [
    {
     "code": "ES",
-    "count": 27887
+    "count": 27897
    },
    {
     "code": "FR",
@@ -181,7 +181,7 @@
    },
    {
     "code": "PT",
-    "count": 3178
+    "count": 3179
    },
    {
     "code": "IL",

@@ -3,7 +3,7 @@
  "name": "Emberiza schoeniclus",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:44:30.397Z",
- "gbifAt": "2026-12-09T23:08:12.584Z",
+ "gbifAt": "2026-12-17T02:16:01.987Z",
  "names": {
   "da": "Rørspurv",
   "en": "Reed Bunting",
@@ -204,22 +204,22 @@
  },
  "gbif": {
   "key": 2491557,
-  "dkTotal": 291053,
+  "dkTotal": 291121,
   "dkMonths": [
    4231,
    4242,
-   36913,
-   57598,
-   55997,
-   36936,
-   23570,
-   12913,
-   21714,
-   27754,
-   6092,
-   3015
+   36914,
+   57609,
+   56007,
+   36941,
+   23579,
+   12920,
+   21716,
+   27761,
+   6106,
+   3017
   ],
-  "worldTotal": 3842170,
+  "worldTotal": 3842757,
   "topCountries": [
    {
     "code": "SE",
@@ -227,39 +227,39 @@
    },
    {
     "code": "NL",
-    "count": 559605
+    "count": 559781
    },
    {
     "code": "GB",
-    "count": 471190
+    "count": 471219
    },
    {
     "code": "ES",
-    "count": 318071
+    "count": 318079
    },
    {
     "code": "DK",
-    "count": 291053
+    "count": 291121
    },
    {
     "code": "FI",
-    "count": 277354
+    "count": 277355
    },
    {
     "code": "FR",
-    "count": 258171
+    "count": 258196
    },
    {
     "code": "NO",
-    "count": 250332
+    "count": 250365
    },
    {
     "code": "BE",
-    "count": 115228
+    "count": 115229
    },
    {
     "code": "DE",
-    "count": 100282
+    "count": 100292
    },
    {
     "code": "CH",
@@ -267,7 +267,7 @@
    },
    {
     "code": "PL",
-    "count": 53585
+    "count": 53591
    }
   ]
  },

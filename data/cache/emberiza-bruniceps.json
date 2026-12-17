@@ -3,7 +3,7 @@
  "name": "Emberiza bruniceps",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:45:54.486Z",
- "gbifAt": "2026-12-09T23:08:22.209Z",
+ "gbifAt": "2026-12-17T02:16:09.263Z",
  "names": {
   "da": "Brunhovedet Værling",
   "en": "Red-headed Bunting",
@@ -158,11 +158,11 @@
    0,
    0
   ],
-  "worldTotal": 12128,
+  "worldTotal": 12130,
   "topCountries": [
    {
     "code": "IN",
-    "count": 7641
+    "count": 7642
    },
    {
     "code": "KZ",
@@ -206,7 +206,7 @@
    },
    {
     "code": "PK",
-    "count": 52
+    "count": 53
    }
   ]
  },
