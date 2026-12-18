@@ -3,7 +3,7 @@
  "name": "Columba palumbus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:31.120Z",
- "gbifAt": "2026-12-11T11:31:41.725Z",
+ "gbifAt": "2026-12-18T23:08:32.966Z",
  "names": {
   "da": "Ringdue",
   "en": "Common Wood Pigeon",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 2495455,
-  "dkTotal": 726473,
+  "dkTotal": 727211,
   "dkMonths": [
-   60406,
-   55952,
-   92965,
-   98263,
-   80141,
-   56957,
-   50270,
-   52363,
-   48439,
-   55719,
-   37763,
-   37170
+   60407,
+   55954,
+   92973,
+   98277,
+   80158,
+   56961,
+   50271,
+   52371,
+   48445,
+   55727,
+   37775,
+   37827
   ],
-  "worldTotal": 10363342,
+  "worldTotal": 10367083,
   "topCountries": [
    {
     "code": "GB",
-    "count": 2132127
+    "count": 2132561
    },
    {
     "code": "FR",
-    "count": 1464886
+    "count": 1464930
    },
    {
     "code": "SE",
-    "count": 1155813
+    "count": 1156187
    },
    {
     "code": "NL",
-    "count": 1000427
+    "count": 1001508
    },
    {
     "code": "ES",
-    "count": 832884
+    "count": 832996
    },
    {
     "code": "DE",
-    "count": 748129
+    "count": 748364
    },
    {
     "code": "DK",
-    "count": 726473
+    "count": 727211
    },
    {
     "code": "NO",
-    "count": 467690
+    "count": 467846
    },
    {
     "code": "BE",
-    "count": 439721
+    "count": 439784
    },
    {
     "code": "CH",
-    "count": 232534
+    "count": 232542
    },
    {
     "code": "PT",
-    "count": 232359
+    "count": 232388
    },
    {
     "code": "FI",
-    "count": 143869
+    "count": 143878
    }
   ]
  },

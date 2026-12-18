@@ -3,7 +3,7 @@
  "name": "Alauda arvensis",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:42.739Z",
- "gbifAt": "2026-12-11T11:32:20.686Z",
+ "gbifAt": "2026-12-18T23:09:10.092Z",
  "names": {
   "da": "Sanglærke",
   "en": "Eurasian Skylark",
@@ -194,26 +194,26 @@
  },
  "gbif": {
   "key": 8077224,
-  "dkTotal": 388173,
+  "dkTotal": 388246,
   "dkMonths": [
    7400,
-   44038,
-   75472,
-   62914,
-   52771,
-   37749,
-   27743,
+   44044,
+   75490,
+   62920,
+   52778,
+   37753,
+   27746,
    11432,
-   18353,
-   38746,
-   7799,
-   3511
+   18355,
+   38747,
+   7800,
+   3536
   ],
-  "worldTotal": 3930362,
+  "worldTotal": 3931051,
   "topCountries": [
    {
     "code": "SE",
-    "count": 662195
+    "count": 662360
    },
    {
     "code": "FR",
@@ -221,35 +221,35 @@
    },
    {
     "code": "GB",
-    "count": 522877
+    "count": 522884
    },
    {
     "code": "DK",
-    "count": 388173
+    "count": 388246
    },
    {
     "code": "NL",
-    "count": 328660
+    "count": 328731
    },
    {
     "code": "NO",
-    "count": 222348
+    "count": 222380
    },
    {
     "code": "DE",
-    "count": 153863
+    "count": 153878
    },
    {
     "code": "BE",
-    "count": 141764
+    "count": 141771
    },
    {
     "code": "ES",
-    "count": 134553
+    "count": 134561
    },
    {
     "code": "AU",
-    "count": 109951
+    "count": 109956
    },
    {
     "code": "CH",
@@ -257,7 +257,7 @@
    },
    {
     "code": "NZ",
-    "count": 103354
+    "count": 103367
    }
   ]
  },

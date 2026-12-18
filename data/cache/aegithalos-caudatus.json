@@ -3,7 +3,7 @@
  "name": "Aegithalos caudatus",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:03.111Z",
- "gbifAt": "2026-12-11T11:32:30.362Z",
+ "gbifAt": "2026-12-18T23:09:19.720Z",
  "names": {
   "da": "Halemejse",
   "en": "Long-tailed Tit",
@@ -194,46 +194,46 @@
  },
  "gbif": {
   "key": 2495000,
-  "dkTotal": 119164,
+  "dkTotal": 119325,
   "dkMonths": [
-   13794,
-   14052,
-   20731,
-   14386,
-   8743,
+   13796,
+   14053,
+   20735,
+   14389,
+   8744,
    3894,
    2265,
-   3491,
-   6167,
-   12410,
+   3494,
+   6168,
+   12411,
    10001,
-   9183
+   9328
   ],
-  "worldTotal": 3550867,
+  "worldTotal": 3552741,
   "topCountries": [
    {
     "code": "GB",
-    "count": 746208
+    "count": 746310
    },
    {
     "code": "NL",
-    "count": 524801
+    "count": 525571
    },
    {
     "code": "FR",
-    "count": 401741
+    "count": 401800
    },
    {
     "code": "SE",
-    "count": 390902
+    "count": 391056
    },
    {
     "code": "ES",
-    "count": 324530
+    "count": 324587
    },
    {
     "code": "DE",
-    "count": 179240
+    "count": 179327
    },
    {
     "code": "FI",
@@ -241,23 +241,23 @@
    },
    {
     "code": "DK",
-    "count": 119164
+    "count": 119325
    },
    {
     "code": "BE",
-    "count": 117937
+    "count": 117975
    },
    {
     "code": "IT",
-    "count": 79057
+    "count": 79083
    },
    {
     "code": "PL",
-    "count": 66154
+    "count": 66173
    },
    {
     "code": "PT",
-    "count": 58046
+    "count": 58061
    }
   ]
  },

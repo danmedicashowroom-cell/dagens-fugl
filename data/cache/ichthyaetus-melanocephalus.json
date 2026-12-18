@@ -3,7 +3,7 @@
  "name": "Ichthyaetus melanocephalus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:04.278Z",
- "gbifAt": "2026-12-11T11:31:25.565Z",
+ "gbifAt": "2026-12-18T23:08:12.831Z",
  "names": {
   "da": "Sorthovedet måge",
   "en": "Mediterranean Gull",
@@ -174,50 +174,50 @@
  },
  "gbif": {
   "key": 8151548,
-  "dkTotal": 20112,
+  "dkTotal": 20123,
   "dkMonths": [
    646,
    422,
-   2724,
+   2725,
    4239,
    3495,
    1490,
    1542,
    1356,
    1856,
-   1425,
+   1426,
    502,
-   372
+   381
   ],
-  "worldTotal": 784249,
+  "worldTotal": 784442,
   "topCountries": [
    {
     "code": "FR",
-    "count": 170688
+    "count": 170706
    },
    {
     "code": "GB",
-    "count": 148037
+    "count": 148045
    },
    {
     "code": "NL",
-    "count": 113766
+    "count": 113768
    },
    {
     "code": "BE",
-    "count": 103848
+    "count": 103851
    },
    {
     "code": "ES",
-    "count": 92221
+    "count": 92265
    },
    {
     "code": "PT",
-    "count": 45343
+    "count": 45377
    },
    {
     "code": "DK",
-    "count": 20112
+    "count": 20123
    },
    {
     "code": "SE",
@@ -225,15 +225,15 @@
    },
    {
     "code": "IT",
-    "count": 14746
+    "count": 14753
    },
    {
     "code": "TR",
-    "count": 8029
+    "count": 8031
    },
    {
     "code": "IE",
-    "count": 7908
+    "count": 7910
    },
    {
     "code": "GR",

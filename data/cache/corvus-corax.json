@@ -3,7 +3,7 @@
  "name": "Corvus corax",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:22.052Z",
- "gbifAt": "2026-12-11T11:32:09.661Z",
+ "gbifAt": "2026-12-18T23:09:00.653Z",
  "names": {
   "da": "Ravn",
   "en": "Northern Raven",
@@ -174,70 +174,70 @@
  },
  "gbif": {
   "key": 2482492,
-  "dkTotal": 294996,
+  "dkTotal": 295350,
   "dkMonths": [
    27467,
    28694,
-   41217,
-   38864,
-   25261,
-   13418,
-   14126,
-   18721,
+   41220,
+   38865,
+   25263,
+   13419,
+   14127,
+   18724,
    22879,
-   24976,
-   20871,
-   18441
+   24978,
+   20873,
+   18780
   ],
-  "worldTotal": 11842135,
+  "worldTotal": 11844512,
   "topCountries": [
    {
     "code": "US",
-    "count": 6340145
+    "count": 6340671
    },
    {
     "code": "CA",
-    "count": 2361031
+    "count": 2361176
    },
    {
     "code": "SE",
-    "count": 813945
+    "count": 814447
    },
    {
     "code": "DK",
-    "count": 294996
+    "count": 295350
    },
    {
     "code": "ES",
-    "count": 279538
+    "count": 279599
    },
    {
     "code": "NO",
-    "count": 269887
+    "count": 270032
    },
    {
     "code": "GB",
-    "count": 239717
+    "count": 239731
    },
    {
     "code": "DE",
-    "count": 163057
+    "count": 163082
    },
    {
     "code": "FR",
-    "count": 155053
+    "count": 155066
    },
    {
     "code": "FI",
-    "count": 145255
+    "count": 145258
    },
    {
     "code": "RU",
-    "count": 91670
+    "count": 92005
    },
    {
     "code": "CH",
-    "count": 74924
+    "count": 74927
    }
   ]
  },

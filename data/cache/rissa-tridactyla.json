@@ -3,7 +3,7 @@
  "name": "Rissa tridactyla",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:39.894Z",
- "gbifAt": "2026-12-11T11:31:20.586Z",
+ "gbifAt": "2026-12-18T23:08:08.335Z",
  "names": {
   "da": "Ride",
   "en": "Black-legged Kittiwake",
@@ -204,42 +204,42 @@
  },
  "gbif": {
   "key": 2481205,
-  "dkTotal": 63812,
+  "dkTotal": 63855,
   "dkMonths": [
    5850,
    3862,
    2628,
    3395,
    5573,
-   2466,
+   2467,
    4069,
    6023,
    6267,
-   11833,
+   11834,
    8882,
-   2926
+   2967
   ],
-  "worldTotal": 1082698,
+  "worldTotal": 1082904,
   "topCountries": [
    {
     "code": "GB",
-    "count": 369060
+    "count": 369065
    },
    {
     "code": "US",
-    "count": 145213
+    "count": 145238
    },
    {
     "code": "CA",
-    "count": 97576
+    "count": 97583
    },
    {
     "code": "NO",
-    "count": 85372
+    "count": 85410
    },
    {
     "code": "DK",
-    "count": 63812
+    "count": 63855
    },
    {
     "code": "SE",
@@ -247,27 +247,27 @@
    },
    {
     "code": "NL",
-    "count": 39776
+    "count": 39793
    },
    {
     "code": "BE",
-    "count": 37590
+    "count": 37591
    },
    {
     "code": "IE",
-    "count": 36840
+    "count": 36841
    },
    {
     "code": "FR",
-    "count": 32411
+    "count": 32416
    },
    {
     "code": "DE",
-    "count": 26251
+    "count": 26252
    },
    {
     "code": "IS",
-    "count": 25833
+    "count": 25840
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Phylloscopus fuscatus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:57.244Z",
- "gbifAt": "2026-12-11T11:32:29.380Z",
+ "gbifAt": "2026-12-18T23:09:19.216Z",
  "names": {
   "da": "Brun Løvsanger",
   "en": "Dusky Warbler",
@@ -188,15 +188,15 @@
    213,
    44
   ],
-  "worldTotal": 126384,
+  "worldTotal": 126451,
   "topCountries": [
    {
     "code": "CN",
-    "count": 18365
+    "count": 18382
    },
    {
     "code": "HK",
-    "count": 17141
+    "count": 17153
    },
    {
     "code": "IN",
@@ -204,7 +204,7 @@
    },
    {
     "code": "TH",
-    "count": 16321
+    "count": 16334
    },
    {
     "code": "TW",
@@ -212,7 +212,7 @@
    },
    {
     "code": "NL",
-    "count": 7800
+    "count": 7801
    },
    {
     "code": "SE",
@@ -224,11 +224,11 @@
    },
    {
     "code": "RU",
-    "count": 2641
+    "count": 2650
    },
    {
     "code": "MN",
-    "count": 2634
+    "count": 2635
    },
    {
     "code": "BD",

@@ -3,7 +3,7 @@
  "name": "Actitis hypoleucos",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:49.337Z",
- "gbifAt": "2026-12-11T11:31:15.742Z",
+ "gbifAt": "2026-12-18T23:08:03.789Z",
  "names": {
   "da": "Mudderklire",
   "en": "Common Sandpiper",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 2481800,
-  "dkTotal": 150117,
+  "dkTotal": 150153,
   "dkMonths": [
    65,
    40,
    46,
-   9354,
-   35166,
+   9355,
+   35175,
    3260,
-   39521,
-   50457,
-   11454,
+   39526,
+   50475,
+   11457,
    632,
    47,
    64
   ],
-  "worldTotal": 2810431,
+  "worldTotal": 2811180,
   "topCountries": [
    {
     "code": "SE",
-    "count": 401886
+    "count": 401915
    },
    {
     "code": "ES",
-    "count": 255252
+    "count": 255370
    },
    {
     "code": "NO",
-    "count": 218566
+    "count": 218584
    },
    {
     "code": "IN",
-    "count": 206454
+    "count": 206485
    },
    {
     "code": "NL",
-    "count": 177033
+    "count": 177052
    },
    {
     "code": "GB",
-    "count": 173297
+    "count": 173306
    },
    {
     "code": "FR",
-    "count": 171316
+    "count": 171335
    },
    {
     "code": "TW",
-    "count": 155013
+    "count": 155091
    },
    {
     "code": "DK",
-    "count": 150117
+    "count": 150153
    },
    {
     "code": "PT",
-    "count": 86880
+    "count": 86925
    },
    {
     "code": "BE",
-    "count": 77240
+    "count": 77244
    },
    {
     "code": "FI",
-    "count": 58530
+    "count": 58532
    }
   ]
  },

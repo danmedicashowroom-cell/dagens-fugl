@@ -3,7 +3,7 @@
  "name": "Merops apiaster",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:55:14.143Z",
- "gbifAt": "2026-12-11T11:31:55.758Z",
+ "gbifAt": "2026-12-18T23:08:45.134Z",
  "names": {
   "da": "Biæder",
   "en": "European Bee-eater",
@@ -229,27 +229,27 @@
    0,
    1
   ],
-  "worldTotal": 819348,
+  "worldTotal": 819435,
   "topCountries": [
    {
     "code": "ES",
-    "count": 239279
+    "count": 239297
    },
    {
     "code": "ZA",
-    "count": 109099
+    "count": 109123
    },
    {
     "code": "FR",
-    "count": 107167
+    "count": 107169
    },
    {
     "code": "PT",
-    "count": 56351
+    "count": 56354
    },
    {
     "code": "IL",
-    "count": 35984
+    "count": 35983
    },
    {
     "code": "TR",
@@ -257,11 +257,11 @@
    },
    {
     "code": "GR",
-    "count": 19975
+    "count": 19978
    },
    {
     "code": "IT",
-    "count": 19951
+    "count": 19942
    },
    {
     "code": "BG",
@@ -269,15 +269,15 @@
    },
    {
     "code": "NL",
-    "count": 10719
+    "count": 10722
    },
    {
     "code": "RU",
-    "count": 9702
+    "count": 9706
    },
    {
     "code": "DE",
-    "count": 9375
+    "count": 9378
    }
   ]
  },

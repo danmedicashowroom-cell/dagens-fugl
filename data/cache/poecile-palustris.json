@@ -3,7 +3,7 @@
  "name": "Poecile palustris",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:10.102Z",
- "gbifAt": "2026-12-11T11:32:16.960Z",
+ "gbifAt": "2026-12-18T23:09:05.449Z",
  "names": {
   "da": "Sumpmejse",
   "en": "Marsh Tit",
@@ -123,70 +123,70 @@
  },
  "gbif": {
   "key": 2487843,
-  "dkTotal": 165531,
+  "dkTotal": 165877,
   "dkMonths": [
-   23309,
-   19759,
-   24422,
-   19280,
+   23310,
+   19761,
+   24424,
+   19284,
    9385,
    5684,
    5778,
-   8446,
+   8448,
    9537,
-   11832,
-   13636,
-   14416
+   11833,
+   13639,
+   14747
   ],
-  "worldTotal": 1645647,
+  "worldTotal": 1646801,
   "topCountries": [
    {
     "code": "SE",
-    "count": 457210
+    "count": 457428
    },
    {
     "code": "FR",
-    "count": 296031
+    "count": 296046
    },
    {
     "code": "DE",
-    "count": 177217
+    "count": 177273
    },
    {
     "code": "DK",
-    "count": 165531
+    "count": 165877
    },
    {
     "code": "NO",
-    "count": 96493
+    "count": 96591
    },
    {
     "code": "GB",
-    "count": 83903
+    "count": 83915
    },
    {
     "code": "CH",
-    "count": 64889
+    "count": 64902
    },
    {
     "code": "KR",
-    "count": 39275
+    "count": 39444
    },
    {
     "code": "NL",
-    "count": 26679
+    "count": 26713
    },
    {
     "code": "IT",
-    "count": 26500
+    "count": 26507
    },
    {
     "code": "PL",
-    "count": 24848
+    "count": 24857
    },
    {
     "code": "CN",
-    "count": 21092
+    "count": 21102
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Acrocephalus scirpaceus",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:01:16.117Z",
- "gbifAt": "2026-12-11T11:32:38.698Z",
+ "gbifAt": "2026-12-18T23:09:27.947Z",
  "names": {
   "da": "Rørsanger",
   "en": "Eurasian Reed Warbler",
@@ -174,38 +174,38 @@
  },
  "gbif": {
   "key": 2493118,
-  "dkTotal": 132615,
+  "dkTotal": 132635,
   "dkMonths": [
    1,
    0,
    0,
    2169,
-   49716,
-   38371,
-   24119,
-   13285,
-   4778,
+   49725,
+   38376,
+   24122,
+   13287,
+   4779,
    74,
    10,
    3
   ],
-  "worldTotal": 3134345,
+  "worldTotal": 3134433,
   "topCountries": [
    {
     "code": "ES",
-    "count": 705762
+    "count": 705767
    },
    {
     "code": "SE",
-    "count": 595515
+    "count": 595542
    },
    {
     "code": "NL",
-    "count": 441769
+    "count": 441775
    },
    {
     "code": "FR",
-    "count": 223971
+    "count": 223977
    },
    {
     "code": "GB",
@@ -217,7 +217,7 @@
    },
    {
     "code": "DK",
-    "count": 132615
+    "count": 132635
    },
    {
     "code": "CH",
@@ -225,11 +225,11 @@
    },
    {
     "code": "BE",
-    "count": 99701
+    "count": 99711
    },
    {
     "code": "PL",
-    "count": 98800
+    "count": 98801
    },
    {
     "code": "FI",
@@ -237,7 +237,7 @@
    },
    {
     "code": "DE",
-    "count": 58878
+    "count": 58880
    }
   ]
  },

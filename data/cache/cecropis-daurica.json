@@ -3,7 +3,7 @@
  "name": "Cecropis daurica",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:06.010Z",
- "gbifAt": "2026-12-11T11:32:23.618Z",
+ "gbifAt": "2026-12-18T23:09:12.788Z",
  "names": {
   "da": "Rødrygget Svale",
   "en": "Eastern Red-rumped Swallow",
@@ -149,27 +149,27 @@
    0,
    0
   ],
-  "worldTotal": 424505,
+  "worldTotal": 424572,
   "topCountries": [
    {
     "code": "IN",
-    "count": 204566
+    "count": 204579
    },
    {
     "code": "TW",
-    "count": 108394
+    "count": 108413
    },
    {
     "code": "CN",
-    "count": 27513
+    "count": 27524
    },
    {
     "code": "TH",
-    "count": 17013
+    "count": 17019
    },
    {
     "code": "ES",
-    "count": 14227
+    "count": 14226
    },
    {
     "code": "FR",
@@ -181,7 +181,7 @@
    },
    {
     "code": "JP",
-    "count": 4831
+    "count": 4833
    },
    {
     "code": "ID",
@@ -193,11 +193,11 @@
    },
    {
     "code": "KR",
-    "count": 3250
+    "count": 3264
    },
    {
     "code": "PH",
-    "count": 2977
+    "count": 2979
    }
   ]
  },

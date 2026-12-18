@@ -3,7 +3,7 @@
  "name": "Strix aluco",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:26.928Z",
- "gbifAt": "2026-12-11T11:31:48.075Z",
+ "gbifAt": "2026-12-18T23:08:37.952Z",
  "names": {
   "da": "Natugle",
   "en": "Tawny owl",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9282206,
-  "dkTotal": 66674,
+  "dkTotal": 66781,
   "dkMonths": [
    7080,
    6551,
-   7524,
+   7525,
    6869,
-   7534,
-   4785,
-   2749,
-   3703,
-   5034,
-   4650,
+   7538,
+   4787,
+   2750,
+   3706,
+   5035,
+   4652,
    5380,
-   4758
+   4851
   ],
-  "worldTotal": 1089795,
+  "worldTotal": 1090141,
   "topCountries": [
    {
     "code": "SE",
-    "count": 304962
+    "count": 304970
    },
    {
     "code": "FR",
-    "count": 152210
+    "count": 152220
    },
    {
     "code": "GB",
-    "count": 102105
+    "count": 102135
    },
    {
     "code": "FI",
-    "count": 97677
+    "count": 97693
    },
    {
     "code": "DK",
-    "count": 66674
+    "count": 66781
    },
    {
     "code": "NO",
-    "count": 66533
+    "count": 66560
    },
    {
     "code": "NL",
-    "count": 58370
+    "count": 58375
    },
    {
     "code": "BE",
-    "count": 49173
+    "count": 49187
    },
    {
     "code": "ES",
-    "count": 46621
+    "count": 46631
    },
    {
     "code": "CH",
-    "count": 39777
+    "count": 39778
    },
    {
     "code": "DE",
-    "count": 31071
+    "count": 31094
    },
    {
     "code": "PT",
-    "count": 15900
+    "count": 15903
    }
   ]
  },

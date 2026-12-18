@@ -3,7 +3,7 @@
  "name": "Athene noctua",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:01.634Z",
- "gbifAt": "2026-12-11T11:31:45.256Z",
+ "gbifAt": "2026-12-18T23:08:35.790Z",
  "names": {
   "da": "Kirkeugle",
   "en": "Little Owl",
@@ -179,55 +179,55 @@
    41,
    24
   ],
-  "worldTotal": 664506,
+  "worldTotal": 664834,
   "topCountries": [
    {
     "code": "NL",
-    "count": 180183
+    "count": 180342
    },
    {
     "code": "ES",
-    "count": 116092
+    "count": 116135
    },
    {
     "code": "FR",
-    "count": 106150
+    "count": 106159
    },
    {
     "code": "GB",
-    "count": 51647
+    "count": 51650
    },
    {
     "code": "BE",
-    "count": 42236
+    "count": 42271
    },
    {
     "code": "PT",
-    "count": 37019
+    "count": 37022
    },
    {
     "code": "IT",
-    "count": 21203
+    "count": 21219
    },
    {
     "code": "DE",
-    "count": 13937
+    "count": 13941
    },
    {
     "code": "TR",
-    "count": 12303
+    "count": 12307
    },
    {
     "code": "IL",
-    "count": 10977
+    "count": 10982
    },
    {
     "code": "GR",
-    "count": 9735
+    "count": 9741
    },
    {
     "code": "BG",
-    "count": 5492
+    "count": 5494
    }
   ]
  },

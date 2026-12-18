@@ -3,7 +3,7 @@
  "name": "Phalaropus lobatus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:01.143Z",
- "gbifAt": "2026-12-11T11:31:16.707Z",
+ "gbifAt": "2026-12-18T23:08:04.710Z",
  "names": {
   "da": "Odinshane",
   "en": "Red-necked Phalarope",
@@ -194,7 +194,7 @@
  },
  "gbif": {
   "key": 5739290,
-  "dkTotal": 5910,
+  "dkTotal": 5911,
   "dkMonths": [
    2,
    0,
@@ -203,17 +203,17 @@
    575,
    543,
    445,
-   2795,
+   2796,
    1415,
    107,
    3,
    0
   ],
-  "worldTotal": 455107,
+  "worldTotal": 455159,
   "topCountries": [
    {
     "code": "US",
-    "count": 239055
+    "count": 239071
    },
    {
     "code": "CA",
@@ -229,11 +229,11 @@
    },
    {
     "code": "IS",
-    "count": 18836
+    "count": 18838
    },
    {
     "code": "NO",
-    "count": 15641
+    "count": 15642
    },
    {
     "code": "TW",
@@ -241,7 +241,7 @@
    },
    {
     "code": "DK",
-    "count": 5910
+    "count": 5911
    },
    {
     "code": "FI",
@@ -249,7 +249,7 @@
    },
    {
     "code": "RU",
-    "count": 4043
+    "count": 4047
    },
    {
     "code": "GB",

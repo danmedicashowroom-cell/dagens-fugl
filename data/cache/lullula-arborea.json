@@ -3,7 +3,7 @@
  "name": "Lullula arborea",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:36.955Z",
- "gbifAt": "2026-12-11T11:32:19.963Z",
+ "gbifAt": "2026-12-18T23:09:09.601Z",
  "names": {
   "da": "Hedelærke",
   "en": "Woodlark",
@@ -184,50 +184,50 @@
  },
  "gbif": {
   "key": 2490604,
-  "dkTotal": 49183,
+  "dkTotal": 49188,
   "dkMonths": [
    221,
    601,
    12522,
-   10323,
-   6815,
+   10325,
+   6816,
    3762,
-   1246,
+   1247,
    369,
    3155,
-   9702,
+   9703,
    67,
    98
   ],
-  "worldTotal": 935845,
+  "worldTotal": 936073,
   "topCountries": [
    {
     "code": "FR",
-    "count": 223521
+    "count": 223523
    },
    {
     "code": "SE",
-    "count": 160883
+    "count": 160931
    },
    {
     "code": "NL",
-    "count": 139937
+    "count": 139951
    },
    {
     "code": "ES",
-    "count": 122131
+    "count": 122142
    },
    {
     "code": "PT",
-    "count": 55731
+    "count": 55734
    },
    {
     "code": "DK",
-    "count": 49183
+    "count": 49188
    },
    {
     "code": "BE",
-    "count": 38479
+    "count": 38481
    },
    {
     "code": "GB",
@@ -235,7 +235,7 @@
    },
    {
     "code": "DE",
-    "count": 17263
+    "count": 17264
    },
    {
     "code": "CH",
@@ -247,7 +247,7 @@
    },
    {
     "code": "PL",
-    "count": 9620
+    "count": 9621
    }
   ]
  },

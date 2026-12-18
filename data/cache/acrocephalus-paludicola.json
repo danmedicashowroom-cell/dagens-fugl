@@ -3,7 +3,7 @@
  "name": "Acrocephalus paludicola",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:59.112Z",
- "gbifAt": "2026-12-11T11:32:37.148Z",
+ "gbifAt": "2026-12-18T23:09:25.427Z",
  "names": {
   "da": "Vandsanger",
   "en": null,
@@ -128,7 +128,7 @@
    0,
    0
   ],
-  "worldTotal": 22096,
+  "worldTotal": 23195,
   "topCountries": [
    {
     "code": "FR",
@@ -147,6 +147,10 @@
     "count": 3194
    },
    {
+    "code": "UA",
+    "count": 1320
+   },
+   {
     "code": "BE",
     "count": 1156
    },
@@ -161,10 +165,6 @@
    {
     "code": "PT",
     "count": 245
-   },
-   {
-    "code": "UA",
-    "count": 221
    },
    {
     "code": "LT",

@@ -3,7 +3,7 @@
  "name": "Lanius collurio",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:14.147Z",
- "gbifAt": "2026-12-11T11:32:03.871Z",
+ "gbifAt": "2026-12-18T23:08:52.522Z",
  "names": {
   "da": "Rødrygget tornskade",
   "en": "Red-backed Shrike",
@@ -204,30 +204,30 @@
  },
  "gbif": {
   "key": 7745240,
-  "dkTotal": 100845,
+  "dkTotal": 100862,
   "dkMonths": [
    8,
    4,
    3,
    57,
-   28775,
-   24328,
-   23303,
-   19277,
-   4282,
+   28779,
+   24331,
+   23307,
+   19282,
+   4283,
    182,
    13,
    35
   ],
-  "worldTotal": 1470875,
+  "worldTotal": 1471076,
   "topCountries": [
    {
     "code": "SE",
-    "count": 295829
+    "count": 295876
    },
    {
     "code": "FR",
-    "count": 200096
+    "count": 200093
    },
    {
     "code": "CH",
@@ -235,39 +235,39 @@
    },
    {
     "code": "DK",
-    "count": 100845
+    "count": 100862
    },
    {
     "code": "NL",
-    "count": 87434
+    "count": 87448
    },
    {
     "code": "DE",
-    "count": 81088
+    "count": 81115
    },
    {
     "code": "ZA",
-    "count": 66807
+    "count": 66821
    },
    {
     "code": "FI",
-    "count": 58824
+    "count": 58828
    },
    {
     "code": "NO",
-    "count": 43755
+    "count": 43760
    },
    {
     "code": "PL",
-    "count": 36010
+    "count": 36014
    },
    {
     "code": "ES",
-    "count": 35948
+    "count": 35956
    },
    {
     "code": "TR",
-    "count": 26803
+    "count": 26805
    }
   ]
  },

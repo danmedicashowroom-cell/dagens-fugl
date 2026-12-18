@@ -3,7 +3,7 @@
  "name": "Dendrocoptes medius",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:01.309Z",
- "gbifAt": "2026-12-11T11:32:00.797Z",
+ "gbifAt": "2026-12-18T23:08:51.589Z",
  "names": {
   "da": "Mellemflagspætte",
   "en": "Middle Spotted Woodpecker",
@@ -133,12 +133,12 @@
  },
  "gbif": {
   "key": 8773033,
-  "dkTotal": 2022,
+  "dkTotal": 2021,
   "dkMonths": [
    314,
    490,
    454,
-   255,
+   254,
    94,
    25,
    10,
@@ -148,19 +148,19 @@
    58,
    286
   ],
-  "worldTotal": 327284,
+  "worldTotal": 327572,
   "topCountries": [
    {
     "code": "FR",
-    "count": 81662
+    "count": 81671
    },
    {
     "code": "NL",
-    "count": 77692
+    "count": 77740
    },
    {
     "code": "DE",
-    "count": 47585
+    "count": 47636
    },
    {
     "code": "CH",
@@ -168,35 +168,35 @@
    },
    {
     "code": "RU",
-    "count": 11297
+    "count": 11397
    },
    {
     "code": "PL",
-    "count": 10863
+    "count": 10869
    },
    {
     "code": "BE",
-    "count": 10639
+    "count": 10642
    },
    {
     "code": "EE",
-    "count": 6802
+    "count": 6803
    },
    {
     "code": "CZ",
-    "count": 6584
+    "count": 6591
    },
    {
     "code": "ES",
-    "count": 4532
+    "count": 4533
    },
    {
     "code": "GR",
-    "count": 4038
+    "count": 4040
    },
    {
     "code": "UA",
-    "count": 3890
+    "count": 3916
    }
   ]
  },

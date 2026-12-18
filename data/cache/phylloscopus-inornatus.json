@@ -3,7 +3,7 @@
  "name": "Phylloscopus inornatus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:38.517Z",
- "gbifAt": "2026-12-11T11:32:27.324Z",
+ "gbifAt": "2026-12-18T23:09:17.575Z",
  "names": {
   "da": "Hvidbrynet løvsanger",
   "en": "Yellow-browed Warbler",
@@ -93,7 +93,7 @@
  },
  "gbif": {
   "key": 2493095,
-  "dkTotal": 6627,
+  "dkTotal": 6628,
   "dkMonths": [
    1,
    0,
@@ -104,27 +104,27 @@
    0,
    0,
    1479,
-   4924,
+   4925,
    198,
    1
   ],
-  "worldTotal": 294108,
+  "worldTotal": 294221,
   "topCountries": [
    {
     "code": "NL",
-    "count": 40445
+    "count": 40444
    },
    {
     "code": "TH",
-    "count": 35953
+    "count": 35980
    },
    {
     "code": "CN",
-    "count": 30323
+    "count": 30348
    },
    {
     "code": "TW",
-    "count": 29176
+    "count": 29180
    },
    {
     "code": "SE",
@@ -132,11 +132,11 @@
    },
    {
     "code": "HK",
-    "count": 22150
+    "count": 22154
    },
    {
     "code": "GB",
-    "count": 18277
+    "count": 18280
    },
    {
     "code": "IN",
@@ -148,15 +148,15 @@
    },
    {
     "code": "VN",
-    "count": 8066
+    "count": 8068
    },
    {
     "code": "DK",
-    "count": 6627
+    "count": 6628
    },
    {
     "code": "FR",
-    "count": 6482
+    "count": 6483
    }
   ]
  },

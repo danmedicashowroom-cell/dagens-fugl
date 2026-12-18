@@ -3,7 +3,7 @@
  "name": "Sylvia borin",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:15.713Z",
- "gbifAt": "2026-12-11T11:32:31.704Z",
+ "gbifAt": "2026-12-18T23:09:20.892Z",
  "names": {
   "da": "Havesanger",
   "en": null,
@@ -174,30 +174,30 @@
  },
  "gbif": {
   "key": 2492942,
-  "dkTotal": 119495,
+  "dkTotal": 119509,
   "dkMonths": [
    1,
    0,
    3,
    433,
-   53963,
-   37538,
+   53972,
+   37540,
    17256,
-   6097,
-   4065,
+   6099,
+   4066,
    65,
    13,
    10
   ],
-  "worldTotal": 1893317,
+  "worldTotal": 1893546,
   "topCountries": [
    {
     "code": "SE",
-    "count": 466230
+    "count": 466377
    },
    {
     "code": "NL",
-    "count": 226470
+    "count": 226485
    },
    {
     "code": "ES",
@@ -209,35 +209,35 @@
    },
    {
     "code": "FR",
-    "count": 153358
+    "count": 153359
    },
    {
     "code": "DK",
-    "count": 119495
+    "count": 119509
    },
    {
     "code": "NO",
-    "count": 111153
+    "count": 111158
    },
    {
     "code": "GB",
-    "count": 90454
+    "count": 90455
    },
    {
     "code": "CH",
-    "count": 88636
+    "count": 88637
    },
    {
     "code": "DE",
-    "count": 71117
+    "count": 71119
    },
    {
     "code": "BE",
-    "count": 54087
+    "count": 54094
    },
    {
     "code": "PL",
-    "count": 21816
+    "count": 21817
    }
   ]
  },

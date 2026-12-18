@@ -3,7 +3,7 @@
  "name": "Tringa ochropus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:30.934Z",
- "gbifAt": "2026-12-11T11:31:13.961Z",
+ "gbifAt": "2026-12-18T23:08:02.176Z",
  "names": {
   "da": "Svaleklire",
   "en": "Green Sandpiper",
@@ -184,70 +184,70 @@
  },
  "gbif": {
   "key": 2481728,
-  "dkTotal": 100597,
+  "dkTotal": 100633,
   "dkMonths": [
    768,
    551,
-   2393,
-   24276,
+   2394,
+   24282,
    4954,
-   13688,
-   24809,
-   23845,
+   13690,
+   24812,
+   23862,
    3588,
    649,
    469,
-   479
+   486
   ],
-  "worldTotal": 1688467,
+  "worldTotal": 1688801,
   "topCountries": [
    {
     "code": "SE",
-    "count": 392997
+    "count": 393041
    },
    {
     "code": "ES",
-    "count": 147930
+    "count": 147965
    },
    {
     "code": "NL",
-    "count": 146761
+    "count": 146806
    },
    {
     "code": "FR",
-    "count": 127600
+    "count": 127613
    },
    {
     "code": "GB",
-    "count": 120610
+    "count": 120621
    },
    {
     "code": "IN",
-    "count": 111126
+    "count": 111146
    },
    {
     "code": "DK",
-    "count": 100597
+    "count": 100633
    },
    {
     "code": "BE",
-    "count": 85473
+    "count": 85486
    },
    {
     "code": "NO",
-    "count": 71107
+    "count": 71108
    },
    {
     "code": "FI",
-    "count": 38393
+    "count": 38395
    },
    {
     "code": "DE",
-    "count": 37410
+    "count": 37415
    },
    {
     "code": "PT",
-    "count": 36509
+    "count": 36517
    }
   ]
  },

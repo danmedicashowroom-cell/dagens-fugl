@@ -3,7 +3,7 @@
  "name": "Garrulus glandarius",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:39.205Z",
- "gbifAt": "2026-12-11T11:32:05.969Z",
+ "gbifAt": "2026-12-18T23:08:54.808Z",
  "names": {
   "da": "Skovskade",
   "en": "Eurasian Jay",
@@ -164,70 +164,70 @@
  },
  "gbif": {
   "key": 5229493,
-  "dkTotal": 241577,
+  "dkTotal": 241983,
   "dkMonths": [
    23494,
-   17866,
-   22973,
-   27044,
+   17868,
+   22975,
+   27046,
    20695,
    12840,
-   8845,
-   11386,
+   8847,
+   11388,
    25527,
-   32624,
-   21259,
-   16964
+   32630,
+   21266,
+   17347
   ],
-  "worldTotal": 4604621,
+  "worldTotal": 4607738,
   "topCountries": [
    {
     "code": "FR",
-    "count": 686496
+    "count": 686532
    },
    {
     "code": "NL",
-    "count": 628932
+    "count": 629813
    },
    {
     "code": "SE",
-    "count": 550681
+    "count": 551052
    },
    {
     "code": "GB",
-    "count": 425392
+    "count": 425463
    },
    {
     "code": "DE",
-    "count": 415683
+    "count": 415883
    },
    {
     "code": "DK",
-    "count": 241577
+    "count": 241983
    },
    {
     "code": "ES",
-    "count": 198949
+    "count": 198978
    },
    {
     "code": "NO",
-    "count": 182470
+    "count": 182635
    },
    {
     "code": "FI",
-    "count": 173950
+    "count": 173956
    },
    {
     "code": "BE",
-    "count": 151902
+    "count": 151925
    },
    {
     "code": "PT",
-    "count": 111411
+    "count": 111427
    },
    {
     "code": "IT",
-    "count": 99012
+    "count": 99039
    }
   ]
  },
