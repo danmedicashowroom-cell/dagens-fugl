@@ -3,7 +3,7 @@
  "name": "Anas platyrhynchos",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:56.822Z",
- "gbifAt": "2026-12-10T23:08:08.174Z",
+ "gbifAt": "2026-12-18T01:25:39.831Z",
  "names": {
   "da": "Gråand",
   "en": "Mallard",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 9761484,
-  "dkTotal": 791031,
+  "dkTotal": 791720,
   "dkMonths": [
-   84744,
-   70673,
+   84745,
+   70678,
    92723,
-   92781,
-   85371,
-   59039,
-   47119,
-   50707,
-   47027,
-   57079,
-   52267,
-   51263
+   92789,
+   85379,
+   59043,
+   47127,
+   50720,
+   47042,
+   57097,
+   52721,
+   51418
   ],
-  "worldTotal": 33046778,
+  "worldTotal": 33053670,
   "topCountries": [
    {
     "code": "US",
-    "count": 18949984
+    "count": 18951324
    },
    {
     "code": "CA",
-    "count": 3662882
+    "count": 3663234
    },
    {
     "code": "SE",
-    "count": 1502779
+    "count": 1503134
    },
    {
     "code": "GB",
-    "count": 1385518
+    "count": 1385710
    },
    {
     "code": "NL",
-    "count": 1158605
+    "count": 1160116
    },
    {
     "code": "NO",
-    "count": 810675
+    "count": 811056
    },
    {
     "code": "DK",
-    "count": 791031
+    "count": 791720
    },
    {
     "code": "FR",
-    "count": 766346
+    "count": 766447
    },
    {
     "code": "ES",
-    "count": 696953
+    "count": 697099
    },
    {
     "code": "DE",
-    "count": 540767
+    "count": 540980
    },
    {
     "code": "BE",
-    "count": 440162
+    "count": 440170
    },
    {
-    "code": "CH",
-    "count": 195109
+    "code": "RU",
+    "count": 195266
    }
   ]
  },

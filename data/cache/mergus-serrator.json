@@ -3,7 +3,7 @@
  "name": "Mergus serrator",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:30.372Z",
- "gbifAt": "2026-12-10T23:08:19.864Z",
+ "gbifAt": "2026-12-18T01:25:53.384Z",
  "names": {
   "da": "Toppet skallesluger",
   "en": "Red-breasted Merganser",
@@ -214,54 +214,54 @@
  },
  "gbif": {
   "key": 2498375,
-  "dkTotal": 251138,
+  "dkTotal": 251376,
   "dkMonths": [
-   25623,
-   22354,
+   25624,
+   22358,
    29284,
-   32497,
-   24525,
-   14176,
-   14189,
-   8755,
-   15117,
-   27482,
-   21398,
-   15656
+   32503,
+   24532,
+   14179,
+   14201,
+   8761,
+   15119,
+   27485,
+   21550,
+   15698
   ],
-  "worldTotal": 3734583,
+  "worldTotal": 3735632,
   "topCountries": [
    {
     "code": "US",
-    "count": 1679351
+    "count": 1679482
    },
    {
     "code": "CA",
-    "count": 521645
+    "count": 521733
    },
    {
     "code": "NO",
-    "count": 433750
+    "count": 434007
    },
    {
     "code": "SE",
-    "count": 432148
+    "count": 432193
    },
    {
     "code": "DK",
-    "count": 251138
+    "count": 251376
    },
    {
     "code": "NL",
-    "count": 126899
+    "count": 127098
    },
    {
     "code": "GB",
-    "count": 83776
+    "count": 83783
    },
    {
     "code": "IS",
-    "count": 34752
+    "count": 34753
    },
    {
     "code": "FI",
@@ -273,11 +273,11 @@
    },
    {
     "code": "FR",
-    "count": 21635
+    "count": 21641
    },
    {
     "code": "DE",
-    "count": 13433
+    "count": 13435
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Buteo lagopus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:44.089Z",
- "gbifAt": "2026-12-10T23:08:50.349Z",
+ "gbifAt": "2026-12-18T01:26:28.402Z",
  "names": {
   "da": "Fjeldvåge",
   "en": "Rough-legged Buzzard",
@@ -194,58 +194,58 @@
  },
  "gbif": {
   "key": 2480524,
-  "dkTotal": 113994,
+  "dkTotal": 114049,
   "dkMonths": [
-   13002,
-   11097,
-   12457,
-   21939,
-   9901,
+   13003,
+   11099,
+   12458,
+   21941,
+   9904,
    148,
    3,
-   130,
-   3537,
-   20039,
-   12380,
-   9352
+   131,
+   3538,
+   20045,
+   12408,
+   9362
   ],
-  "worldTotal": 1223453,
+  "worldTotal": 1223775,
   "topCountries": [
    {
     "code": "US",
-    "count": 394945
+    "count": 394986
    },
    {
     "code": "SE",
-    "count": 374390
+    "count": 374416
    },
    {
     "code": "CA",
-    "count": 167899
+    "count": 167912
    },
    {
     "code": "DK",
-    "count": 113994
+    "count": 114049
    },
    {
     "code": "NO",
-    "count": 62280
+    "count": 62287
    },
    {
     "code": "NL",
-    "count": 38532
+    "count": 38572
    },
    {
     "code": "FI",
-    "count": 14941
+    "count": 14967
    },
    {
     "code": "RU",
-    "count": 13951
+    "count": 14039
    },
    {
     "code": "PL",
-    "count": 6634
+    "count": 6638
    },
    {
     "code": "EE",
@@ -253,7 +253,7 @@
    },
    {
     "code": "DE",
-    "count": 5459
+    "count": 5461
    },
    {
     "code": "BE",

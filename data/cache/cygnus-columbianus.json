@@ -3,7 +3,7 @@
  "name": "Cygnus columbianus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:12.377Z",
- "gbifAt": "2026-12-10T23:07:55.763Z",
+ "gbifAt": "2026-12-18T01:25:27.476Z",
  "names": {
   "da": "Pibesvane",
   "en": null,
@@ -194,7 +194,7 @@
  },
  "gbif": {
   "key": 2498338,
-  "dkTotal": 36416,
+  "dkTotal": 36479,
   "dkMonths": [
    5242,
    5402,
@@ -205,31 +205,31 @@
    2,
    1,
    66,
-   5703,
-   7022,
-   4510
+   5704,
+   7068,
+   4526
   ],
-  "worldTotal": 1014738,
+  "worldTotal": 1015059,
   "topCountries": [
    {
     "code": "US",
-    "count": 613184
+    "count": 613244
    },
    {
     "code": "CA",
-    "count": 116470
+    "count": 116498
    },
    {
     "code": "NL",
-    "count": 73023
+    "count": 73133
    },
    {
     "code": "SE",
-    "count": 72228
+    "count": 72230
    },
    {
     "code": "DK",
-    "count": 36416
+    "count": 36479
    },
    {
     "code": "BE",
@@ -237,11 +237,11 @@
    },
    {
     "code": "GB",
-    "count": 19783
+    "count": 19788
    },
    {
     "code": "RU",
-    "count": 12216
+    "count": 12229
    },
    {
     "code": "EE",
@@ -249,15 +249,15 @@
    },
    {
     "code": "JP",
-    "count": 8597
+    "count": 8598
    },
    {
     "code": "FR",
-    "count": 6150
+    "count": 6153
    },
    {
     "code": "CN",
-    "count": 5523
+    "count": 5525
    }
   ]
  },

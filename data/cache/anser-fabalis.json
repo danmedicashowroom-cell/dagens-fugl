@@ -3,7 +3,7 @@
  "name": "Anser fabalis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:24.067Z",
- "gbifAt": "2026-12-10T23:07:57.153Z",
+ "gbifAt": "2026-12-18T01:25:28.795Z",
  "names": {
   "da": "Sædgås",
   "en": "Taiga bean goose",
@@ -143,7 +143,7 @@
  },
  "gbif": {
   "key": 2498027,
-  "dkTotal": 14306,
+  "dkTotal": 14333,
   "dkMonths": [
    5012,
    3442,
@@ -153,32 +153,32 @@
    10,
    11,
    7,
-   87,
+   88,
    682,
-   1222,
-   2156
+   1241,
+   2163
   ],
-  "worldTotal": 155687,
+  "worldTotal": 153285,
   "topCountries": [
    {
     "code": "SE",
-    "count": 47298
+    "count": 44866
    },
    {
     "code": "RU",
-    "count": 17680
+    "count": 17671
    },
    {
     "code": "NO",
-    "count": 17339
+    "count": 17343
    },
    {
     "code": "DK",
-    "count": 14306
+    "count": 14333
    },
    {
     "code": "FI",
-    "count": 10623
+    "count": 10624
    },
    {
     "code": "EE",
@@ -186,7 +186,7 @@
    },
    {
     "code": "KR",
-    "count": 8603
+    "count": 8604
    },
    {
     "code": "DE",
@@ -194,11 +194,11 @@
    },
    {
     "code": "CN",
-    "count": 5155
+    "count": 5157
    },
    {
     "code": "NL",
-    "count": 2892
+    "count": 2893
    },
    {
     "code": "JP",

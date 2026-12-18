@@ -3,7 +3,7 @@
  "name": "Fulmarus glacialis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:51.432Z",
- "gbifAt": "2026-12-10T23:08:29.580Z",
+ "gbifAt": "2026-12-18T01:26:04.349Z",
  "names": {
   "da": "Mallemuk",
   "en": "Northern Fulmar",
@@ -174,14 +174,14 @@
  },
  "gbif": {
   "key": 2481433,
-  "dkTotal": 42661,
+  "dkTotal": 42665,
   "dkMonths": [
    1620,
-   2006,
-   717,
+   2007,
+   718,
    1655,
-   5182,
-   3451,
+   5185,
+   3452,
    7255,
    6960,
    6218,
@@ -189,23 +189,23 @@
    2192,
    786
   ],
-  "worldTotal": 1265984,
+  "worldTotal": 1266064,
   "topCountries": [
    {
     "code": "GB",
-    "count": 700527
+    "count": 700533
    },
    {
     "code": "US",
-    "count": 98454
+    "count": 98473
    },
    {
     "code": "NO",
-    "count": 75083
+    "count": 75092
    },
    {
     "code": "IE",
-    "count": 68724
+    "count": 68725
    },
    {
     "code": "FO",
@@ -213,7 +213,7 @@
    },
    {
     "code": "IS",
-    "count": 47158
+    "count": 47166
    },
    {
     "code": "CA",
@@ -221,11 +221,11 @@
    },
    {
     "code": "DK",
-    "count": 42661
+    "count": 42665
    },
    {
     "code": "NL",
-    "count": 25287
+    "count": 25289
    },
    {
     "code": "SE",
@@ -233,7 +233,7 @@
    },
    {
     "code": "DE",
-    "count": 14716
+    "count": 14718
    },
    {
     "code": "IM",

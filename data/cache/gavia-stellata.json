@@ -3,7 +3,7 @@
  "name": "Gavia stellata",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:59.825Z",
- "gbifAt": "2026-12-10T23:08:22.656Z",
+ "gbifAt": "2026-12-18T01:25:56.213Z",
  "names": {
   "da": "Rødstrubet lom",
   "en": "Red-throated Diver",
@@ -214,42 +214,42 @@
  },
  "gbif": {
   "key": 2481958,
-  "dkTotal": 122820,
+  "dkTotal": 122956,
   "dkMonths": [
    6939,
    5339,
    10154,
    14693,
-   13900,
+   13903,
    2947,
    4443,
-   4946,
-   16361,
-   22617,
-   13892,
-   6542
+   4948,
+   16366,
+   22622,
+   13996,
+   6559
   ],
-  "worldTotal": 1349862,
+  "worldTotal": 1350750,
   "topCountries": [
    {
     "code": "US",
-    "count": 509295
+    "count": 509462
    },
    {
     "code": "SE",
-    "count": 226313
+    "count": 226327
    },
    {
     "code": "NO",
-    "count": 143522
+    "count": 143594
    },
    {
     "code": "DK",
-    "count": 122820
+    "count": 122956
    },
    {
     "code": "CA",
-    "count": 95549
+    "count": 95564
    },
    {
     "code": "GB",
@@ -257,23 +257,23 @@
    },
    {
     "code": "NL",
-    "count": 62082
+    "count": 62164
    },
    {
     "code": "FI",
-    "count": 18846
+    "count": 19206
    },
    {
     "code": "IS",
-    "count": 16672
+    "count": 16675
    },
    {
     "code": "FR",
-    "count": 11167
+    "count": 11179
    },
    {
     "code": "DE",
-    "count": 10236
+    "count": 10241
    },
    {
     "code": "EE",

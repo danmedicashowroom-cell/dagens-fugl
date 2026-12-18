@@ -3,7 +3,7 @@
  "name": "Gulosus aristotelis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:30.427Z",
- "gbifAt": "2026-12-10T23:08:35.482Z",
+ "gbifAt": "2026-12-18T01:26:07.591Z",
  "names": {
   "da": "Topskarv",
   "en": "European shag",
@@ -214,50 +214,50 @@
  },
  "gbif": {
   "key": 2481861,
-  "dkTotal": 2997,
+  "dkTotal": 2999,
   "dkMonths": [
    237,
    220,
    325,
-   405,
-   572,
+   406,
+   574,
    94,
    34,
    61,
    267,
    400,
-   250,
+   249,
    127
   ],
-  "worldTotal": 565059,
+  "worldTotal": 565239,
   "topCountries": [
    {
     "code": "GB",
-    "count": 143385
+    "count": 143390
    },
    {
     "code": "NO",
-    "count": 133084
+    "count": 133209
    },
    {
     "code": "ES",
-    "count": 61501
+    "count": 61513
    },
    {
     "code": "SE",
-    "count": 61456
+    "count": 61461
    },
    {
     "code": "FR",
-    "count": 28683
+    "count": 28687
    },
    {
     "code": "NL",
-    "count": 28286
+    "count": 28293
    },
    {
     "code": "IE",
-    "count": 22203
+    "count": 22204
    },
    {
     "code": "IM",
@@ -265,19 +265,19 @@
    },
    {
     "code": "PT",
-    "count": 11745
+    "count": 11747
    },
    {
     "code": "GR",
-    "count": 9256
+    "count": 9258
    },
    {
     "code": "TR",
-    "count": 8175
+    "count": 8176
    },
    {
     "code": "IS",
-    "count": 7133
+    "count": 7135
    }
   ]
  },

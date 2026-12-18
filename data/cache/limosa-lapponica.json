@@ -3,7 +3,7 @@
  "name": "Limosa lapponica",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:29.109Z",
- "gbifAt": "2026-12-10T23:09:21.585Z",
+ "gbifAt": "2026-12-18T01:27:13.042Z",
  "names": {
   "da": "Lille kobbersneppe",
   "en": "Bar-tailed Godwit",
@@ -214,58 +214,58 @@
  },
  "gbif": {
   "key": 2481681,
-  "dkTotal": 106444,
+  "dkTotal": 106482,
   "dkMonths": [
    1768,
    1256,
    3241,
-   6539,
-   13162,
+   6541,
+   13164,
    2620,
-   23117,
-   28387,
-   14322,
-   7856,
-   2808,
-   1354
+   23127,
+   28390,
+   14323,
+   7858,
+   2822,
+   1358
   ],
-  "worldTotal": 905890,
+  "worldTotal": 906210,
   "topCountries": [
    {
     "code": "SE",
-    "count": 188473
+    "count": 188479
    },
    {
     "code": "AU",
-    "count": 129456
+    "count": 129505
    },
    {
     "code": "DK",
-    "count": 106444
+    "count": 106482
    },
    {
     "code": "GB",
-    "count": 91808
+    "count": 91818
    },
    {
     "code": "NL",
-    "count": 85846
+    "count": 85872
    },
    {
     "code": "NO",
-    "count": 71559
+    "count": 71574
    },
    {
     "code": "NZ",
-    "count": 36549
+    "count": 36563
    },
    {
     "code": "ES",
-    "count": 29028
+    "count": 29037
    },
    {
     "code": "FR",
-    "count": 27230
+    "count": 27231
    },
    {
     "code": "US",
@@ -273,11 +273,11 @@
    },
    {
     "code": "PT",
-    "count": 14770
+    "count": 14785
    },
    {
     "code": "BE",
-    "count": 9563
+    "count": 9564
    }
   ]
  },

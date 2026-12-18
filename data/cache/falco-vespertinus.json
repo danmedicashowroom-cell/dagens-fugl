@@ -3,7 +3,7 @@
  "name": "Falco vespertinus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:24.253Z",
- "gbifAt": "2026-12-10T23:08:56.670Z",
+ "gbifAt": "2026-12-18T01:26:37.266Z",
  "names": {
   "da": "Aftenfalk",
   "en": "Red-footed Falcon",
@@ -214,22 +214,22 @@
  },
  "gbif": {
   "key": 2481062,
-  "dkTotal": 7309,
+  "dkTotal": 7313,
   "dkMonths": [
    0,
    1,
    0,
    126,
-   3275,
-   582,
+   3276,
+   583,
    27,
-   1295,
+   1297,
    1824,
    160,
    15,
    0
   ],
-  "worldTotal": 107769,
+  "worldTotal": 107788,
   "topCountries": [
    {
     "code": "SE",
@@ -237,7 +237,7 @@
    },
    {
     "code": "NL",
-    "count": 11824
+    "count": 11826
    },
    {
     "code": "FR",
@@ -245,11 +245,11 @@
    },
    {
     "code": "DK",
-    "count": 7309
+    "count": 7313
    },
    {
     "code": "UA",
-    "count": 5072
+    "count": 5073
    },
    {
     "code": "IL",
@@ -257,11 +257,11 @@
    },
    {
     "code": "RU",
-    "count": 3992
+    "count": 3997
    },
    {
     "code": "RO",
-    "count": 3906
+    "count": 3909
    },
    {
     "code": "HU",

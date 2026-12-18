@@ -3,7 +3,7 @@
  "name": "Calidris alpina",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:37.125Z",
- "gbifAt": "2026-12-10T23:09:15.056Z",
+ "gbifAt": "2026-12-18T01:27:05.844Z",
  "names": {
   "da": "Almindelig ryle",
   "en": "Dunlin",
@@ -154,70 +154,70 @@
  },
  "gbif": {
   "key": 2481759,
-  "dkTotal": 271142,
+  "dkTotal": 271292,
   "dkMonths": [
    10531,
    8804,
    13584,
-   12344,
-   19037,
-   6865,
-   49955,
-   55265,
-   43628,
-   31483,
-   12375,
-   7062
+   12349,
+   19043,
+   6868,
+   49974,
+   55283,
+   43633,
+   31489,
+   12446,
+   7079
   ],
-  "worldTotal": 3293956,
+  "worldTotal": 3294754,
   "topCountries": [
    {
     "code": "US",
-    "count": 903434
+    "count": 903513
    },
    {
     "code": "SE",
-    "count": 619247
+    "count": 619248
    },
    {
     "code": "GB",
-    "count": 282310
+    "count": 282337
    },
    {
     "code": "DK",
-    "count": 271142
+    "count": 271292
    },
    {
     "code": "NO",
-    "count": 167943
+    "count": 167957
    },
    {
     "code": "CA",
-    "count": 158766
+    "count": 158784
    },
    {
     "code": "ES",
-    "count": 139033
+    "count": 139058
    },
    {
     "code": "NL",
-    "count": 111284
+    "count": 111451
    },
    {
     "code": "FR",
-    "count": 100580
+    "count": 100618
    },
    {
     "code": "FI",
-    "count": 78523
+    "count": 78671
    },
    {
     "code": "PL",
-    "count": 69515
+    "count": 69517
    },
    {
     "code": "TW",
-    "count": 58733
+    "count": 58743
    }
   ]
  },

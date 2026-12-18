@@ -3,7 +3,7 @@
  "name": "Somateria spectabilis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:51.721Z",
- "gbifAt": "2026-12-10T23:08:13.726Z",
+ "gbifAt": "2026-12-18T01:25:47.395Z",
  "names": {
   "da": "Kongeedderfugl",
   "en": "King Eider",
@@ -184,22 +184,22 @@
  },
  "gbif": {
   "key": 2498350,
-  "dkTotal": 2562,
+  "dkTotal": 2576,
   "dkMonths": [
    530,
-   323,
+   324,
    512,
-   260,
+   261,
    139,
    22,
    6,
    32,
    26,
    172,
-   298,
+   310,
    237
   ],
-  "worldTotal": 144215,
+  "worldTotal": 144238,
   "topCountries": [
    {
     "code": "US",
@@ -219,7 +219,7 @@
    },
    {
     "code": "RU",
-    "count": 8097
+    "count": 8098
    },
    {
     "code": "SJ",
@@ -227,11 +227,11 @@
    },
    {
     "code": "NL",
-    "count": 2816
+    "count": 2824
    },
    {
     "code": "DK",
-    "count": 2562
+    "count": 2576
    },
    {
     "code": "IS",

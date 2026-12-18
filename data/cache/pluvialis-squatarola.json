@@ -3,7 +3,7 @@
  "name": "Pluvialis squatarola",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:50.761Z",
- "gbifAt": "2026-12-10T23:09:08.302Z",
+ "gbifAt": "2026-12-18T01:26:47.731Z",
  "names": {
   "da": "Strandhjejle",
   "en": "Grey Plover",
@@ -194,70 +194,70 @@
  },
  "gbif": {
   "key": 2480327,
-  "dkTotal": 96217,
+  "dkTotal": 96287,
   "dkMonths": [
    1574,
    855,
    1008,
    2072,
-   11215,
-   2005,
-   10394,
-   26782,
-   16724,
-   16902,
-   5289,
-   1393
+   11218,
+   2006,
+   10402,
+   26787,
+   16728,
+   16911,
+   5319,
+   1403
   ],
-  "worldTotal": 2288283,
+  "worldTotal": 2288834,
   "topCountries": [
    {
     "code": "US",
-    "count": 1100985
+    "count": 1101106
    },
    {
     "code": "CA",
-    "count": 204068
+    "count": 204088
    },
    {
     "code": "SE",
-    "count": 194569
+    "count": 194571
    },
    {
     "code": "DK",
-    "count": 96217
+    "count": 96287
    },
    {
     "code": "GB",
-    "count": 89100
+    "count": 89121
    },
    {
     "code": "FR",
-    "count": 59115
+    "count": 59133
    },
    {
     "code": "ES",
-    "count": 57971
+    "count": 57998
    },
    {
     "code": "NL",
-    "count": 42245
+    "count": 42368
    },
    {
     "code": "PT",
-    "count": 36371
+    "count": 36413
    },
    {
     "code": "NO",
-    "count": 35699
+    "count": 35700
    },
    {
     "code": "TW",
-    "count": 34502
+    "count": 34506
    },
    {
     "code": "MX",
-    "count": 28950
+    "count": 28966
    }
   ]
  },

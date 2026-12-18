@@ -3,7 +3,7 @@
  "name": "Falco rusticolus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:47.721Z",
- "gbifAt": "2026-12-10T23:08:59.059Z",
+ "gbifAt": "2026-12-18T01:26:39.521Z",
  "names": {
   "da": "Jagtfalk",
   "en": "Gyrfalcon",
@@ -199,7 +199,7 @@
    283,
    177
   ],
-  "worldTotal": 27682,
+  "worldTotal": 27699,
   "topCountries": [
    {
     "code": "SE",
@@ -207,11 +207,11 @@
    },
    {
     "code": "NO",
-    "count": 6291
+    "count": 6300
    },
    {
     "code": "NL",
-    "count": 2615
+    "count": 2619
    },
    {
     "code": "DK",
@@ -227,7 +227,7 @@
    },
    {
     "code": "FI",
-    "count": 880
+    "count": 884
    },
    {
     "code": "CA",
@@ -235,7 +235,7 @@
    },
    {
     "code": "IS",
-    "count": 640
+    "count": 639
    },
    {
     "code": "RU",
@@ -247,7 +247,7 @@
    },
    {
     "code": "GB",
-    "count": 73
+    "count": 74
    }
   ]
  },

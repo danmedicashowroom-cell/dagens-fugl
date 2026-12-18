@@ -3,7 +3,7 @@
  "name": "Clangula hyemalis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:13.361Z",
- "gbifAt": "2026-12-10T23:08:18.288Z",
+ "gbifAt": "2026-12-18T01:25:49.654Z",
  "names": {
   "da": "Havlit",
   "en": "Long-tailed Duck",
@@ -204,10 +204,10 @@
  },
  "gbif": {
   "key": 2498273,
-  "dkTotal": 60419,
+  "dkTotal": 60503,
   "dkMonths": [
-   10069,
-   8516,
+   10071,
+   8517,
    9938,
    9143,
    1760,
@@ -215,43 +215,43 @@
    102,
    70,
    324,
-   5645,
-   8789,
-   5890
+   5647,
+   8861,
+   5897
   ],
-  "worldTotal": 1504823,
+  "worldTotal": 1505280,
   "topCountries": [
    {
     "code": "US",
-    "count": 580912
+    "count": 580964
    },
    {
     "code": "CA",
-    "count": 302266
+    "count": 302370
    },
    {
     "code": "SE",
-    "count": 193799
+    "count": 193819
    },
    {
     "code": "NO",
-    "count": 146790
+    "count": 146897
    },
    {
     "code": "DK",
-    "count": 60419
+    "count": 60503
    },
    {
     "code": "GB",
-    "count": 32526
+    "count": 32528
    },
    {
     "code": "NL",
-    "count": 32137
+    "count": 32167
    },
    {
     "code": "DE",
-    "count": 32100
+    "count": 32102
    },
    {
     "code": "EE",
@@ -259,15 +259,15 @@
    },
    {
     "code": "IS",
-    "count": 24412
+    "count": 24413
    },
    {
     "code": "FI",
-    "count": 19453
+    "count": 19458
    },
    {
     "code": "PL",
-    "count": 9572
+    "count": 9575
    }
   ]
  },

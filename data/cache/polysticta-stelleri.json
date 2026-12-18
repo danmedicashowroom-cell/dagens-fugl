@@ -3,7 +3,7 @@
  "name": "Polysticta stelleri",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:56.820Z",
- "gbifAt": "2026-12-10T23:08:14.443Z",
+ "gbifAt": "2026-12-18T01:25:47.966Z",
  "names": {
   "da": "Stellersand",
   "en": "Steller’s Eider",
@@ -209,7 +209,7 @@
    15,
    34
   ],
-  "worldTotal": 105407,
+  "worldTotal": 105415,
   "topCountries": [
    {
     "code": "US",
@@ -221,7 +221,7 @@
    },
    {
     "code": "NO",
-    "count": 8480
+    "count": 8481
    },
    {
     "code": "EE",
@@ -229,7 +229,7 @@
    },
    {
     "code": "RU",
-    "count": 1264
+    "count": 1268
    },
    {
     "code": "DK",
@@ -237,7 +237,7 @@
    },
    {
     "code": "FI",
-    "count": 663
+    "count": 664
    },
    {
     "code": "SJ",
@@ -245,15 +245,15 @@
    },
    {
     "code": "NL",
-    "count": 129
+    "count": 130
+   },
+   {
+    "code": "CA",
+    "count": 93
    },
    {
     "code": "PL",
     "count": 93
-   },
-   {
-    "code": "CA",
-    "count": 92
    },
    {
     "code": "IS",

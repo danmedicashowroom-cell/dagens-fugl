@@ -3,7 +3,7 @@
  "name": "Mareca strepera",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:44.525Z",
- "gbifAt": "2026-12-10T23:08:07.226Z",
+ "gbifAt": "2026-12-18T01:25:38.801Z",
  "names": {
   "da": "Knarand",
   "en": "Gadwall",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9362027,
-  "dkTotal": 219784,
+  "dkTotal": 219971,
   "dkMonths": [
    12914,
    11315,
    27440,
-   39481,
-   34237,
-   16854,
-   8901,
+   39482,
+   34238,
+   16855,
+   8905,
    13220,
    16148,
-   16107,
-   13581,
-   9567
+   16111,
+   13717,
+   9607
   ],
-  "worldTotal": 6700343,
+  "worldTotal": 6702188,
   "topCountries": [
    {
     "code": "US",
-    "count": 3123464
+    "count": 3123728
    },
    {
     "code": "NL",
-    "count": 806983
+    "count": 807992
    },
    {
     "code": "CA",
-    "count": 546917
+    "count": 546963
    },
    {
     "code": "SE",
-    "count": 484853
+    "count": 484891
    },
    {
     "code": "GB",
-    "count": 452494
-   },
-   {
-    "code": "BE",
-    "count": 219875
+    "count": 452538
    },
    {
     "code": "DK",
-    "count": 219784
+    "count": 219971
+   },
+   {
+    "code": "BE",
+    "count": 219879
    },
    {
     "code": "ES",
-    "count": 158382
+    "count": 158393
    },
    {
     "code": "FR",
-    "count": 141084
+    "count": 141114
    },
    {
     "code": "DE",
-    "count": 126333
+    "count": 126358
    },
    {
     "code": "IN",
-    "count": 53848
+    "count": 53851
    },
    {
     "code": "PT",
-    "count": 33505
+    "count": 33509
    }
   ]
  },

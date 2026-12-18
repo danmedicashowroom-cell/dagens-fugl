@@ -3,7 +3,7 @@
  "name": "Branta leucopsis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:03.460Z",
- "gbifAt": "2026-12-10T23:08:00.397Z",
+ "gbifAt": "2026-12-18T01:25:34.158Z",
  "names": {
   "da": "Bramgås",
   "en": "Barnacle goose",
@@ -204,54 +204,54 @@
  },
  "gbif": {
   "key": 5232464,
-  "dkTotal": 295777,
+  "dkTotal": 296082,
   "dkMonths": [
    29484,
    26349,
-   39935,
-   35564,
+   39937,
+   35567,
    29438,
    5133,
    2751,
    3752,
    11007,
-   58626,
-   32098,
-   21576
+   58629,
+   32314,
+   21657
   ],
-  "worldTotal": 1634607,
+  "worldTotal": 1635424,
   "topCountries": [
    {
     "code": "SE",
-    "count": 554214
+    "count": 554280
    },
    {
     "code": "NL",
-    "count": 391310
+    "count": 391685
    },
    {
     "code": "DK",
-    "count": 295777
+    "count": 296082
    },
    {
     "code": "NO",
-    "count": 98330
+    "count": 98341
    },
    {
     "code": "GB",
-    "count": 65991
+    "count": 66000
    },
    {
     "code": "FI",
-    "count": 53630
+    "count": 53636
    },
    {
     "code": "BE",
-    "count": 49525
+    "count": 49528
    },
    {
     "code": "DE",
-    "count": 39099
+    "count": 39114
    },
    {
     "code": "EE",
@@ -259,11 +259,11 @@
    },
    {
     "code": "SJ",
-    "count": 13725
+    "count": 13730
    },
    {
     "code": "FR",
-    "count": 9395
+    "count": 9397
    },
    {
     "code": "US",

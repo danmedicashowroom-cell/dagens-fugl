@@ -3,7 +3,7 @@
  "name": "Tadorna tadorna",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:20.272Z",
- "gbifAt": "2026-12-10T23:08:02.523Z",
+ "gbifAt": "2026-12-18T01:25:36.551Z",
  "names": {
   "da": "Gravand",
   "en": "Common Shelduck",
@@ -184,70 +184,70 @@
  },
  "gbif": {
   "key": 2498009,
-  "dkTotal": 406030,
+  "dkTotal": 406149,
   "dkMonths": [
    21510,
-   35656,
-   62431,
-   76715,
-   69605,
-   40724,
-   30454,
-   21514,
-   13367,
-   14020,
-   10376,
-   9597
+   35660,
+   62434,
+   76722,
+   69611,
+   40729,
+   30471,
+   21527,
+   13368,
+   14022,
+   10420,
+   9614
   ],
-  "worldTotal": 2675752,
+  "worldTotal": 2676627,
   "topCountries": [
    {
     "code": "NL",
-    "count": 526154
+    "count": 526647
    },
    {
     "code": "GB",
-    "count": 423154
+    "count": 423185
    },
    {
     "code": "DK",
-    "count": 406030
+    "count": 406149
    },
    {
     "code": "SE",
-    "count": 353121
+    "count": 353150
    },
    {
     "code": "FR",
-    "count": 218734
+    "count": 218771
    },
    {
     "code": "NO",
-    "count": 198814
+    "count": 198832
    },
    {
     "code": "BE",
-    "count": 178647
+    "count": 178649
    },
    {
     "code": "ES",
-    "count": 111073
+    "count": 111097
    },
    {
     "code": "DE",
-    "count": 52798
+    "count": 52808
    },
    {
     "code": "IT",
-    "count": 19592
+    "count": 19597
    },
    {
     "code": "PT",
-    "count": 17957
+    "count": 17987
    },
    {
     "code": "IE",
-    "count": 15228
+    "count": 15229
    }
   ]
  },

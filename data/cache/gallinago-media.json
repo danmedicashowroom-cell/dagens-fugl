@@ -3,7 +3,7 @@
  "name": "Gallinago media",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:11.262Z",
- "gbifAt": "2026-12-10T23:09:19.609Z",
+ "gbifAt": "2026-12-18T01:27:09.450Z",
  "names": {
   "da": "Tredækker",
   "en": "Great Snipe",
@@ -153,22 +153,22 @@
  },
  "gbif": {
   "key": 2481831,
-  "dkTotal": 1586,
+  "dkTotal": 1592,
   "dkMonths": [
    0,
    0,
    0,
    18,
-   620,
+   625,
    17,
    9,
    553,
-   280,
+   281,
    45,
    4,
    1
   ],
-  "worldTotal": 40791,
+  "worldTotal": 40973,
   "topCountries": [
    {
     "code": "SE",
@@ -180,11 +180,11 @@
    },
    {
     "code": "DK",
-    "count": 1586
+    "count": 1592
    },
    {
     "code": "NL",
-    "count": 1314
+    "count": 1462
    },
    {
     "code": "RU",
@@ -192,7 +192,7 @@
    },
    {
     "code": "FI",
-    "count": 1096
+    "count": 1120
    },
    {
     "code": "EE",
@@ -204,11 +204,11 @@
    },
    {
     "code": "UA",
-    "count": 405
+    "count": 407
    },
    {
     "code": "PL",
-    "count": 397
+    "count": 398
    },
    {
     "code": "BE",

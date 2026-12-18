@@ -3,7 +3,7 @@
  "name": "Calidris falcinellus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:48.554Z",
- "gbifAt": "2026-12-10T23:09:16.815Z",
+ "gbifAt": "2026-12-18T01:27:07.033Z",
  "names": {
   "da": "Kærløber",
   "en": "Broad-billed Sandpiper",
@@ -138,7 +138,7 @@
    0,
    0
   ],
-  "worldTotal": 118595,
+  "worldTotal": 118609,
   "topCountries": [
    {
     "code": "SE",
@@ -154,11 +154,11 @@
    },
    {
     "code": "NL",
-    "count": 5890
+    "count": 5891
    },
    {
     "code": "AU",
-    "count": 5497
+    "count": 5498
    },
    {
     "code": "TH",
@@ -170,15 +170,15 @@
    },
    {
     "code": "NO",
-    "count": 4285
+    "count": 4286
    },
    {
     "code": "CN",
-    "count": 3649
+    "count": 3650
    },
    {
     "code": "IN",
-    "count": 2567
+    "count": 2568
    },
    {
     "code": "IL",
@@ -186,7 +186,7 @@
    },
    {
     "code": "EE",
-    "count": 1525
+    "count": 1526
    }
   ]
  },

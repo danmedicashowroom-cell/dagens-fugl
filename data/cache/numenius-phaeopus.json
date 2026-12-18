@@ -3,7 +3,7 @@
  "name": "Numenius phaeopus",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:34.495Z",
- "gbifAt": "2026-12-10T23:09:22.028Z",
+ "gbifAt": "2026-12-18T01:27:13.658Z",
  "names": {
   "da": "Småspove",
   "en": "Eurasian Whimbrel",
@@ -133,70 +133,70 @@
  },
  "gbif": {
   "key": 2481784,
-  "dkTotal": 52534,
+  "dkTotal": 52549,
   "dkMonths": [
    0,
    1,
    81,
    6359,
-   11707,
+   11709,
    2226,
-   18638,
-   12517,
+   18644,
+   12524,
    920,
    67,
    7,
    2
   ],
-  "worldTotal": 961555,
+  "worldTotal": 961722,
   "topCountries": [
    {
     "code": "SE",
-    "count": 143688
+    "count": 143696
    },
    {
     "code": "AU",
-    "count": 99311
+    "count": 99333
    },
    {
     "code": "GB",
-    "count": 88008
+    "count": 88009
    },
    {
     "code": "ES",
-    "count": 78935
+    "count": 78975
    },
    {
     "code": "NO",
-    "count": 69904
+    "count": 69907
    },
    {
     "code": "DK",
-    "count": 52534
+    "count": 52549
    },
    {
     "code": "NL",
-    "count": 49743
+    "count": 49750
    },
    {
     "code": "PT",
-    "count": 40124
+    "count": 40154
    },
    {
     "code": "FR",
-    "count": 38613
+    "count": 38614
    },
    {
     "code": "ZA",
-    "count": 28401
+    "count": 28414
    },
    {
     "code": "IS",
-    "count": 26795
+    "count": 26798
    },
    {
     "code": "TW",
-    "count": 21725
+    "count": 21728
    }
   ]
  },

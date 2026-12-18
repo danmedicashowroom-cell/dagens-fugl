@@ -3,7 +3,7 @@
  "name": "Accipiter nisus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:31.468Z",
- "gbifAt": "2026-12-10T23:08:49.265Z",
+ "gbifAt": "2026-12-18T01:26:27.376Z",
  "names": {
   "da": "Spurvehøg",
   "en": "Eurasian Sparrowhawk",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2480637,
-  "dkTotal": 386194,
+  "dkTotal": 386411,
   "dkMonths": [
-   22213,
-   18352,
-   37865,
-   64586,
-   37632,
+   22216,
+   18355,
+   37868,
+   64589,
+   37642,
    9790,
-   11253,
-   31061,
-   55352,
-   58141,
-   24453,
-   15399
+   11254,
+   31077,
+   55365,
+   58158,
+   24572,
+   15428
   ],
-  "worldTotal": 3081935,
+  "worldTotal": 3082992,
   "topCountries": [
    {
     "code": "SE",
-    "count": 664558
+    "count": 664617
    },
    {
     "code": "DK",
-    "count": 386194
+    "count": 386411
    },
    {
     "code": "GB",
-    "count": 334189
+    "count": 334210
    },
    {
     "code": "FR",
-    "count": 262453
+    "count": 262475
    },
    {
     "code": "NL",
-    "count": 242047
+    "count": 242434
    },
    {
     "code": "NO",
-    "count": 210683
+    "count": 210772
    },
    {
     "code": "BE",
-    "count": 160905
+    "count": 160908
    },
    {
     "code": "DE",
-    "count": 132114
+    "count": 132152
    },
    {
     "code": "FI",
-    "count": 121262
+    "count": 121271
    },
    {
     "code": "ES",
-    "count": 110871
+    "count": 110877
    },
    {
     "code": "IL",
-    "count": 40893
+    "count": 40907
    },
    {
     "code": "IT",
-    "count": 34465
+    "count": 34479
    }
   ]
  },

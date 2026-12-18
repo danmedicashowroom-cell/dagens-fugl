@@ -3,7 +3,7 @@
  "name": "Nycticorax nycticorax",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:42.803Z",
- "gbifAt": "2026-12-10T23:08:36.973Z",
+ "gbifAt": "2026-12-18T01:26:10.687Z",
  "names": {
   "da": "Nathejre",
   "en": "Black-crowned night heron",
@@ -229,55 +229,55 @@
    219,
    19
   ],
-  "worldTotal": 2879373,
+  "worldTotal": 2880062,
   "topCountries": [
    {
     "code": "US",
-    "count": 1539879
+    "count": 1540155
    },
    {
     "code": "TW",
-    "count": 267324
+    "count": 267360
    },
    {
     "code": "CA",
-    "count": 157814
+    "count": 157819
    },
    {
     "code": "IN",
-    "count": 123488
+    "count": 123508
    },
    {
     "code": "ES",
-    "count": 76026
+    "count": 76046
    },
    {
     "code": "MX",
-    "count": 58394
+    "count": 58408
    },
    {
     "code": "FR",
-    "count": 57876
+    "count": 57884
    },
    {
     "code": "CN",
-    "count": 52463
+    "count": 52499
    },
    {
     "code": "BR",
-    "count": 42085
+    "count": 42111
    },
    {
     "code": "AR",
-    "count": 37664
+    "count": 37690
    },
    {
     "code": "ZA",
-    "count": 34771
+    "count": 34781
    },
    {
     "code": "IL",
-    "count": 33287
+    "count": 33291
    }
   ]
  },
