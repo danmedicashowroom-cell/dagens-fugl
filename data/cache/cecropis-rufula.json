@@ -3,7 +3,7 @@
  "name": "Cecropis rufula",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:07.765Z",
- "gbifAt": "2026-12-12T11:49:19.120Z",
+ "gbifAt": "2026-12-19T23:08:41.791Z",
  "names": {
   "da": null,
   "en": "European Red-rumped Swallow",
@@ -189,27 +189,27 @@
    19,
    0
   ],
-  "worldTotal": 1302341,
+  "worldTotal": 1302593,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 402841
+    "count": 402953
    },
    {
     "code": "IN",
-    "count": 204686
+    "count": 204699
    },
    {
     "code": "TW",
-    "count": 126696
+    "count": 126715
    },
    {
     "code": "ES",
-    "count": 125933
+    "count": 125951
    },
    {
     "code": "PT",
-    "count": 70841
+    "count": 70842
    },
    {
     "code": "IL",
@@ -217,19 +217,19 @@
    },
    {
     "code": "KE",
-    "count": 34515
+    "count": 34522
    },
    {
     "code": "CN",
-    "count": 27595
+    "count": 27606
    },
    {
     "code": "GR",
-    "count": 22840
+    "count": 22842
    },
    {
     "code": "TH",
-    "count": 19354
+    "count": 19360
    },
    {
     "code": "LK",
@@ -237,7 +237,7 @@
    },
    {
     "code": "TZ",
-    "count": 16853
+    "count": 16860
    }
   ]
  },

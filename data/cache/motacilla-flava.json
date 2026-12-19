@@ -3,7 +3,7 @@
  "name": "Motacilla flava",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:37.488Z",
- "gbifAt": "2026-12-12T11:49:04.856Z",
+ "gbifAt": "2026-12-19T23:08:25.250Z",
  "names": {
   "da": "Gul vipstjert",
   "en": "Western Yellow Wagtail",
@@ -214,38 +214,38 @@
  },
  "gbif": {
   "key": 9701857,
-  "dkTotal": 151696,
+  "dkTotal": 151716,
   "dkMonths": [
    0,
    0,
    6,
    14765,
-   54055,
-   13728,
-   12794,
-   33894,
-   21969,
+   54062,
+   13732,
+   12795,
+   33900,
+   21972,
    399,
    4,
    3
   ],
-  "worldTotal": 2115247,
+  "worldTotal": 2115577,
   "topCountries": [
    {
     "code": "SE",
-    "count": 428414
+    "count": 428528
    },
    {
     "code": "ES",
-    "count": 258324
+    "count": 258334
    },
    {
     "code": "FR",
-    "count": 192749
+    "count": 192753
    },
    {
     "code": "DK",
-    "count": 151696
+    "count": 151716
    },
    {
     "code": "GB",
@@ -253,31 +253,31 @@
    },
    {
     "code": "NL",
-    "count": 104975
+    "count": 105034
    },
    {
     "code": "NO",
-    "count": 97224
+    "count": 97228
    },
    {
     "code": "FI",
-    "count": 95591
+    "count": 95592
    },
    {
     "code": "IN",
-    "count": 93517
+    "count": 93544
    },
    {
     "code": "BE",
-    "count": 83794
+    "count": 83798
    },
    {
     "code": "DE",
-    "count": 72012
+    "count": 72019
    },
    {
     "code": "PT",
-    "count": 44720
+    "count": 44724
    }
   ]
  },

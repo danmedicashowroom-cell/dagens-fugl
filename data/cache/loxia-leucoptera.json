@@ -3,7 +3,7 @@
  "name": "Loxia leucoptera",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:56:18.381Z",
- "gbifAt": "2026-12-12T11:49:17.045Z",
+ "gbifAt": "2026-12-19T23:08:39.748Z",
  "names": {
   "da": "Hvidvinget korsnæb",
   "en": "White-winged Crossbill",
@@ -209,23 +209,23 @@
    605,
    268
   ],
-  "worldTotal": 314942,
+  "worldTotal": 315008,
   "topCountries": [
    {
     "code": "CA",
-    "count": 157653
+    "count": 157671
    },
    {
     "code": "US",
-    "count": 92346
+    "count": 92355
    },
    {
     "code": "SE",
-    "count": 42436
+    "count": 42458
    },
    {
     "code": "NO",
-    "count": 10553
+    "count": 10556
    },
    {
     "code": "FI",
@@ -237,11 +237,11 @@
    },
    {
     "code": "NL",
-    "count": 1610
+    "count": 1613
    },
    {
     "code": "RU",
-    "count": 689
+    "count": 693
    },
    {
     "code": "GB",
@@ -253,11 +253,11 @@
    },
    {
     "code": "PM",
-    "count": 208
+    "count": 209
    },
    {
     "code": "CN",
-    "count": 197
+    "count": 203
    }
   ]
  },

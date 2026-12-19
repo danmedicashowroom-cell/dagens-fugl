@@ -3,7 +3,7 @@
  "name": "Anthus campestris",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:19.025Z",
- "gbifAt": "2026-12-12T11:49:00.347Z",
+ "gbifAt": "2026-12-19T23:08:23.248Z",
  "names": {
   "da": "Markpiber",
   "en": "Tawny Pipit",
@@ -219,23 +219,23 @@
    0,
    0
   ],
-  "worldTotal": 192337,
+  "worldTotal": 192371,
   "topCountries": [
    {
     "code": "FR",
-    "count": 46507
+    "count": 46509
    },
    {
     "code": "ES",
-    "count": 32773
+    "count": 32775
    },
    {
     "code": "IN",
-    "count": 19132
+    "count": 19137
    },
    {
     "code": "SE",
-    "count": 13785
+    "count": 13791
    },
    {
     "code": "AE",
@@ -251,7 +251,7 @@
    },
    {
     "code": "NL",
-    "count": 5655
+    "count": 5654
    },
    {
     "code": "TR",
@@ -259,7 +259,7 @@
    },
    {
     "code": "GR",
-    "count": 3698
+    "count": 3699
    },
    {
     "code": "BE",
@@ -267,7 +267,7 @@
    },
    {
     "code": "UA",
-    "count": 2934
+    "count": 2941
    }
   ]
  },

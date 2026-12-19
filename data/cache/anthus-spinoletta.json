@@ -3,7 +3,7 @@
  "name": "Anthus spinoletta",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:13.896Z",
- "gbifAt": "2026-12-12T11:48:59.552Z",
+ "gbifAt": "2026-12-19T23:08:22.611Z",
  "names": {
   "da": "Bjergpiber",
   "en": "Water Pipit",
@@ -143,7 +143,7 @@
  },
  "gbif": {
   "key": 2490255,
-  "dkTotal": 11080,
+  "dkTotal": 11090,
   "dkMonths": [
    2775,
    1866,
@@ -156,57 +156,57 @@
    6,
    1053,
    2424,
-   1630
+   1640
   ],
-  "worldTotal": 538503,
+  "worldTotal": 538758,
   "topCountries": [
    {
     "code": "CH",
-    "count": 119060
+    "count": 119061
    },
    {
     "code": "FR",
-    "count": 88574
+    "count": 88583
    },
    {
     "code": "ES",
-    "count": 71799
+    "count": 71822
    },
    {
     "code": "NL",
-    "count": 44870
+    "count": 44968
    },
    {
     "code": "BE",
-    "count": 24994
+    "count": 24995
    },
    {
     "code": "IT",
-    "count": 19685
+    "count": 19688
    },
    {
     "code": "GB",
-    "count": 18248
+    "count": 18250
    },
    {
     "code": "IL",
-    "count": 16784
+    "count": 16786
    },
    {
     "code": "DE",
-    "count": 14209
+    "count": 14217
    },
    {
     "code": "AT",
-    "count": 13668
+    "count": 13673
    },
    {
     "code": "SE",
-    "count": 12536
+    "count": 12606
    },
    {
     "code": "DK",
-    "count": 11080
+    "count": 11090
    }
   ]
  },

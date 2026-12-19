@@ -3,7 +3,7 @@
  "name": "Saxicola rubetra",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:12.793Z",
- "gbifAt": "2026-12-12T11:48:51.461Z",
+ "gbifAt": "2026-12-19T23:08:17.002Z",
  "names": {
   "da": "Bynkefugl",
   "en": "Whinchat",
@@ -204,34 +204,34 @@
  },
  "gbif": {
   "key": 2492521,
-  "dkTotal": 72370,
+  "dkTotal": 72396,
   "dkMonths": [
    1,
    6,
    3,
-   5363,
-   31263,
-   10357,
-   5055,
-   11707,
-   8304,
+   5364,
+   31268,
+   10364,
+   5060,
+   11713,
+   8306,
    217,
    23,
    13
   ],
-  "worldTotal": 1197347,
+  "worldTotal": 1197680,
   "topCountries": [
    {
     "code": "SE",
-    "count": 347749
+    "count": 347916
    },
    {
     "code": "NO",
-    "count": 107623
+    "count": 107631
    },
    {
     "code": "FI",
-    "count": 89950
+    "count": 89951
    },
    {
     "code": "FR",
@@ -239,35 +239,35 @@
    },
    {
     "code": "CH",
-    "count": 74801
+    "count": 74803
    },
    {
     "code": "NL",
-    "count": 72797
+    "count": 72801
    },
    {
     "code": "DK",
-    "count": 72370
+    "count": 72396
    },
    {
     "code": "GB",
-    "count": 62281
+    "count": 62286
    },
    {
     "code": "ES",
-    "count": 47322
+    "count": 47329
    },
    {
     "code": "RU",
-    "count": 32881
+    "count": 32952
    },
    {
     "code": "DE",
-    "count": 27522
+    "count": 27528
    },
    {
     "code": "BE",
-    "count": 25662
+    "count": 25665
    }
   ]
  },

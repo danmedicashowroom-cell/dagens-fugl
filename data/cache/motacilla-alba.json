@@ -3,7 +3,7 @@
  "name": "Motacilla alba",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:54.066Z",
- "gbifAt": "2026-12-12T11:49:06.868Z",
+ "gbifAt": "2026-12-19T23:08:27.128Z",
  "names": {
   "da": "Vipstjert",
   "en": "White Wagtail",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9687165,
-  "dkTotal": 464221,
+  "dkTotal": 464252,
   "dkMonths": [
    373,
    1057,
    54578,
-   99103,
-   70400,
-   49626,
-   48500,
-   52000,
-   60916,
-   27171,
+   99110,
+   70406,
+   49628,
+   48503,
+   52008,
+   60919,
+   27173,
    147,
    283
   ],
-  "worldTotal": 7367060,
+  "worldTotal": 7369192,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1011819
+    "count": 1012319
    },
    {
     "code": "GB",
-    "count": 813645
+    "count": 813766
    },
    {
     "code": "ES",
-    "count": 738698
+    "count": 738871
    },
    {
     "code": "FR",
-    "count": 583698
+    "count": 583744
    },
    {
     "code": "NO",
-    "count": 544191
+    "count": 544316
    },
    {
     "code": "NL",
-    "count": 488172
+    "count": 488251
    },
    {
     "code": "DK",
-    "count": 464221
+    "count": 464252
    },
    {
     "code": "DE",
-    "count": 331581
+    "count": 331615
    },
    {
     "code": "FI",
-    "count": 244286
+    "count": 244292
    },
    {
     "code": "PT",
-    "count": 233393
+    "count": 233459
    },
    {
     "code": "CH",
-    "count": 194763
+    "count": 194770
    },
    {
     "code": "TW",
-    "count": 152170
+    "count": 152226
    }
   ]
  },

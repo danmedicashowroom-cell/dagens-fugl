@@ -3,7 +3,7 @@
  "name": "Muscicapa striata",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:10.473Z",
- "gbifAt": "2026-12-12T11:48:43.201Z",
+ "gbifAt": "2026-12-19T23:08:08.179Z",
  "names": {
   "da": "Grå fluesnapper",
   "en": "Spotted Flycatcher",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2492576,
-  "dkTotal": 50848,
+  "dkTotal": 50865,
   "dkMonths": [
    1,
    0,
@@ -192,26 +192,26 @@
    168,
    19128,
    8198,
-   5101,
-   10305,
-   7763,
+   5102,
+   10319,
+   7765,
    107,
    25,
    2
   ],
-  "worldTotal": 1462390,
+  "worldTotal": 1462630,
   "topCountries": [
    {
     "code": "SE",
-    "count": 278947
+    "count": 279063
    },
    {
     "code": "FI",
-    "count": 161192
+    "count": 161193
    },
    {
     "code": "ES",
-    "count": 144202
+    "count": 144207
    },
    {
     "code": "GB",
@@ -219,23 +219,23 @@
    },
    {
     "code": "FR",
-    "count": 91013
+    "count": 91014
    },
    {
     "code": "NO",
-    "count": 82549
+    "count": 82556
    },
    {
     "code": "NL",
-    "count": 76540
+    "count": 76539
    },
    {
     "code": "ZA",
-    "count": 52919
+    "count": 52929
    },
    {
     "code": "DK",
-    "count": 50848
+    "count": 50865
    },
    {
     "code": "CH",
@@ -243,11 +243,11 @@
    },
    {
     "code": "DE",
-    "count": 46142
+    "count": 46147
    },
    {
     "code": "RU",
-    "count": 24189
+    "count": 24199
    }
   ]
  },

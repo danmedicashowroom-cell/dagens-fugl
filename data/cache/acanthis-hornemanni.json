@@ -3,7 +3,7 @@
  "name": "Acanthis hornemanni",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:56:01.639Z",
- "gbifAt": "2026-12-12T11:49:13.272Z",
+ "gbifAt": "2026-12-19T23:08:35.853Z",
  "names": {
   "da": "Hvidsisken",
   "en": "Arctic Redpoll",
@@ -93,7 +93,7 @@
  },
  "gbif": {
   "key": 5231646,
-  "dkTotal": 1337,
+  "dkTotal": 1339,
   "dkMonths": [
    397,
    223,
@@ -106,13 +106,13 @@
    0,
    51,
    256,
-   274
+   276
   ],
-  "worldTotal": 80827,
+  "worldTotal": 80882,
   "topCountries": [
    {
     "code": "SE",
-    "count": 36238
+    "count": 36283
    },
    {
     "code": "FI",
@@ -120,7 +120,7 @@
    },
    {
     "code": "NO",
-    "count": 11648
+    "count": 11650
    },
    {
     "code": "CA",
@@ -128,19 +128,19 @@
    },
    {
     "code": "NL",
-    "count": 1975
+    "count": 1977
    },
    {
     "code": "US",
-    "count": 1909
+    "count": 1910
    },
    {
     "code": "DK",
-    "count": 1337
+    "count": 1339
    },
    {
     "code": "RU",
-    "count": 1153
+    "count": 1155
    },
    {
     "code": "EE",

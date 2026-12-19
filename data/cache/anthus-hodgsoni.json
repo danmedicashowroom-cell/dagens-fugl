@@ -3,7 +3,7 @@
  "name": "Anthus hodgsoni",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:02.421Z",
- "gbifAt": "2026-12-12T11:48:56.264Z",
+ "gbifAt": "2026-12-19T23:08:21.499Z",
  "names": {
   "da": "Tajgapiber",
   "en": "Olive-backed Pipit",
@@ -138,39 +138,39 @@
    15,
    0
   ],
-  "worldTotal": 151551,
+  "worldTotal": 151684,
   "topCountries": [
    {
     "code": "CN",
-    "count": 30337
+    "count": 30377
    },
    {
     "code": "IN",
-    "count": 26924
+    "count": 26927
    },
    {
     "code": "TW",
-    "count": 23983
+    "count": 23989
    },
    {
     "code": "HK",
-    "count": 14066
+    "count": 14076
    },
    {
     "code": "NP",
-    "count": 8329
+    "count": 8333
    },
    {
     "code": "TH",
-    "count": 7772
+    "count": 7780
    },
    {
     "code": "KR",
-    "count": 7645
+    "count": 7684
    },
    {
     "code": "JP",
-    "count": 5677
+    "count": 5681
    },
    {
     "code": "BT",
@@ -178,7 +178,7 @@
    },
    {
     "code": "RU",
-    "count": 3415
+    "count": 3428
    },
    {
     "code": "NL",
@@ -186,7 +186,7 @@
    },
    {
     "code": "VN",
-    "count": 1698
+    "count": 1699
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Luscinia megarhynchos",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:27.200Z",
- "gbifAt": "2026-12-12T11:48:44.962Z",
+ "gbifAt": "2026-12-19T23:08:09.784Z",
  "names": {
   "da": "Sydlig nattergal",
   "en": "Common Nightingale",
@@ -209,15 +209,15 @@
    1,
    0
   ],
-  "worldTotal": 1326158,
+  "worldTotal": 1326192,
   "topCountries": [
    {
     "code": "FR",
-    "count": 424800
+    "count": 424804
    },
    {
     "code": "ES",
-    "count": 333138
+    "count": 333148
    },
    {
     "code": "NL",
@@ -225,11 +225,11 @@
    },
    {
     "code": "CH",
-    "count": 87707
+    "count": 87708
    },
    {
     "code": "DE",
-    "count": 82231
+    "count": 82233
    },
    {
     "code": "PT",
@@ -237,7 +237,7 @@
    },
    {
     "code": "BE",
-    "count": 27319
+    "count": 27320
    },
    {
     "code": "GB",
@@ -257,7 +257,7 @@
    },
    {
     "code": "TR",
-    "count": 13239
+    "count": 13240
    }
   ]
  },

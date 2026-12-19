@@ -3,7 +3,7 @@
  "name": "Loxia pytyopsittacus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:56:13.134Z",
- "gbifAt": "2026-12-12T11:49:14.552Z",
+ "gbifAt": "2026-12-19T23:08:36.971Z",
  "names": {
   "da": "Stor korsnæb",
   "en": "Parrot Crossbill",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 2494154,
-  "dkTotal": 9622,
+  "dkTotal": 9623,
   "dkMonths": [
    888,
    836,
@@ -187,17 +187,17 @@
    199,
    3657,
    2094,
-   661
+   662
   ],
-  "worldTotal": 145207,
+  "worldTotal": 145320,
   "topCountries": [
    {
     "code": "SE",
-    "count": 86148
+    "count": 86255
    },
    {
     "code": "NO",
-    "count": 23012
+    "count": 23016
    },
    {
     "code": "FI",
@@ -205,11 +205,11 @@
    },
    {
     "code": "DK",
-    "count": 9622
+    "count": 9623
    },
    {
     "code": "NL",
-    "count": 7603
+    "count": 7604
    },
    {
     "code": "EE",

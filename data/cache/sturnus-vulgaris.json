@@ -3,7 +3,7 @@
  "name": "Sturnus vulgaris",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:18.980Z",
- "gbifAt": "2026-12-12T11:48:36.070Z",
+ "gbifAt": "2026-12-19T23:08:02.461Z",
  "names": {
   "da": "Stær",
   "en": "Common Starling",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9809229,
-  "dkTotal": 468642,
+  "dkTotal": 468832,
   "dkMonths": [
    14640,
-   18544,
-   65950,
-   66387,
-   55142,
-   40479,
-   38344,
-   40567,
-   44657,
-   54048,
-   19866,
-   9924
+   18547,
+   65957,
+   66392,
+   55146,
+   40487,
+   38347,
+   40573,
+   44661,
+   54049,
+   19871,
+   10068
   ],
-  "worldTotal": 28035156,
+  "worldTotal": 28038965,
   "topCountries": [
    {
     "code": "US",
-    "count": 16149699
+    "count": 16150159
    },
    {
     "code": "CA",
-    "count": 3130240
+    "count": 3130409
    },
    {
     "code": "GB",
-    "count": 1141066
+    "count": 1141210
    },
    {
     "code": "SE",
-    "count": 998424
+    "count": 999473
    },
    {
     "code": "FR",
-    "count": 991895
+    "count": 991951
    },
    {
     "code": "AU",
-    "count": 939861
+    "count": 939944
    },
    {
     "code": "NL",
-    "count": 817471
+    "count": 818307
    },
    {
     "code": "DE",
-    "count": 495278
+    "count": 495333
    },
    {
     "code": "NO",
-    "count": 469106
+    "count": 469246
    },
    {
     "code": "DK",
-    "count": 468642
+    "count": 468832
    },
    {
     "code": "FI",
-    "count": 311359
+    "count": 311361
    },
    {
     "code": "NZ",
-    "count": 268473
+    "count": 268504
    }
   ]
  },

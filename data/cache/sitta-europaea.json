@@ -3,7 +3,7 @@
  "name": "Sitta europaea",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:01.600Z",
- "gbifAt": "2026-12-12T11:48:34.646Z",
+ "gbifAt": "2026-12-19T23:07:59.639Z",
  "names": {
   "da": "Spætmejse",
   "en": "Eurasian Nuthatch",
@@ -204,70 +204,70 @@
  },
  "gbif": {
   "key": 2484916,
-  "dkTotal": 229851,
+  "dkTotal": 230210,
   "dkMonths": [
    27361,
-   24767,
-   34300,
-   33557,
+   24768,
+   34303,
+   33561,
    13434,
    10612,
-   10137,
-   13416,
+   10141,
+   13420,
    14326,
    15295,
-   16142,
-   16450
+   16143,
+   16792
   ],
-  "worldTotal": 3981289,
+  "worldTotal": 3987428,
   "topCountries": [
    {
     "code": "SE",
-    "count": 952255
+    "count": 956224
    },
    {
     "code": "FR",
-    "count": 485687
+    "count": 485707
    },
    {
     "code": "NL",
-    "count": 410336
+    "count": 410713
    },
    {
     "code": "DE",
-    "count": 394299
+    "count": 394391
    },
    {
     "code": "NO",
-    "count": 384859
+    "count": 385162
    },
    {
     "code": "GB",
-    "count": 285620
+    "count": 285670
    },
    {
     "code": "DK",
-    "count": 229851
+    "count": 230210
    },
    {
     "code": "ES",
-    "count": 127863
+    "count": 127874
    },
    {
     "code": "BE",
-    "count": 101808
+    "count": 101836
    },
    {
     "code": "CH",
-    "count": 98221
+    "count": 98231
    },
    {
     "code": "RU",
-    "count": 82723
+    "count": 83385
    },
    {
     "code": "CZ",
-    "count": 69961
+    "count": 69958
    }
   ]
  },

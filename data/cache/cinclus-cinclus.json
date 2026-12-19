@@ -3,7 +3,7 @@
  "name": "Cinclus cinclus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:30.130Z",
- "gbifAt": "2026-12-12T11:48:37.174Z",
+ "gbifAt": "2026-12-19T23:08:03.458Z",
  "names": {
   "da": "Vandstær",
   "en": null,
@@ -174,11 +174,11 @@
  },
  "gbif": {
   "key": 2495093,
-  "dkTotal": 44037,
+  "dkTotal": 44143,
   "dkMonths": [
-   11220,
-   9113,
-   6275,
+   11221,
+   9115,
+   6278,
    582,
    75,
    28,
@@ -187,57 +187,57 @@
    15,
    1835,
    7599,
-   7247
+   7347
   ],
-  "worldTotal": 738621,
+  "worldTotal": 739782,
   "topCountries": [
    {
     "code": "SE",
-    "count": 217133
+    "count": 217952
    },
    {
     "code": "NO",
-    "count": 89685
+    "count": 89773
    },
    {
     "code": "FR",
-    "count": 81879
+    "count": 81886
    },
    {
     "code": "GB",
-    "count": 56828
+    "count": 56852
    },
    {
     "code": "CH",
-    "count": 49721
+    "count": 49724
    },
    {
     "code": "FI",
-    "count": 47472
+    "count": 47476
    },
    {
     "code": "DK",
-    "count": 44037
+    "count": 44143
    },
    {
     "code": "ES",
-    "count": 32699
+    "count": 32713
    },
    {
     "code": "DE",
-    "count": 25474
+    "count": 25490
    },
    {
     "code": "AT",
-    "count": 14779
+    "count": 14792
    },
    {
     "code": "NL",
-    "count": 12824
+    "count": 12825
    },
    {
     "code": "IT",
-    "count": 12788
+    "count": 12804
    }
   ]
  },

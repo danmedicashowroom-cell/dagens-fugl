@@ -3,7 +3,7 @@
  "name": "Turdus torquatus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:05.464Z",
- "gbifAt": "2026-12-12T11:48:42.750Z",
+ "gbifAt": "2026-12-19T23:08:07.552Z",
  "names": {
   "da": "Ringdrossel",
   "en": "Ring Ouzel",
@@ -204,26 +204,26 @@
  },
  "gbif": {
   "key": 7865305,
-  "dkTotal": 33023,
+  "dkTotal": 33024,
   "dkMonths": [
    36,
    32,
    148,
-   19746,
-   6516,
+   19747,
+   6517,
    129,
    2,
    2,
-   816,
+   815,
    5313,
    264,
    6
   ],
-  "worldTotal": 377328,
+  "worldTotal": 377364,
   "topCountries": [
    {
     "code": "SE",
-    "count": 72473
+    "count": 72490
    },
    {
     "code": "CH",
@@ -231,19 +231,19 @@
    },
    {
     "code": "NO",
-    "count": 52653
+    "count": 52658
    },
    {
     "code": "NL",
-    "count": 39434
+    "count": 39436
    },
    {
     "code": "DK",
-    "count": 33023
+    "count": 33024
    },
    {
     "code": "FR",
-    "count": 30701
+    "count": 30702
    },
    {
     "code": "GB",
@@ -251,11 +251,11 @@
    },
    {
     "code": "BE",
-    "count": 11772
+    "count": 11773
    },
    {
     "code": "ES",
-    "count": 11300
+    "count": 11305
    },
    {
     "code": "AT",
@@ -263,7 +263,7 @@
    },
    {
     "code": "DE",
-    "count": 5746
+    "count": 5747
    },
    {
     "code": "GE",

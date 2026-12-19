@@ -3,7 +3,7 @@
  "name": "Anthus pratensis",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:47.714Z",
- "gbifAt": "2026-12-12T11:48:55.338Z",
+ "gbifAt": "2026-12-19T23:08:20.344Z",
  "names": {
   "da": "Engpiber",
   "en": "Meadow Pipit",
@@ -184,58 +184,58 @@
  },
  "gbif": {
   "key": 2490266,
-  "dkTotal": 277634,
+  "dkTotal": 277751,
   "dkMonths": [
-   9410,
-   7813,
-   27534,
-   53474,
-   28033,
-   13626,
-   13981,
-   12481,
-   41311,
-   49110,
-   13882,
-   6828
+   9411,
+   7814,
+   27538,
+   53483,
+   28040,
+   13628,
+   13985,
+   12482,
+   41317,
+   49111,
+   13884,
+   6907
   ],
-  "worldTotal": 3551163,
+  "worldTotal": 3552748,
   "topCountries": [
    {
     "code": "SE",
-    "count": 623615
+    "count": 624111
    },
    {
     "code": "NL",
-    "count": 601861
+    "count": 602211
    },
    {
     "code": "GB",
-    "count": 516107
+    "count": 516134
    },
    {
     "code": "NO",
-    "count": 375029
+    "count": 375122
    },
    {
     "code": "DK",
-    "count": 277634
+    "count": 277751
    },
    {
     "code": "ES",
-    "count": 273100
+    "count": 273197
    },
    {
     "code": "FR",
-    "count": 235755
+    "count": 235819
    },
    {
     "code": "BE",
-    "count": 102012
+    "count": 102022
    },
    {
     "code": "PT",
-    "count": 97271
+    "count": 97315
    },
    {
     "code": "FI",
@@ -243,11 +243,11 @@
    },
    {
     "code": "DE",
-    "count": 63205
+    "count": 63231
    },
    {
     "code": "IE",
-    "count": 41163
+    "count": 41168
    }
   ]
  },

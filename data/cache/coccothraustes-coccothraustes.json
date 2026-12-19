@@ -3,7 +3,7 @@
  "name": "Coccothraustes coccothraustes",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:11.002Z",
- "gbifAt": "2026-12-12T11:49:08.945Z",
+ "gbifAt": "2026-12-19T23:08:31.042Z",
  "names": {
   "da": "Kernebider",
   "en": "Hawfinch",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2494329,
-  "dkTotal": 110659,
+  "dkTotal": 110752,
   "dkMonths": [
-   13471,
-   12916,
+   13473,
+   12917,
    18164,
-   15972,
-   14873,
+   15974,
+   14874,
    6773,
-   2857,
+   2858,
    2153,
    2597,
    6792,
    6055,
-   7975
+   8061
   ],
-  "worldTotal": 1460875,
+  "worldTotal": 1462488,
   "topCountries": [
    {
     "code": "SE",
-    "count": 418135
+    "count": 419198
    },
    {
     "code": "FR",
-    "count": 198269
+    "count": 198281
    },
    {
     "code": "DE",
-    "count": 148878
+    "count": 148903
    },
    {
     "code": "NL",
-    "count": 110862
+    "count": 110903
    },
    {
     "code": "DK",
-    "count": 110659
+    "count": 110752
    },
    {
     "code": "NO",
-    "count": 101012
+    "count": 101064
    },
    {
     "code": "ES",
-    "count": 59029
+    "count": 59035
    },
    {
     "code": "PL",
-    "count": 34086
+    "count": 34097
    },
    {
     "code": "CZ",
-    "count": 29140
+    "count": 29143
    },
    {
     "code": "RU",
-    "count": 27241
+    "count": 27357
    },
    {
     "code": "CH",
-    "count": 25483
+    "count": 25489
    },
    {
     "code": "BE",
-    "count": 25043
+    "count": 25045
    }
   ]
  },

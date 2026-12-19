@@ -3,7 +3,7 @@
  "name": "Serinus serinus",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:13.862Z",
- "gbifAt": "2026-12-12T23:07:54.825Z",
+ "gbifAt": "2026-12-19T23:08:42.474Z",
  "names": {
   "da": "Gulirisk",
   "en": "European Serin",
@@ -184,12 +184,12 @@
  },
  "gbif": {
   "key": 2494200,
-  "dkTotal": 6636,
+  "dkTotal": 6637,
   "dkMonths": [
    18,
    14,
    195,
-   1845,
+   1846,
    2735,
    963,
    438,
@@ -199,39 +199,39 @@
    67,
    1
   ],
-  "worldTotal": 1927807,
+  "worldTotal": 1928015,
   "topCountries": [
    {
     "code": "ES",
-    "count": 939060
+    "count": 939168
    },
    {
     "code": "FR",
-    "count": 325370
+    "count": 325364
    },
    {
     "code": "PT",
-    "count": 245670
+    "count": 245698
    },
    {
     "code": "CH",
-    "count": 91212
+    "count": 91213
    },
    {
     "code": "DE",
-    "count": 79637
+    "count": 79645
    },
    {
     "code": "IT",
-    "count": 55580
+    "count": 55584
    },
    {
     "code": "SE",
-    "count": 23532
+    "count": 23534
    },
    {
     "code": "PL",
-    "count": 18780
+    "count": 18784
    },
    {
     "code": "CZ",
@@ -239,15 +239,15 @@
    },
    {
     "code": "MA",
-    "count": 14920
+    "count": 14949
    },
    {
     "code": "NL",
-    "count": 14825
+    "count": 14826
    },
    {
     "code": "TR",
-    "count": 11192
+    "count": 11197
    }
   ]
  },
