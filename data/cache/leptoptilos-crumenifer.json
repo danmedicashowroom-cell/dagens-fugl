@@ -3,7 +3,7 @@
  "name": "Leptoptilos crumenifer",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:46:06.300Z",
- "gbifAt": "2026-12-13T09:36:05.895Z",
+ "gbifAt": "2026-12-20T23:08:36.443Z",
  "names": {
   "da": "Marabustork",
   "en": "Marabou Stork",
@@ -198,31 +198,31 @@
    0,
    0
   ],
-  "worldTotal": 78787,
+  "worldTotal": 78873,
   "topCountries": [
    {
     "code": "KE",
-    "count": 20997
+    "count": 21016
    },
    {
     "code": "UG",
-    "count": 12497
+    "count": 12499
    },
    {
     "code": "TZ",
-    "count": 11844
+    "count": 11871
    },
    {
     "code": "ZA",
-    "count": 10132
+    "count": 10143
    },
    {
     "code": "BW",
-    "count": 5895
+    "count": 5903
    },
    {
     "code": "ET",
-    "count": 4639
+    "count": 4643
    },
    {
     "code": "ZM",
@@ -230,11 +230,11 @@
    },
    {
     "code": "ZW",
-    "count": 3112
+    "count": 3114
    },
    {
     "code": "NA",
-    "count": 2003
+    "count": 2010
    },
    {
     "code": "GM",
@@ -242,11 +242,11 @@
    },
    {
     "code": "MZ",
-    "count": 602
+    "count": 605
    },
    {
     "code": "RW",
-    "count": 364
+    "count": 365
    }
   ]
  },

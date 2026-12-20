@@ -3,7 +3,7 @@
  "name": "Plectrophenax nivalis",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:31.489Z",
- "gbifAt": "2026-12-13T09:35:30.153Z",
+ "gbifAt": "2026-12-20T23:07:58.817Z",
  "names": {
   "da": "Snespurv",
   "en": "Snow Bunting",
@@ -214,38 +214,38 @@
  },
  "gbif": {
   "key": 2491719,
-  "dkTotal": 46113,
+  "dkTotal": 46193,
   "dkMonths": [
    8227,
-   6237,
-   6068,
+   6241,
+   6071,
    759,
    54,
    25,
    7,
    5,
    658,
-   6332,
-   11726,
-   5984
+   6334,
+   11727,
+   6054
   ],
-  "worldTotal": 891996,
+  "worldTotal": 892908,
   "topCountries": [
    {
     "code": "US",
-    "count": 261791
+    "count": 261850
    },
    {
     "code": "CA",
-    "count": 257167
+    "count": 257202
    },
    {
     "code": "SE",
-    "count": 135160
+    "count": 135486
    },
    {
     "code": "DK",
-    "count": 46113
+    "count": 46193
    },
    {
     "code": "NO",
@@ -253,31 +253,31 @@
    },
    {
     "code": "NL",
-    "count": 40106
+    "count": 40416
    },
    {
     "code": "GB",
-    "count": 23920
+    "count": 23936
    },
    {
     "code": "IS",
-    "count": 16684
+    "count": 16687
    },
    {
     "code": "FI",
-    "count": 14097
+    "count": 14099
    },
    {
     "code": "SJ",
-    "count": 11633
+    "count": 11634
    },
    {
     "code": "RU",
-    "count": 7061
+    "count": 7097
    },
    {
     "code": "FR",
-    "count": 5655
+    "count": 5665
    }
   ]
  },

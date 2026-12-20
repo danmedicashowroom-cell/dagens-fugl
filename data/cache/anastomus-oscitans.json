@@ -3,7 +3,7 @@
  "name": "Anastomus oscitans",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:05:15.817Z",
- "gbifAt": "2026-12-13T09:36:53.998Z",
+ "gbifAt": "2026-12-20T23:09:27.374Z",
  "names": {
   "da": "Asiatisk Gabenæb",
   "en": "Asian Open-bill Stork",
@@ -189,43 +189,43 @@
    0,
    0
   ],
-  "worldTotal": 319118,
+  "worldTotal": 319298,
   "topCountries": [
    {
     "code": "IN",
-    "count": 213269
+    "count": 213333
    },
    {
     "code": "TH",
-    "count": 60935
+    "count": 60993
    },
    {
     "code": "LK",
-    "count": 18543
+    "count": 18551
    },
    {
     "code": "NP",
-    "count": 5829
+    "count": 5833
    },
    {
     "code": "SG",
-    "count": 4552
+    "count": 4578
    },
    {
     "code": "MY",
-    "count": 4179
+    "count": 4188
    },
    {
     "code": "BD",
-    "count": 3628
+    "count": 3629
    },
    {
     "code": "KH",
-    "count": 3469
+    "count": 3470
    },
    {
     "code": "VN",
-    "count": 1514
+    "count": 1516
    },
    {
     "code": "MM",
@@ -233,11 +233,11 @@
    },
    {
     "code": "LA",
-    "count": 1035
+    "count": 1036
    },
    {
     "code": "CN",
-    "count": 792
+    "count": 796
    }
   ]
  },

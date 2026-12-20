@@ -3,7 +3,7 @@
  "name": "Vidua macroura",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:01:11.344Z",
- "gbifAt": "2026-12-13T09:36:26.815Z",
+ "gbifAt": "2026-12-20T23:08:58.796Z",
  "names": {
   "da": "Dominikanerenke",
   "en": "Pin-tailed Whydah",
@@ -209,23 +209,23 @@
    0,
    0
   ],
-  "worldTotal": 274585,
+  "worldTotal": 274650,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 171235
+    "count": 171276
    },
    {
     "code": "US",
-    "count": 34722
+    "count": 34732
    },
    {
     "code": "KE",
-    "count": 15430
+    "count": 15431
    },
    {
     "code": "UG",
-    "count": 9111
+    "count": 9112
    },
    {
     "code": "TZ",
@@ -233,7 +233,7 @@
    },
    {
     "code": "ZW",
-    "count": 4942
+    "count": 4944
    },
    {
     "code": "PR",
@@ -245,19 +245,19 @@
    },
    {
     "code": "GH",
-    "count": 2456
+    "count": 2457
    },
    {
     "code": "SZ",
-    "count": 2443
+    "count": 2444
    },
    {
     "code": "RW",
-    "count": 1961
+    "count": 1962
    },
    {
     "code": "ZM",
-    "count": 1785
+    "count": 1786
    }
   ]
  },

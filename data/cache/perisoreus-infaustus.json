@@ -3,7 +3,7 @@
  "name": "Perisoreus infaustus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:44:18.308Z",
- "gbifAt": "2026-12-13T09:35:50.853Z",
+ "gbifAt": "2026-12-20T23:08:21.067Z",
  "names": {
   "da": "Lavskrige",
   "en": "Siberian Jay",
@@ -138,15 +138,15 @@
    0,
    0
   ],
-  "worldTotal": 134870,
+  "worldTotal": 134971,
   "topCountries": [
    {
     "code": "SE",
-    "count": 62267
+    "count": 62343
    },
    {
     "code": "FI",
-    "count": 53529
+    "count": 53536
    },
    {
     "code": "NO",
@@ -154,11 +154,11 @@
    },
    {
     "code": "RU",
-    "count": 1604
+    "count": 1617
    },
    {
     "code": "CN",
-    "count": 98
+    "count": 103
    },
    {
     "code": "MN",

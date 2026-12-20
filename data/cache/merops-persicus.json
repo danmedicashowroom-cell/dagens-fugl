@@ -3,7 +3,7 @@
  "name": "Merops persicus",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:45:10.067Z",
- "gbifAt": "2026-12-13T09:35:57.599Z",
+ "gbifAt": "2026-12-20T23:08:28.537Z",
  "names": {
   "da": "Grøn Biæder",
   "en": "Blue-cheeked Bee-eater",
@@ -178,15 +178,15 @@
    0,
    0
   ],
-  "worldTotal": 77810,
+  "worldTotal": 77883,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 12379
+    "count": 12404
    },
    {
     "code": "IN",
-    "count": 11693
+    "count": 11701
    },
    {
     "code": "AE",
@@ -198,11 +198,11 @@
    },
    {
     "code": "GM",
-    "count": 3621
+    "count": 3624
    },
    {
     "code": "TZ",
-    "count": 2631
+    "count": 2636
    },
    {
     "code": "KE",
@@ -210,23 +210,23 @@
    },
    {
     "code": "SN",
-    "count": 2242
+    "count": 2255
    },
    {
     "code": "MA",
-    "count": 2199
+    "count": 2202
    },
    {
     "code": "OM",
-    "count": 2182
+    "count": 2190
    },
    {
     "code": "BW",
-    "count": 2171
+    "count": 2172
    },
    {
     "code": "KW",
-    "count": 1873
+    "count": 1872
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Bucorvus leadbeateri",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:45:32.540Z",
- "gbifAt": "2026-12-13T09:36:00.021Z",
+ "gbifAt": "2026-12-20T23:08:33.196Z",
  "names": {
   "da": "Sydlig Hornravn",
   "en": "Southern Ground Hornbill",
@@ -209,27 +209,27 @@
    0,
    0
   ],
-  "worldTotal": 51828,
+  "worldTotal": 51855,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 28936
+    "count": 28953
    },
    {
     "code": "TZ",
-    "count": 5701
+    "count": 5706
    },
    {
     "code": "KE",
-    "count": 4540
+    "count": 4538
    },
    {
     "code": "BW",
-    "count": 3962
+    "count": 3965
    },
    {
     "code": "ZW",
-    "count": 3599
+    "count": 3601
    },
    {
     "code": "ZM",
@@ -245,7 +245,7 @@
    },
    {
     "code": "NA",
-    "count": 466
+    "count": 467
    },
    {
     "code": "SZ",
@@ -257,7 +257,7 @@
    },
    {
     "code": "CD",
-    "count": 45
+    "count": 46
    }
   ]
  },

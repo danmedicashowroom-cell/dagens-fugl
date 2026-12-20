@@ -3,7 +3,7 @@
  "name": "Alectoris rufa",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:44:23.663Z",
- "gbifAt": "2026-12-13T09:35:51.566Z",
+ "gbifAt": "2026-12-20T23:08:21.455Z",
  "names": {
   "da": "Rødhøne",
   "en": "Red-legged Partridge",
@@ -154,7 +154,7 @@
  },
  "gbif": {
   "key": 2474051,
-  "dkTotal": 147,
+  "dkTotal": 148,
   "dkMonths": [
    11,
    11,
@@ -164,32 +164,32 @@
    10,
    3,
    2,
-   7,
+   8,
    21,
    9,
    7
   ],
-  "worldTotal": 462947,
+  "worldTotal": 463014,
   "topCountries": [
    {
     "code": "ES",
-    "count": 189422
+    "count": 189446
    },
    {
     "code": "GB",
-    "count": 108315
+    "count": 108327
    },
    {
     "code": "FR",
-    "count": 99965
+    "count": 99976
    },
    {
     "code": "PT",
-    "count": 61196
+    "count": 61217
    },
    {
     "code": "IT",
-    "count": 1978
+    "count": 1977
    },
    {
     "code": "BE",
@@ -197,7 +197,7 @@
    },
    {
     "code": "SE",
-    "count": 343
+    "count": 341
    },
    {
     "code": "US",
@@ -209,7 +209,7 @@
    },
    {
     "code": "DK",
-    "count": 147
+    "count": 148
    },
    {
     "code": "AD",

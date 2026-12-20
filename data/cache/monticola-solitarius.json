@@ -3,7 +3,7 @@
  "name": "Monticola solitarius",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:42:30.763Z",
- "gbifAt": "2026-12-13T09:35:37.882Z",
+ "gbifAt": "2026-12-20T23:08:05.150Z",
  "names": {
   "da": "Blådrossel",
   "en": "Blue Rock Thrush",
@@ -209,23 +209,23 @@
    0,
    0
   ],
-  "worldTotal": 303528,
+  "worldTotal": 303702,
   "topCountries": [
    {
     "code": "ES",
-    "count": 75309
+    "count": 75322
    },
    {
     "code": "TW",
-    "count": 52192
+    "count": 52217
    },
    {
     "code": "JP",
-    "count": 32478
+    "count": 32532
    },
    {
     "code": "IN",
-    "count": 18823
+    "count": 18831
    },
    {
     "code": "FR",
@@ -233,7 +233,7 @@
    },
    {
     "code": "PT",
-    "count": 14973
+    "count": 14974
    },
    {
     "code": "GR",
@@ -241,23 +241,23 @@
    },
    {
     "code": "TH",
-    "count": 7872
+    "count": 7879
    },
    {
     "code": "IT",
-    "count": 7735
+    "count": 7741
    },
    {
     "code": "KR",
-    "count": 7198
+    "count": 7225
    },
    {
     "code": "IL",
-    "count": 6205
+    "count": 6208
    },
    {
     "code": "CN",
-    "count": 5609
+    "count": 5614
    }
   ]
  },

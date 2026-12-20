@@ -3,7 +3,7 @@
  "name": "Thalassarche melanophris",
  "region": "dk",
  "fetchedAt": "2026-11-29T03:42:49.288Z",
- "gbifAt": "2026-12-13T09:37:17.095Z",
+ "gbifAt": "2026-12-20T23:09:50.783Z",
  "names": {
   "da": "Sortbrynet Albatros",
   "en": "Black-browed Albatross",
@@ -199,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 292544,
+  "worldTotal": 292621,
   "topCountries": [
    {
     "code": "AU",
-    "count": 62700
+    "count": 62703
    },
    {
     "code": "CL",
-    "count": 47452
+    "count": 47476
    },
    {
     "code": "TF",
@@ -215,7 +215,7 @@
    },
    {
     "code": "AQ",
-    "count": 23873
+    "count": 23876
    },
    {
     "code": "HM",
@@ -223,19 +223,19 @@
    },
    {
     "code": "AR",
-    "count": 10003
+    "count": 10019
    },
    {
     "code": "NZ",
-    "count": 8353
+    "count": 8356
    },
    {
     "code": "FK",
-    "count": 7705
+    "count": 7731
    },
    {
     "code": "GS",
-    "count": 7148
+    "count": 7149
    },
    {
     "code": "ZA",

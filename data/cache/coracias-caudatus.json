@@ -3,7 +3,7 @@
  "name": "Coracias caudatus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:45:37.468Z",
- "gbifAt": "2026-12-13T09:36:00.586Z",
+ "gbifAt": "2026-12-20T23:08:33.699Z",
  "names": {
   "da": "Lillabrystet Ellekrage",
   "en": "Lilac-breasted Roller",
@@ -199,35 +199,35 @@
    0,
    0
   ],
-  "worldTotal": 209110,
+  "worldTotal": 209199,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 102505
+    "count": 102521
    },
    {
     "code": "KE",
-    "count": 27577
+    "count": 27586
    },
    {
     "code": "TZ",
-    "count": 17434
+    "count": 17458
    },
    {
     "code": "NA",
-    "count": 16134
+    "count": 16146
    },
    {
     "code": "BW",
-    "count": 15646
+    "count": 15659
    },
    {
     "code": "ZW",
-    "count": 10220
+    "count": 10225
    },
    {
     "code": "ZM",
-    "count": 7147
+    "count": 7154
    },
    {
     "code": "MZ",
@@ -239,7 +239,7 @@
    },
    {
     "code": "MW",
-    "count": 1686
+    "count": 1687
    },
    {
     "code": "ET",
@@ -247,7 +247,7 @@
    },
    {
     "code": "SZ",
-    "count": 1052
+    "count": 1053
    }
   ]
  },

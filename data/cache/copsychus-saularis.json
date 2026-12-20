@@ -3,7 +3,7 @@
  "name": "Copsychus saularis",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:03:45.044Z",
- "gbifAt": "2026-12-13T09:36:43.936Z",
+ "gbifAt": "2026-12-20T23:09:17.322Z",
  "names": {
   "da": "Dayal",
   "en": null,
@@ -209,31 +209,31 @@
    0,
    0
   ],
-  "worldTotal": 1150660,
+  "worldTotal": 1151089,
   "topCountries": [
    {
     "code": "IN",
-    "count": 706238
+    "count": 706300
    },
    {
     "code": "TH",
-    "count": 105343
+    "count": 105420
    },
    {
     "code": "TW",
-    "count": 81917
+    "count": 81994
    },
    {
     "code": "CN",
-    "count": 60835
+    "count": 60932
    },
    {
     "code": "HK",
-    "count": 45990
+    "count": 46016
    },
    {
     "code": "LK",
-    "count": 41682
+    "count": 41700
    },
    {
     "code": "NP",
@@ -241,11 +241,11 @@
    },
    {
     "code": "SG",
-    "count": 25937
+    "count": 25957
    },
    {
     "code": "BD",
-    "count": 16172
+    "count": 16176
    },
    {
     "code": "KH",
@@ -253,7 +253,7 @@
    },
    {
     "code": "VN",
-    "count": 5738
+    "count": 5740
    },
    {
     "code": "BT",

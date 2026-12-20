@@ -3,7 +3,7 @@
  "name": "Leucogeranus leucogeranus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:02:02.935Z",
- "gbifAt": "2026-12-13T09:36:33.107Z",
+ "gbifAt": "2026-12-20T23:09:04.594Z",
  "names": {
   "da": "Snetrane",
   "en": "Siberian Crane",
@@ -198,11 +198,11 @@
    0,
    0
   ],
-  "worldTotal": 4268,
+  "worldTotal": 4302,
   "topCountries": [
    {
     "code": "CN",
-    "count": 2388
+    "count": 2417
    },
    {
     "code": "TW",
@@ -226,7 +226,7 @@
    },
    {
     "code": "KR",
-    "count": 75
+    "count": 78
    },
    {
     "code": "US",
@@ -238,7 +238,7 @@
    },
    {
     "code": "MN",
-    "count": 58
+    "count": 60
    },
    {
     "code": "ZZ",

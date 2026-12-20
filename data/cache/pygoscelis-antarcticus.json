@@ -3,7 +3,7 @@
  "name": "Pygoscelis antarcticus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:42:27.892Z",
- "gbifAt": "2026-12-13T09:37:15.533Z",
+ "gbifAt": "2026-12-20T23:09:47.099Z",
  "names": {
   "da": "Rempingvin",
   "en": "Chinstrap Penguin",
@@ -199,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 15497,
+  "worldTotal": 15554,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 13802
+    "count": 13854
    },
    {
     "code": "GS",
-    "count": 1134
+    "count": 1137
    },
    {
     "code": "ZZ",
@@ -215,7 +215,7 @@
    },
    {
     "code": "AR",
-    "count": 47
+    "count": 48
    },
    {
     "code": "GB",

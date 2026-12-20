@@ -3,7 +3,7 @@
  "name": "Dicrurus macrocercus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:02:57.303Z",
- "gbifAt": "2026-12-13T09:36:37.890Z",
+ "gbifAt": "2026-12-20T23:09:11.137Z",
  "names": {
   "da": "Sort Drongo",
   "en": "Black Drongo",
@@ -179,35 +179,35 @@
    0,
    0
   ],
-  "worldTotal": 1353156,
+  "worldTotal": 1353407,
   "topCountries": [
    {
     "code": "IN",
-    "count": 885651
+    "count": 885742
    },
    {
     "code": "TW",
-    "count": 311814
+    "count": 311899
    },
    {
     "code": "TH",
-    "count": 54192
+    "count": 54211
    },
    {
     "code": "NP",
-    "count": 24642
+    "count": 24650
    },
    {
     "code": "CN",
-    "count": 18321
+    "count": 18354
    },
    {
     "code": "BD",
-    "count": 14374
+    "count": 14375
    },
    {
     "code": "HK",
-    "count": 10537
+    "count": 10541
    },
    {
     "code": "KH",
@@ -223,11 +223,11 @@
    },
    {
     "code": "VN",
-    "count": 3808
+    "count": 3810
    },
    {
     "code": "LK",
-    "count": 2169
+    "count": 2170
    }
   ]
  },

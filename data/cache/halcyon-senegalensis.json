@@ -3,7 +3,7 @@
  "name": "Halcyon senegalensis",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:01:00.673Z",
- "gbifAt": "2026-12-13T09:36:25.645Z",
+ "gbifAt": "2026-12-20T23:08:57.785Z",
  "names": {
   "da": "Skovisfugl",
   "en": "Woodland Kingfisher",
@@ -148,15 +148,15 @@
    0,
    0
   ],
-  "worldTotal": 112728,
+  "worldTotal": 112765,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 58160
+    "count": 58175
    },
    {
     "code": "UG",
-    "count": 13137
+    "count": 13138
    },
    {
     "code": "GH",
@@ -164,7 +164,7 @@
    },
    {
     "code": "BW",
-    "count": 4198
+    "count": 4199
    },
    {
     "code": "KE",
@@ -172,11 +172,11 @@
    },
    {
     "code": "NG",
-    "count": 3488
+    "count": 3489
    },
    {
     "code": "TZ",
-    "count": 3269
+    "count": 3270
    },
    {
     "code": "NA",
@@ -184,19 +184,19 @@
    },
    {
     "code": "GM",
-    "count": 1829
+    "count": 1831
    },
    {
     "code": "ZW",
-    "count": 1775
+    "count": 1777
    },
    {
     "code": "ET",
-    "count": 1770
+    "count": 1771
    },
    {
     "code": "ZM",
-    "count": 1658
+    "count": 1661
    }
   ]
  },

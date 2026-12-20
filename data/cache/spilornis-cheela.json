@@ -3,7 +3,7 @@
  "name": "Spilornis cheela",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:04:29.915Z",
- "gbifAt": "2026-12-13T09:36:49.862Z",
+ "gbifAt": "2026-12-20T23:09:21.183Z",
  "names": {
   "da": "Toppet Slangeørn",
   "en": "Crested Serpent Eagle",
@@ -148,55 +148,55 @@
    0,
    0
   ],
-  "worldTotal": 314174,
+  "worldTotal": 314319,
   "topCountries": [
    {
     "code": "TW",
-    "count": 120614
+    "count": 120657
    },
    {
     "code": "IN",
-    "count": 113554
+    "count": 113581
    },
    {
     "code": "MY",
-    "count": 21863
+    "count": 21904
    },
    {
     "code": "LK",
-    "count": 13590
+    "count": 13599
    },
    {
     "code": "TH",
-    "count": 12563
+    "count": 12573
    },
    {
     "code": "HK",
-    "count": 5477
+    "count": 5480
    },
    {
     "code": "ID",
-    "count": 5038
+    "count": 5039
    },
    {
     "code": "NP",
-    "count": 4962
+    "count": 4964
    },
    {
     "code": "CN",
-    "count": 3896
+    "count": 3898
    },
    {
     "code": "KH",
-    "count": 3213
+    "count": 3214
    },
    {
     "code": "VN",
-    "count": 2460
+    "count": 2461
    },
    {
     "code": "BT",
-    "count": 1612
+    "count": 1613
    }
   ]
  },

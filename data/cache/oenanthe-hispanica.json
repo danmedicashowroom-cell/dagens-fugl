@@ -3,7 +3,7 @@
  "name": "Oenanthe hispanica",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:44:59.579Z",
- "gbifAt": "2026-12-13T09:35:56.123Z",
+ "gbifAt": "2026-12-20T23:08:27.596Z",
  "names": {
   "da": "Middelhavsstenpikker",
   "en": "Western Black-eared Wheatear",
@@ -229,23 +229,23 @@
    149,
    194
   ],
-  "worldTotal": 111590,
+  "worldTotal": 111604,
   "topCountries": [
    {
     "code": "ES",
-    "count": 36481
+    "count": 36483
    },
    {
     "code": "GR",
-    "count": 15840
+    "count": 15848
    },
    {
     "code": "IL",
-    "count": 12447
+    "count": 12446
    },
    {
     "code": "TR",
-    "count": 10429
+    "count": 10430
    },
    {
     "code": "PT",
@@ -257,11 +257,11 @@
    },
    {
     "code": "MA",
-    "count": 3362
+    "count": 3363
    },
    {
     "code": "CY",
-    "count": 2810
+    "count": 2813
    },
    {
     "code": "AM",
@@ -277,7 +277,7 @@
    },
    {
     "code": "GE",
-    "count": 1301
+    "count": 1302
    }
   ]
  },

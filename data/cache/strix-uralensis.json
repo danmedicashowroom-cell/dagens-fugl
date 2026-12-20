@@ -3,7 +3,7 @@
  "name": "Strix uralensis",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:44:03.064Z",
- "gbifAt": "2026-12-13T09:35:48.931Z",
+ "gbifAt": "2026-12-20T23:08:19.500Z",
  "names": {
   "da": "Slagugle",
   "en": "Ural Owl",
@@ -209,35 +209,35 @@
    0,
    0
   ],
-  "worldTotal": 158288,
+  "worldTotal": 158629,
   "topCountries": [
    {
     "code": "FI",
-    "count": 114759
+    "count": 114763
    },
    {
     "code": "SE",
-    "count": 26902
+    "count": 27147
    },
    {
     "code": "RU",
-    "count": 7341
+    "count": 7397
    },
    {
     "code": "EE",
-    "count": 5483
+    "count": 5484
    },
    {
     "code": "JP",
-    "count": 886
+    "count": 888
    },
    {
     "code": "UA",
-    "count": 778
+    "count": 779
    },
    {
     "code": "RO",
-    "count": 302
+    "count": 309
    },
    {
     "code": "PL",
@@ -249,15 +249,15 @@
    },
    {
     "code": "HU",
-    "count": 193
+    "count": 194
    },
    {
     "code": "SI",
-    "count": 153
+    "count": 154
    },
    {
     "code": "CN",
-    "count": 94
+    "count": 95
    }
   ]
  },

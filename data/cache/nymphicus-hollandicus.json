@@ -3,7 +3,7 @@
  "name": "Nymphicus hollandicus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:39:55.406Z",
- "gbifAt": "2026-12-13T09:36:59.807Z",
+ "gbifAt": "2026-12-20T23:09:31.289Z",
  "names": {
   "da": "Nymfeparakit",
   "en": "Cockatiel",
@@ -219,15 +219,15 @@
    6,
    1
   ],
-  "worldTotal": 116483,
+  "worldTotal": 116495,
   "topCountries": [
    {
     "code": "AU",
-    "count": 109883
+    "count": 109898
    },
    {
     "code": "US",
-    "count": 1184
+    "count": 1185
    },
    {
     "code": "BE",
@@ -263,7 +263,7 @@
    },
    {
     "code": "IL",
-    "count": 135
+    "count": 134
    },
    {
     "code": "IT",

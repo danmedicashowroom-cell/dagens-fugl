@@ -3,7 +3,7 @@
  "name": "Gyps fulvus",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:58.331Z",
- "gbifAt": "2026-12-13T09:35:33.258Z",
+ "gbifAt": "2026-12-20T23:08:01.863Z",
  "names": {
   "da": "Gåsegrib",
   "en": "Griffon Vulture",
@@ -179,15 +179,15 @@
    0,
    0
   ],
-  "worldTotal": 1957940,
+  "worldTotal": 1958205,
   "topCountries": [
    {
     "code": "BG",
-    "count": 642236
+    "count": 642239
    },
    {
     "code": "ES",
-    "count": 414466
+    "count": 414614
    },
    {
     "code": "RS",
@@ -195,15 +195,15 @@
    },
    {
     "code": "GR",
-    "count": 204254
+    "count": 204261
    },
    {
     "code": "FR",
-    "count": 109390
+    "count": 109413
    },
    {
     "code": "TR",
-    "count": 34456
+    "count": 34457
    },
    {
     "code": "MK",
@@ -211,11 +211,11 @@
    },
    {
     "code": "PT",
-    "count": 32126
+    "count": 32139
    },
    {
     "code": "IL",
-    "count": 26300
+    "count": 26306
    },
    {
     "code": "YE",
@@ -227,7 +227,7 @@
    },
    {
     "code": "IN",
-    "count": 6210
+    "count": 6211
    }
   ]
  },

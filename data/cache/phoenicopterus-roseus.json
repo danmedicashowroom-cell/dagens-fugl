@@ -3,7 +3,7 @@
  "name": "Phoenicopterus roseus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:44:33.858Z",
- "gbifAt": "2026-12-13T09:35:52.486Z",
+ "gbifAt": "2026-12-20T23:08:24.592Z",
  "names": {
   "da": "Stor Flamingo",
   "en": "Greater Flamingo",
@@ -169,55 +169,55 @@
    3,
    3
   ],
-  "worldTotal": 547270,
+  "worldTotal": 547698,
   "topCountries": [
    {
     "code": "ES",
-    "count": 150964
+    "count": 151180
    },
    {
     "code": "FR",
-    "count": 132587
+    "count": 132614
    },
    {
     "code": "PT",
-    "count": 52556
+    "count": 52590
    },
    {
     "code": "IN",
-    "count": 31641
+    "count": 31659
    },
    {
     "code": "ZA",
-    "count": 21457
+    "count": 21481
    },
    {
     "code": "IT",
-    "count": 20297
+    "count": 20321
    },
    {
     "code": "AE",
-    "count": 18186
+    "count": 18187
    },
    {
     "code": "NL",
-    "count": 16792
+    "count": 16800
    },
    {
     "code": "GR",
-    "count": 16757
+    "count": 16766
    },
    {
     "code": "IL",
-    "count": 14454
+    "count": 14459
    },
    {
     "code": "TR",
-    "count": 13904
+    "count": 13909
    },
    {
     "code": "KE",
-    "count": 6003
+    "count": 6006
    }
   ]
  },

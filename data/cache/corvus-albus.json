@@ -3,7 +3,7 @@
  "name": "Corvus albus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:00:48.934Z",
- "gbifAt": "2026-12-13T09:36:24.400Z",
+ "gbifAt": "2026-12-20T23:08:56.873Z",
  "names": {
   "da": "Broget Krage",
   "en": "Pied Crow",
@@ -198,39 +198,39 @@
    0,
    0
   ],
-  "worldTotal": 508708,
+  "worldTotal": 508837,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 317275
+    "count": 317325
    },
    {
     "code": "KE",
-    "count": 39734
+    "count": 39735
    },
    {
     "code": "UG",
-    "count": 13929
+    "count": 13930
    },
    {
     "code": "TZ",
-    "count": 13917
+    "count": 13921
    },
    {
     "code": "ZW",
-    "count": 13515
+    "count": 13517
    },
    {
     "code": "NA",
-    "count": 12516
+    "count": 12520
    },
    {
     "code": "GH",
-    "count": 10993
+    "count": 10994
    },
    {
     "code": "GM",
-    "count": 10203
+    "count": 10211
    },
    {
     "code": "NG",
@@ -238,15 +238,15 @@
    },
    {
     "code": "MG",
-    "count": 8798
+    "count": 8834
    },
    {
     "code": "ZM",
-    "count": 6897
+    "count": 6898
    },
    {
     "code": "ET",
-    "count": 6864
+    "count": 6865
    }
   ]
  },

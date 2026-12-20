@@ -3,7 +3,7 @@
  "name": "Scopus umbretta",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:45:53.538Z",
- "gbifAt": "2026-12-13T09:36:04.675Z",
+ "gbifAt": "2026-12-20T23:08:35.451Z",
  "names": {
   "da": "Hammerhoved",
   "en": "Hamerkop",
@@ -168,47 +168,47 @@
    0,
    0
   ],
-  "worldTotal": 227701,
+  "worldTotal": 227782,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 115900
+    "count": 115936
    },
    {
     "code": "KE",
-    "count": 24766
+    "count": 24770
    },
    {
     "code": "UG",
-    "count": 13118
+    "count": 13121
    },
    {
     "code": "TZ",
-    "count": 11409
+    "count": 11412
    },
    {
     "code": "ZW",
-    "count": 8698
+    "count": 8702
    },
    {
     "code": "BW",
-    "count": 7040
+    "count": 7043
    },
    {
     "code": "GM",
-    "count": 6932
+    "count": 6944
    },
    {
     "code": "ZM",
-    "count": 6516
+    "count": 6517
    },
    {
     "code": "ET",
-    "count": 4143
+    "count": 4146
    },
    {
     "code": "NA",
-    "count": 4098
+    "count": 4099
    },
    {
     "code": "NG",
@@ -216,7 +216,7 @@
    },
    {
     "code": "RW",
-    "count": 3369
+    "count": 3370
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Pavo cristatus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:01:16.827Z",
- "gbifAt": "2026-12-13T09:36:27.624Z",
+ "gbifAt": "2026-12-20T23:08:59.332Z",
  "names": {
   "da": "Påfugl",
   "en": "Indian Peafowl",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 9451184,
-  "dkTotal": 1048,
+  "dkTotal": 1049,
   "dkMonths": [
    49,
    38,
@@ -187,37 +187,37 @@
    51,
    29,
    25,
-   22
+   23
   ],
-  "worldTotal": 620741,
+  "worldTotal": 621052,
   "topCountries": [
    {
     "code": "IN",
-    "count": 474881
+    "count": 474990
    },
    {
     "code": "US",
-    "count": 63800
+    "count": 63866
    },
    {
     "code": "LK",
-    "count": 28520
+    "count": 28586
    },
    {
     "code": "AU",
-    "count": 9730
+    "count": 9742
    },
    {
     "code": "ZA",
-    "count": 7686
+    "count": 7690
    },
    {
     "code": "NP",
-    "count": 5218
+    "count": 5225
    },
    {
     "code": "NZ",
-    "count": 4874
+    "count": 4875
    },
    {
     "code": "TW",
@@ -225,11 +225,11 @@
    },
    {
     "code": "CA",
-    "count": 2951
+    "count": 2961
    },
    {
     "code": "ES",
-    "count": 1748
+    "count": 1751
    },
    {
     "code": "BE",
@@ -237,7 +237,7 @@
    },
    {
     "code": "GB",
-    "count": 1415
+    "count": 1421
    }
   ]
  },

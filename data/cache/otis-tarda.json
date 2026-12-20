@@ -3,7 +3,7 @@
  "name": "Otis tarda",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:43:02.676Z",
- "gbifAt": "2026-12-13T09:35:41.207Z",
+ "gbifAt": "2026-12-20T23:08:10.618Z",
  "names": {
   "da": "Stortrappe",
   "en": "Great Bustard",
@@ -169,15 +169,15 @@
    0,
    0
   ],
-  "worldTotal": 64627,
+  "worldTotal": 64660,
   "topCountries": [
    {
     "code": "ES",
-    "count": 43897
+    "count": 43914
    },
    {
     "code": "PT",
-    "count": 7126
+    "count": 7128
    },
    {
     "code": "DE",
@@ -185,7 +185,7 @@
    },
    {
     "code": "NL",
-    "count": 2429
+    "count": 2431
    },
    {
     "code": "HU",
@@ -193,15 +193,15 @@
    },
    {
     "code": "UA",
-    "count": 1456
+    "count": 1463
    },
    {
     "code": "AT",
-    "count": 1098
+    "count": 1100
    },
    {
     "code": "CN",
-    "count": 756
+    "count": 757
    },
    {
     "code": "GB",
@@ -209,7 +209,7 @@
    },
    {
     "code": "BE",
-    "count": 416
+    "count": 417
    },
    {
     "code": "TR",

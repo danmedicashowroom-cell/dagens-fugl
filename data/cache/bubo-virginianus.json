@@ -3,7 +3,7 @@
  "name": "Bubo virginianus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:45:30.582Z",
- "gbifAt": "2026-12-13T09:37:33.628Z",
+ "gbifAt": "2026-12-20T23:10:05.262Z",
  "names": {
   "da": "Amerikansk Stor Hornugle",
   "en": "Great Horned Owl",
@@ -189,55 +189,55 @@
    0,
    0
   ],
-  "worldTotal": 1554427,
+  "worldTotal": 1559013,
   "topCountries": [
    {
     "code": "US",
-    "count": 1366998
+    "count": 1367588
    },
    {
     "code": "CA",
-    "count": 159870
+    "count": 159953
    },
    {
     "code": "MX",
-    "count": 10082
-   },
-   {
-    "code": "BR",
-    "count": 4849
-   },
-   {
-    "code": "AR",
-    "count": 3556
-   },
-   {
-    "code": "GT",
-    "count": 1455
+    "count": 10100
    },
    {
     "code": "CO",
-    "count": 1031
+    "count": 5991
+   },
+   {
+    "code": "BR",
+    "count": 4557
+   },
+   {
+    "code": "AR",
+    "count": 2921
+   },
+   {
+    "code": "GT",
+    "count": 1456
    },
    {
     "code": "EC",
-    "count": 972
-   },
-   {
-    "code": "UY",
-    "count": 955
+    "count": 1006
    },
    {
     "code": "HN",
     "count": 904
    },
    {
+    "code": "UY",
+    "count": 834
+   },
+   {
     "code": "VE",
-    "count": 593
+    "count": 574
    },
    {
     "code": "GY",
-    "count": 433
+    "count": 430
    }
   ]
  },

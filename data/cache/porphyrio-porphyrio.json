@@ -3,7 +3,7 @@
  "name": "Porphyrio porphyrio",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:43:12.694Z",
- "gbifAt": "2026-12-13T09:35:43.004Z",
+ "gbifAt": "2026-12-20T23:08:12.255Z",
  "names": {
   "da": "Sultanhøne",
   "en": "Western Swamphen",
@@ -168,27 +168,27 @@
    2,
    1
   ],
-  "worldTotal": 760232,
+  "worldTotal": 760406,
   "topCountries": [
    {
     "code": "AU",
-    "count": 260392
+    "count": 260391
    },
    {
     "code": "IN",
-    "count": 206944
+    "count": 206992
    },
    {
     "code": "ES",
-    "count": 87852
+    "count": 87892
    },
    {
     "code": "US",
-    "count": 53572
+    "count": 53606
    },
    {
     "code": "ZA",
-    "count": 49376
+    "count": 49385
    },
    {
     "code": "FR",
@@ -196,15 +196,15 @@
    },
    {
     "code": "PT",
-    "count": 15297
+    "count": 15309
    },
    {
     "code": "LK",
-    "count": 14168
+    "count": 14171
    },
    {
     "code": "TH",
-    "count": 9646
+    "count": 9650
    },
    {
     "code": "NL",
@@ -216,7 +216,7 @@
    },
    {
     "code": "EG",
-    "count": 2360
+    "count": 2369
    }
   ]
  },

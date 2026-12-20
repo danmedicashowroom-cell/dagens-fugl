@@ -3,7 +3,7 @@
  "name": "Pyrrhocorax pyrrhocorax",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:42:41.072Z",
- "gbifAt": "2026-12-13T09:35:39.240Z",
+ "gbifAt": "2026-12-20T23:08:08.565Z",
  "names": {
   "da": "Alpekrage",
   "en": "Red-billed Chough",
@@ -159,19 +159,19 @@
    0,
    0
   ],
-  "worldTotal": 275875,
+  "worldTotal": 275941,
   "topCountries": [
    {
     "code": "ES",
-    "count": 116365
+    "count": 116397
    },
    {
     "code": "FR",
-    "count": 47046
+    "count": 47056
    },
    {
     "code": "GB",
-    "count": 23941
+    "count": 23945
    },
    {
     "code": "IM",
@@ -183,11 +183,11 @@
    },
    {
     "code": "IN",
-    "count": 9633
+    "count": 9635
    },
    {
     "code": "CN",
-    "count": 9003
+    "count": 9006
    },
    {
     "code": "PT",
@@ -203,11 +203,11 @@
    },
    {
     "code": "MA",
-    "count": 3547
+    "count": 3549
    },
    {
     "code": "BT",
-    "count": 3378
+    "count": 3379
    }
   ]
  },

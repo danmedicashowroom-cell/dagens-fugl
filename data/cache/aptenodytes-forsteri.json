@@ -3,7 +3,7 @@
  "name": "Aptenodytes forsteri",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:41:51.020Z",
- "gbifAt": "2026-12-13T09:37:13.142Z",
+ "gbifAt": "2026-12-20T23:09:44.915Z",
  "names": {
   "da": "Kejserpingvin",
   "en": "Emperor Penguin",
@@ -148,11 +148,11 @@
    0,
    0
   ],
-  "worldTotal": 132321,
+  "worldTotal": 132333,
   "topCountries": [
    {
     "code": "AQ",
-    "count": 108697
+    "count": 108707
    },
    {
     "code": "HM",
@@ -183,15 +183,15 @@
     "count": 10
    },
    {
+    "code": "GS",
+    "count": 7
+   },
+   {
     "code": "CA",
     "count": 6
    },
    {
     "code": "AR",
-    "count": 5
-   },
-   {
-    "code": "GS",
     "count": 5
    },
    {

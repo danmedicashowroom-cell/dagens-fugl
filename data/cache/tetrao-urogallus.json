@@ -3,7 +3,7 @@
  "name": "Tetrao urogallus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:43:29.391Z",
- "gbifAt": "2026-12-13T09:35:44.868Z",
+ "gbifAt": "2026-12-20T23:08:14.055Z",
  "names": {
   "da": "Tjur",
   "en": "Western capercaillie",
@@ -229,19 +229,19 @@
    0,
    0
   ],
-  "worldTotal": 242947,
+  "worldTotal": 243297,
   "topCountries": [
    {
     "code": "SE",
-    "count": 124130
+    "count": 124450
    },
    {
     "code": "FI",
-    "count": 30741
+    "count": 30748
    },
    {
     "code": "NO",
-    "count": 27674
+    "count": 27676
    },
    {
     "code": "GB",
@@ -249,7 +249,7 @@
    },
    {
     "code": "FR",
-    "count": 11237
+    "count": 11238
    },
    {
     "code": "EE",
@@ -257,11 +257,11 @@
    },
    {
     "code": "AT",
-    "count": 5542
+    "count": 5543
    },
    {
     "code": "RU",
-    "count": 4899
+    "count": 4917
    },
    {
     "code": "CH",

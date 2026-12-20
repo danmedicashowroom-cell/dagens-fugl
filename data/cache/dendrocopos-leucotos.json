@@ -3,7 +3,7 @@
  "name": "Dendrocopos leucotos",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:44:13.586Z",
- "gbifAt": "2026-12-13T09:35:50.413Z",
+ "gbifAt": "2026-12-20T23:08:20.462Z",
  "names": {
   "da": "Hvidrygget Flagspætte",
   "en": "White-backed Woodpecker",
@@ -179,11 +179,11 @@
    0,
    0
   ],
-  "worldTotal": 91970,
+  "worldTotal": 92161,
   "topCountries": [
    {
     "code": "RU",
-    "count": 20597
+    "count": 20699
    },
    {
     "code": "FI",
@@ -199,15 +199,15 @@
    },
    {
     "code": "KR",
-    "count": 5986
+    "count": 6038
    },
    {
     "code": "TW",
-    "count": 5336
+    "count": 5337
    },
    {
     "code": "JP",
-    "count": 3414
+    "count": 3418
    },
    {
     "code": "FR",
@@ -215,19 +215,19 @@
    },
    {
     "code": "PL",
-    "count": 2427
+    "count": 2428
    },
    {
     "code": "SE",
-    "count": 1598
+    "count": 1612
    },
    {
     "code": "AT",
-    "count": 1215
+    "count": 1216
    },
    {
     "code": "CN",
-    "count": 1155
+    "count": 1157
    }
   ]
  },

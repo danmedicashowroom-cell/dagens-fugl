@@ -3,7 +3,7 @@
  "name": "Himantopus himantopus",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:43:18.197Z",
- "gbifAt": "2026-12-13T09:35:43.429Z",
+ "gbifAt": "2026-12-20T23:08:13.134Z",
  "names": {
   "da": "Stylteløber",
   "en": "Black-winged Stilt",
@@ -229,39 +229,39 @@
    1,
    0
   ],
-  "worldTotal": 1440975,
+  "worldTotal": 1441643,
   "topCountries": [
    {
     "code": "ES",
-    "count": 234477
+    "count": 234593
    },
    {
     "code": "IN",
-    "count": 225331
+    "count": 225395
    },
    {
     "code": "TW",
-    "count": 158055
+    "count": 158200
    },
    {
     "code": "FR",
-    "count": 125942
+    "count": 125965
    },
    {
     "code": "ZA",
-    "count": 111914
+    "count": 111966
    },
    {
     "code": "NL",
-    "count": 81520
+    "count": 81535
    },
    {
     "code": "PT",
-    "count": 67488
+    "count": 67532
    },
    {
     "code": "IL",
-    "count": 44926
+    "count": 44930
    },
    {
     "code": "AU",
@@ -269,15 +269,15 @@
    },
    {
     "code": "TH",
-    "count": 34629
+    "count": 34656
    },
    {
     "code": "AE",
-    "count": 27928
+    "count": 27931
    },
    {
     "code": "CN",
-    "count": 20208
+    "count": 20224
    }
   ]
  },
