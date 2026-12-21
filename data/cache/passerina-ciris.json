@@ -3,7 +3,7 @@
  "name": "Passerina ciris",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:19:50.186Z",
- "gbifAt": "2026-12-14T09:57:31.498Z",
+ "gbifAt": "2026-12-21T23:08:00.549Z",
  "names": {
   "da": "Pavefinke",
   "en": null,
@@ -219,15 +219,15 @@
    0,
    0
   ],
-  "worldTotal": 547825,
+  "worldTotal": 547948,
   "topCountries": [
    {
     "code": "US",
-    "count": 492826
+    "count": 492935
    },
    {
     "code": "MX",
-    "count": 33330
+    "count": 33342
    },
    {
     "code": "CR",
@@ -235,7 +235,7 @@
    },
    {
     "code": "GT",
-    "count": 3494
+    "count": 3495
    },
    {
     "code": "BS",

@@ -3,7 +3,7 @@
  "name": "Thraupis episcopus",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:25:39.712Z",
- "gbifAt": "2026-12-14T09:58:12.795Z",
+ "gbifAt": "2026-12-21T23:08:46.387Z",
  "names": {
   "da": "Blågrå Tangar",
   "en": "Blue-grey Tanager",
@@ -219,47 +219,47 @@
    0,
    0
   ],
-  "worldTotal": 1231761,
+  "worldTotal": 1231911,
   "topCountries": [
    {
     "code": "CO",
-    "count": 326992
+    "count": 327024
    },
    {
     "code": "CR",
-    "count": 310248
+    "count": 310289
    },
    {
     "code": "PA",
-    "count": 119558
+    "count": 119566
    },
    {
     "code": "EC",
-    "count": 107992
+    "count": 108008
    },
    {
     "code": "VE",
-    "count": 102309
+    "count": 102311
    },
    {
     "code": "PE",
-    "count": 66137
+    "count": 66148
    },
    {
     "code": "BZ",
-    "count": 38286
+    "count": 38289
    },
    {
     "code": "MX",
-    "count": 31690
+    "count": 31705
    },
    {
     "code": "GT",
-    "count": 23857
+    "count": 23860
    },
    {
     "code": "BR",
-    "count": 22206
+    "count": 22218
    },
    {
     "code": "NI",
@@ -267,7 +267,7 @@
    },
    {
     "code": "HN",
-    "count": 18127
+    "count": 18128
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Aythya affinis",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:11:44.473Z",
- "gbifAt": "2026-12-14T09:58:57.203Z",
+ "gbifAt": "2026-12-21T23:09:37.195Z",
  "names": {
   "da": "Lille Bjergand",
   "en": "Lesser Scaup",
@@ -229,31 +229,31 @@
    0,
    60
   ],
-  "worldTotal": 2537519,
+  "worldTotal": 2537937,
   "topCountries": [
    {
     "code": "US",
-    "count": 2059232
+    "count": 2059505
    },
    {
     "code": "CA",
-    "count": 425656
+    "count": 425711
    },
    {
     "code": "MX",
-    "count": 15109
+    "count": 15125
    },
    {
     "code": "NL",
-    "count": 7335
+    "count": 7396
    },
    {
     "code": "GB",
-    "count": 4171
+    "count": 4172
    },
    {
     "code": "CR",
-    "count": 3745
+    "count": 3746
    },
    {
     "code": "GT",
@@ -277,7 +277,7 @@
    },
    {
     "code": "ES",
-    "count": 1436
+    "count": 1437
    }
   ]
  },

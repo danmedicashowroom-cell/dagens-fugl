@@ -3,7 +3,7 @@
  "name": "Spheniscus humboldti",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:25:11.406Z",
- "gbifAt": "2026-12-14T09:58:08.944Z",
+ "gbifAt": "2026-12-21T23:08:43.797Z",
  "names": {
   "da": "Humboldtpingvin",
   "en": "Humboldt Penguin",
@@ -189,15 +189,15 @@
    1,
    0
   ],
-  "worldTotal": 11699,
+  "worldTotal": 11728,
   "topCountries": [
    {
     "code": "CL",
-    "count": 6065
+    "count": 6075
    },
    {
     "code": "PE",
-    "count": 4975
+    "count": 4992
    },
    {
     "code": "US",

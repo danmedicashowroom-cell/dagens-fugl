@@ -3,7 +3,7 @@
  "name": "Mesembrinibis cayennensis",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:09:28.927Z",
- "gbifAt": "2026-12-14T09:58:41.522Z",
+ "gbifAt": "2026-12-21T23:09:19.197Z",
  "names": {
   "da": "Grøn Ibis",
   "en": "Green ibis",
@@ -178,23 +178,23 @@
    0,
    0
   ],
-  "worldTotal": 121596,
+  "worldTotal": 121629,
   "topCountries": [
    {
     "code": "BR",
-    "count": 49212
+    "count": 49224
    },
    {
     "code": "CR",
-    "count": 29946
+    "count": 29958
    },
    {
     "code": "CO",
-    "count": 24619
+    "count": 24620
    },
    {
     "code": "PE",
-    "count": 4513
+    "count": 4515
    },
    {
     "code": "PA",
@@ -202,11 +202,11 @@
    },
    {
     "code": "BO",
-    "count": 2197
+    "count": 2201
    },
    {
     "code": "VE",
-    "count": 2003
+    "count": 2004
    },
    {
     "code": "AR",
@@ -225,7 +225,7 @@
     "count": 538
    },
    {
-    "code": "NI",
+    "code": "GF",
     "count": 443
    }
   ]

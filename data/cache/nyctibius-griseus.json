@@ -3,7 +3,7 @@
  "name": "Nyctibius griseus",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:07:00.463Z",
- "gbifAt": "2026-12-14T09:58:18.422Z",
+ "gbifAt": "2026-12-21T23:08:53.614Z",
  "names": {
   "da": "Potu",
   "en": "Common Potoo",
@@ -189,35 +189,35 @@
    0,
    0
   ],
-  "worldTotal": 67772,
+  "worldTotal": 67825,
   "topCountries": [
    {
     "code": "CO",
-    "count": 16565
+    "count": 16570
    },
    {
     "code": "BR",
-    "count": 15096
+    "count": 15110
    },
    {
     "code": "EC",
-    "count": 10431
+    "count": 10444
    },
    {
     "code": "CR",
-    "count": 7065
+    "count": 7070
    },
    {
     "code": "AR",
-    "count": 4519
+    "count": 4522
    },
    {
     "code": "PE",
-    "count": 4065
+    "count": 4070
    },
    {
     "code": "PA",
-    "count": 3677
+    "count": 3680
    },
    {
     "code": "TT",
@@ -225,7 +225,7 @@
    },
    {
     "code": "PY",
-    "count": 1210
+    "count": 1211
    },
    {
     "code": "BO",
@@ -237,7 +237,7 @@
    },
    {
     "code": "GY",
-    "count": 496
+    "count": 497
    }
   ]
  },

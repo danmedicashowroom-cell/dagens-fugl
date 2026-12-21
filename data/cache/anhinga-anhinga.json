@@ -3,7 +3,7 @@
  "name": "Anhinga anhinga",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:06:43.311Z",
- "gbifAt": "2026-12-14T09:58:16.811Z",
+ "gbifAt": "2026-12-21T23:08:52.152Z",
  "names": {
   "da": "Amerikansk Slangehalsfugl",
   "en": null,
@@ -229,27 +229,27 @@
    0,
    0
   ],
-  "worldTotal": 1425058,
+  "worldTotal": 1425510,
   "topCountries": [
    {
     "code": "US",
-    "count": 1240649
+    "count": 1240980
    },
    {
     "code": "CR",
-    "count": 42772
+    "count": 42793
    },
    {
     "code": "MX",
-    "count": 32357
+    "count": 32402
    },
    {
     "code": "BR",
-    "count": 29621
+    "count": 29641
    },
    {
     "code": "PA",
-    "count": 11635
+    "count": 11639
    },
    {
     "code": "BZ",
@@ -257,19 +257,19 @@
    },
    {
     "code": "CO",
-    "count": 10650
+    "count": 10651
    },
    {
     "code": "EC",
-    "count": 8135
+    "count": 8143
    },
    {
     "code": "AR",
-    "count": 7269
+    "count": 7270
    },
    {
     "code": "PE",
-    "count": 5850
+    "count": 5857
    },
    {
     "code": "CU",
@@ -277,7 +277,7 @@
    },
    {
     "code": "TT",
-    "count": 3275
+    "count": 3276
    }
   ]
  },

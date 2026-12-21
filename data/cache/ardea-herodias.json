@@ -3,7 +3,7 @@
  "name": "Ardea herodias",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:21:40.334Z",
- "gbifAt": "2026-12-14T09:57:42.725Z",
+ "gbifAt": "2026-12-21T23:08:15.929Z",
  "names": {
   "da": "Stor Blåhejre",
   "en": "Great blue heron",
@@ -199,35 +199,35 @@
    0,
    0
   ],
-  "worldTotal": 13185558,
+  "worldTotal": 13188018,
   "topCountries": [
    {
     "code": "US",
-    "count": 11378859
+    "count": 11380903
    },
    {
     "code": "CA",
-    "count": 1536486
+    "count": 1536695
    },
    {
     "code": "MX",
-    "count": 113321
+    "count": 113459
    },
    {
     "code": "CR",
-    "count": 36390
+    "count": 36406
    },
    {
     "code": "BZ",
-    "count": 20050
+    "count": 20055
    },
    {
     "code": "PA",
-    "count": 10839
+    "count": 10845
    },
    {
     "code": "EC",
-    "count": 9694
+    "count": 9704
    },
    {
     "code": "CU",
@@ -243,11 +243,11 @@
    },
    {
     "code": "GT",
-    "count": 7149
+    "count": 7155
    },
    {
     "code": "BS",
-    "count": 6448
+    "count": 6449
    }
   ]
  },

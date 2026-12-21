@@ -3,7 +3,7 @@
  "name": "Falco sparverius",
  "region": "dk",
  "fetchedAt": "2026-11-30T03:22:17.554Z",
- "gbifAt": "2026-12-14T09:57:48.434Z",
+ "gbifAt": "2026-12-21T23:08:23.105Z",
  "names": {
   "da": "Amerikansk Tårnfalk",
   "en": "American kestrel",
@@ -219,55 +219,55 @@
    62,
    17
   ],
-  "worldTotal": 5310582,
+  "worldTotal": 5311653,
   "topCountries": [
    {
     "code": "US",
-    "count": 4386849
+    "count": 4387631
    },
    {
     "code": "CA",
-    "count": 450668
+    "count": 450700
    },
    {
     "code": "MX",
-    "count": 87337
+    "count": 87482
    },
    {
     "code": "AR",
-    "count": 74229
+    "count": 74251
    },
    {
     "code": "CL",
-    "count": 43904
+    "count": 43909
    },
    {
     "code": "PE",
-    "count": 33801
+    "count": 33808
    },
    {
     "code": "CO",
-    "count": 32782
+    "count": 32784
    },
    {
     "code": "BR",
-    "count": 26361
+    "count": 26373
    },
    {
     "code": "PR",
-    "count": 20715
+    "count": 20720
    },
    {
     "code": "CU",
-    "count": 20519
+    "count": 20522
    },
    {
     "code": "EC",
-    "count": 18723
+    "count": 18737
    },
    {
     "code": "BS",
-    "count": 12293
+    "count": 12294
    }
   ]
  },

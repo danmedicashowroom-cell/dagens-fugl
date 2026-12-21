@@ -3,7 +3,7 @@
  "name": "Haemorhous mexicanus",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:23:59.377Z",
- "gbifAt": "2026-12-14T09:57:59.623Z",
+ "gbifAt": "2026-12-21T23:08:33.137Z",
  "names": {
   "da": "Husfinke",
   "en": null,
@@ -209,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 19414464,
+  "worldTotal": 19416216,
   "topCountries": [
    {
     "code": "US",
-    "count": 17739718
+    "count": 17741169
    },
    {
     "code": "CA",
-    "count": 1445577
+    "count": 1445748
    },
    {
     "code": "MX",
-    "count": 224030
+    "count": 224154
    },
    {
     "code": "GR",
@@ -229,7 +229,7 @@
    },
    {
     "code": "ES",
-    "count": 1576
+    "count": 1578
    },
    {
     "code": "NL",

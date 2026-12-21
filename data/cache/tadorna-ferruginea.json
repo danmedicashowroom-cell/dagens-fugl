@@ -3,7 +3,7 @@
  "name": "Tadorna ferruginea",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:11:11.124Z",
- "gbifAt": "2026-12-14T09:58:53.227Z",
+ "gbifAt": "2026-12-21T23:09:33.607Z",
  "names": {
   "da": "Rustand",
   "en": "Ruddy Shelduck",
@@ -219,35 +219,35 @@
    23,
    10
   ],
-  "worldTotal": 391510,
+  "worldTotal": 391807,
   "topCountries": [
    {
     "code": "NL",
-    "count": 81585
+    "count": 81596
    },
    {
     "code": "IN",
-    "count": 69645
+    "count": 69681
    },
    {
     "code": "DE",
-    "count": 36176
+    "count": 36201
    },
    {
     "code": "RU",
-    "count": 33894
+    "count": 33982
    },
    {
     "code": "ES",
-    "count": 26274
+    "count": 26315
    },
    {
     "code": "CN",
-    "count": 18494
+    "count": 18516
    },
    {
     "code": "BE",
-    "count": 16363
+    "count": 16365
    },
    {
     "code": "TR",
@@ -255,19 +255,19 @@
    },
    {
     "code": "SE",
-    "count": 8240
+    "count": 8245
    },
    {
     "code": "MN",
-    "count": 7712
+    "count": 7713
    },
    {
     "code": "FR",
-    "count": 7414
+    "count": 7420
    },
    {
     "code": "CH",
-    "count": 7128
+    "count": 7130
    }
   ]
  },

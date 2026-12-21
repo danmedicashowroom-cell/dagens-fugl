@@ -3,7 +3,7 @@
  "name": "Vanellus chilensis",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:09:13.958Z",
- "gbifAt": "2026-12-14T09:58:38.555Z",
+ "gbifAt": "2026-12-21T23:09:16.954Z",
  "names": {
   "da": "Sydvibe",
   "en": "Southern Lapwing",
@@ -229,55 +229,55 @@
    0,
    0
   ],
-  "worldTotal": 1089196,
+  "worldTotal": 1089573,
   "topCountries": [
    {
     "code": "BR",
-    "count": 270442
+    "count": 270545
    },
    {
     "code": "AR",
-    "count": 249715
+    "count": 249791
    },
    {
     "code": "CL",
-    "count": 192613
+    "count": 192709
    },
    {
     "code": "CO",
-    "count": 177869
+    "count": 177887
    },
    {
     "code": "CR",
-    "count": 39519
+    "count": 39534
    },
    {
     "code": "UY",
-    "count": 38165
+    "count": 38176
    },
    {
     "code": "PA",
-    "count": 36710
+    "count": 36739
    },
    {
     "code": "VE",
-    "count": 22739
+    "count": 22743
    },
    {
     "code": "PY",
-    "count": 14521
+    "count": 14523
    },
    {
     "code": "EC",
-    "count": 13348
+    "count": 13352
    },
    {
     "code": "BO",
-    "count": 10182
+    "count": 10190
    },
    {
     "code": "TT",
-    "count": 8017
+    "count": 8020
    }
   ]
  },

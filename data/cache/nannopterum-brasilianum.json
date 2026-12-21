@@ -3,7 +3,7 @@
  "name": "Nannopterum brasilianum",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:09:18.673Z",
- "gbifAt": "2026-12-14T09:58:39.224Z",
+ "gbifAt": "2026-12-21T23:09:17.406Z",
  "names": {
   "da": null,
   "en": "Neotropic cormorant",
@@ -209,55 +209,55 @@
    0,
    0
   ],
-  "worldTotal": 1289457,
+  "worldTotal": 1289992,
   "topCountries": [
    {
     "code": "US",
-    "count": 568408
+    "count": 568551
    },
    {
     "code": "AR",
-    "count": 110870
+    "count": 110939
    },
    {
     "code": "CL",
-    "count": 108884
+    "count": 108909
    },
    {
     "code": "MX",
-    "count": 101224
+    "count": 101309
    },
    {
     "code": "BR",
-    "count": 94372
+    "count": 94473
    },
    {
     "code": "CO",
-    "count": 52600
+    "count": 52620
    },
    {
     "code": "CR",
-    "count": 47462
+    "count": 47480
    },
    {
     "code": "PE",
-    "count": 43992
+    "count": 44001
    },
    {
     "code": "PA",
-    "count": 28095
+    "count": 28114
    },
    {
     "code": "BZ",
-    "count": 20567
+    "count": 20569
    },
    {
     "code": "UY",
-    "count": 19218
+    "count": 19228
    },
    {
     "code": "EC",
-    "count": 16967
+    "count": 16978
    }
   ]
  },

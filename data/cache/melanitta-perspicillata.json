@@ -3,7 +3,7 @@
  "name": "Melanitta perspicillata",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:11:22.194Z",
- "gbifAt": "2026-12-14T09:58:54.466Z",
+ "gbifAt": "2026-12-21T23:09:34.777Z",
  "names": {
   "da": "Brilleand",
   "en": "Surf Scoter",
@@ -229,23 +229,23 @@
    203,
    91
   ],
-  "worldTotal": 1186169,
+  "worldTotal": 1186540,
   "topCountries": [
    {
     "code": "US",
-    "count": 915662
+    "count": 915954
    },
    {
     "code": "CA",
-    "count": 248519
+    "count": 248570
    },
    {
     "code": "MX",
-    "count": 5239
+    "count": 5256
    },
    {
     "code": "SE",
-    "count": 4149
+    "count": 4153
    },
    {
     "code": "NO",
@@ -261,7 +261,7 @@
    },
    {
     "code": "NL",
-    "count": 1919
+    "count": 1924
    },
    {
     "code": "ES",
@@ -273,11 +273,11 @@
    },
    {
     "code": "PT",
-    "count": 217
+    "count": 218
    },
    {
     "code": "FR",
-    "count": 185
+    "count": 186
    }
   ]
  },

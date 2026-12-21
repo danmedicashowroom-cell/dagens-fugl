@@ -3,7 +3,7 @@
  "name": "Fregata magnificens",
  "region": "dk",
  "fetchedAt": "2026-11-30T04:07:45.156Z",
- "gbifAt": "2026-12-14T09:58:24.130Z",
+ "gbifAt": "2026-12-21T23:09:00.167Z",
  "names": {
   "da": "Pragtfregatfugl",
   "en": "Magnificent frigatebird",
@@ -229,43 +229,43 @@
    0,
    0
   ],
-  "worldTotal": 780320,
+  "worldTotal": 780685,
   "topCountries": [
    {
     "code": "US",
-    "count": 144656
+    "count": 144700
    },
    {
     "code": "MX",
-    "count": 133977
+    "count": 134130
    },
    {
     "code": "CR",
-    "count": 67569
+    "count": 67595
    },
    {
     "code": "BR",
-    "count": 49882
+    "count": 49903
    },
    {
     "code": "PR",
-    "count": 48520
+    "count": 48521
    },
    {
     "code": "PA",
-    "count": 46078
+    "count": 46116
    },
    {
     "code": "EC",
-    "count": 40676
+    "count": 40685
    },
    {
     "code": "BZ",
-    "count": 31427
+    "count": 31436
    },
    {
     "code": "CO",
-    "count": 26308
+    "count": 26312
    },
    {
     "code": "AI",
@@ -277,7 +277,7 @@
    },
    {
     "code": "VE",
-    "count": 12832
+    "count": 12834
    }
   ]
  },

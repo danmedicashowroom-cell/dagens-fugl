@@ -3,7 +3,7 @@
  "name": "Ara ararauna",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:24:39.586Z",
- "gbifAt": "2026-12-14T09:58:04.081Z",
+ "gbifAt": "2026-12-21T23:08:38.821Z",
  "names": {
   "da": "Blågul Ara",
   "en": "Blue-and-yellow Macaw",
@@ -219,39 +219,39 @@
    2,
    0
   ],
-  "worldTotal": 118136,
+  "worldTotal": 118210,
   "topCountries": [
    {
     "code": "BR",
-    "count": 38738
+    "count": 38764
    },
    {
     "code": "VE",
-    "count": 30818
+    "count": 30820
    },
    {
     "code": "PE",
-    "count": 16729
+    "count": 16743
    },
    {
     "code": "CO",
-    "count": 9405
+    "count": 9407
    },
    {
     "code": "EC",
-    "count": 7084
+    "count": 7091
    },
    {
     "code": "BO",
-    "count": 4473
+    "count": 4483
    },
    {
     "code": "US",
-    "count": 3254
+    "count": 3255
    },
    {
     "code": "PR",
-    "count": 2994
+    "count": 3001
    },
    {
     "code": "PA",
@@ -263,11 +263,11 @@
    },
    {
     "code": "SR",
-    "count": 557
+    "count": 558
    },
    {
     "code": "TT",
-    "count": 557
+    "count": 558
    }
   ]
  },

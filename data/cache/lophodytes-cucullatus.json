@@ -3,7 +3,7 @@
  "name": "Lophodytes cucullatus",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:23:17.760Z",
- "gbifAt": "2026-12-14T09:57:54.482Z",
+ "gbifAt": "2026-12-21T23:08:28.956Z",
  "names": {
   "da": "Hjelmskallesluger",
   "en": "Hooded Merganser",
@@ -229,19 +229,19 @@
    112,
    175
   ],
-  "worldTotal": 3120891,
+  "worldTotal": 3121766,
   "topCountries": [
    {
     "code": "US",
-    "count": 2489455
+    "count": 2490129
    },
    {
     "code": "CA",
-    "count": 618292
+    "count": 618485
    },
    {
     "code": "NL",
-    "count": 5983
+    "count": 5987
    },
    {
     "code": "BE",
@@ -265,7 +265,7 @@
    },
    {
     "code": "GB",
-    "count": 649
+    "count": 651
    },
    {
     "code": "DE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "PT",
-    "count": 127
+    "count": 128
    }
   ]
  },

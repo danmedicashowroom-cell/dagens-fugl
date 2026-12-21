@@ -3,7 +3,7 @@
  "name": "Amazona aestiva",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:08:35.936Z",
- "gbifAt": "2026-12-14T09:58:32.671Z",
+ "gbifAt": "2026-12-21T23:09:10.790Z",
  "names": {
   "da": "Blåpandet Amazone",
   "en": "Blue-fronted Parrot",
@@ -179,23 +179,23 @@
    0,
    0
   ],
-  "worldTotal": 85398,
+  "worldTotal": 85433,
   "topCountries": [
    {
     "code": "BR",
-    "count": 63583
+    "count": 63600
    },
    {
     "code": "AR",
-    "count": 11670
+    "count": 11674
    },
    {
     "code": "PY",
-    "count": 5534
+    "count": 5535
    },
    {
     "code": "BO",
-    "count": 3382
+    "count": 3386
    },
    {
     "code": "US",
@@ -203,11 +203,11 @@
    },
    {
     "code": "PR",
-    "count": 211
+    "count": 212
    },
    {
     "code": "IT",
-    "count": 103
+    "count": 105
    },
    {
     "code": "ZZ",
@@ -227,7 +227,7 @@
    },
    {
     "code": "MX",
-    "count": 6
+    "count": 7
    }
   ]
  },

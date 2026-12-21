@@ -3,7 +3,7 @@
  "name": "Coereba flaveola",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:25:45.448Z",
- "gbifAt": "2026-12-14T09:58:13.320Z",
+ "gbifAt": "2026-12-21T23:08:47.335Z",
  "names": {
   "da": "Banansmutte",
   "en": "Bananaquit",
@@ -199,55 +199,55 @@
    0,
    0
   ],
-  "worldTotal": 1136892,
+  "worldTotal": 1137626,
   "topCountries": [
    {
     "code": "BR",
-    "count": 300978
+    "count": 301022
    },
    {
     "code": "CO",
-    "count": 175216
+    "count": 175773
    },
    {
     "code": "CR",
-    "count": 144409
+    "count": 144438
    },
    {
     "code": "PR",
-    "count": 91523
+    "count": 91534
    },
    {
     "code": "VE",
-    "count": 61690
+    "count": 61691
    },
    {
     "code": "EC",
-    "count": 44869
+    "count": 44872
    },
    {
     "code": "PA",
-    "count": 34512
+    "count": 34517
    },
    {
     "code": "GP",
-    "count": 33769
+    "count": 33770
    },
    {
     "code": "PE",
-    "count": 32500
+    "count": 32507
    },
    {
     "code": "TT",
-    "count": 21269
+    "count": 21270
    },
    {
     "code": "DO",
-    "count": 21190
+    "count": 21198
    },
    {
     "code": "MX",
-    "count": 16965
+    "count": 16976
    }
   ]
  },

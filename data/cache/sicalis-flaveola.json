@@ -3,7 +3,7 @@
  "name": "Sicalis flaveola",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:10:06.251Z",
- "gbifAt": "2026-12-14T09:58:46.198Z",
+ "gbifAt": "2026-12-21T23:09:25.107Z",
  "names": {
   "da": "Safranfinke",
   "en": "Saffron Finch",
@@ -229,55 +229,55 @@
    0,
    0
   ],
-  "worldTotal": 842707,
+  "worldTotal": 843140,
   "topCountries": [
    {
     "code": "BR",
-    "count": 270590
+    "count": 270793
    },
    {
     "code": "CO",
-    "count": 189593
+    "count": 189620
    },
    {
     "code": "AR",
-    "count": 138084
+    "count": 138144
    },
    {
     "code": "VE",
-    "count": 56577
+    "count": 56579
    },
    {
     "code": "US",
-    "count": 51303
+    "count": 51331
    },
    {
     "code": "EC",
-    "count": 29088
+    "count": 29114
    },
    {
     "code": "PE",
-    "count": 28330
+    "count": 28339
    },
    {
     "code": "UY",
-    "count": 25257
+    "count": 25271
    },
    {
     "code": "PY",
-    "count": 14135
+    "count": 14136
    },
    {
     "code": "PA",
-    "count": 12369
+    "count": 12379
    },
    {
     "code": "BO",
-    "count": 9474
+    "count": 9491
    },
    {
     "code": "CW",
-    "count": 5313
+    "count": 5333
    }
   ]
  },
