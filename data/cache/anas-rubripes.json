@@ -3,7 +3,7 @@
  "name": "Anas rubripes",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:44:27.975Z",
- "gbifAt": "2026-12-16T09:46:42.275Z",
+ "gbifAt": "2026-12-23T23:07:58.876Z",
  "names": {
   "da": "Sortbrun And",
   "en": "American Black Duck",
@@ -229,15 +229,15 @@
    1,
    0
   ],
-  "worldTotal": 2969090,
+  "worldTotal": 2969347,
   "topCountries": [
    {
     "code": "US",
-    "count": 2077828
+    "count": 2078004
    },
    {
     "code": "CA",
-    "count": 883212
+    "count": 883291
    },
    {
     "code": "SE",
@@ -253,7 +253,7 @@
    },
    {
     "code": "PT",
-    "count": 777
+    "count": 778
    },
    {
     "code": "GB",

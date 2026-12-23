@@ -3,7 +3,7 @@
  "name": "Phylloscopus nitidus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:45.850Z",
- "gbifAt": "2026-12-16T09:47:50.827Z",
+ "gbifAt": "2026-12-23T23:09:16.052Z",
  "names": {
   "da": "Kaukasisk Lundsanger",
   "en": "Green Warbler",
@@ -127,15 +127,15 @@
    0,
    0
   ],
-  "worldTotal": 76671,
+  "worldTotal": 76697,
   "topCountries": [
    {
     "code": "IN",
-    "count": 61753
+    "count": 61754
    },
    {
     "code": "LK",
-    "count": 6318
+    "count": 6338
    },
    {
     "code": "GE",
@@ -143,7 +143,7 @@
    },
    {
     "code": "RU",
-    "count": 1581
+    "count": 1586
    },
    {
     "code": "AM",

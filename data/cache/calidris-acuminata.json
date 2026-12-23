@@ -3,7 +3,7 @@
  "name": "Calidris acuminata",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:47:07.798Z",
- "gbifAt": "2026-12-16T09:46:56.996Z",
+ "gbifAt": "2026-12-23T23:08:17.071Z",
  "names": {
   "da": "Spidshalet ryle",
   "en": "Sharp-tailed Sandpiper",
@@ -159,11 +159,11 @@
    0,
    0
   ],
-  "worldTotal": 178786,
+  "worldTotal": 178841,
   "topCountries": [
    {
     "code": "AU",
-    "count": 128824
+    "count": 128861
    },
    {
     "code": "TW",
@@ -175,15 +175,15 @@
    },
    {
     "code": "CN",
-    "count": 5000
+    "count": 5001
    },
    {
     "code": "NZ",
-    "count": 3024
+    "count": 3028
    },
    {
     "code": "JP",
-    "count": 1814
+    "count": 1816
    },
    {
     "code": "CA",
@@ -199,7 +199,7 @@
    },
    {
     "code": "KR",
-    "count": 940
+    "count": 942
    },
    {
     "code": "PH",
@@ -207,7 +207,7 @@
    },
    {
     "code": "SE",
-    "count": 475
+    "count": 476
    }
   ]
  },

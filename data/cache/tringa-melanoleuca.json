@@ -3,7 +3,7 @@
  "name": "Tringa melanoleuca",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:47:02.263Z",
- "gbifAt": "2026-12-16T09:46:56.352Z",
+ "gbifAt": "2026-12-23T23:08:16.355Z",
  "names": {
   "da": "Stor gulben",
   "en": "Greater Yellowlegs",
@@ -179,35 +179,35 @@
    125,
    0
   ],
-  "worldTotal": 2946971,
+  "worldTotal": 2947389,
   "topCountries": [
    {
     "code": "US",
-    "count": 2300827
+    "count": 2301089
    },
    {
     "code": "CA",
-    "count": 454049
+    "count": 454086
    },
    {
     "code": "MX",
-    "count": 32369
+    "count": 32411
    },
    {
     "code": "CL",
-    "count": 19196
+    "count": 19198
    },
    {
     "code": "AR",
-    "count": 18364
+    "count": 18373
    },
    {
     "code": "CO",
-    "count": 11254
+    "count": 11281
    },
    {
     "code": "PE",
-    "count": 9595
+    "count": 9596
    },
    {
     "code": "PR",
@@ -215,19 +215,19 @@
    },
    {
     "code": "BR",
-    "count": 7298
+    "count": 7300
    },
    {
     "code": "UY",
-    "count": 7041
+    "count": 7046
    },
    {
     "code": "CR",
-    "count": 6814
+    "count": 6817
    },
    {
     "code": "CU",
-    "count": 4841
+    "count": 4842
    }
   ]
  },

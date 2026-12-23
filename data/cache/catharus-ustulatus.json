@@ -3,7 +3,7 @@
  "name": "Catharus ustulatus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:45:48.421Z",
- "gbifAt": "2026-12-16T09:47:57.915Z",
+ "gbifAt": "2026-12-23T23:09:23.250Z",
  "names": {
   "da": "Olivenskovdrossel",
   "en": "Swainson's Thrush",
@@ -199,19 +199,19 @@
    0,
    0
   ],
-  "worldTotal": 2328176,
+  "worldTotal": 2328421,
   "topCountries": [
    {
     "code": "US",
-    "count": 1611359
+    "count": 1611545
    },
    {
     "code": "CA",
-    "count": 531682
+    "count": 531689
    },
    {
     "code": "CO",
-    "count": 58514
+    "count": 58543
    },
    {
     "code": "CR",
@@ -219,7 +219,7 @@
    },
    {
     "code": "EC",
-    "count": 23098
+    "count": 23102
    },
    {
     "code": "PA",
@@ -227,7 +227,7 @@
    },
    {
     "code": "MX",
-    "count": 11692
+    "count": 11696
    },
    {
     "code": "GT",
@@ -235,11 +235,11 @@
    },
    {
     "code": "BZ",
-    "count": 5612
+    "count": 5623
    },
    {
     "code": "PE",
-    "count": 5381
+    "count": 5382
    },
    {
     "code": "HN",

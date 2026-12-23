@@ -3,7 +3,7 @@
  "name": "Phylloscopus ibericus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:40.556Z",
- "gbifAt": "2026-12-16T09:47:50.317Z",
+ "gbifAt": "2026-12-23T23:09:15.549Z",
  "names": {
   "da": "Iberisk Gransanger",
   "en": "Iberian Chiffchaff",
@@ -189,7 +189,7 @@
    0,
    0
   ],
-  "worldTotal": 105338,
+  "worldTotal": 105344,
   "topCountries": [
    {
     "code": "ES",
@@ -197,11 +197,11 @@
    },
    {
     "code": "PT",
-    "count": 27651
+    "count": 27652
    },
    {
     "code": "NL",
-    "count": 5491
+    "count": 5490
    },
    {
     "code": "SE",

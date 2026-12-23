@@ -3,7 +3,7 @@
  "name": "Anarhynchus leschenaultii",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:46:25.271Z",
- "gbifAt": "2026-12-16T09:46:50.162Z",
+ "gbifAt": "2026-12-23T23:08:10.380Z",
  "names": {
   "da": "Ørkenpræstekrave",
   "en": "Greater sand plover",
@@ -169,27 +169,27 @@
    0,
    0
   ],
-  "worldTotal": 130313,
+  "worldTotal": 130362,
   "topCountries": [
    {
     "code": "AU",
-    "count": 33816
+    "count": 33824
    },
    {
     "code": "TW",
-    "count": 24950
+    "count": 24952
    },
    {
     "code": "IN",
-    "count": 11513
+    "count": 11514
    },
    {
     "code": "TH",
-    "count": 6710
+    "count": 6715
    },
    {
     "code": "CN",
-    "count": 4904
+    "count": 4912
    },
    {
     "code": "IL",
@@ -209,15 +209,15 @@
    },
    {
     "code": "KE",
-    "count": 2426
+    "count": 2428
    },
    {
     "code": "MY",
-    "count": 2275
+    "count": 2276
    },
    {
     "code": "PH",
-    "count": 2204
+    "count": 2208
    }
   ]
  },

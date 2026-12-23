@@ -3,7 +3,7 @@
  "name": "Microcarbo pygmaeus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:50:18.330Z",
- "gbifAt": "2026-12-16T09:47:21.940Z",
+ "gbifAt": "2026-12-23T23:08:44.866Z",
  "names": {
   "da": "Dværgskarv",
   "en": "Pygmy Cormorant",
@@ -189,23 +189,23 @@
    0,
    0
   ],
-  "worldTotal": 162241,
+  "worldTotal": 162350,
   "topCountries": [
    {
     "code": "IT",
-    "count": 26642
+    "count": 26655
    },
    {
     "code": "IL",
-    "count": 25409
+    "count": 25411
    },
    {
     "code": "TR",
-    "count": 19390
+    "count": 19391
    },
    {
     "code": "GR",
-    "count": 12377
+    "count": 12381
    },
    {
     "code": "BG",
@@ -213,11 +213,11 @@
    },
    {
     "code": "RS",
-    "count": 11038
+    "count": 11044
    },
    {
     "code": "RO",
-    "count": 7505
+    "count": 7519
    },
    {
     "code": "NL",
@@ -225,19 +225,19 @@
    },
    {
     "code": "HU",
-    "count": 5779
+    "count": 5780
    },
    {
     "code": "HR",
-    "count": 4986
+    "count": 5001
    },
    {
     "code": "DE",
-    "count": 3238
+    "count": 3241
    },
    {
     "code": "SI",
-    "count": 2491
+    "count": 2493
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Hirundapus caudacutus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:41:18.040Z",
- "gbifAt": "2026-12-16T09:47:24.547Z",
+ "gbifAt": "2026-12-23T23:08:48.067Z",
  "names": {
   "da": "Tornhalesejler",
   "en": "White-throated Needletail",
@@ -128,11 +128,11 @@
    0,
    0
   ],
-  "worldTotal": 82648,
+  "worldTotal": 82671,
   "topCountries": [
    {
     "code": "AU",
-    "count": 74484
+    "count": 74499
    },
    {
     "code": "CN",
@@ -140,11 +140,11 @@
    },
    {
     "code": "TW",
-    "count": 1172
+    "count": 1173
    },
    {
     "code": "JP",
-    "count": 857
+    "count": 858
    },
    {
     "code": "IN",
@@ -152,7 +152,7 @@
    },
    {
     "code": "RU",
-    "count": 464
+    "count": 467
    },
    {
     "code": "BT",
@@ -175,7 +175,7 @@
     "count": 151
    },
    {
-    "code": "SG",
+    "code": "NP",
     "count": 146
    }
   ]

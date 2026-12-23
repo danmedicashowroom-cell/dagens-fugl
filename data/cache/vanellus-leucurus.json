@@ -3,7 +3,7 @@
  "name": "Vanellus leucurus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:46:07.125Z",
- "gbifAt": "2026-12-16T09:46:49.667Z",
+ "gbifAt": "2026-12-23T23:08:09.864Z",
  "names": {
   "da": "Sumpvibe",
   "en": "White-tailed Lapwing",
@@ -159,11 +159,11 @@
    0,
    0
   ],
-  "worldTotal": 29058,
+  "worldTotal": 29064,
   "topCountries": [
    {
     "code": "IN",
-    "count": 11041
+    "count": 11043
    },
    {
     "code": "AE",
@@ -175,7 +175,7 @@
    },
    {
     "code": "KW",
-    "count": 1341
+    "count": 1340
    },
    {
     "code": "NL",
@@ -203,11 +203,11 @@
    },
    {
     "code": "UZ",
-    "count": 550
+    "count": 552
    },
    {
     "code": "PK",
-    "count": 350
+    "count": 351
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Calidris pusilla",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:47:39.709Z",
- "gbifAt": "2026-12-16T09:46:59.805Z",
+ "gbifAt": "2026-12-23T23:08:22.697Z",
  "names": {
   "da": "Tyknæbbet dværgryle",
   "en": "Semipalmated Sandpiper",
@@ -178,15 +178,15 @@
    0,
    0
   ],
-  "worldTotal": 1078921,
+  "worldTotal": 1079043,
   "topCountries": [
    {
     "code": "US",
-    "count": 788649
+    "count": 788685
    },
    {
     "code": "CA",
-    "count": 214252
+    "count": 214281
    },
    {
     "code": "PR",
@@ -198,7 +198,7 @@
    },
    {
     "code": "PE",
-    "count": 4565
+    "count": 4567
    },
    {
     "code": "BM",
@@ -206,15 +206,15 @@
    },
    {
     "code": "BR",
-    "count": 4091
+    "count": 4098
    },
    {
     "code": "GP",
-    "count": 3691
+    "count": 3692
    },
    {
     "code": "MX",
-    "count": 3404
+    "count": 3408
    },
    {
     "code": "BB",
@@ -222,7 +222,7 @@
    },
    {
     "code": "CO",
-    "count": 2754
+    "count": 2781
    },
    {
     "code": "VE",

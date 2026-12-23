@@ -3,7 +3,7 @@
  "name": "Botaurus lentiginosus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:50:36.662Z",
- "gbifAt": "2026-12-16T09:47:23.376Z",
+ "gbifAt": "2026-12-23T23:08:46.976Z",
  "names": {
   "da": "Amerikansk Rørdrum",
   "en": "American Bittern",
@@ -159,19 +159,19 @@
    0,
    0
   ],
-  "worldTotal": 423438,
+  "worldTotal": 423498,
   "topCountries": [
    {
     "code": "US",
-    "count": 294677
+    "count": 294732
    },
    {
     "code": "CA",
-    "count": 125893
+    "count": 125895
    },
    {
     "code": "MX",
-    "count": 1268
+    "count": 1269
    },
    {
     "code": "BM",
@@ -191,7 +191,7 @@
    },
    {
     "code": "PT",
-    "count": 99
+    "count": 100
    },
    {
     "code": "DK",

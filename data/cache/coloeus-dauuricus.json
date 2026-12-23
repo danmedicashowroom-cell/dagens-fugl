@@ -3,7 +3,7 @@
  "name": "Coloeus dauuricus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:43:08.475Z",
- "gbifAt": "2026-12-16T09:47:38.609Z",
+ "gbifAt": "2026-12-23T23:09:04.168Z",
  "names": {
   "da": "Sibirisk Allike",
   "en": null,
@@ -103,11 +103,11 @@
    0,
    0
   ],
-  "worldTotal": 12091,
+  "worldTotal": 12097,
   "topCountries": [
    {
     "code": "CN",
-    "count": 6333
+    "count": 6338
    },
    {
     "code": "MN",
@@ -115,7 +115,7 @@
    },
    {
     "code": "RU",
-    "count": 1233
+    "count": 1234
    },
    {
     "code": "JP",

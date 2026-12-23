@@ -3,7 +3,7 @@
  "name": "Elanus caeruleus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:41:57.247Z",
- "gbifAt": "2026-12-16T09:47:30.036Z",
+ "gbifAt": "2026-12-23T23:08:52.079Z",
  "names": {
   "da": "Blå Glente",
   "en": "Black-winged kite",
@@ -219,55 +219,55 @@
    109,
    63
   ],
-  "worldTotal": 683030,
+  "worldTotal": 683305,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 216303
+    "count": 216342
    },
    {
     "code": "IN",
-    "count": 139811
+    "count": 139832
    },
    {
     "code": "TW",
-    "count": 56020
+    "count": 56056
    },
    {
     "code": "IL",
-    "count": 42601
+    "count": 42632
    },
    {
     "code": "FR",
-    "count": 35403
+    "count": 35431
    },
    {
     "code": "PT",
-    "count": 33887
+    "count": 33908
    },
    {
     "code": "ES",
-    "count": 26080
+    "count": 26099
    },
    {
     "code": "KE",
-    "count": 15308
+    "count": 15310
    },
    {
     "code": "TH",
-    "count": 11791
+    "count": 11797
    },
    {
     "code": "CN",
-    "count": 10066
+    "count": 10091
    },
    {
     "code": "NL",
-    "count": 9405
+    "count": 9411
    },
    {
     "code": "TZ",
-    "count": 7085
+    "count": 7090
    }
   ]
  },

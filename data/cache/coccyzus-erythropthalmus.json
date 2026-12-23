@@ -3,7 +3,7 @@
  "name": "Coccyzus erythropthalmus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:44:56.799Z",
- "gbifAt": "2026-12-16T09:46:45.505Z",
+ "gbifAt": "2026-12-23T23:08:05.826Z",
  "names": {
   "da": "Sortnæbbet Gøg",
   "en": "Black-billed Cuckoo",
@@ -199,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 243485,
+  "worldTotal": 243507,
   "topCountries": [
    {
     "code": "US",
-    "count": 178738
+    "count": 178751
    },
    {
     "code": "CA",
-    "count": 62395
+    "count": 62402
    },
    {
     "code": "MX",
@@ -247,7 +247,7 @@
    },
    {
     "code": "GB",
-    "count": 82
+    "count": 83
    }
   ]
  },

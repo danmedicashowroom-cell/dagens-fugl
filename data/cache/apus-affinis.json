@@ -3,7 +3,7 @@
  "name": "Apus affinis",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:41:38.465Z",
- "gbifAt": "2026-12-16T09:47:28.343Z",
+ "gbifAt": "2026-12-23T23:08:49.891Z",
  "names": {
   "da": "Lille Sejler",
   "en": "Little Swift",
@@ -178,27 +178,27 @@
    0,
    0
   ],
-  "worldTotal": 505093,
+  "worldTotal": 505165,
   "topCountries": [
    {
     "code": "IN",
-    "count": 201784
+    "count": 201786
    },
    {
     "code": "ZA",
-    "count": 183393
+    "count": 183407
    },
    {
     "code": "KE",
-    "count": 25784
+    "count": 25786
    },
    {
     "code": "LK",
-    "count": 12525
+    "count": 12531
    },
    {
     "code": "NA",
-    "count": 11205
+    "count": 11206
    },
    {
     "code": "TZ",
@@ -206,19 +206,19 @@
    },
    {
     "code": "NG",
-    "count": 6285
+    "count": 6286
    },
    {
     "code": "MA",
-    "count": 6083
+    "count": 6096
    },
    {
     "code": "GH",
-    "count": 5084
+    "count": 5083
    },
    {
     "code": "ZW",
-    "count": 4363
+    "count": 4364
    },
    {
     "code": "UG",
@@ -226,7 +226,7 @@
    },
    {
     "code": "ES",
-    "count": 3409
+    "count": 3410
    }
   ]
  },

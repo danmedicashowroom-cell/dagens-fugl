@@ -3,7 +3,7 @@
  "name": "Chroicocephalus genei",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:48:50.710Z",
- "gbifAt": "2026-12-16T09:47:11.772Z",
+ "gbifAt": "2026-12-23T23:08:29.992Z",
  "names": {
   "da": "Tyndnæbbet Måge",
   "en": "Slender-billed Gull",
@@ -199,39 +199,39 @@
    0,
    0
   ],
-  "worldTotal": 169725,
+  "worldTotal": 169789,
   "topCountries": [
    {
     "code": "ES",
-    "count": 47223
+    "count": 47236
    },
    {
     "code": "FR",
-    "count": 29019
+    "count": 29021
    },
    {
     "code": "IL",
-    "count": 19161
+    "count": 19160
    },
    {
     "code": "AE",
-    "count": 9419
+    "count": 9420
    },
    {
     "code": "IN",
-    "count": 6272
+    "count": 6280
    },
    {
     "code": "TR",
-    "count": 6194
+    "count": 6198
    },
    {
     "code": "IT",
-    "count": 6082
+    "count": 6083
    },
    {
     "code": "OM",
-    "count": 4897
+    "count": 4902
    },
    {
     "code": "GR",
@@ -239,15 +239,15 @@
    },
    {
     "code": "PT",
-    "count": 4656
+    "count": 4663
    },
    {
     "code": "KW",
-    "count": 3047
+    "count": 3046
    },
    {
     "code": "SN",
-    "count": 2997
+    "count": 2999
    }
   ]
  },

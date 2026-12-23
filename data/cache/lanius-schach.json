@@ -3,7 +3,7 @@
  "name": "Lanius schach",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:42:56.941Z",
- "gbifAt": "2026-12-16T09:47:37.607Z",
+ "gbifAt": "2026-12-23T23:09:00.585Z",
  "names": {
   "da": "Langhalet Tornskade",
   "en": "Long-tailed Shrike",
@@ -189,39 +189,39 @@
    0,
    0
   ],
-  "worldTotal": 470249,
+  "worldTotal": 470468,
   "topCountries": [
    {
     "code": "IN",
-    "count": 221041
+    "count": 221094
    },
    {
     "code": "TW",
-    "count": 93266
+    "count": 93289
    },
    {
     "code": "CN",
-    "count": 68530
+    "count": 68613
    },
    {
     "code": "NP",
-    "count": 19982
+    "count": 19990
    },
    {
     "code": "HK",
-    "count": 15985
+    "count": 16006
    },
    {
     "code": "PH",
-    "count": 10460
+    "count": 10472
    },
    {
     "code": "TH",
-    "count": 7738
+    "count": 7739
    },
    {
     "code": "SG",
-    "count": 5946
+    "count": 5951
    },
    {
     "code": "BD",
@@ -229,7 +229,7 @@
    },
    {
     "code": "MY",
-    "count": 3464
+    "count": 3468
    },
    {
     "code": "PK",
@@ -237,7 +237,7 @@
    },
    {
     "code": "VN",
-    "count": 2842
+    "count": 2846
    }
   ]
  },

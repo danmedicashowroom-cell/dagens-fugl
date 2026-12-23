@@ -3,7 +3,7 @@
  "name": "Phylloscopus bonelli",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:18.461Z",
- "gbifAt": "2026-12-16T09:47:46.211Z",
+ "gbifAt": "2026-12-23T23:09:10.943Z",
  "names": {
   "da": "Bjergløvsanger",
   "en": "Western Bonelli's Warbler",
@@ -199,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 316926,
+  "worldTotal": 316935,
   "topCountries": [
    {
     "code": "FR",
-    "count": 109538
+    "count": 109539
    },
    {
     "code": "ES",
-    "count": 106583
+    "count": 106587
    },
    {
     "code": "CH",
@@ -239,7 +239,7 @@
    },
    {
     "code": "SN",
-    "count": 878
+    "count": 879
    },
    {
     "code": "DK",

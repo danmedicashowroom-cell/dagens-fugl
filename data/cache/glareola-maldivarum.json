@@ -3,7 +3,7 @@
  "name": "Glareola maldivarum",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:48:00.941Z",
- "gbifAt": "2026-12-16T09:47:05.621Z",
+ "gbifAt": "2026-12-23T23:08:25.442Z",
  "names": {
   "da": "Orientbraksvale",
   "en": "Oriental Pratincole",
@@ -159,15 +159,15 @@
    0,
    0
   ],
-  "worldTotal": 64265,
+  "worldTotal": 64280,
   "topCountries": [
    {
     "code": "TW",
-    "count": 26393
+    "count": 26396
    },
    {
     "code": "TH",
-    "count": 9190
+    "count": 9191
    },
    {
     "code": "IN",
@@ -175,7 +175,7 @@
    },
    {
     "code": "AU",
-    "count": 3911
+    "count": 3912
    },
    {
     "code": "KH",
@@ -183,7 +183,7 @@
    },
    {
     "code": "CN",
-    "count": 3379
+    "count": 3383
    },
    {
     "code": "HK",
@@ -191,7 +191,7 @@
    },
    {
     "code": "MY",
-    "count": 1810
+    "count": 1811
    },
    {
     "code": "PH",
@@ -203,11 +203,11 @@
    },
    {
     "code": "SE",
-    "count": 814
+    "count": 815
    },
    {
     "code": "JP",
-    "count": 760
+    "count": 761
    }
   ]
  },

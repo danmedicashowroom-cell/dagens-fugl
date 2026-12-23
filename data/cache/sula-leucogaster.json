@@ -3,7 +3,7 @@
  "name": "Sula leucogaster",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:50:11.181Z",
- "gbifAt": "2026-12-16T09:47:21.428Z",
+ "gbifAt": "2026-12-23T23:08:44.339Z",
  "names": {
   "da": "Brun Sule",
   "en": "Brown Booby",
@@ -199,7 +199,7 @@
    90,
    0
   ],
-  "worldTotal": 295316,
+  "worldTotal": 295398,
   "topCountries": [
    {
     "code": "AI",
@@ -207,19 +207,19 @@
    },
    {
     "code": "US",
-    "count": 36317
+    "count": 36326
    },
    {
     "code": "AU",
-    "count": 25957
+    "count": 25966
    },
    {
     "code": "BQ",
-    "count": 20005
+    "count": 20004
    },
    {
     "code": "BR",
-    "count": 11525
+    "count": 11532
    },
    {
     "code": "MF",
@@ -227,15 +227,15 @@
    },
    {
     "code": "PR",
-    "count": 5460
+    "count": 5461
    },
    {
     "code": "TW",
-    "count": 4843
+    "count": 4845
    },
    {
     "code": "VI",
-    "count": 4799
+    "count": 4800
    },
    {
     "code": "CO",
@@ -243,11 +243,11 @@
    },
    {
     "code": "VG",
-    "count": 2836
+    "count": 2837
    },
    {
     "code": "SX",
-    "count": 2470
+    "count": 2471
    }
   ]
  },

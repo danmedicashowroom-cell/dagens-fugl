@@ -3,7 +3,7 @@
  "name": "Turdus atrogularis",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:45:59.582Z",
- "gbifAt": "2026-12-16T09:47:59.089Z",
+ "gbifAt": "2026-12-23T23:09:24.325Z",
  "names": {
   "da": "Sortstrubet Drossel",
   "en": "Black-throated Thrush",
@@ -199,7 +199,7 @@
    45,
    128
   ],
-  "worldTotal": 31552,
+  "worldTotal": 31576,
   "topCountries": [
    {
     "code": "IN",
@@ -207,11 +207,11 @@
    },
    {
     "code": "SE",
-    "count": 4496
+    "count": 4499
    },
    {
     "code": "RU",
-    "count": 3238
+    "count": 3242
    },
    {
     "code": "NL",
@@ -219,7 +219,7 @@
    },
    {
     "code": "NP",
-    "count": 1827
+    "count": 1828
    },
    {
     "code": "DK",
@@ -227,11 +227,11 @@
    },
    {
     "code": "CN",
-    "count": 1327
+    "count": 1330
    },
    {
     "code": "KZ",
-    "count": 1210
+    "count": 1222
    },
    {
     "code": "NO",

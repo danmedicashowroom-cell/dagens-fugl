@@ -3,7 +3,7 @@
  "name": "Ptyonoprogne rupestris",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:43:55.755Z",
- "gbifAt": "2026-12-16T09:47:44.286Z",
+ "gbifAt": "2026-12-23T23:09:09.448Z",
  "names": {
   "da": "Klippesvale",
   "en": "Eurasian Crag Martin",
@@ -178,31 +178,31 @@
    7,
    0
   ],
-  "worldTotal": 482137,
+  "worldTotal": 482217,
   "topCountries": [
    {
     "code": "ES",
-    "count": 201196
+    "count": 201236
    },
    {
     "code": "FR",
-    "count": 92997
+    "count": 92999
    },
    {
     "code": "PT",
-    "count": 59402
+    "count": 59414
    },
    {
     "code": "CH",
-    "count": 57688
+    "count": 57689
    },
    {
     "code": "IT",
-    "count": 20373
+    "count": 20381
    },
    {
     "code": "GR",
-    "count": 5879
+    "count": 5880
    },
    {
     "code": "AT",
@@ -210,7 +210,7 @@
    },
    {
     "code": "TR",
-    "count": 4997
+    "count": 5000
    },
    {
     "code": "BG",
@@ -218,7 +218,7 @@
    },
    {
     "code": "IN",
-    "count": 3699
+    "count": 3701
    },
    {
     "code": "MA",
@@ -226,7 +226,7 @@
    },
    {
     "code": "AM",
-    "count": 2717
+    "count": 2719
    }
   ]
  },

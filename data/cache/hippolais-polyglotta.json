@@ -3,7 +3,7 @@
  "name": "Hippolais polyglotta",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:43:24.006Z",
- "gbifAt": "2026-12-16T09:47:40.441Z",
+ "gbifAt": "2026-12-23T23:09:06.046Z",
  "names": {
   "da": "Spottesanger",
   "en": null,
@@ -188,15 +188,15 @@
    0,
    0
   ],
-  "worldTotal": 412422,
+  "worldTotal": 412432,
   "topCountries": [
    {
     "code": "FR",
-    "count": 184566
+    "count": 184570
    },
    {
     "code": "ES",
-    "count": 167546
+    "count": 167554
    },
    {
     "code": "PT",
@@ -208,11 +208,11 @@
    },
    {
     "code": "NL",
-    "count": 8079
+    "count": 8076
    },
    {
     "code": "IT",
-    "count": 4384
+    "count": 4383
    },
    {
     "code": "BE",
@@ -236,7 +236,7 @@
    },
    {
     "code": "SE",
-    "count": 879
+    "count": 880
    }
   ]
  },

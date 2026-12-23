@@ -3,7 +3,7 @@
  "name": "Spatula discors",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:44:16.630Z",
- "gbifAt": "2026-12-16T09:46:41.136Z",
+ "gbifAt": "2026-12-23T23:07:57.656Z",
  "names": {
   "da": "Blåvinget and",
   "en": "Blue-winged Teal",
@@ -229,31 +229,31 @@
    0,
    0
   ],
-  "worldTotal": 3266085,
+  "worldTotal": 3266414,
   "topCountries": [
    {
     "code": "US",
-    "count": 2720901
+    "count": 2721135
    },
    {
     "code": "CA",
-    "count": 363507
+    "count": 363518
    },
    {
     "code": "MX",
-    "count": 57138
+    "count": 57185
    },
    {
     "code": "CO",
-    "count": 17931
+    "count": 17937
    },
    {
     "code": "CR",
-    "count": 16803
+    "count": 16804
    },
    {
     "code": "BZ",
-    "count": 7649
+    "count": 7650
    },
    {
     "code": "BM",
@@ -265,7 +265,7 @@
    },
    {
     "code": "CU",
-    "count": 5121
+    "count": 5123
    },
    {
     "code": "HN",
@@ -273,11 +273,11 @@
    },
    {
     "code": "KY",
-    "count": 4735
+    "count": 4743
    },
    {
     "code": "PA",
-    "count": 4273
+    "count": 4276
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Apus pallidus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:41:45.759Z",
- "gbifAt": "2026-12-16T09:47:28.968Z",
+ "gbifAt": "2026-12-23T23:08:50.641Z",
  "names": {
   "da": "Gråsejler",
   "en": "Pallid Swift",
@@ -169,15 +169,15 @@
    244,
    0
   ],
-  "worldTotal": 221179,
+  "worldTotal": 221189,
   "topCountries": [
    {
     "code": "ES",
-    "count": 83976
+    "count": 83983
    },
    {
     "code": "PT",
-    "count": 47659
+    "count": 47660
    },
    {
     "code": "AE",
@@ -185,7 +185,7 @@
    },
    {
     "code": "FR",
-    "count": 11365
+    "count": 11366
    },
    {
     "code": "MA",
@@ -193,7 +193,7 @@
    },
    {
     "code": "IL",
-    "count": 8448
+    "count": 8449
    },
    {
     "code": "GR",
@@ -213,11 +213,11 @@
    },
    {
     "code": "KW",
-    "count": 2931
+    "count": 2930
    },
    {
     "code": "BG",
-    "count": 2344
+    "count": 2345
    }
   ]
  },

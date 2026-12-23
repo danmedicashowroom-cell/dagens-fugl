@@ -3,7 +3,7 @@
  "name": "Syrrhaptes paradoxus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:45:03.492Z",
- "gbifAt": "2026-12-16T09:46:45.927Z",
+ "gbifAt": "2026-12-23T23:08:06.315Z",
  "names": {
   "da": "Steppehøne",
   "en": "Pallas’s Sandgrouse",
@@ -189,19 +189,19 @@
    3,
    8
   ],
-  "worldTotal": 5083,
+  "worldTotal": 5094,
   "topCountries": [
    {
     "code": "MN",
-    "count": 2308
+    "count": 2309
    },
    {
     "code": "KZ",
-    "count": 805
+    "count": 806
    },
    {
     "code": "CN",
-    "count": 744
+    "count": 746
    },
    {
     "code": "DK",
@@ -209,7 +209,7 @@
    },
    {
     "code": "RU",
-    "count": 201
+    "count": 202
    },
    {
     "code": "NL",
@@ -224,12 +224,12 @@
     "count": 66
    },
    {
-    "code": "SE",
+    "code": "GB",
     "count": 54
    },
    {
-    "code": "GB",
-    "count": 53
+    "code": "SE",
+    "count": 54
    },
    {
     "code": "KG",
