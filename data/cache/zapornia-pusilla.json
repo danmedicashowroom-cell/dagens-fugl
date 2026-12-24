@@ -3,7 +3,7 @@
  "name": "Zapornia pusilla",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:45:00.680Z",
- "gbifAt": "2026-12-17T02:16:05.765Z",
+ "gbifAt": "2026-12-24T02:26:42.686Z",
  "names": {
   "da": "Dværgrørvagtel",
   "en": "Baillon's crake",
@@ -149,15 +149,15 @@
    0,
    0
   ],
-  "worldTotal": 51039,
+  "worldTotal": 51058,
   "topCountries": [
    {
     "code": "AU",
-    "count": 24052
+    "count": 24061
    },
    {
     "code": "IN",
-    "count": 6956
+    "count": 6958
    },
    {
     "code": "NL",
@@ -181,7 +181,7 @@
    },
    {
     "code": "CN",
-    "count": 876
+    "count": 878
    },
    {
     "code": "DK",
@@ -197,7 +197,7 @@
    },
    {
     "code": "IL",
-    "count": 605
+    "count": 604
    }
   ]
  },

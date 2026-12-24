@@ -3,7 +3,7 @@
  "name": "Estrilda astrild",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:46:44.444Z",
- "gbifAt": "2026-12-17T02:16:16.268Z",
+ "gbifAt": "2026-12-24T02:26:53.732Z",
  "names": {
   "da": "Helenaastrild",
   "en": "Common Waxbill",
@@ -229,39 +229,39 @@
    0,
    0
   ],
-  "worldTotal": 536686,
+  "worldTotal": 536871,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 198546
+    "count": 198583
    },
    {
     "code": "PT",
-    "count": 100474
+    "count": 100491
    },
    {
     "code": "ES",
-    "count": 76380
+    "count": 76418
    },
    {
     "code": "US",
-    "count": 49140
+    "count": 49154
    },
    {
     "code": "BR",
-    "count": 48060
+    "count": 48081
    },
    {
     "code": "KE",
-    "count": 12285
+    "count": 12286
    },
    {
     "code": "NA",
-    "count": 7109
+    "count": 7113
    },
    {
     "code": "ZW",
-    "count": 6603
+    "count": 6606
    },
    {
     "code": "TZ",
@@ -277,7 +277,7 @@
    },
    {
     "code": "RE",
-    "count": 2716
+    "count": 2717
    }
   ]
  },

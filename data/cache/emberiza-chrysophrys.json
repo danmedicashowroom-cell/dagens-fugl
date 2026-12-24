@@ -3,7 +3,7 @@
  "name": "Emberiza chrysophrys",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:45:32.659Z",
- "gbifAt": "2026-12-17T02:16:07.542Z",
+ "gbifAt": "2026-12-24T02:26:44.964Z",
  "names": {
   "da": "Gulbrynet Værling",
   "en": "Yellow-browed Bunting",
@@ -148,19 +148,19 @@
    0,
    0
   ],
-  "worldTotal": 14627,
+  "worldTotal": 14639,
   "topCountries": [
    {
     "code": "CN",
-    "count": 5807
+    "count": 5811
    },
    {
     "code": "TW",
-    "count": 2819
+    "count": 2823
    },
    {
     "code": "KR",
-    "count": 2087
+    "count": 2089
    },
    {
     "code": "SE",
@@ -171,12 +171,12 @@
     "count": 1190
    },
    {
-    "code": "RU",
+    "code": "HK",
     "count": 377
    },
    {
-    "code": "HK",
-    "count": 376
+    "code": "RU",
+    "count": 377
    },
    {
     "code": "JP",
@@ -196,7 +196,7 @@
    },
    {
     "code": "PH",
-    "count": 38
+    "count": 39
    }
   ]
  },

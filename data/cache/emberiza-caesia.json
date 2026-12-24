@@ -3,7 +3,7 @@
  "name": "Emberiza caesia",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:48:01.371Z",
- "gbifAt": "2026-12-17T02:16:24.040Z",
+ "gbifAt": "2026-12-24T02:27:05.847Z",
  "names": {
   "da": "Rustværling",
   "en": "Cretzschmar's Bunting",
@@ -118,7 +118,7 @@
    0,
    0
   ],
-  "worldTotal": 20937,
+  "worldTotal": 20943,
   "topCountries": [
    {
     "code": "IL",
@@ -126,11 +126,11 @@
    },
    {
     "code": "GR",
-    "count": 5996
+    "count": 5995
    },
    {
     "code": "CY",
-    "count": 2469
+    "count": 2475
    },
    {
     "code": "TR",
@@ -166,7 +166,7 @@
    },
    {
     "code": "DE",
-    "count": 46
+    "count": 47
    }
   ]
  },

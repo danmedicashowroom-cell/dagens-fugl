@@ -3,7 +3,7 @@
  "name": "Galerida cristata",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:44:13.500Z",
- "gbifAt": "2026-12-17T02:16:00.030Z",
+ "gbifAt": "2026-12-24T02:26:38.343Z",
  "names": {
   "da": "Toplærke",
   "en": "Crested Lark",
@@ -183,14 +183,14 @@
  },
  "gbif": {
   "key": 2490669,
-  "dkTotal": 4414,
+  "dkTotal": 4415,
   "dkMonths": [
    396,
    269,
    283,
    626,
    1127,
-   367,
+   368,
    602,
    165,
    116,
@@ -198,47 +198,47 @@
    163,
    132
   ],
-  "worldTotal": 983732,
+  "worldTotal": 983989,
   "topCountries": [
    {
     "code": "ES",
-    "count": 396080
+    "count": 396189
    },
    {
     "code": "PT",
-    "count": 119103
+    "count": 119136
    },
    {
     "code": "IL",
-    "count": 83398
+    "count": 83399
    },
    {
     "code": "FR",
-    "count": 64395
+    "count": 64405
    },
    {
     "code": "TR",
-    "count": 42070
+    "count": 42080
    },
    {
     "code": "GR",
-    "count": 36889
+    "count": 36891
    },
    {
     "code": "AE",
-    "count": 27818
+    "count": 27821
    },
    {
     "code": "IN",
-    "count": 22655
+    "count": 22657
    },
    {
     "code": "IT",
-    "count": 16223
+    "count": 16222
    },
    {
     "code": "CY",
-    "count": 12322
+    "count": 12330
    },
    {
     "code": "BG",
@@ -246,7 +246,7 @@
    },
    {
     "code": "MA",
-    "count": 10615
+    "count": 10623
    }
   ]
  },

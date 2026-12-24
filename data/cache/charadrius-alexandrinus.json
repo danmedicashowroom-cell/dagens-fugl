@@ -3,7 +3,7 @@
  "name": "Charadrius alexandrinus",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:43:49.237Z",
- "gbifAt": "2026-12-17T02:15:58.310Z",
+ "gbifAt": "2026-12-24T02:26:36.717Z",
  "names": {
   "da": "Hvidbrystet præstekrave",
   "en": "Kentish Plover",
@@ -194,13 +194,13 @@
  },
  "gbif": {
   "key": 2480311,
-  "dkTotal": 8005,
+  "dkTotal": 8004,
   "dkMonths": [
    1,
    23,
    91,
    1174,
-   2238,
+   2237,
    1588,
    1523,
    904,
@@ -209,43 +209,43 @@
    81,
    33
   ],
-  "worldTotal": 517826,
+  "worldTotal": 517990,
   "topCountries": [
    {
     "code": "TW",
-    "count": 121904
+    "count": 121942
    },
    {
     "code": "ES",
-    "count": 98531
+    "count": 98557
    },
    {
     "code": "FR",
-    "count": 50410
+    "count": 50419
    },
    {
     "code": "PT",
-    "count": 37396
+    "count": 37413
    },
    {
     "code": "IN",
-    "count": 31335
+    "count": 31339
    },
    {
     "code": "AE",
-    "count": 20059
+    "count": 20060
    },
    {
     "code": "CN",
-    "count": 14800
+    "count": 14807
    },
    {
     "code": "JP",
-    "count": 11201
+    "count": 11204
    },
    {
     "code": "IL",
-    "count": 10652
+    "count": 10651
    },
    {
     "code": "GR",
@@ -253,11 +253,11 @@
    },
    {
     "code": "SE",
-    "count": 8422
+    "count": 8423
    },
    {
     "code": "NL",
-    "count": 8015
+    "count": 8006
    }
   ]
  },

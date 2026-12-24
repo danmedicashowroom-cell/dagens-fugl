@@ -3,7 +3,7 @@
  "name": "Oenanthe leucopyga",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:26:31.533Z",
- "gbifAt": "2026-12-16T23:07:59.043Z",
+ "gbifAt": "2026-12-24T02:26:22.826Z",
  "names": {
   "da": "Hvidkronet Stenpikker",
   "en": "White-crowned Wheatear",
@@ -209,19 +209,19 @@
    0,
    0
   ],
-  "worldTotal": 33463,
+  "worldTotal": 33480,
   "topCountries": [
    {
     "code": "MA",
-    "count": 13669
+    "count": 13672
    },
    {
     "code": "IL",
-    "count": 10379
+    "count": 10388
    },
    {
     "code": "EG",
-    "count": 2218
+    "count": 2220
    },
    {
     "code": "SA",
@@ -233,7 +233,7 @@
    },
    {
     "code": "DZ",
-    "count": 939
+    "count": 941
    },
    {
     "code": "NL",
@@ -249,7 +249,7 @@
    },
    {
     "code": "EH",
-    "count": 346
+    "count": 347
    },
    {
     "code": "MR",
@@ -257,7 +257,7 @@
    },
    {
     "code": "KW",
-    "count": 226
+    "count": 225
    }
   ]
  },

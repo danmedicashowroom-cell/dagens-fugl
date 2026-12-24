@@ -3,7 +3,7 @@
  "name": "Alectoris chukar",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:46:19.800Z",
- "gbifAt": "2026-12-17T02:16:13.335Z",
+ "gbifAt": "2026-12-24T02:26:51.275Z",
  "names": {
   "da": "Chukarhøne",
   "en": "Chukar Partridge",
@@ -229,27 +229,27 @@
    1,
    0
   ],
-  "worldTotal": 232849,
+  "worldTotal": 232959,
   "topCountries": [
    {
     "code": "IL",
-    "count": 118699
+    "count": 118779
    },
    {
     "code": "US",
-    "count": 55915
+    "count": 55920
    },
    {
     "code": "CY",
-    "count": 7758
+    "count": 7765
    },
    {
     "code": "IN",
-    "count": 6959
+    "count": 6962
    },
    {
     "code": "CA",
-    "count": 6181
+    "count": 6188
    },
    {
     "code": "TR",
@@ -261,7 +261,7 @@
    },
    {
     "code": "GR",
-    "count": 5265
+    "count": 5264
    },
    {
     "code": "AE",
@@ -269,7 +269,7 @@
    },
    {
     "code": "IR",
-    "count": 3023
+    "count": 3024
    },
    {
     "code": "AM",
@@ -277,7 +277,7 @@
    },
    {
     "code": "KZ",
-    "count": 1519
+    "count": 1521
    }
   ]
  },

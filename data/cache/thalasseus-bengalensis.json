@@ -3,7 +3,7 @@
  "name": "Thalasseus bengalensis",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:46:09.279Z",
- "gbifAt": "2026-12-17T02:16:10.195Z",
+ "gbifAt": "2026-12-24T02:26:49.646Z",
  "names": {
   "da": "Bengalterne",
   "en": "Lesser Crested Tern",
@@ -169,11 +169,11 @@
    0,
    0
   ],
-  "worldTotal": 65031,
+  "worldTotal": 65050,
   "topCountries": [
    {
     "code": "AU",
-    "count": 24904
+    "count": 24905
    },
    {
     "code": "IN",
@@ -185,7 +185,7 @@
    },
    {
     "code": "LK",
-    "count": 2538
+    "count": 2542
    },
    {
     "code": "OM",
@@ -201,11 +201,11 @@
    },
    {
     "code": "ZA",
-    "count": 1590
+    "count": 1592
    },
    {
     "code": "MG",
-    "count": 1318
+    "count": 1322
    },
    {
     "code": "SA",
@@ -213,7 +213,7 @@
    },
    {
     "code": "TZ",
-    "count": 1125
+    "count": 1129
    },
    {
     "code": "TH",

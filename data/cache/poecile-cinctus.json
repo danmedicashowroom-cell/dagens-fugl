@@ -3,7 +3,7 @@
  "name": "Poecile cinctus",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:47:28.816Z",
- "gbifAt": "2026-12-17T02:16:20.373Z",
+ "gbifAt": "2026-12-24T02:26:58.177Z",
  "names": {
   "da": "Lapmejse",
   "en": "Siberian Tit",
@@ -178,15 +178,15 @@
    0,
    0
   ],
-  "worldTotal": 68020,
+  "worldTotal": 68055,
   "topCountries": [
    {
     "code": "FI",
-    "count": 47406
+    "count": 47419
    },
    {
     "code": "SE",
-    "count": 14833
+    "count": 14847
    },
    {
     "code": "NO",
@@ -194,7 +194,7 @@
    },
    {
     "code": "RU",
-    "count": 1186
+    "count": 1194
    },
    {
     "code": "US",

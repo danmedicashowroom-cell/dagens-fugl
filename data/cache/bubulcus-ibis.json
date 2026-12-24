@@ -3,7 +3,7 @@
  "name": "Bubulcus ibis",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:46:01.711Z",
- "gbifAt": "2026-12-17T02:16:09.700Z",
+ "gbifAt": "2026-12-24T02:26:46.931Z",
  "names": {
   "da": "Kohejre",
   "en": null,
@@ -224,55 +224,55 @@
    530,
    351
   ],
-  "worldTotal": 3383867,
+  "worldTotal": 3385243,
   "topCountries": [
    {
     "code": "US",
-    "count": 1143902
+    "count": 1144028
    },
    {
     "code": "ES",
-    "count": 295759
+    "count": 295914
    },
    {
     "code": "ZA",
-    "count": 292488
+    "count": 292540
    },
    {
     "code": "CO",
-    "count": 174780
+    "count": 174885
    },
    {
     "code": "FR",
-    "count": 145764
+    "count": 145809
    },
    {
     "code": "CR",
-    "count": 109454
+    "count": 109464
    },
    {
     "code": "AU",
-    "count": 102551
+    "count": 102564
    },
    {
     "code": "MX",
-    "count": 93778
+    "count": 93850
    },
    {
     "code": "PT",
-    "count": 90758
+    "count": 90789
    },
    {
     "code": "NL",
-    "count": 67438
+    "count": 67840
    },
    {
     "code": "IL",
-    "count": 60906
+    "count": 60918
    },
    {
     "code": "BR",
-    "count": 60107
+    "count": 60124
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Troglodytes troglodytes",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:44:21.457Z",
- "gbifAt": "2026-12-17T02:16:00.617Z",
+ "gbifAt": "2026-12-24T02:26:38.938Z",
  "names": {
   "da": "Gærdesmutte",
   "en": null,
@@ -184,70 +184,70 @@
  },
  "gbif": {
   "key": 5231438,
-  "dkTotal": 465059,
+  "dkTotal": 465423,
   "dkMonths": [
-   36854,
-   29894,
-   53604,
-   68071,
-   55433,
-   39338,
-   30470,
-   19428,
-   22758,
-   44088,
-   36743,
-   28305
+   36855,
+   29899,
+   53606,
+   68077,
+   55434,
+   39339,
+   30471,
+   19430,
+   22759,
+   44090,
+   36746,
+   28644
   ],
-  "worldTotal": 6540492,
+  "worldTotal": 6544414,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1314812
+    "count": 1314905
    },
    {
     "code": "SE",
-    "count": 901486
+    "count": 903612
    },
    {
     "code": "FR",
-    "count": 790315
+    "count": 790369
    },
    {
     "code": "NL",
-    "count": 691506
+    "count": 692101
    },
    {
     "code": "DK",
-    "count": 465059
+    "count": 465423
    },
    {
     "code": "DE",
-    "count": 385490
+    "count": 385573
    },
    {
     "code": "ES",
-    "count": 329274
+    "count": 329291
    },
    {
     "code": "BE",
-    "count": 322422
+    "count": 322513
    },
    {
     "code": "NO",
-    "count": 315992
+    "count": 316001
    },
    {
     "code": "CH",
-    "count": 260710
+    "count": 260716
    },
    {
     "code": "PT",
-    "count": 153855
+    "count": 153867
    },
    {
     "code": "IT",
-    "count": 76776
+    "count": 76816
    }
   ]
  },

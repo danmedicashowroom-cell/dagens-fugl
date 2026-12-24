@@ -3,7 +3,7 @@
  "name": "Curruca undata",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:47:56.398Z",
- "gbifAt": "2026-12-17T02:16:23.588Z",
+ "gbifAt": "2026-12-24T02:27:04.287Z",
  "names": {
   "da": "Provence-sanger",
   "en": null,
@@ -189,31 +189,31 @@
    0,
    0
   ],
-  "worldTotal": 204695,
+  "worldTotal": 204714,
   "topCountries": [
    {
     "code": "ES",
-    "count": 95330
+    "count": 95339
    },
    {
     "code": "FR",
-    "count": 60097
+    "count": 60100
    },
    {
     "code": "PT",
-    "count": 34110
+    "count": 34113
    },
    {
     "code": "GB",
-    "count": 8186
+    "count": 8191
    },
    {
     "code": "NL",
-    "count": 2198
+    "count": 2197
    },
    {
     "code": "IT",
-    "count": 2165
+    "count": 2164
    },
    {
     "code": "BE",
@@ -237,7 +237,7 @@
    },
    {
     "code": "DZ",
-    "count": 98
+    "count": 99
    }
   ]
  },

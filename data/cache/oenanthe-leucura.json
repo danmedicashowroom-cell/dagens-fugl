@@ -3,7 +3,7 @@
  "name": "Oenanthe leucura",
  "region": "verden",
  "fetchedAt": "2026-12-02T18:08:24.489Z",
- "gbifAt": "2026-12-17T02:16:31.424Z",
+ "gbifAt": "2026-12-24T02:27:12.046Z",
  "names": {
   "da": "Sørgestenpikker",
   "en": "Black Wheatear",
@@ -189,15 +189,15 @@
    0,
    0
   ],
-  "worldTotal": 43223,
+  "worldTotal": 43235,
   "topCountries": [
    {
     "code": "ES",
-    "count": 31733
+    "count": 31736
    },
    {
     "code": "MA",
-    "count": 8027
+    "count": 8033
    },
    {
     "code": "PT",
@@ -205,11 +205,11 @@
    },
    {
     "code": "TN",
-    "count": 790
+    "count": 791
    },
    {
     "code": "DZ",
-    "count": 619
+    "count": 621
    },
    {
     "code": "EH",

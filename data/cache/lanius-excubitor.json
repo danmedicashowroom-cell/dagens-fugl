@@ -3,7 +3,7 @@
  "name": "Lanius excubitor",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:44:07.129Z",
- "gbifAt": "2026-12-17T02:15:59.535Z",
+ "gbifAt": "2026-12-24T02:26:37.851Z",
  "names": {
   "da": "Stor tornskade",
   "en": "Great Grey Shrike",
@@ -174,58 +174,58 @@
  },
  "gbif": {
   "key": 9444556,
-  "dkTotal": 59079,
+  "dkTotal": 59185,
   "dkMonths": [
    7428,
-   7034,
+   7035,
    9365,
-   5969,
+   5970,
    165,
    105,
    316,
    77,
    1434,
-   13534,
+   13536,
    8092,
-   5523
+   5625
   ],
-  "worldTotal": 814293,
+  "worldTotal": 815965,
   "topCountries": [
    {
     "code": "SE",
-    "count": 287614
+    "count": 288592
    },
    {
     "code": "NL",
-    "count": 100049
+    "count": 100323
    },
    {
     "code": "DK",
-    "count": 59079
+    "count": 59185
    },
    {
     "code": "NO",
-    "count": 43324
+    "count": 43325
    },
    {
     "code": "ES",
-    "count": 31352
+    "count": 31381
    },
    {
     "code": "FR",
-    "count": 24701
+    "count": 24708
    },
    {
     "code": "IL",
-    "count": 23671
+    "count": 23678
    },
    {
     "code": "FI",
-    "count": 23374
+    "count": 23409
    },
    {
     "code": "PL",
-    "count": 19198
+    "count": 19202
    },
    {
     "code": "EE",
@@ -237,7 +237,7 @@
    },
    {
     "code": "IN",
-    "count": 18736
+    "count": 18737
    }
   ]
  },

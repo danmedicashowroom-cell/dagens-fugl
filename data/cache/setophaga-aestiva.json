@@ -3,7 +3,7 @@
  "name": "Setophaga aestiva",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:42:59.702Z",
- "gbifAt": "2026-12-17T02:15:52.376Z",
+ "gbifAt": "2026-12-24T02:26:30.885Z",
  "names": {
   "da": "Gul Sanger",
   "en": "American Yellow Warbler",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 8378494,
-  "dkTotal": 286,
+  "dkTotal": 287,
   "dkMonths": [
    0,
    0,
@@ -225,43 +225,43 @@
    0,
    0,
    0,
-   286,
+   287,
    0,
    0
   ],
-  "worldTotal": 6222052,
+  "worldTotal": 6222213,
   "topCountries": [
    {
     "code": "US",
-    "count": 4607364
+    "count": 4607428
    },
    {
     "code": "CA",
-    "count": 1312449
+    "count": 1312481
    },
    {
     "code": "CR",
-    "count": 81961
+    "count": 81967
    },
    {
     "code": "MX",
-    "count": 60201
+    "count": 60230
    },
    {
     "code": "CO",
-    "count": 33941
+    "count": 33951
    },
    {
     "code": "PA",
-    "count": 23308
+    "count": 23317
    },
    {
     "code": "GT",
-    "count": 20289
+    "count": 20291
    },
    {
     "code": "BZ",
-    "count": 20270
+    "count": 20275
    },
    {
     "code": "NI",
@@ -273,11 +273,11 @@
    },
    {
     "code": "SV",
-    "count": 15189
+    "count": 15191
    },
    {
     "code": "VE",
-    "count": 4199
+    "count": 4200
    }
   ]
  },

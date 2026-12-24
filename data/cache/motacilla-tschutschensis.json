@@ -3,7 +3,7 @@
  "name": "Motacilla tschutschensis",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:31:39.094Z",
- "gbifAt": "2026-12-17T02:15:47.809Z",
+ "gbifAt": "2026-12-24T02:26:25.291Z",
  "names": {
   "da": "Alaskavipstjert",
   "en": "Eastern Yellow Wagtail",
@@ -229,27 +229,27 @@
    0,
    0
   ],
-  "worldTotal": 183955,
+  "worldTotal": 184274,
   "topCountries": [
    {
     "code": "TW",
-    "count": 95055
+    "count": 95266
    },
    {
     "code": "CN",
-    "count": 13008
+    "count": 13025
    },
    {
     "code": "IN",
-    "count": 12381
+    "count": 12389
    },
    {
     "code": "HK",
-    "count": 11982
+    "count": 12003
    },
    {
     "code": "TH",
-    "count": 11315
+    "count": 11332
    },
    {
     "code": "US",
@@ -257,11 +257,11 @@
    },
    {
     "code": "AU",
-    "count": 4403
+    "count": 4407
    },
    {
     "code": "PH",
-    "count": 3760
+    "count": 3762
    },
    {
     "code": "MY",
@@ -269,15 +269,15 @@
    },
    {
     "code": "RU",
-    "count": 2385
+    "count": 2402
    },
    {
     "code": "ID",
-    "count": 2028
+    "count": 2030
    },
    {
     "code": "KR",
-    "count": 2008
+    "count": 2017
    }
   ]
  },

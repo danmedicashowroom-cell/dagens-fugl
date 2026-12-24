@@ -3,7 +3,7 @@
  "name": "Pterocles orientalis",
  "region": "verden",
  "fetchedAt": "2026-12-02T17:48:06.700Z",
- "gbifAt": "2026-12-17T02:16:24.770Z",
+ "gbifAt": "2026-12-24T02:27:06.550Z",
  "names": {
   "da": "Sortbuget Sandhøne",
   "en": "Black-bellied Sandgrouse",
@@ -158,19 +158,19 @@
    0,
    0
   ],
-  "worldTotal": 39829,
+  "worldTotal": 39847,
   "topCountries": [
    {
     "code": "ES",
-    "count": 23692
+    "count": 23699
+   },
+   {
+    "code": "IL",
+    "count": 4089
    },
    {
     "code": "PT",
     "count": 4087
-   },
-   {
-    "code": "IL",
-    "count": 4085
    },
    {
     "code": "KZ",
@@ -182,7 +182,7 @@
    },
    {
     "code": "TR",
-    "count": 1502
+    "count": 1503
    },
    {
     "code": "IR",
@@ -190,7 +190,7 @@
    },
    {
     "code": "UZ",
-    "count": 581
+    "count": 582
    },
    {
     "code": "PS",

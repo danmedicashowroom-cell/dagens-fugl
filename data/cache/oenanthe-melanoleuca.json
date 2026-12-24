@@ -3,7 +3,7 @@
  "name": "Oenanthe melanoleuca",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:24:01.759Z",
- "gbifAt": "2026-12-16T23:07:57.938Z",
+ "gbifAt": "2026-12-24T02:26:21.831Z",
  "names": {
   "da": null,
   "en": "Eastern Black-eared Wheatear",
@@ -209,23 +209,23 @@
    0,
    0
   ],
-  "worldTotal": 56014,
+  "worldTotal": 56027,
   "topCountries": [
    {
     "code": "GR",
-    "count": 15607
+    "count": 15614
    },
    {
     "code": "IL",
-    "count": 10925
+    "count": 10924
    },
    {
     "code": "TR",
-    "count": 10385
+    "count": 10386
    },
    {
     "code": "CY",
-    "count": 2752
+    "count": 2759
    },
    {
     "code": "AM",
@@ -237,7 +237,7 @@
    },
    {
     "code": "GE",
-    "count": 1300
+    "count": 1301
    },
    {
     "code": "BG",
@@ -257,7 +257,7 @@
    },
    {
     "code": "KW",
-    "count": 785
+    "count": 783
    }
   ]
  },

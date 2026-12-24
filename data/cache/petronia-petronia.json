@@ -3,7 +3,7 @@
  "name": "Petronia petronia",
  "region": "verden",
  "fetchedAt": "2026-12-02T18:08:12.707Z",
- "gbifAt": "2026-12-17T02:16:30.188Z",
+ "gbifAt": "2026-12-24T02:27:10.734Z",
  "names": {
   "da": "Stenspurv",
   "en": "Rock Sparrow",
@@ -189,27 +189,27 @@
    0,
    0
   ],
-  "worldTotal": 184227,
+  "worldTotal": 184252,
   "topCountries": [
    {
     "code": "ES",
-    "count": 124934
+    "count": 124942
    },
    {
     "code": "FR",
-    "count": 20134
+    "count": 20138
    },
    {
     "code": "PT",
-    "count": 13013
+    "count": 13021
    },
    {
     "code": "TR",
-    "count": 6606
+    "count": 6608
    },
    {
     "code": "MA",
-    "count": 2944
+    "count": 2945
    },
    {
     "code": "MN",
@@ -237,7 +237,7 @@
    },
    {
     "code": "GR",
-    "count": 1273
+    "count": 1272
    }
   ]
  },
