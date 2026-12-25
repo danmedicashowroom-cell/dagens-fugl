@@ -3,7 +3,7 @@
  "name": "Stercorarius longicaudus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:27.699Z",
- "gbifAt": "2026-12-18T23:08:07.244Z",
+ "gbifAt": "2026-12-25T23:08:19.634Z",
  "names": {
   "da": "Lille kjove",
   "en": "Long-tailed Jaeger",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2481613,
-  "dkTotal": 2706,
+  "dkTotal": 2708,
   "dkMonths": [
    0,
    2,
@@ -194,12 +194,12 @@
    68,
    94,
    349,
-   1673,
+   1675,
    443,
    11,
    0
   ],
-  "worldTotal": 112029,
+  "worldTotal": 112060,
   "topCountries": [
    {
     "code": "US",
@@ -207,11 +207,11 @@
    },
    {
     "code": "SE",
-    "count": 27933
+    "count": 27960
    },
    {
     "code": "NO",
-    "count": 13285
+    "count": 13286
    },
    {
     "code": "CA",
@@ -223,15 +223,15 @@
    },
    {
     "code": "GB",
-    "count": 3434
+    "count": 3436
    },
    {
     "code": "DK",
-    "count": 2706
+    "count": 2708
    },
    {
     "code": "FI",
-    "count": 2696
+    "count": 2695
    },
    {
     "code": "AU",

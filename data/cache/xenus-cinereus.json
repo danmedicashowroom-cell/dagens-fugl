@@ -3,7 +3,7 @@
  "name": "Xenus cinereus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:43.777Z",
- "gbifAt": "2026-12-18T23:08:03.094Z",
+ "gbifAt": "2026-12-25T23:08:14.913Z",
  "names": {
   "da": "Terekklire",
   "en": "Terek Sandpiper",
@@ -163,30 +163,30 @@
  },
  "gbif": {
   "key": 2481703,
-  "dkTotal": 831,
+  "dkTotal": 833,
   "dkMonths": [
    0,
    0,
    1,
    0,
    334,
-   37,
-   271,
+   38,
+   272,
    163,
    23,
    0,
    1,
    0
   ],
-  "worldTotal": 120777,
+  "worldTotal": 120789,
   "topCountries": [
    {
     "code": "AU",
-    "count": 25459
+    "count": 25460
    },
    {
     "code": "TW",
-    "count": 14313
+    "count": 14314
    },
    {
     "code": "IN",
@@ -206,15 +206,15 @@
    },
    {
     "code": "NL",
-    "count": 4400
+    "count": 4398
    },
    {
     "code": "SE",
-    "count": 4358
+    "count": 4364
    },
    {
     "code": "RU",
-    "count": 4283
+    "count": 4285
    },
    {
     "code": "KR",

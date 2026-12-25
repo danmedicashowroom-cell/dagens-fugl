@@ -3,7 +3,7 @@
  "name": "Stercorarius skua",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:32.922Z",
- "gbifAt": "2026-12-18T23:08:07.812Z",
+ "gbifAt": "2026-12-25T23:08:20.303Z",
  "names": {
   "da": "Storkjove",
   "en": "Great Skua",
@@ -153,7 +153,7 @@
  },
  "gbif": {
   "key": 2481618,
-  "dkTotal": 14694,
+  "dkTotal": 14699,
   "dkMonths": [
    185,
    50,
@@ -161,30 +161,30 @@
    368,
    1419,
    311,
-   985,
+   986,
    2368,
    3987,
    3834,
    819,
-   296
+   300
   ],
-  "worldTotal": 179928,
+  "worldTotal": 179949,
   "topCountries": [
    {
     "code": "GB",
-    "count": 61212
+    "count": 61213
    },
    {
     "code": "NO",
-    "count": 19324
+    "count": 19323
    },
    {
     "code": "SE",
-    "count": 16607
+    "count": 16623
    },
    {
     "code": "DK",
-    "count": 14694
+    "count": 14699
    },
    {
     "code": "ES",
@@ -200,11 +200,11 @@
    },
    {
     "code": "IS",
-    "count": 8582
+    "count": 8580
    },
    {
     "code": "NL",
-    "count": 5762
+    "count": 5761
    },
    {
     "code": "SJ",

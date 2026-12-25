@@ -3,7 +3,7 @@
  "name": "Tringa nebularia",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:08:25.168Z",
- "gbifAt": "2026-12-18T23:08:00.660Z",
+ "gbifAt": "2026-12-25T23:08:13.307Z",
  "names": {
   "da": "Hvidklire",
   "en": "Common Greenshank",
@@ -184,30 +184,30 @@
  },
  "gbif": {
   "key": 2481726,
-  "dkTotal": 192427,
+  "dkTotal": 192449,
   "dkMonths": [
    117,
    55,
    194,
-   19058,
+   19059,
    27826,
    11434,
-   45749,
-   54078,
-   24442,
-   9265,
+   45750,
+   54092,
+   24446,
+   9266,
    105,
-   91
+   92
   ],
-  "worldTotal": 2111691,
+  "worldTotal": 2112200,
   "topCountries": [
    {
     "code": "SE",
-    "count": 503858
+    "count": 503977
    },
    {
     "code": "DK",
-    "count": 192427
+    "count": 192449
    },
    {
     "code": "NO",
@@ -215,11 +215,11 @@
    },
    {
     "code": "TW",
-    "count": 127533
+    "count": 127623
    },
    {
     "code": "ES",
-    "count": 125221
+    "count": 125248
    },
    {
     "code": "GB",
@@ -227,15 +227,15 @@
    },
    {
     "code": "AU",
-    "count": 100794
+    "count": 100795
    },
    {
     "code": "FR",
-    "count": 81586
+    "count": 81587
    },
    {
     "code": "NL",
-    "count": 81012
+    "count": 81244
    },
    {
     "code": "IN",
@@ -243,7 +243,7 @@
    },
    {
     "code": "ZA",
-    "count": 63490
+    "count": 63491
    },
    {
     "code": "BE",

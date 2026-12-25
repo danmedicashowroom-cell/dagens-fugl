@@ -3,7 +3,7 @@
  "name": "Xema sabini",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:46.963Z",
- "gbifAt": "2026-12-18T23:08:08.808Z",
+ "gbifAt": "2026-12-25T23:08:21.748Z",
  "names": {
   "da": "Sabinemåge",
   "en": "Sabine's Gull",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2481221,
-  "dkTotal": 1263,
+  "dkTotal": 1265,
   "dkMonths": [
    7,
    0,
@@ -194,12 +194,12 @@
    0,
    1,
    39,
-   681,
+   683,
    489,
    36,
    7
   ],
-  "worldTotal": 92222,
+  "worldTotal": 92231,
   "topCountries": [
    {
     "code": "US",
@@ -211,11 +211,11 @@
    },
    {
     "code": "NL",
-    "count": 4940
+    "count": 4941
    },
    {
     "code": "SE",
-    "count": 4365
+    "count": 4369
    },
    {
     "code": "GB",
@@ -231,7 +231,7 @@
    },
    {
     "code": "DK",
-    "count": 1263
+    "count": 1265
    },
    {
     "code": "ZA",
