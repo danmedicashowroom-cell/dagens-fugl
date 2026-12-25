@@ -3,7 +3,7 @@
  "name": "Coturnix coturnix",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:47.938Z",
- "gbifAt": "2026-12-18T01:25:55.164Z",
+ "gbifAt": "2026-12-25T02:26:47.723Z",
  "names": {
   "da": "Vagtel",
   "en": "Common Quail",
@@ -199,27 +199,27 @@
    13,
    0
   ],
-  "worldTotal": 534442,
+  "worldTotal": 534481,
   "topCountries": [
    {
     "code": "ES",
-    "count": 104707
+    "count": 104708
    },
    {
     "code": "SE",
-    "count": 84495
+    "count": 84517
    },
    {
     "code": "FR",
-    "count": 79648
+    "count": 79651
    },
    {
     "code": "PT",
-    "count": 50117
+    "count": 50118
    },
    {
     "code": "NL",
-    "count": 27920
+    "count": 27903
    },
    {
     "code": "ZA",
@@ -239,15 +239,15 @@
    },
    {
     "code": "BE",
-    "count": 10900
+    "count": 10901
    },
    {
     "code": "DE",
-    "count": 9363
+    "count": 9365
    },
    {
     "code": "GB",
-    "count": 8901
+    "count": 8903
    }
   ]
  },

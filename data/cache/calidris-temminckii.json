@@ -3,7 +3,7 @@
  "name": "Calidris temminckii",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:21.193Z",
- "gbifAt": "2026-12-18T01:27:04.229Z",
+ "gbifAt": "2026-12-25T02:27:35.050Z",
  "names": {
   "da": "Temmincksryle",
   "en": "Temminck's Stint",
@@ -154,38 +154,38 @@
  },
  "gbif": {
   "key": 2481740,
-  "dkTotal": 26618,
+  "dkTotal": 26627,
   "dkMonths": [
    1,
    0,
    0,
    381,
-   12607,
+   12609,
    209,
    6388,
-   6894,
+   6901,
    128,
    9,
    0,
    0
   ],
-  "worldTotal": 347112,
+  "worldTotal": 347213,
   "topCountries": [
    {
     "code": "SE",
-    "count": 129470
+    "count": 129499
    },
    {
     "code": "IN",
-    "count": 39347
+    "count": 39371
    },
    {
     "code": "NO",
-    "count": 29152
+    "count": 29153
    },
    {
     "code": "DK",
-    "count": 26618
+    "count": 26627
    },
    {
     "code": "FI",
@@ -193,7 +193,7 @@
    },
    {
     "code": "NL",
-    "count": 10405
+    "count": 10408
    },
    {
     "code": "AE",
@@ -209,11 +209,11 @@
    },
    {
     "code": "FR",
-    "count": 6852
+    "count": 6853
    },
    {
     "code": "RU",
-    "count": 5701
+    "count": 5714
    },
    {
     "code": "GB",

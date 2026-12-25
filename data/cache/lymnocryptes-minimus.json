@@ -3,7 +3,7 @@
  "name": "Lymnocryptes minimus",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:00.456Z",
- "gbifAt": "2026-12-18T01:27:08.412Z",
+ "gbifAt": "2026-12-25T02:27:38.959Z",
  "names": {
   "da": "Enkeltbekkasin",
   "en": "Jack Snipe",
@@ -134,11 +134,11 @@
  },
  "gbif": {
   "key": 2481835,
-  "dkTotal": 11350,
+  "dkTotal": 11359,
   "dkMonths": [
    1126,
    890,
-   841,
+   842,
    1269,
    168,
    10,
@@ -147,17 +147,17 @@
    924,
    3840,
    1536,
-   706
+   714
   ],
-  "worldTotal": 185744,
+  "worldTotal": 185993,
   "topCountries": [
    {
     "code": "SE",
-    "count": 56877
+    "count": 57039
    },
    {
     "code": "GB",
-    "count": 24014
+    "count": 24023
    },
    {
     "code": "NO",
@@ -165,23 +165,23 @@
    },
    {
     "code": "NL",
-    "count": 15803
+    "count": 15840
    },
    {
     "code": "FR",
-    "count": 12625
+    "count": 12630
    },
    {
     "code": "DK",
-    "count": 11350
+    "count": 11359
    },
    {
     "code": "FI",
-    "count": 9196
+    "count": 9201
    },
    {
     "code": "BE",
-    "count": 8017
+    "count": 8020
    },
    {
     "code": "ES",
@@ -193,11 +193,11 @@
    },
    {
     "code": "DE",
-    "count": 4110
+    "count": 4113
    },
    {
     "code": "IL",
-    "count": 2189
+    "count": 2188
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Milvus migrans",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:43.554Z",
- "gbifAt": "2026-12-18T01:26:17.868Z",
+ "gbifAt": "2026-12-25T02:27:05.762Z",
  "names": {
   "da": "Sort Glente",
   "en": "Black Kite",
@@ -204,13 +204,13 @@
  },
  "gbif": {
   "key": 5229167,
-  "dkTotal": 22639,
+  "dkTotal": 22640,
   "dkMonths": [
    138,
    100,
    212,
    6273,
-   10096,
+   10097,
    1578,
    313,
    1222,
@@ -219,23 +219,23 @@
    74,
    22
   ],
-  "worldTotal": 2834057,
+  "worldTotal": 2835240,
   "topCountries": [
    {
     "code": "IN",
-    "count": 768303
+    "count": 768431
    },
    {
     "code": "FR",
-    "count": 365774
+    "count": 365778
    },
    {
     "code": "ES",
-    "count": 318354
+    "count": 318383
    },
    {
     "code": "AU",
-    "count": 295710
+    "count": 295755
    },
    {
     "code": "CH",
@@ -243,7 +243,7 @@
    },
    {
     "code": "JP",
-    "count": 76670
+    "count": 76768
    },
    {
     "code": "GE",
@@ -251,23 +251,23 @@
    },
    {
     "code": "RU",
-    "count": 72260
+    "count": 72332
    },
    {
     "code": "DE",
-    "count": 65825
+    "count": 65831
    },
    {
     "code": "TW",
-    "count": 58799
+    "count": 58849
    },
    {
     "code": "ZA",
-    "count": 55427
+    "count": 55484
    },
    {
     "code": "SE",
-    "count": 52233
+    "count": 52264
    }
   ]
  },

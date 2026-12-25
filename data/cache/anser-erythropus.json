@@ -3,7 +3,7 @@
  "name": "Anser erythropus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:52.028Z",
- "gbifAt": "2026-12-18T01:25:30.765Z",
+ "gbifAt": "2026-12-25T02:26:25.523Z",
  "names": {
   "da": "Dværggås",
   "en": "Lesser white-fronted goose",
@@ -189,15 +189,15 @@
    70,
    36
   ],
-  "worldTotal": 73653,
+  "worldTotal": 73729,
   "topCountries": [
    {
     "code": "SE",
-    "count": 40888
+    "count": 40947
    },
    {
     "code": "NL",
-    "count": 16987
+    "count": 16996
    },
    {
     "code": "NO",
@@ -205,7 +205,7 @@
    },
    {
     "code": "RU",
-    "count": 2141
+    "count": 2140
    },
    {
     "code": "DK",
@@ -213,11 +213,11 @@
    },
    {
     "code": "GB",
-    "count": 1212
+    "count": 1214
    },
    {
     "code": "BE",
-    "count": 1005
+    "count": 1007
    },
    {
     "code": "DE",
@@ -229,7 +229,7 @@
    },
    {
     "code": "CN",
-    "count": 709
+    "count": 711
    },
    {
     "code": "TW",
@@ -237,7 +237,7 @@
    },
    {
     "code": "FI",
-    "count": 463
+    "count": 464
    }
   ]
  },

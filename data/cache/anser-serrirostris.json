@@ -3,7 +3,7 @@
  "name": "Anser serrirostris",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:31.224Z",
- "gbifAt": "2026-12-18T01:25:29.201Z",
+ "gbifAt": "2026-12-25T02:26:23.582Z",
  "names": {
   "da": "Tundrasædgås",
   "en": "Tundra bean goose",
@@ -164,7 +164,7 @@
  },
  "gbif": {
   "key": 7340170,
-  "dkTotal": 10588,
+  "dkTotal": 10606,
   "dkMonths": [
    2579,
    1784,
@@ -177,21 +177,21 @@
    137,
    1260,
    1328,
-   1584
+   1602
   ],
-  "worldTotal": 170120,
+  "worldTotal": 170585,
   "topCountries": [
    {
     "code": "NL",
-    "count": 34012
+    "count": 34178
    },
    {
     "code": "SE",
-    "count": 26659
+    "count": 26764
    },
    {
     "code": "DE",
-    "count": 18101
+    "count": 18130
    },
    {
     "code": "BE",
@@ -199,11 +199,11 @@
    },
    {
     "code": "PL",
-    "count": 12896
+    "count": 12901
    },
    {
     "code": "DK",
-    "count": 10588
+    "count": 10606
    },
    {
     "code": "NO",
@@ -211,7 +211,7 @@
    },
    {
     "code": "KR",
-    "count": 8321
+    "count": 8344
    },
    {
     "code": "GB",
@@ -219,7 +219,7 @@
    },
    {
     "code": "CN",
-    "count": 4382
+    "count": 4423
    },
    {
     "code": "FI",
@@ -227,7 +227,7 @@
    },
    {
     "code": "US",
-    "count": 3678
+    "count": 3689
    }
   ]
  },

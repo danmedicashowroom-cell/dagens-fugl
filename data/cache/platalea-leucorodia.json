@@ -3,7 +3,7 @@
  "name": "Platalea leucorodia",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:32.593Z",
- "gbifAt": "2026-12-18T01:26:14.673Z",
+ "gbifAt": "2026-12-25T02:27:04.812Z",
  "names": {
   "da": "Skestork",
   "en": "Eurasian Spoonbill",
@@ -209,31 +209,31 @@
    164,
    73
   ],
-  "worldTotal": 1351992,
+  "worldTotal": 1352324,
   "topCountries": [
    {
     "code": "NL",
-    "count": 647796
+    "count": 647892
    },
    {
     "code": "ES",
-    "count": 152543
+    "count": 152600
    },
    {
     "code": "FR",
-    "count": 117518
+    "count": 117530
    },
    {
     "code": "BE",
-    "count": 81767
+    "count": 81772
    },
    {
     "code": "PT",
-    "count": 61623
+    "count": 61652
    },
    {
     "code": "IN",
-    "count": 60786
+    "count": 60795
    },
    {
     "code": "DK",
@@ -241,23 +241,23 @@
    },
    {
     "code": "GB",
-    "count": 45886
+    "count": 45891
    },
    {
     "code": "IL",
-    "count": 12512
+    "count": 12516
    },
    {
     "code": "CN",
-    "count": 10023
+    "count": 10037
    },
    {
     "code": "SE",
-    "count": 9547
+    "count": 9563
    },
    {
     "code": "TW",
-    "count": 9363
+    "count": 9373
    }
   ]
  },

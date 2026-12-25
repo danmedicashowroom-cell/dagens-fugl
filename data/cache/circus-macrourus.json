@@ -3,7 +3,7 @@
  "name": "Circus macrourus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:25.698Z",
- "gbifAt": "2026-12-18T01:26:26.652Z",
+ "gbifAt": "2026-12-25T02:27:12.098Z",
  "names": {
   "da": "Steppehøg",
   "en": "Pallid Harrier",
@@ -184,13 +184,13 @@
  },
  "gbif": {
   "key": 2480491,
-  "dkTotal": 9349,
+  "dkTotal": 9345,
   "dkMonths": [
    0,
    0,
    13,
-   3000,
-   2550,
+   2997,
+   2549,
    92,
    105,
    296,
@@ -199,19 +199,19 @@
    139,
    0
   ],
-  "worldTotal": 132401,
+  "worldTotal": 132581,
   "topCountries": [
    {
     "code": "SE",
-    "count": 35612
+    "count": 35663
    },
    {
     "code": "IN",
-    "count": 13637
+    "count": 13640
    },
    {
     "code": "NL",
-    "count": 11889
+    "count": 11993
    },
    {
     "code": "GE",
@@ -219,19 +219,19 @@
    },
    {
     "code": "DK",
-    "count": 9349
+    "count": 9345
    },
    {
     "code": "IL",
-    "count": 7354
+    "count": 7356
    },
    {
     "code": "RU",
-    "count": 4000
+    "count": 4003
    },
    {
     "code": "KE",
-    "count": 3503
+    "count": 3508
    },
    {
     "code": "NO",
@@ -239,7 +239,7 @@
    },
    {
     "code": "AE",
-    "count": 2725
+    "count": 2726
    },
    {
     "code": "FI",
@@ -247,7 +247,7 @@
    },
    {
     "code": "FR",
-    "count": 1709
+    "count": 1710
    }
   ]
  },

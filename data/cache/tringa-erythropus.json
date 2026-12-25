@@ -3,7 +3,7 @@
  "name": "Tringa erythropus",
  "region": "dk",
  "fetchedAt": "2026-11-26T05:00:46.575Z",
- "gbifAt": "2026-12-18T01:27:14.662Z",
+ "gbifAt": "2026-12-25T02:27:46.220Z",
  "names": {
   "da": "Sortklire",
   "en": "Spotted Redshank",
@@ -144,50 +144,50 @@
  },
  "gbif": {
   "key": 2481725,
-  "dkTotal": 73406,
+  "dkTotal": 73433,
   "dkMonths": [
    131,
    50,
    298,
    4618,
-   7179,
-   12155,
-   14826,
-   19648,
-   9451,
+   7182,
+   12159,
+   14828,
+   19664,
+   9453,
    4734,
    209,
    100
   ],
-  "worldTotal": 667475,
+  "worldTotal": 667663,
   "topCountries": [
    {
     "code": "SE",
-    "count": 245586
+    "count": 245650
    },
    {
     "code": "DK",
-    "count": 73406
+    "count": 73433
    },
    {
     "code": "GB",
-    "count": 46511
+    "count": 46515
    },
    {
     "code": "FR",
-    "count": 38264
+    "count": 38276
    },
    {
     "code": "NL",
-    "count": 33265
+    "count": 33286
    },
    {
     "code": "NO",
-    "count": 26612
+    "count": 26613
    },
    {
     "code": "ES",
-    "count": 24819
+    "count": 24824
    },
    {
     "code": "BE",
@@ -195,7 +195,7 @@
    },
    {
     "code": "IN",
-    "count": 16014
+    "count": 16025
    },
    {
     "code": "DE",
@@ -203,11 +203,11 @@
    },
    {
     "code": "FI",
-    "count": 13593
+    "count": 13590
    },
    {
     "code": "CN",
-    "count": 10513
+    "count": 10523
    }
   ]
  },

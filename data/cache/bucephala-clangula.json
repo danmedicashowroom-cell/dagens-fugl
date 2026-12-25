@@ -3,7 +3,7 @@
  "name": "Bucephala clangula",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:19.210Z",
- "gbifAt": "2026-12-18T01:25:50.309Z",
+ "gbifAt": "2026-12-25T02:26:43.868Z",
  "names": {
   "da": "Hvinand",
   "en": "Common Goldeneye",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2498326,
-  "dkTotal": 328086,
+  "dkTotal": 328456,
   "dkMonths": [
-   55933,
-   48765,
-   53892,
+   55935,
+   48771,
+   53897,
    32399,
    11597,
-   7947,
-   9913,
-   8904,
+   7949,
+   9914,
+   8905,
    9021,
-   21064,
-   34393,
-   34210
+   21067,
+   34398,
+   34555
   ],
-  "worldTotal": 5793159,
+  "worldTotal": 5797440,
   "topCountries": [
    {
     "code": "US",
-    "count": 1847295
+    "count": 1847471
    },
    {
     "code": "SE",
-    "count": 1204430
+    "count": 1206976
    },
    {
     "code": "CA",
-    "count": 961694
+    "count": 961901
    },
    {
     "code": "NO",
-    "count": 593338
+    "count": 593342
    },
    {
     "code": "DK",
-    "count": 328086
+    "count": 328456
    },
    {
     "code": "NL",
-    "count": 210088
+    "count": 210454
    },
    {
     "code": "FI",
-    "count": 163355
+    "count": 163490
    },
    {
     "code": "GB",
-    "count": 162130
+    "count": 162179
    },
    {
     "code": "DE",
-    "count": 60609
+    "count": 60651
    },
    {
     "code": "EE",
-    "count": 54332
-   },
-   {
-    "code": "BE",
-    "count": 37041
+    "count": 54339
    },
    {
     "code": "RU",
-    "count": 36796
+    "count": 37043
+   },
+   {
+    "code": "BE",
+    "count": 37042
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Haematopus ostralegus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:23.268Z",
- "gbifAt": "2026-12-18T01:26:45.032Z",
+ "gbifAt": "2026-12-25T02:27:26.698Z",
  "names": {
   "da": "Strandskade",
   "en": "Eurasian Oystercatcher",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 7788295,
-  "dkTotal": 397882,
+  "dkTotal": 398040,
   "dkMonths": [
    13734,
-   18981,
-   54103,
-   62795,
-   57626,
-   38510,
-   53664,
-   42288,
-   22405,
-   16240,
-   9644,
-   7838
+   18982,
+   54109,
+   62803,
+   57636,
+   38518,
+   53672,
+   42302,
+   22407,
+   16242,
+   9648,
+   7933
   ],
-  "worldTotal": 4083974,
+  "worldTotal": 4085189,
   "topCountries": [
    {
     "code": "NL",
-    "count": 1565708
+    "count": 1566059
    },
    {
     "code": "GB",
-    "count": 592539
+    "count": 592686
    },
    {
     "code": "SE",
-    "count": 520415
+    "count": 520625
    },
    {
     "code": "NO",
-    "count": 463103
+    "count": 463110
    },
    {
     "code": "DK",
-    "count": 397882
+    "count": 398040
    },
    {
     "code": "BE",
-    "count": 127838
+    "count": 127952
    },
    {
     "code": "DE",
-    "count": 65469
+    "count": 65548
    },
    {
     "code": "FR",
-    "count": 62414
+    "count": 62433
    },
    {
     "code": "IE",
-    "count": 41595
+    "count": 41615
    },
    {
     "code": "IS",
-    "count": 38945
+    "count": 38962
    },
    {
     "code": "FI",
-    "count": 35754
+    "count": 35755
    },
    {
     "code": "ES",
-    "count": 31342
+    "count": 31363
    }
   ]
  },

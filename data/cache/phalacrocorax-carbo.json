@@ -3,7 +3,7 @@
  "name": "Phalacrocorax carbo",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:24.975Z",
- "gbifAt": "2026-12-18T01:26:07.058Z",
+ "gbifAt": "2026-12-25T02:26:58.149Z",
  "names": {
   "da": "Skarv",
   "en": "Great Cormorant",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2481890,
-  "dkTotal": 588266,
+  "dkTotal": 588742,
   "dkMonths": [
-   55473,
-   42810,
-   58476,
-   59054,
-   46679,
-   31988,
-   43200,
-   59110,
+   55476,
+   42814,
+   58480,
+   59056,
+   46680,
+   31990,
+   43203,
+   59119,
    58016,
-   56929,
-   40874,
-   35530
+   56932,
+   40885,
+   35964
   ],
-  "worldTotal": 7045900,
+  "worldTotal": 7049295,
   "topCountries": [
    {
     "code": "GB",
-    "count": 864075
+    "count": 864237
    },
    {
     "code": "SE",
-    "count": 838734
+    "count": 840041
    },
    {
     "code": "NL",
-    "count": 765564
+    "count": 766975
    },
    {
     "code": "DK",
-    "count": 588266
+    "count": 588742
    },
    {
     "code": "NO",
-    "count": 485641
+    "count": 485658
    },
    {
     "code": "FR",
-    "count": 481476
+    "count": 481606
    },
    {
     "code": "ES",
-    "count": 403690
+    "count": 404011
    },
    {
     "code": "AU",
-    "count": 391113
+    "count": 389598
    },
    {
     "code": "DE",
-    "count": 300790
+    "count": 300905
    },
    {
     "code": "BE",
-    "count": 280306
+    "count": 280332
    },
    {
     "code": "IN",
-    "count": 145973
+    "count": 145998
    },
    {
     "code": "US",
-    "count": 138079
+    "count": 138094
    }
   ]
  },

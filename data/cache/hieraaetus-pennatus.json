@@ -3,7 +3,7 @@
  "name": "Hieraaetus pennatus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:00.878Z",
- "gbifAt": "2026-12-18T01:26:30.086Z",
+ "gbifAt": "2026-12-25T02:27:16.352Z",
  "names": {
   "da": "Dværgørn",
   "en": "Booted Eagle",
@@ -219,11 +219,11 @@
    0,
    0
   ],
-  "worldTotal": 502749,
+  "worldTotal": 502866,
   "topCountries": [
    {
     "code": "ES",
-    "count": 233188
+    "count": 233222
    },
    {
     "code": "GE",
@@ -231,27 +231,27 @@
    },
    {
     "code": "PT",
-    "count": 52045
+    "count": 52052
    },
    {
     "code": "IN",
-    "count": 45032
+    "count": 45052
    },
    {
     "code": "FR",
-    "count": 35698
+    "count": 35703
    },
    {
     "code": "ZA",
-    "count": 17915
+    "count": 17938
    },
    {
     "code": "IL",
-    "count": 15006
+    "count": 15009
    },
    {
     "code": "IT",
-    "count": 5046
+    "count": 5051
    },
    {
     "code": "TR",
@@ -259,7 +259,7 @@
    },
    {
     "code": "MA",
-    "count": 3552
+    "count": 3553
    },
    {
     "code": "BG",
@@ -267,7 +267,7 @@
    },
    {
     "code": "RU",
-    "count": 2867
+    "count": 2874
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Gallinula chloropus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:05.207Z",
- "gbifAt": "2026-12-18T01:26:41.037Z",
+ "gbifAt": "2026-12-25T02:27:24.515Z",
  "names": {
   "da": "Grønbenet rørhøne",
   "en": "Common Moorhen",
@@ -184,70 +184,70 @@
  },
  "gbif": {
   "key": 5228199,
-  "dkTotal": 170389,
+  "dkTotal": 170542,
   "dkMonths": [
    14134,
-   10692,
-   13717,
-   23980,
-   19777,
-   13956,
-   13572,
-   17014,
-   14032,
-   12069,
-   9037,
-   8346
+   10694,
+   13718,
+   23982,
+   19779,
+   13960,
+   13575,
+   17017,
+   14033,
+   12072,
+   9039,
+   8476
   ],
-  "worldTotal": 6168339,
+  "worldTotal": 6171819,
   "topCountries": [
    {
     "code": "US",
-    "count": 1318180
+    "count": 1318477
    },
    {
     "code": "GB",
-    "count": 905035
+    "count": 905251
    },
    {
     "code": "NL",
-    "count": 628305
+    "count": 629365
    },
    {
     "code": "ES",
-    "count": 354235
+    "count": 354361
    },
    {
     "code": "FR",
-    "count": 354119
+    "count": 354186
    },
    {
     "code": "SE",
-    "count": 256490
+    "count": 256898
    },
    {
     "code": "TW",
-    "count": 245308
+    "count": 245636
    },
    {
     "code": "BE",
-    "count": 230492
+    "count": 230514
    },
    {
     "code": "ZA",
-    "count": 178063
+    "count": 178107
    },
    {
     "code": "DK",
-    "count": 170389
+    "count": 170542
    },
    {
     "code": "IN",
-    "count": 164963
+    "count": 164992
    },
    {
     "code": "DE",
-    "count": 150247
+    "count": 150388
    }
   ]
  },

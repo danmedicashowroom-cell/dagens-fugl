@@ -3,7 +3,7 @@
  "name": "Perdix perdix",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:42.302Z",
- "gbifAt": "2026-12-18T01:25:54.739Z",
+ "gbifAt": "2026-12-25T02:26:47.169Z",
  "names": {
   "da": "Agerhøne",
   "en": "Grey Partridge",
@@ -214,58 +214,58 @@
  },
  "gbif": {
   "key": 2473958,
-  "dkTotal": 68012,
+  "dkTotal": 68040,
   "dkMonths": [
-   5479,
-   5218,
-   6371,
-   9514,
-   11977,
-   6303,
+   5480,
+   5219,
+   6372,
+   9517,
+   11978,
+   6304,
    3993,
    3881,
    3954,
-   4796,
+   4797,
    3207,
-   3152
+   3171
   ],
-  "worldTotal": 699026,
+  "worldTotal": 699292,
   "topCountries": [
    {
     "code": "NL",
-    "count": 138992
+    "count": 138993
    },
    {
     "code": "GB",
-    "count": 94617
+    "count": 94625
    },
    {
     "code": "SE",
-    "count": 80758
+    "count": 80853
    },
    {
     "code": "DK",
-    "count": 68012
+    "count": 68040
    },
    {
     "code": "FR",
-    "count": 67065
+    "count": 67070
    },
    {
     "code": "CA",
-    "count": 53884
+    "count": 53898
    },
    {
     "code": "BE",
-    "count": 49355
+    "count": 49373
    },
    {
     "code": "US",
-    "count": 38917
+    "count": 38919
    },
    {
     "code": "DE",
-    "count": 18739
+    "count": 18746
    },
    {
     "code": "FI",
@@ -273,11 +273,11 @@
    },
    {
     "code": "RU",
-    "count": 10861
+    "count": 10910
    },
    {
     "code": "PL",
-    "count": 10822
+    "count": 10825
    }
   ]
  },

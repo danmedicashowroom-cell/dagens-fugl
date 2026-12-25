@@ -3,7 +3,7 @@
  "name": "Aquila chrysaetos",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:06.449Z",
- "gbifAt": "2026-12-18T01:26:33.136Z",
+ "gbifAt": "2026-12-25T02:27:16.779Z",
  "names": {
   "da": "Kongeørn",
   "en": "Golden Eagle",
@@ -214,66 +214,66 @@
  },
  "gbif": {
   "key": 2480506,
-  "dkTotal": 18683,
+  "dkTotal": 18693,
   "dkMonths": [
    1728,
    1795,
    2211,
    3081,
    2844,
-   1030,
+   1031,
    831,
    993,
    1054,
    1293,
    949,
-   854
+   863
   ],
-  "worldTotal": 803185,
+  "worldTotal": 803677,
   "topCountries": [
    {
     "code": "US",
-    "count": 366906
+    "count": 367015
    },
    {
     "code": "SE",
-    "count": 117621
+    "count": 117889
    },
    {
     "code": "FR",
-    "count": 68953
+    "count": 68961
    },
    {
     "code": "ES",
-    "count": 52304
+    "count": 52313
    },
    {
     "code": "CA",
-    "count": 47660
+    "count": 47664
    },
    {
     "code": "NO",
-    "count": 30606
+    "count": 30607
    },
    {
     "code": "FI",
-    "count": 19752
+    "count": 19775
    },
    {
     "code": "DK",
-    "count": 18683
+    "count": 18693
    },
    {
     "code": "AT",
-    "count": 8500
+    "count": 8507
    },
    {
     "code": "CH",
-    "count": 8252
+    "count": 8253
    },
    {
     "code": "IT",
-    "count": 7530
+    "count": 7535
    },
    {
     "code": "PT",

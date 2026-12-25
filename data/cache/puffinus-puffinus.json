@@ -3,7 +3,7 @@
  "name": "Puffinus puffinus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:58.829Z",
- "gbifAt": "2026-12-18T01:26:05.018Z",
+ "gbifAt": "2026-12-25T02:26:55.456Z",
  "names": {
   "da": "Almindelig skråpe",
   "en": "Manx Shearwater",
@@ -179,11 +179,11 @@
    8,
    2
   ],
-  "worldTotal": 192623,
+  "worldTotal": 192655,
   "topCountries": [
    {
     "code": "GB",
-    "count": 83432
+    "count": 83441
    },
    {
     "code": "IE",
@@ -195,7 +195,7 @@
    },
    {
     "code": "ES",
-    "count": 8370
+    "count": 8371
    },
    {
     "code": "IM",
@@ -203,15 +203,15 @@
    },
    {
     "code": "FR",
-    "count": 5364
+    "count": 5365
    },
    {
     "code": "PT",
-    "count": 4907
+    "count": 4908
    },
    {
     "code": "SE",
-    "count": 4513
+    "count": 4524
    },
    {
     "code": "NO",
@@ -219,11 +219,11 @@
    },
    {
     "code": "CA",
-    "count": 3453
+    "count": 3461
    },
    {
     "code": "IS",
-    "count": 2299
+    "count": 2302
    },
    {
     "code": "BR",

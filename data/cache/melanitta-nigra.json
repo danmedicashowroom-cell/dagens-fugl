@@ -3,7 +3,7 @@
  "name": "Melanitta nigra",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:02.127Z",
- "gbifAt": "2026-12-18T01:25:48.712Z",
+ "gbifAt": "2026-12-25T02:26:41.739Z",
  "names": {
   "da": "Sortand",
   "en": "Common Scoter",
@@ -174,30 +174,30 @@
  },
  "gbif": {
   "key": 2498247,
-  "dkTotal": 199093,
+  "dkTotal": 199245,
   "dkMonths": [
    18687,
    18286,
    20747,
    21110,
    13548,
-   5425,
-   13763,
+   5426,
+   13764,
    17168,
    21216,
-   22978,
-   16529,
-   9616
+   22980,
+   16530,
+   9763
   ],
-  "worldTotal": 1001659,
+  "worldTotal": 1002947,
   "topCountries": [
    {
     "code": "SE",
-    "count": 309591
+    "count": 310166
    },
    {
     "code": "DK",
-    "count": 199093
+    "count": 199245
    },
    {
     "code": "NO",
@@ -205,11 +205,11 @@
    },
    {
     "code": "GB",
-    "count": 80900
+    "count": 80909
    },
    {
     "code": "NL",
-    "count": 64291
+    "count": 64582
    },
    {
     "code": "US",
@@ -217,7 +217,7 @@
    },
    {
     "code": "DE",
-    "count": 34359
+    "count": 34372
    },
    {
     "code": "EE",
@@ -225,19 +225,19 @@
    },
    {
     "code": "FR",
-    "count": 14918
+    "count": 15096
    },
    {
     "code": "ES",
-    "count": 13145
+    "count": 13172
    },
    {
     "code": "FI",
-    "count": 12388
+    "count": 12395
    },
    {
     "code": "BE",
-    "count": 9895
+    "count": 9897
    }
   ]
  },

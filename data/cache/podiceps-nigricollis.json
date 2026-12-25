@@ -3,7 +3,7 @@
  "name": "Podiceps nigricollis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:45.170Z",
- "gbifAt": "2026-12-18T01:26:03.922Z",
+ "gbifAt": "2026-12-25T02:26:54.042Z",
  "names": {
   "da": "Sorthalset lappedykker",
   "en": "Black-necked Grebe",
@@ -204,13 +204,13 @@
  },
  "gbif": {
   "key": 2482065,
-  "dkTotal": 33919,
+  "dkTotal": 33920,
   "dkMonths": [
    17,
    27,
    1471,
    8433,
-   8953,
+   8954,
    5372,
    4366,
    3572,
@@ -219,55 +219,55 @@
    34,
    22
   ],
-  "worldTotal": 1308479,
+  "worldTotal": 1308987,
   "topCountries": [
    {
     "code": "US",
-    "count": 700805
+    "count": 701074
    },
    {
     "code": "NL",
-    "count": 113045
+    "count": 113100
    },
    {
     "code": "ES",
-    "count": 79542
+    "count": 79572
    },
    {
     "code": "CA",
-    "count": 67185
+    "count": 67188
    },
    {
     "code": "FR",
-    "count": 59526
+    "count": 59532
    },
    {
     "code": "BE",
-    "count": 34517
+    "count": 34521
    },
    {
     "code": "DK",
-    "count": 33919
+    "count": 33920
    },
    {
     "code": "SE",
-    "count": 27195
+    "count": 27204
    },
    {
     "code": "GB",
-    "count": 22095
+    "count": 22097
    },
    {
     "code": "MX",
-    "count": 20337
+    "count": 20366
    },
    {
     "code": "IT",
-    "count": 18935
+    "count": 18944
    },
    {
     "code": "ZA",
-    "count": 15877
+    "count": 15880
    }
   ]
  },

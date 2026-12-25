@@ -3,7 +3,7 @@
  "name": "Ardenna grisea",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:11:06.042Z",
- "gbifAt": "2026-12-18T01:26:05.546Z",
+ "gbifAt": "2026-12-25T02:26:56.071Z",
  "names": {
   "da": "Sodfarvet Skråpe",
   "en": "Sooty Shearwater",
@@ -189,15 +189,15 @@
    465,
    123
   ],
-  "worldTotal": 246531,
+  "worldTotal": 246572,
   "topCountries": [
    {
     "code": "US",
-    "count": 111902
+    "count": 111905
    },
    {
     "code": "NZ",
-    "count": 19920
+    "count": 19930
    },
    {
     "code": "CA",
@@ -209,19 +209,19 @@
    },
    {
     "code": "CL",
-    "count": 14061
+    "count": 14068
    },
    {
     "code": "SE",
-    "count": 8661
+    "count": 8676
    },
    {
     "code": "ES",
-    "count": 5999
+    "count": 6000
    },
    {
     "code": "AU",
-    "count": 5934
+    "count": 5926
    },
    {
     "code": "DK",
@@ -237,7 +237,7 @@
    },
    {
     "code": "FK",
-    "count": 3352
+    "count": 3354
    }
   ]
  },

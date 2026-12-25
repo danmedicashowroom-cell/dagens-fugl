@@ -3,7 +3,7 @@
  "name": "Mergellus albellus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:24.651Z",
- "gbifAt": "2026-12-18T01:25:50.779Z",
+ "gbifAt": "2026-12-25T02:26:45.042Z",
  "names": {
   "da": "Lille skallesluger",
   "en": "Smew",
@@ -194,11 +194,11 @@
  },
  "gbif": {
   "key": 2498285,
-  "dkTotal": 99131,
+  "dkTotal": 99280,
   "dkMonths": [
    25081,
    23791,
-   22012,
+   22013,
    5336,
    336,
    54,
@@ -207,21 +207,21 @@
    61,
    1263,
    7135,
-   13882
+   14030
   ],
-  "worldTotal": 747739,
+  "worldTotal": 749082,
   "topCountries": [
    {
     "code": "SE",
-    "count": 305330
+    "count": 306061
    },
    {
     "code": "NL",
-    "count": 153882
+    "count": 154173
    },
    {
     "code": "DK",
-    "count": 99131
+    "count": 99280
    },
    {
     "code": "NO",
@@ -229,7 +229,7 @@
    },
    {
     "code": "FI",
-    "count": 27238
+    "count": 27265
    },
    {
     "code": "BE",
@@ -237,27 +237,27 @@
    },
    {
     "code": "GB",
-    "count": 22574
+    "count": 22586
    },
    {
     "code": "DE",
-    "count": 14773
+    "count": 14779
    },
    {
     "code": "EE",
-    "count": 13339
+    "count": 13341
    },
    {
     "code": "JP",
-    "count": 10257
+    "count": 10268
    },
    {
     "code": "FR",
-    "count": 9199
+    "count": 9200
    },
    {
     "code": "RU",
-    "count": 8286
+    "count": 8348
    }
   ]
  },

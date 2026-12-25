@@ -3,7 +3,7 @@
  "name": "Pandion haliaetus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:12.597Z",
- "gbifAt": "2026-12-18T01:26:33.808Z",
+ "gbifAt": "2026-12-25T02:27:17.551Z",
  "names": {
   "da": "Fiskeørn",
   "en": "Osprey",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 2480726,
-  "dkTotal": 137008,
+  "dkTotal": 137034,
   "dkMonths": [
    3,
    3,
    2872,
-   42868,
-   22671,
-   5425,
+   42878,
+   22672,
+   5429,
    6367,
-   27822,
-   27683,
+   27832,
+   27684,
    1006,
    226,
    7
   ],
-  "worldTotal": 7401534,
+  "worldTotal": 7402779,
   "topCountries": [
    {
     "code": "US",
-    "count": 5176170
+    "count": 5176704
    },
    {
     "code": "CA",
-    "count": 492922
+    "count": 492947
    },
    {
     "code": "SE",
-    "count": 417490
+    "count": 417605
    },
    {
     "code": "DK",
-    "count": 137008
+    "count": 137034
    },
    {
     "code": "AU",
-    "count": 105755
+    "count": 105788
    },
    {
     "code": "FI",
-    "count": 91494
+    "count": 91512
    },
    {
     "code": "MX",
-    "count": 85925
+    "count": 86029
    },
    {
     "code": "NL",
-    "count": 79621
+    "count": 79625
    },
    {
     "code": "TW",
-    "count": 59580
+    "count": 59628
    },
    {
     "code": "ES",
-    "count": 57668
+    "count": 57700
    },
    {
     "code": "NO",
-    "count": 55488
+    "count": 55489
    },
    {
     "code": "FR",
-    "count": 50618
+    "count": 50622
    }
   ]
  },

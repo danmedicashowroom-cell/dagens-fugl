@@ -3,7 +3,7 @@
  "name": "Clanga pomarina",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:49.980Z",
- "gbifAt": "2026-12-18T01:26:29.035Z",
+ "gbifAt": "2026-12-25T02:27:14.859Z",
  "names": {
   "da": "Lille skrigeørn",
   "en": "Lesser Spotted Eagle",
@@ -194,13 +194,13 @@
  },
  "gbif": {
   "key": 2480505,
-  "dkTotal": 1965,
+  "dkTotal": 1963,
   "dkMonths": [
    0,
    0,
    0,
    212,
-   1142,
+   1140,
    308,
    8,
    58,
@@ -209,23 +209,23 @@
    4,
    0
   ],
-  "worldTotal": 183308,
+  "worldTotal": 183338,
   "topCountries": [
    {
     "code": "GE",
-    "count": 24166
+    "count": 24167
    },
    {
     "code": "IL",
-    "count": 16594
+    "count": 16595
    },
    {
     "code": "ZW",
-    "count": 13027
+    "count": 13028
    },
    {
     "code": "TR",
-    "count": 11101
+    "count": 11102
    },
    {
     "code": "ZM",
@@ -237,7 +237,7 @@
    },
    {
     "code": "PL",
-    "count": 8380
+    "count": 8388
    },
    {
     "code": "EE",
@@ -245,7 +245,7 @@
    },
    {
     "code": "SE",
-    "count": 6295
+    "count": 6296
    },
    {
     "code": "ZA",
@@ -257,7 +257,7 @@
    },
    {
     "code": "UA",
-    "count": 5657
+    "count": 5659
    }
   ]
  },

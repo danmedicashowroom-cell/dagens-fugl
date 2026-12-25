@@ -3,7 +3,7 @@
  "name": "Pernis apivorus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:38.140Z",
- "gbifAt": "2026-12-18T01:26:17.415Z",
+ "gbifAt": "2026-12-25T02:27:05.242Z",
  "names": {
   "da": "Hvepsevåge",
   "en": "European honey buzzard",
@@ -194,34 +194,34 @@
  },
  "gbif": {
   "key": 2480420,
-  "dkTotal": 98635,
+  "dkTotal": 98656,
   "dkMonths": [
    5,
    0,
    5,
    10,
-   34278,
-   12853,
+   34283,
+   12854,
    9125,
-   22244,
-   19103,
-   712,
+   22257,
+   19104,
+   713,
    12,
    9
   ],
-  "worldTotal": 781801,
+  "worldTotal": 782623,
   "topCountries": [
    {
     "code": "SE",
-    "count": 167748
+    "count": 167794
    },
    {
     "code": "FR",
-    "count": 125105
+    "count": 125113
    },
    {
     "code": "DK",
-    "count": 98635
+    "count": 98656
    },
    {
     "code": "GE",
@@ -229,15 +229,15 @@
    },
    {
     "code": "ES",
-    "count": 56907
+    "count": 56909
    },
    {
     "code": "NL",
-    "count": 41197
+    "count": 41901
    },
    {
     "code": "BE",
-    "count": 39136
+    "count": 39145
    },
    {
     "code": "IL",

@@ -3,7 +3,7 @@
  "name": "Gavia adamsii",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:16.666Z",
- "gbifAt": "2026-12-18T01:25:57.842Z",
+ "gbifAt": "2026-12-25T02:26:51.216Z",
  "names": {
   "da": "Hvidnæbbet lom",
   "en": "Yellow-billed Diver",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2481957,
-  "dkTotal": 1548,
+  "dkTotal": 1549,
   "dkMonths": [
    28,
    23,
@@ -197,37 +197,37 @@
    52,
    226,
    141,
-   24
+   25
   ],
-  "worldTotal": 61345,
+  "worldTotal": 61389,
   "topCountries": [
    {
     "code": "US",
-    "count": 23955
+    "count": 23958
    },
    {
     "code": "NO",
-    "count": 16913
+    "count": 16916
    },
    {
     "code": "SE",
-    "count": 9270
+    "count": 9292
    },
    {
     "code": "CA",
-    "count": 3877
+    "count": 3883
    },
    {
     "code": "NL",
-    "count": 2754
+    "count": 2755
    },
    {
     "code": "DK",
-    "count": 1548
+    "count": 1549
    },
    {
     "code": "GB",
-    "count": 1124
+    "count": 1128
    },
    {
     "code": "PL",
@@ -239,7 +239,7 @@
    },
    {
     "code": "RU",
-    "count": 219
+    "count": 220
    },
    {
     "code": "EE",

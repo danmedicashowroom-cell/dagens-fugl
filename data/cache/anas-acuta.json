@@ -3,7 +3,7 @@
  "name": "Anas acuta",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:02.264Z",
- "gbifAt": "2026-12-18T01:25:40.494Z",
+ "gbifAt": "2026-12-25T02:26:33.352Z",
  "names": {
   "da": "Spidsand",
   "en": "Northern Pintail",
@@ -184,70 +184,70 @@
  },
  "gbif": {
   "key": 2498112,
-  "dkTotal": 133541,
+  "dkTotal": 133641,
   "dkMonths": [
    8917,
    9822,
-   22934,
-   20080,
+   22937,
+   20084,
    4651,
    1644,
    1398,
-   7586,
-   20805,
+   7587,
+   20807,
    19770,
-   9854,
-   5958
+   9856,
+   6046
   ],
-  "worldTotal": 3920069,
+  "worldTotal": 3921716,
   "topCountries": [
    {
     "code": "US",
-    "count": 2148767
+    "count": 2149123
    },
    {
     "code": "CA",
-    "count": 429451
+    "count": 429549
    },
    {
     "code": "SE",
-    "count": 286462
+    "count": 286803
    },
    {
     "code": "NL",
-    "count": 190005
+    "count": 190407
    },
    {
     "code": "DK",
-    "count": 133541
+    "count": 133641
    },
    {
     "code": "GB",
-    "count": 126978
+    "count": 127001
    },
    {
     "code": "IN",
-    "count": 75204
+    "count": 75233
    },
    {
     "code": "FR",
-    "count": 64757
+    "count": 64781
    },
    {
     "code": "BE",
-    "count": 61969
+    "count": 61970
    },
    {
     "code": "NO",
-    "count": 60842
+    "count": 60843
    },
    {
     "code": "ES",
-    "count": 42952
+    "count": 42964
    },
    {
     "code": "JP",
-    "count": 42517
+    "count": 42567
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Gavia immer",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:11.330Z",
- "gbifAt": "2026-12-18T01:25:57.433Z",
+ "gbifAt": "2026-12-25T02:26:50.647Z",
  "names": {
   "da": "Islom",
   "en": "Common loon",
@@ -219,47 +219,47 @@
    962,
    374
   ],
-  "worldTotal": 2896458,
+  "worldTotal": 2896911,
   "topCountries": [
    {
     "code": "US",
-    "count": 1935034
+    "count": 1935315
    },
    {
     "code": "CA",
-    "count": 758275
+    "count": 758359
    },
    {
     "code": "NO",
-    "count": 49842
+    "count": 49843
    },
    {
     "code": "GB",
-    "count": 43939
+    "count": 43961
    },
    {
     "code": "NL",
-    "count": 24353
+    "count": 24358
    },
    {
     "code": "IS",
-    "count": 16500
+    "count": 16499
    },
    {
     "code": "ES",
-    "count": 12906
+    "count": 12916
    },
    {
     "code": "FR",
-    "count": 9713
+    "count": 9726
    },
    {
     "code": "IE",
-    "count": 9499
+    "count": 9503
    },
    {
     "code": "SE",
-    "count": 9255
+    "count": 9270
    },
    {
     "code": "DK",
@@ -267,7 +267,7 @@
    },
    {
     "code": "MX",
-    "count": 6796
+    "count": 6799
    }
   ]
  },
