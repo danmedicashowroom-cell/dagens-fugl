@@ -3,7 +3,7 @@
  "name": "Corvus frugilegus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:04.674Z",
- "gbifAt": "2026-12-18T23:08:58.958Z",
+ "gbifAt": "2026-12-26T02:14:40.396Z",
  "names": {
   "da": "Råge",
   "en": "Rook",
@@ -204,50 +204,50 @@
  },
  "gbif": {
   "key": 2482513,
-  "dkTotal": 279613,
+  "dkTotal": 279985,
   "dkMonths": [
    30837,
    24910,
-   32884,
-   31373,
+   32888,
+   31374,
    24773,
    16538,
    12837,
    14841,
    19972,
-   29136,
-   22506,
-   18935
+   29138,
+   22508,
+   19298
   ],
-  "worldTotal": 2005314,
+  "worldTotal": 2006324,
   "topCountries": [
    {
     "code": "GB",
-    "count": 590330
+    "count": 590345
    },
    {
     "code": "DK",
-    "count": 279613
+    "count": 279985
    },
    {
     "code": "SE",
-    "count": 261014
+    "count": 261434
    },
    {
     "code": "FR",
-    "count": 146488
+    "count": 146489
    },
    {
     "code": "DE",
-    "count": 136303
+    "count": 136326
    },
    {
     "code": "NL",
-    "count": 75984
+    "count": 76042
    },
    {
     "code": "IE",
-    "count": 70373
+    "count": 70374
    },
    {
     "code": "NO",
@@ -259,11 +259,11 @@
    },
    {
     "code": "RU",
-    "count": 48555
+    "count": 48587
    },
    {
     "code": "BE",
-    "count": 43101
+    "count": 43102
    },
    {
     "code": "CH",

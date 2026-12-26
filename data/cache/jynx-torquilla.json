@@ -3,7 +3,7 @@
  "name": "Jynx torquilla",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:55:31.797Z",
- "gbifAt": "2026-12-18T23:08:46.774Z",
+ "gbifAt": "2026-12-26T02:14:29.715Z",
  "names": {
   "da": "Vendehals",
   "en": "Eurasian Wryneck",
@@ -204,12 +204,12 @@
  },
  "gbif": {
   "key": 8012314,
-  "dkTotal": 14330,
+  "dkTotal": 14331,
   "dkMonths": [
    2,
    1,
    2,
-   2972,
+   2973,
    6578,
    1371,
    441,
@@ -219,23 +219,23 @@
    4,
    6
   ],
-  "worldTotal": 595076,
+  "worldTotal": 595136,
   "topCountries": [
    {
     "code": "SE",
-    "count": 185564
+    "count": 185607
    },
    {
     "code": "FR",
-    "count": 57214
+    "count": 57213
    },
    {
     "code": "ES",
-    "count": 52396
+    "count": 52404
    },
    {
     "code": "FI",
-    "count": 51389
+    "count": 51394
    },
    {
     "code": "NO",
@@ -247,7 +247,7 @@
    },
    {
     "code": "NL",
-    "count": 20444
+    "count": 20443
    },
    {
     "code": "DE",
@@ -259,7 +259,7 @@
    },
    {
     "code": "DK",
-    "count": 14330
+    "count": 14331
    },
    {
     "code": "RU",
@@ -267,7 +267,7 @@
    },
    {
     "code": "PL",
-    "count": 8550
+    "count": 8551
    }
   ]
  },

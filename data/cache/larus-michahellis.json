@@ -3,7 +3,7 @@
  "name": "Larus michahellis",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:27.392Z",
- "gbifAt": "2026-12-18T23:08:14.911Z",
+ "gbifAt": "2026-12-26T02:13:57.602Z",
  "names": {
   "da": "Middelhavssølvmåge",
   "en": "Yellow-legged Gull",
@@ -219,23 +219,23 @@
    152,
    158
   ],
-  "worldTotal": 1914499,
+  "worldTotal": 1914654,
   "topCountries": [
    {
     "code": "ES",
-    "count": 717971
+    "count": 718011
    },
    {
     "code": "FR",
-    "count": 322496
+    "count": 322508
    },
    {
     "code": "PT",
-    "count": 255124
+    "count": 255127
    },
    {
     "code": "IT",
-    "count": 147969
+    "count": 147971
    },
    {
     "code": "GR",
@@ -243,7 +243,7 @@
    },
    {
     "code": "CH",
-    "count": 60888
+    "count": 60895
    },
    {
     "code": "TR",
@@ -255,7 +255,7 @@
    },
    {
     "code": "DE",
-    "count": 35364
+    "count": 35367
    },
    {
     "code": "BG",
@@ -263,11 +263,11 @@
    },
    {
     "code": "HR",
-    "count": 22850
+    "count": 22907
    },
    {
     "code": "NL",
-    "count": 20799
+    "count": 20824
    }
   ]
  },

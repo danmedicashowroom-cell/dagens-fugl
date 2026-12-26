@@ -3,7 +3,7 @@
  "name": "Corvus corone",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:10.310Z",
- "gbifAt": "2026-12-18T23:08:59.575Z",
+ "gbifAt": "2026-12-26T02:14:41.073Z",
  "names": {
   "da": "Sortkrage",
   "en": "Carrion crow",
@@ -204,42 +204,42 @@
  },
  "gbif": {
   "key": 9409796,
-  "dkTotal": 103545,
+  "dkTotal": 103733,
   "dkMonths": [
    9119,
    7916,
    12146,
    14773,
-   12461,
-   5959,
+   12462,
+   5960,
    5721,
-   5526,
-   7018,
-   10911,
-   6590,
-   5315
+   5527,
+   7020,
+   10914,
+   6600,
+   5485
   ],
-  "worldTotal": 6499542,
+  "worldTotal": 6502099,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1784846
+    "count": 1784895
    },
    {
     "code": "FR",
-    "count": 1211226
+    "count": 1211259
    },
    {
     "code": "NL",
-    "count": 1044656
+    "count": 1046247
    },
    {
     "code": "DE",
-    "count": 696895
+    "count": 697035
    },
    {
     "code": "ES",
-    "count": 408464
+    "count": 408474
    },
    {
     "code": "BE",
@@ -247,7 +247,7 @@
    },
    {
     "code": "CH",
-    "count": 272173
+    "count": 272178
    },
    {
     "code": "PT",
@@ -259,11 +259,11 @@
    },
    {
     "code": "DK",
-    "count": 103545
+    "count": 103733
    },
    {
     "code": "FI",
-    "count": 70004
+    "count": 70164
    },
    {
     "code": "NO",

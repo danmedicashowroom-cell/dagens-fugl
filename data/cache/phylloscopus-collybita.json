@@ -3,7 +3,7 @@
  "name": "Phylloscopus collybita",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:33.226Z",
- "gbifAt": "2026-12-18T23:09:14.928Z",
+ "gbifAt": "2026-12-26T02:14:57.979Z",
  "names": {
   "da": "Gransanger",
   "en": "Common Chiffchaff",
@@ -194,50 +194,50 @@
  },
  "gbif": {
   "key": 2493091,
-  "dkTotal": 490723,
+  "dkTotal": 490755,
   "dkMonths": [
    535,
    284,
-   34455,
-   127156,
-   99345,
+   34461,
+   127159,
+   99346,
    61410,
    42811,
-   29807,
-   51517,
-   39004,
-   3505,
-   827
+   29806,
+   51519,
+   39005,
+   3506,
+   846
   ],
-  "worldTotal": 7797706,
+  "worldTotal": 7799817,
   "topCountries": [
    {
     "code": "NL",
-    "count": 1309360
+    "count": 1309409
    },
    {
     "code": "ES",
-    "count": 962075
+    "count": 962120
    },
    {
     "code": "FR",
-    "count": 903570
+    "count": 903583
    },
    {
     "code": "GB",
-    "count": 844133
+    "count": 844141
    },
    {
     "code": "SE",
-    "count": 836407
+    "count": 838060
    },
    {
     "code": "DK",
-    "count": 490723
+    "count": 490755
    },
    {
     "code": "DE",
-    "count": 383501
+    "count": 383507
    },
    {
     "code": "BE",
@@ -253,11 +253,11 @@
    },
    {
     "code": "PT",
-    "count": 149903
+    "count": 149907
    },
    {
     "code": "FI",
-    "count": 146685
+    "count": 146947
    }
   ]
  },

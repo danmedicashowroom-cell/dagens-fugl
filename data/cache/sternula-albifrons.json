@@ -3,7 +3,7 @@
  "name": "Sternula albifrons",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:34.864Z",
- "gbifAt": "2026-12-18T23:08:24.896Z",
+ "gbifAt": "2026-12-26T02:14:05.838Z",
  "names": {
   "da": "Dværgterne",
   "en": "Little Tern",
@@ -114,34 +114,34 @@
  },
  "gbif": {
   "key": 5789279,
-  "dkTotal": 50215,
+  "dkTotal": 50231,
   "dkMonths": [
    9,
    0,
    0,
-   3887,
-   13055,
-   9904,
-   15579,
-   7199,
-   241,
+   3888,
+   13056,
+   9905,
+   15584,
+   7206,
+   242,
    7,
    0,
    1
   ],
-  "worldTotal": 525327,
+  "worldTotal": 525384,
   "topCountries": [
    {
     "code": "SE",
-    "count": 94047
+    "count": 94078
    },
    {
     "code": "AU",
-    "count": 65706
+    "count": 65709
    },
    {
     "code": "DK",
-    "count": 50215
+    "count": 50231
    },
    {
     "code": "TW",
@@ -153,11 +153,11 @@
    },
    {
     "code": "FR",
-    "count": 38363
+    "count": 38364
    },
    {
     "code": "GB",
-    "count": 31382
+    "count": 31383
    },
    {
     "code": "PT",
@@ -169,7 +169,7 @@
    },
    {
     "code": "NL",
-    "count": 10799
+    "count": 10800
    },
    {
     "code": "TH",

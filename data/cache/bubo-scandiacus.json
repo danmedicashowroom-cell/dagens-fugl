@@ -3,7 +3,7 @@
  "name": "Bubo scandiacus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:15.920Z",
- "gbifAt": "2026-12-18T23:08:36.775Z",
+ "gbifAt": "2026-12-26T02:14:17.609Z",
  "names": {
   "da": "Sneugle",
   "en": "Snowy Owl",
@@ -184,11 +184,11 @@
  },
  "gbif": {
   "key": 5959143,
-  "dkTotal": 842,
+  "dkTotal": 843,
   "dkMonths": [
    107,
    91,
-   108,
+   109,
    164,
    44,
    16,
@@ -199,7 +199,7 @@
    8,
    274
   ],
-  "worldTotal": 267572,
+  "worldTotal": 267578,
   "topCountries": [
    {
     "code": "US",
@@ -211,7 +211,7 @@
    },
    {
     "code": "SE",
-    "count": 2894
+    "count": 2897
    },
    {
     "code": "NL",
@@ -227,7 +227,7 @@
    },
    {
     "code": "DK",
-    "count": 842
+    "count": 843
    },
    {
     "code": "FI",
@@ -239,7 +239,7 @@
    },
    {
     "code": "NO",
-    "count": 534
+    "count": 535
    },
    {
     "code": "GL",

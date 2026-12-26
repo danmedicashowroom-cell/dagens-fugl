@@ -3,7 +3,7 @@
  "name": "Streptopelia turtur",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:45.021Z",
- "gbifAt": "2026-12-18T23:08:34.267Z",
+ "gbifAt": "2026-12-26T02:14:14.796Z",
  "names": {
   "da": "Turteldue",
   "en": "European turtle dove",
@@ -164,7 +164,7 @@
  },
  "gbif": {
   "key": 2495708,
-  "dkTotal": 2358,
+  "dkTotal": 2363,
   "dkMonths": [
    2,
    3,
@@ -172,14 +172,14 @@
    301,
    983,
    514,
-   178,
+   180,
    66,
    75,
-   168,
+   171,
    42,
    3
   ],
-  "worldTotal": 687497,
+  "worldTotal": 687525,
   "topCountries": [
    {
     "code": "FR",
@@ -187,11 +187,11 @@
    },
    {
     "code": "ES",
-    "count": 112405
+    "count": 112412
    },
    {
     "code": "GB",
-    "count": 45821
+    "count": 45831
    },
    {
     "code": "IL",
@@ -199,7 +199,7 @@
    },
    {
     "code": "NL",
-    "count": 33957
+    "count": 33954
    },
    {
     "code": "BE",
@@ -219,7 +219,7 @@
    },
    {
     "code": "SE",
-    "count": 12682
+    "count": 12687
    },
    {
     "code": "GR",

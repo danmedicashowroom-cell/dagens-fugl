@@ -3,7 +3,7 @@
  "name": "Riparia riparia",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:54.309Z",
- "gbifAt": "2026-12-18T23:09:11.451Z",
+ "gbifAt": "2026-12-26T02:14:52.697Z",
  "names": {
   "da": "Digesvale",
   "en": "Sand Martin",
@@ -163,22 +163,22 @@
  },
  "gbif": {
   "key": 2489160,
-  "dkTotal": 117064,
+  "dkTotal": 117071,
   "dkMonths": [
    0,
    0,
    109,
-   14113,
-   29857,
+   14114,
+   29859,
    17082,
-   18614,
-   24504,
+   18615,
+   24507,
    12612,
    65,
    10,
    0
   ],
-  "worldTotal": 2421467,
+  "worldTotal": 2421551,
   "topCountries": [
    {
     "code": "US",
@@ -186,11 +186,11 @@
    },
    {
     "code": "GB",
-    "count": 230257
+    "count": 230263
    },
    {
     "code": "ES",
-    "count": 215500
+    "count": 215502
    },
    {
     "code": "CA",
@@ -198,19 +198,19 @@
    },
    {
     "code": "SE",
-    "count": 196353
+    "count": 196386
    },
    {
     "code": "NL",
-    "count": 153049
+    "count": 153041
    },
    {
     "code": "FI",
-    "count": 128302
+    "count": 128321
    },
    {
     "code": "DK",
-    "count": 117064
+    "count": 117071
    },
    {
     "code": "NO",

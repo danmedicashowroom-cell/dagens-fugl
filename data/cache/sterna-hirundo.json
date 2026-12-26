@@ -3,7 +3,7 @@
  "name": "Sterna hirundo",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:23.222Z",
- "gbifAt": "2026-12-18T23:08:21.642Z",
+ "gbifAt": "2026-12-26T02:14:04.501Z",
  "names": {
   "da": "Fjordterne",
   "en": "Common Tern",
@@ -194,22 +194,22 @@
  },
  "gbif": {
   "key": 9367409,
-  "dkTotal": 133669,
+  "dkTotal": 133682,
   "dkMonths": [
    28,
    1,
    29,
-   10676,
-   27493,
-   17214,
+   10677,
+   27495,
+   17215,
    30411,
-   32764,
+   32772,
    13568,
    1308,
-   68,
+   69,
    10
   ],
-  "worldTotal": 3007464,
+  "worldTotal": 3007602,
   "topCountries": [
    {
     "code": "US",
@@ -217,11 +217,11 @@
    },
    {
     "code": "SE",
-    "count": 487497
+    "count": 487631
    },
    {
     "code": "NL",
-    "count": 310539
+    "count": 310496
    },
    {
     "code": "CA",
@@ -229,23 +229,23 @@
    },
    {
     "code": "FI",
-    "count": 214573
+    "count": 214579
    },
    {
     "code": "GB",
-    "count": 205799
+    "count": 205806
    },
    {
     "code": "DK",
-    "count": 133669
+    "count": 133682
    },
    {
     "code": "NO",
-    "count": 122639
+    "count": 122640
    },
    {
     "code": "FR",
-    "count": 109085
+    "count": 109087
    },
    {
     "code": "BE",
@@ -253,11 +253,11 @@
    },
    {
     "code": "ES",
-    "count": 47631
+    "count": 47634
    },
    {
     "code": "ZA",
-    "count": 37056
+    "count": 37057
    }
   ]
  },

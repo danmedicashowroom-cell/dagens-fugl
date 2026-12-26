@@ -3,7 +3,7 @@
  "name": "Hydroprogne caspia",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:03.152Z",
- "gbifAt": "2026-12-18T23:08:20.132Z",
+ "gbifAt": "2026-12-26T02:14:03.001Z",
  "names": {
   "da": "Rovterne",
   "en": "Caspian Tern",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2481236,
-  "dkTotal": 38868,
+  "dkTotal": 38867,
   "dkMonths": [
    1,
    0,
@@ -193,13 +193,13 @@
    2826,
    3642,
    11597,
-   15781,
+   15780,
    2301,
    96,
    0,
    0
   ],
-  "worldTotal": 2302686,
+  "worldTotal": 2302399,
   "topCountries": [
    {
     "code": "US",
@@ -211,15 +211,15 @@
    },
    {
     "code": "SE",
-    "count": 196529
+    "count": 196570
    },
    {
     "code": "AU",
-    "count": 175773
+    "count": 175393
    },
    {
     "code": "FI",
-    "count": 62131
+    "count": 62137
    },
    {
     "code": "NZ",
@@ -227,15 +227,15 @@
    },
    {
     "code": "DK",
-    "count": 38868
+    "count": 38867
    },
    {
     "code": "ZA",
-    "count": 36495
+    "count": 36496
    },
    {
     "code": "NL",
-    "count": 36066
+    "count": 36073
    },
    {
     "code": "MX",
@@ -247,7 +247,7 @@
    },
    {
     "code": "ES",
-    "count": 19536
+    "count": 19544
    }
   ]
  },

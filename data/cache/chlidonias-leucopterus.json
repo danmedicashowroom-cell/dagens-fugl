@@ -3,7 +3,7 @@
  "name": "Chlidonias leucopterus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:46.067Z",
- "gbifAt": "2026-12-18T23:08:26.537Z",
+ "gbifAt": "2026-12-26T02:14:06.741Z",
  "names": {
   "da": "Hvidvinget terne",
   "en": "White-winged Tern",
@@ -189,7 +189,7 @@
    4,
    0
   ],
-  "worldTotal": 170744,
+  "worldTotal": 170750,
   "topCountries": [
    {
     "code": "ZA",
@@ -201,7 +201,7 @@
    },
    {
     "code": "NL",
-    "count": 11552
+    "count": 11549
    },
    {
     "code": "TW",
@@ -237,7 +237,7 @@
    },
    {
     "code": "TH",
-    "count": 3475
+    "count": 3476
    }
   ]
  },

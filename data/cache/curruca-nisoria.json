@@ -3,7 +3,7 @@
  "name": "Curruca nisoria",
  "region": "dk",
  "fetchedAt": "2026-11-27T05:00:34.299Z",
- "gbifAt": "2026-12-18T23:09:23.142Z",
+ "gbifAt": "2026-12-26T02:15:07.412Z",
  "names": {
   "da": "Høgesanger",
   "en": null,
@@ -209,11 +209,11 @@
    197,
    35
   ],
-  "worldTotal": 90008,
+  "worldTotal": 90016,
   "topCountries": [
    {
     "code": "SE",
-    "count": 29984
+    "count": 29991
    },
    {
     "code": "NO",
@@ -237,7 +237,7 @@
    },
    {
     "code": "FI",
-    "count": 3391
+    "count": 3392
    },
    {
     "code": "EE",

@@ -3,7 +3,7 @@
  "name": "Larus fuscus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:15.297Z",
- "gbifAt": "2026-12-18T23:08:13.902Z",
+ "gbifAt": "2026-12-26T02:13:56.563Z",
  "names": {
   "da": "Sildemåge",
   "en": null,
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2481174,
-  "dkTotal": 119626,
+  "dkTotal": 119628,
   "dkMonths": [
    288,
    645,
@@ -223,21 +223,21 @@
    19891,
    12935,
    21590,
-   14627,
+   14629,
    10881,
    5841,
    259,
    249
   ],
-  "worldTotal": 8934895,
+  "worldTotal": 8935060,
   "topCountries": [
    {
     "code": "NL",
-    "count": 1475644
+    "count": 1475681
    },
    {
     "code": "GB",
-    "count": 1323050
+    "count": 1323054
    },
    {
     "code": "BE",
@@ -245,19 +245,19 @@
    },
    {
     "code": "FR",
-    "count": 1154819
+    "count": 1154824
    },
    {
     "code": "ES",
-    "count": 956471
+    "count": 956475
    },
    {
     "code": "MA",
-    "count": 416446
+    "count": 416447
    },
    {
     "code": "PT",
-    "count": 402479
+    "count": 402484
    },
    {
     "code": "US",
@@ -265,15 +265,15 @@
    },
    {
     "code": "SE",
-    "count": 298050
+    "count": 298148
    },
    {
     "code": "NO",
-    "count": 256250
+    "count": 256249
    },
    {
     "code": "FI",
-    "count": 217204
+    "count": 217209
    },
    {
     "code": "EH",

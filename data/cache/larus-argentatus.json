@@ -3,7 +3,7 @@
  "name": "Larus argentatus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:10:21.532Z",
- "gbifAt": "2026-12-18T23:08:14.456Z",
+ "gbifAt": "2026-12-26T02:13:57.165Z",
  "names": {
   "da": "Sølvmåge",
   "en": "European Herring Gull",
@@ -214,22 +214,22 @@
  },
  "gbif": {
   "key": 2481139,
-  "dkTotal": 623528,
+  "dkTotal": 624024,
   "dkMonths": [
-   66402,
-   52955,
-   56903,
-   50782,
+   66403,
+   52959,
+   56906,
+   50785,
    46920,
-   90902,
-   54955,
-   46310,
-   38103,
-   42636,
-   38184,
-   38278
+   90903,
+   54956,
+   46313,
+   38104,
+   42637,
+   38190,
+   38750
   ],
-  "worldTotal": 8193201,
+  "worldTotal": 8195784,
   "topCountries": [
    {
     "code": "BE",
@@ -237,39 +237,39 @@
    },
    {
     "code": "GB",
-    "count": 1300409
+    "count": 1300430
    },
    {
     "code": "NL",
-    "count": 887474
+    "count": 887913
    },
    {
     "code": "FR",
-    "count": 853992
+    "count": 854000
    },
    {
     "code": "SE",
-    "count": 836459
+    "count": 837982
    },
    {
     "code": "NO",
-    "count": 711204
+    "count": 711208
    },
    {
     "code": "DK",
-    "count": 623528
+    "count": 624024
    },
    {
     "code": "FI",
-    "count": 538991
+    "count": 539059
    },
    {
     "code": "DE",
-    "count": 175700
+    "count": 175711
    },
    {
     "code": "US",
-    "count": 154810
+    "count": 154809
    },
    {
     "code": "IE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "PL",
-    "count": 47585
+    "count": 47588
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Corvus cornix",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:15.885Z",
- "gbifAt": "2026-12-18T23:09:00.226Z",
+ "gbifAt": "2026-12-26T02:14:41.502Z",
  "names": {
   "da": "Gråkrage",
   "en": "Hooded Crow",
@@ -184,70 +184,70 @@
  },
  "gbif": {
   "key": 2482515,
-  "dkTotal": 652776,
+  "dkTotal": 653555,
   "dkMonths": [
-   69261,
-   59694,
-   77574,
-   73125,
+   69263,
+   59698,
+   77586,
+   73128,
    64040,
    45181,
-   38368,
-   38395,
+   38369,
+   38393,
    41009,
-   53504,
-   47525,
-   45039
+   53506,
+   47535,
+   45786
   ],
-  "worldTotal": 4505636,
+  "worldTotal": 4509228,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1196682
+    "count": 1199238
    },
    {
     "code": "NO",
-    "count": 800356
+    "count": 800373
    },
    {
     "code": "DK",
-    "count": 652776
+    "count": 653555
    },
    {
     "code": "FI",
-    "count": 241857
+    "count": 241850
    },
    {
     "code": "IT",
-    "count": 216330
+    "count": 216329
    },
    {
     "code": "RU",
-    "count": 198453
+    "count": 198656
    },
    {
     "code": "IL",
-    "count": 140206
+    "count": 140210
    },
    {
     "code": "DE",
-    "count": 123795
+    "count": 123798
    },
    {
     "code": "IE",
-    "count": 88956
+    "count": 88958
    },
    {
     "code": "TR",
-    "count": 86934
+    "count": 86933
    },
    {
     "code": "PL",
-    "count": 86271
+    "count": 86272
    },
    {
     "code": "GB",
-    "count": 64816
+    "count": 64820
    }
   ]
  },

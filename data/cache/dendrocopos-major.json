@@ -3,7 +3,7 @@
  "name": "Dendrocopos major",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:55:54.978Z",
- "gbifAt": "2026-12-18T23:08:50.707Z",
+ "gbifAt": "2026-12-26T02:14:31.629Z",
  "names": {
   "da": "Stor flagspætte",
   "en": "Great Spotted Woodpecker",
@@ -214,58 +214,58 @@
  },
  "gbif": {
   "key": 2477968,
-  "dkTotal": 367676,
+  "dkTotal": 368077,
   "dkMonths": [
    36615,
    35027,
-   48271,
-   44440,
+   48273,
+   44442,
    34992,
-   29420,
+   29421,
    19615,
    22750,
    23282,
-   27538,
-   23634,
-   22029
+   27544,
+   23641,
+   22412
   ],
-  "worldTotal": 5801761,
+  "worldTotal": 5807727,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1091770
+    "count": 1095541
    },
    {
     "code": "NL",
-    "count": 809236
+    "count": 810293
    },
    {
     "code": "FR",
-    "count": 570694
+    "count": 570708
    },
    {
     "code": "DE",
-    "count": 525220
+    "count": 525315
    },
    {
     "code": "GB",
-    "count": 506849
+    "count": 506850
    },
    {
     "code": "DK",
-    "count": 367676
+    "count": 368077
    },
    {
     "code": "NO",
-    "count": 343068
+    "count": 343073
    },
    {
     "code": "FI",
-    "count": 300822
+    "count": 301317
    },
    {
     "code": "ES",
-    "count": 201053
+    "count": 201069
    },
    {
     "code": "BE",
@@ -273,11 +273,11 @@
    },
    {
     "code": "CH",
-    "count": 143318
+    "count": 143327
    },
    {
     "code": "RU",
-    "count": 121585
+    "count": 121660
    }
   ]
  },

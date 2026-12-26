@@ -3,7 +3,7 @@
  "name": "Asio otus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:13:33.014Z",
- "gbifAt": "2026-12-18T23:08:38.462Z",
+ "gbifAt": "2026-12-26T02:14:21.455Z",
  "names": {
   "da": "Skovhornugle",
   "en": "Long-eared Owl",
@@ -214,11 +214,11 @@
  },
  "gbif": {
   "key": 2497306,
-  "dkTotal": 25599,
+  "dkTotal": 25624,
   "dkMonths": [
    3441,
-   2665,
-   2938,
+   2666,
+   2939,
    1994,
    2333,
    4203,
@@ -227,17 +227,17 @@
    351,
    1486,
    1855,
-   1702
+   1725
   ],
-  "worldTotal": 487600,
+  "worldTotal": 488133,
   "topCountries": [
    {
     "code": "SE",
-    "count": 103720
+    "count": 103908
    },
    {
     "code": "NL",
-    "count": 88716
+    "count": 88874
    },
    {
     "code": "FR",
@@ -245,11 +245,11 @@
    },
    {
     "code": "FI",
-    "count": 30730
+    "count": 30856
    },
    {
     "code": "DK",
-    "count": 25599
+    "count": 25624
    },
    {
     "code": "BE",
@@ -257,7 +257,7 @@
    },
    {
     "code": "ES",
-    "count": 20056
+    "count": 20057
    },
    {
     "code": "CA",
@@ -265,7 +265,7 @@
    },
    {
     "code": "DE",
-    "count": 16788
+    "count": 16792
    },
    {
     "code": "CH",
@@ -277,7 +277,7 @@
    },
    {
     "code": "RU",
-    "count": 8364
+    "count": 8367
    }
   ]
  },
