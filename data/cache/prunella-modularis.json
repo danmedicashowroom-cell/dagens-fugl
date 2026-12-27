@@ -3,7 +3,7 @@
  "name": "Prunella modularis",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:30.509Z",
- "gbifAt": "2026-12-19T23:08:18.655Z",
+ "gbifAt": "2026-12-27T01:23:44.928Z",
  "names": {
   "da": "Jernspurv",
   "en": "Dunnock",
@@ -204,50 +204,50 @@
  },
  "gbif": {
   "key": 5231763,
-  "dkTotal": 218766,
+  "dkTotal": 218870,
   "dkMonths": [
    8243,
    6576,
-   35527,
-   56421,
-   31669,
-   16972,
-   7710,
-   5478,
-   18525,
-   19422,
-   6787,
-   5375
+   35536,
+   56429,
+   31670,
+   16973,
+   7712,
+   5479,
+   18526,
+   19425,
+   6788,
+   5452
   ],
-  "worldTotal": 4285474,
+  "worldTotal": 4287034,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1090300
+    "count": 1090323
    },
    {
     "code": "FR",
-    "count": 542804
+    "count": 542816
    },
    {
     "code": "SE",
-    "count": 530835
+    "count": 531703
    },
    {
     "code": "NL",
-    "count": 503785
+    "count": 504139
    },
    {
     "code": "FI",
-    "count": 243101
+    "count": 243274
    },
    {
     "code": "DK",
-    "count": 218766
+    "count": 218870
    },
    {
     "code": "DE",
-    "count": 198137
+    "count": 198158
    },
    {
     "code": "BE",

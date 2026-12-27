@@ -3,7 +3,7 @@
  "name": "Motacilla cinerea",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:48.057Z",
- "gbifAt": "2026-12-19T23:08:26.524Z",
+ "gbifAt": "2026-12-27T01:23:54.560Z",
  "names": {
   "da": "Bjergvipstjert",
   "en": "Grey Wagtail",
@@ -164,38 +164,38 @@
  },
  "gbif": {
   "key": 2490310,
-  "dkTotal": 80097,
+  "dkTotal": 80130,
   "dkMonths": [
    4126,
    3114,
-   11493,
+   11494,
    8175,
-   6679,
+   6680,
    2968,
    1632,
    1817,
    13014,
-   19364,
+   19365,
    4835,
-   2856
+   2886
   ],
-  "worldTotal": 2184065,
+  "worldTotal": 2184440,
   "topCountries": [
    {
     "code": "GB",
-    "count": 296755
+    "count": 296758
    },
    {
     "code": "SE",
-    "count": 253858
+    "count": 253923
    },
    {
     "code": "ES",
-    "count": 208947
+    "count": 208967
    },
    {
     "code": "FR",
-    "count": 204850
+    "count": 204853
    },
    {
     "code": "IN",
@@ -203,15 +203,15 @@
    },
    {
     "code": "TW",
-    "count": 140176
+    "count": 140260
    },
    {
     "code": "PT",
-    "count": 102568
+    "count": 102569
    },
    {
     "code": "NL",
-    "count": 99486
+    "count": 99607
    },
    {
     "code": "NO",
@@ -219,7 +219,7 @@
    },
    {
     "code": "DK",
-    "count": 80097
+    "count": 80130
    },
    {
     "code": "BE",
@@ -227,7 +227,7 @@
    },
    {
     "code": "DE",
-    "count": 66109
+    "count": 66124
    }
   ]
  },

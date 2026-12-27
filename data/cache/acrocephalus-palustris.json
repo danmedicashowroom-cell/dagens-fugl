@@ -3,7 +3,7 @@
  "name": "Acrocephalus palustris",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:50:38.271Z",
- "gbifAt": "2026-12-19T23:07:57.701Z",
+ "gbifAt": "2026-12-27T01:23:24.304Z",
  "names": {
   "da": "Kærsanger",
   "en": "Marsh Warbler",
@@ -163,30 +163,30 @@
  },
  "gbif": {
   "key": 2493136,
-  "dkTotal": 82222,
+  "dkTotal": 82226,
   "dkMonths": [
    0,
    0,
    0,
    3,
    26264,
-   43984,
-   9051,
+   43987,
+   9052,
    2619,
    207,
    35,
    3,
    3
   ],
-  "worldTotal": 711898,
+  "worldTotal": 711966,
   "topCountries": [
    {
     "code": "SE",
-    "count": 237186
+    "count": 237226
    },
    {
     "code": "DK",
-    "count": 82222
+    "count": 82226
    },
    {
     "code": "BE",
@@ -194,7 +194,7 @@
    },
    {
     "code": "NL",
-    "count": 47389
+    "count": 47393
    },
    {
     "code": "NO",
@@ -222,7 +222,7 @@
    },
    {
     "code": "FI",
-    "count": 18583
+    "count": 18593
    },
    {
     "code": "RU",

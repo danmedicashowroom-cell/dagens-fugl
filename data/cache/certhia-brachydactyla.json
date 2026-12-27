@@ -3,7 +3,7 @@
  "name": "Certhia brachydactyla",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:12.828Z",
- "gbifAt": "2026-12-19T23:08:01.033Z",
+ "gbifAt": "2026-12-27T01:23:27.886Z",
  "names": {
   "da": "Korttået træløber",
   "en": "Short-toed Treecreeper",
@@ -164,11 +164,11 @@
  },
  "gbif": {
   "key": 7806848,
-  "dkTotal": 53778,
+  "dkTotal": 53817,
   "dkMonths": [
    4563,
    5795,
-   10338,
+   10343,
    8250,
    5975,
    3196,
@@ -176,26 +176,26 @@
    2484,
    2977,
    3033,
-   2679,
-   2331
+   2678,
+   2366
   ],
-  "worldTotal": 1982129,
+  "worldTotal": 1982918,
   "topCountries": [
    {
     "code": "NL",
-    "count": 616226
+    "count": 616948
    },
    {
     "code": "FR",
-    "count": 423559
+    "count": 423569
    },
    {
     "code": "ES",
-    "count": 310343
+    "count": 310350
    },
    {
     "code": "DE",
-    "count": 170050
+    "count": 170056
    },
    {
     "code": "BE",
@@ -211,7 +211,7 @@
    },
    {
     "code": "DK",
-    "count": 53778
+    "count": 53817
    },
    {
     "code": "IT",
@@ -223,11 +223,11 @@
    },
    {
     "code": "CZ",
-    "count": 8252
+    "count": 8253
    },
    {
     "code": "SE",
-    "count": 7952
+    "count": 7954
    }
   ]
  },

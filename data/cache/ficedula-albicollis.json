@@ -3,7 +3,7 @@
  "name": "Ficedula albicollis",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:55.788Z",
- "gbifAt": "2026-12-19T23:08:12.731Z",
+ "gbifAt": "2026-12-27T01:23:41.203Z",
  "names": {
   "da": "Hvidhalset fluesnapper",
   "en": "Collared Flycatcher",
@@ -184,13 +184,13 @@
  },
  "gbif": {
   "key": 2492601,
-  "dkTotal": 621,
+  "dkTotal": 622,
   "dkMonths": [
    0,
    0,
    0,
    106,
-   467,
+   468,
    28,
    0,
    5,
@@ -199,15 +199,15 @@
    0,
    0
   ],
-  "worldTotal": 209420,
+  "worldTotal": 209464,
   "topCountries": [
    {
     "code": "SE",
-    "count": 151352
+    "count": 151362
    },
    {
     "code": "PL",
-    "count": 7371
+    "count": 7372
    },
    {
     "code": "UA",

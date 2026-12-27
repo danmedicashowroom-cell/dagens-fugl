@@ -3,7 +3,7 @@
  "name": "Ficedula hypoleuca",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:50.140Z",
- "gbifAt": "2026-12-19T23:08:12.169Z",
+ "gbifAt": "2026-12-27T01:23:40.641Z",
  "names": {
   "da": "Broget fluesnapper",
   "en": "European Pied Flycatcher",
@@ -184,30 +184,30 @@
  },
  "gbif": {
   "key": 2492606,
-  "dkTotal": 44010,
+  "dkTotal": 44019,
   "dkMonths": [
    0,
    0,
    0,
-   5958,
-   22977,
-   3248,
+   5959,
+   22980,
+   3250,
    533,
-   6535,
+   6538,
    4602,
    95,
    6,
    2
   ],
-  "worldTotal": 2631959,
+  "worldTotal": 2632541,
   "topCountries": [
    {
     "code": "FI",
-    "count": 932263
+    "count": 932371
    },
    {
     "code": "SE",
-    "count": 698693
+    "count": 699157
    },
    {
     "code": "ES",
@@ -215,19 +215,19 @@
    },
    {
     "code": "NO",
-    "count": 145425
+    "count": 145424
    },
    {
     "code": "NL",
-    "count": 136772
+    "count": 136748
    },
    {
     "code": "FR",
-    "count": 100224
+    "count": 100228
    },
    {
     "code": "DK",
-    "count": 44010
+    "count": 44019
    },
    {
     "code": "PT",
@@ -239,11 +239,11 @@
    },
    {
     "code": "GB",
-    "count": 36463
+    "count": 36468
    },
    {
     "code": "DE",
-    "count": 33113
+    "count": 33114
    },
    {
     "code": "RU",

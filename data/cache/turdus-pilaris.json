@@ -3,7 +3,7 @@
  "name": "Turdus pilaris",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:59.622Z",
- "gbifAt": "2026-12-19T23:08:06.928Z",
+ "gbifAt": "2026-12-27T01:23:32.609Z",
  "names": {
   "da": "Sjagger",
   "en": "Fieldfare",
@@ -214,62 +214,62 @@
  },
  "gbif": {
   "key": 2490737,
-  "dkTotal": 265148,
+  "dkTotal": 265609,
   "dkMonths": [
    52875,
-   33590,
-   25493,
-   26855,
+   33592,
+   25497,
+   26857,
    11217,
-   5146,
+   5148,
    2470,
    2398,
    4933,
-   27983,
-   37905,
-   34233
+   27989,
+   37915,
+   34668
   ],
-  "worldTotal": 3196760,
+  "worldTotal": 3198403,
   "topCountries": [
    {
     "code": "SE",
-    "count": 885037
+    "count": 885827
    },
    {
     "code": "NO",
-    "count": 510279
+    "count": 510282
    },
    {
     "code": "FI",
-    "count": 364397
+    "count": 364556
    },
    {
     "code": "DK",
-    "count": 265148
+    "count": 265609
    },
    {
     "code": "GB",
-    "count": 199631
+    "count": 199644
    },
    {
     "code": "DE",
-    "count": 177056
+    "count": 177083
    },
    {
     "code": "RU",
-    "count": 149789
+    "count": 149817
    },
    {
     "code": "FR",
-    "count": 141477
+    "count": 141479
    },
    {
     "code": "NL",
-    "count": 114354
+    "count": 114496
    },
    {
     "code": "CH",
-    "count": 68776
+    "count": 68778
    },
    {
     "code": "BE",

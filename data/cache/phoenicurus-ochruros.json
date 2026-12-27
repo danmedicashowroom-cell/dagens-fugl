@@ -3,7 +3,7 @@
  "name": "Phoenicurus ochruros",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:01.234Z",
- "gbifAt": "2026-12-19T23:08:15.613Z",
+ "gbifAt": "2026-12-27T01:23:41.983Z",
  "names": {
   "da": "Husrødstjert",
   "en": "Black Redstart",
@@ -174,54 +174,54 @@
  },
  "gbif": {
   "key": 5739315,
-  "dkTotal": 59379,
+  "dkTotal": 59392,
   "dkMonths": [
    1191,
    752,
-   2502,
+   2505,
    13397,
    11100,
-   7780,
+   7781,
    5120,
    3429,
    4268,
-   6527,
+   6529,
    2410,
-   865
+   872
   ],
-  "worldTotal": 2833320,
+  "worldTotal": 2833519,
   "topCountries": [
    {
     "code": "FR",
-    "count": 605330
+    "count": 605341
    },
    {
     "code": "ES",
-    "count": 549244
+    "count": 549301
    },
    {
     "code": "DE",
-    "count": 279269
+    "count": 279294
    },
    {
     "code": "CH",
-    "count": 277234
+    "count": 277236
    },
    {
     "code": "PT",
-    "count": 180781
+    "count": 180790
    },
    {
     "code": "NL",
-    "count": 120494
+    "count": 120506
    },
    {
     "code": "SE",
-    "count": 113082
+    "count": 113124
    },
    {
     "code": "IT",
-    "count": 93288
+    "count": 93290
    },
    {
     "code": "BE",
@@ -233,7 +233,7 @@
    },
    {
     "code": "DK",
-    "count": 59379
+    "count": 59392
    },
    {
     "code": "CZ",

@@ -3,7 +3,7 @@
  "name": "Anthus petrosus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:08.642Z",
- "gbifAt": "2026-12-19T23:08:22.174Z",
+ "gbifAt": "2026-12-27T01:23:48.457Z",
  "names": {
   "da": "Skærpiber",
   "en": "European Rock Pipit",
@@ -123,22 +123,22 @@
  },
  "gbif": {
   "key": 2490275,
-  "dkTotal": 69136,
+  "dkTotal": 69179,
   "dkMonths": [
    9379,
    6548,
    7719,
-   2566,
+   2567,
    329,
    189,
    172,
    243,
-   8914,
-   17417,
-   9818,
-   5814
+   8916,
+   17419,
+   9819,
+   5851
   ],
-  "worldTotal": 605833,
+  "worldTotal": 606095,
   "topCountries": [
    {
     "code": "NO",
@@ -146,19 +146,19 @@
    },
    {
     "code": "SE",
-    "count": 139853
+    "count": 139995
    },
    {
     "code": "GB",
-    "count": 114171
+    "count": 114172
    },
    {
     "code": "DK",
-    "count": 69136
+    "count": 69179
    },
    {
     "code": "NL",
-    "count": 55457
+    "count": 55527
    },
    {
     "code": "IE",
@@ -166,7 +166,7 @@
    },
    {
     "code": "FR",
-    "count": 16065
+    "count": 16068
    },
    {
     "code": "IM",
@@ -174,11 +174,11 @@
    },
    {
     "code": "FI",
-    "count": 5542
+    "count": 5543
    },
    {
     "code": "DE",
-    "count": 5372
+    "count": 5373
    },
    {
     "code": "BE",

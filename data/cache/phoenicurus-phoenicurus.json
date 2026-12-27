@@ -3,7 +3,7 @@
  "name": "Phoenicurus phoenicurus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:53:07.190Z",
- "gbifAt": "2026-12-19T23:08:16.262Z",
+ "gbifAt": "2026-12-27T01:23:42.665Z",
  "names": {
   "da": "Rødstjert",
   "en": "Common Redstart",
@@ -194,30 +194,30 @@
  },
  "gbif": {
   "key": 5739317,
-  "dkTotal": 154629,
+  "dkTotal": 154635,
   "dkMonths": [
    4,
    0,
    10,
-   25608,
-   63640,
-   28931,
+   25607,
+   63642,
+   28932,
    10160,
-   11463,
-   13489,
+   11465,
+   13491,
    1235,
    28,
    5
   ],
-  "worldTotal": 1869807,
+  "worldTotal": 1870060,
   "topCountries": [
    {
     "code": "SE",
-    "count": 453734
+    "count": 453935
    },
    {
     "code": "FI",
-    "count": 214055
+    "count": 214087
    },
    {
     "code": "FR",
@@ -225,19 +225,19 @@
    },
    {
     "code": "NL",
-    "count": 161909
+    "count": 161881
    },
    {
     "code": "DK",
-    "count": 154629
+    "count": 154635
    },
    {
     "code": "DE",
-    "count": 105554
+    "count": 105555
    },
    {
     "code": "ES",
-    "count": 96615
+    "count": 96617
    },
    {
     "code": "CH",
@@ -249,7 +249,7 @@
    },
    {
     "code": "GB",
-    "count": 71672
+    "count": 71677
    },
    {
     "code": "BE",

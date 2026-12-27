@@ -3,7 +3,7 @@
  "name": "Chloris chloris",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:55:33.564Z",
- "gbifAt": "2026-12-19T23:08:33.662Z",
+ "gbifAt": "2026-12-27T01:24:01.181Z",
  "names": {
   "da": "Grønirisk",
   "en": "European Greenfinch",
@@ -164,62 +164,62 @@
  },
  "gbif": {
   "key": 5845582,
-  "dkTotal": 375721,
+  "dkTotal": 376029,
   "dkMonths": [
-   32929,
-   30687,
-   49200,
-   49314,
-   38296,
-   28575,
-   26144,
-   18755,
+   32930,
+   30688,
+   49208,
+   49318,
+   38297,
+   28576,
+   26145,
+   18756,
    18430,
-   33257,
-   27157,
-   22904
+   33261,
+   27165,
+   23182
   ],
-  "worldTotal": 7017201,
+  "worldTotal": 7019191,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1179153
+    "count": 1179963
    },
    {
     "code": "ES",
-    "count": 764018
+    "count": 764024
    },
    {
     "code": "FR",
-    "count": 740378
+    "count": 740380
    },
    {
     "code": "GB",
-    "count": 644316
+    "count": 644363
    },
    {
     "code": "NO",
-    "count": 633006
+    "count": 633016
    },
    {
     "code": "FI",
-    "count": 501170
+    "count": 501587
    },
    {
     "code": "DE",
-    "count": 463278
+    "count": 463305
    },
    {
     "code": "DK",
-    "count": 375721
+    "count": 376029
    },
    {
     "code": "NL",
-    "count": 355989
+    "count": 356293
    },
    {
     "code": "PT",
-    "count": 238033
+    "count": 238035
    },
    {
     "code": "BE",
@@ -227,7 +227,7 @@
    },
    {
     "code": "NZ",
-    "count": 129577
+    "count": 129579
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Motacilla citreola",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:43.086Z",
- "gbifAt": "2026-12-19T23:08:25.868Z",
+ "gbifAt": "2026-12-27T01:23:53.918Z",
  "names": {
   "da": "Citronvipstjert",
   "en": "Citrine Wagtail",
@@ -199,7 +199,7 @@
    0,
    0
   ],
-  "worldTotal": 154456,
+  "worldTotal": 154468,
   "topCountries": [
    {
     "code": "IN",
@@ -207,11 +207,11 @@
    },
    {
     "code": "RU",
-    "count": 17186
+    "count": 17187
    },
    {
     "code": "SE",
-    "count": 12498
+    "count": 12505
    },
    {
     "code": "AE",
@@ -231,7 +231,7 @@
    },
    {
     "code": "OM",
-    "count": 4007
+    "count": 4008
    },
    {
     "code": "MN",
@@ -247,7 +247,7 @@
    },
    {
     "code": "NP",
-    "count": 2038
+    "count": 2040
    }
   ]
  },

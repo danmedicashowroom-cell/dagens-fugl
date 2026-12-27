@@ -3,7 +3,7 @@
  "name": "Certhia familiaris",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:51:07.308Z",
- "gbifAt": "2026-12-19T23:08:00.430Z",
+ "gbifAt": "2026-12-27T01:23:27.384Z",
  "names": {
   "da": "Træløber",
   "en": "Eurasian Treecreeper",
@@ -174,34 +174,34 @@
  },
  "gbif": {
   "key": 2487603,
-  "dkTotal": 91396,
+  "dkTotal": 91468,
   "dkMonths": [
    9186,
    9552,
-   16123,
+   16124,
    13521,
-   8712,
+   8713,
    4758,
    3320,
    3361,
    4234,
-   7495,
-   5631,
-   5445
+   7496,
+   5634,
+   5511
   ],
-  "worldTotal": 1318999,
+  "worldTotal": 1319782,
   "topCountries": [
    {
     "code": "SE",
-    "count": 436372
+    "count": 436767
    },
    {
     "code": "GB",
-    "count": 204154
+    "count": 204174
    },
    {
     "code": "FI",
-    "count": 174684
+    "count": 174936
    },
    {
     "code": "NO",
@@ -209,7 +209,7 @@
    },
    {
     "code": "DK",
-    "count": 91396
+    "count": 91468
    },
    {
     "code": "CH",
@@ -217,11 +217,11 @@
    },
    {
     "code": "RU",
-    "count": 38156
+    "count": 38193
    },
    {
     "code": "FR",
-    "count": 37738
+    "count": 37737
    },
    {
     "code": "DE",

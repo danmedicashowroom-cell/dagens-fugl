@@ -3,7 +3,7 @@
  "name": "Erithacus rubecula",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:52:15.966Z",
- "gbifAt": "2026-12-19T23:08:08.732Z",
+ "gbifAt": "2026-12-27T01:23:34.476Z",
  "names": {
   "da": "Rødhals",
   "en": "European robin",
@@ -214,62 +214,62 @@
  },
  "gbif": {
   "key": 2492462,
-  "dkTotal": 391930,
+  "dkTotal": 392405,
   "dkMonths": [
    41121,
-   27548,
-   43451,
-   63062,
-   30722,
+   27549,
+   43460,
+   63069,
+   30723,
    20945,
    10711,
    9342,
-   25407,
-   49105,
-   41607,
-   28831
+   25408,
+   49111,
+   41615,
+   29273
   ],
-  "worldTotal": 11853890,
+  "worldTotal": 11860054,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1844995
+    "count": 1845054
    },
    {
     "code": "SE",
-    "count": 1765945
+    "count": 1769335
    },
    {
     "code": "FR",
-    "count": 1553840
+    "count": 1553904
    },
    {
     "code": "ES",
-    "count": 1180171
+    "count": 1180214
    },
    {
     "code": "NL",
-    "count": 1079930
+    "count": 1081114
    },
    {
     "code": "DE",
-    "count": 676784
+    "count": 676893
    },
    {
     "code": "NO",
-    "count": 579650
+    "count": 579665
    },
    {
     "code": "FI",
-    "count": 573417
+    "count": 574052
    },
    {
     "code": "DK",
-    "count": 391930
+    "count": 392405
    },
    {
     "code": "PL",
-    "count": 315383
+    "count": 315384
    },
    {
     "code": "BE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "CH",
-    "count": 299313
+    "count": 299321
    }
   ]
  },

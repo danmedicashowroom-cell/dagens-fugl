@@ -3,7 +3,7 @@
  "name": "Anthus cervinus",
  "region": "dk",
  "fetchedAt": "2026-11-28T03:54:24.881Z",
- "gbifAt": "2026-12-19T23:08:24.232Z",
+ "gbifAt": "2026-12-27T01:23:50.126Z",
  "names": {
   "da": "Rødstrubet piber",
   "en": "Red-throated Pipit",
@@ -153,7 +153,7 @@
  },
  "gbif": {
   "key": 2490283,
-  "dkTotal": 1848,
+  "dkTotal": 1849,
   "dkMonths": [
    1,
    0,
@@ -163,16 +163,16 @@
    17,
    0,
    37,
-   1073,
+   1074,
    336,
    5,
    0
   ],
-  "worldTotal": 172250,
+  "worldTotal": 172283,
   "topCountries": [
    {
     "code": "SE",
-    "count": 44235
+    "count": 44248
    },
    {
     "code": "IL",
@@ -180,15 +180,15 @@
    },
    {
     "code": "TW",
-    "count": 18374
+    "count": 18379
    },
    {
     "code": "NO",
-    "count": 10435
+    "count": 10437
    },
    {
     "code": "RU",
-    "count": 5267
+    "count": 5268
    },
    {
     "code": "AE",
@@ -196,7 +196,7 @@
    },
    {
     "code": "FI",
-    "count": 4515
+    "count": 4523
    },
    {
     "code": "HK",

@@ -3,7 +3,7 @@
  "name": "Anarhynchus atrifrons",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:46:13.081Z",
- "gbifAt": "2026-12-19T23:08:40.864Z",
+ "gbifAt": "2026-12-27T01:24:08.004Z",
  "names": {
   "da": null,
   "en": "Tibetan Sand Plover",
@@ -184,7 +184,7 @@
    0,
    0
   ],
-  "worldTotal": 828053,
+  "worldTotal": 828069,
   "topCountries": [
    {
     "code": "US",
@@ -196,7 +196,7 @@
    },
    {
     "code": "NZ",
-    "count": 75365
+    "count": 75368
    },
    {
     "code": "IN",
@@ -204,7 +204,7 @@
    },
    {
     "code": "ZA",
-    "count": 28860
+    "count": 28862
    },
    {
     "code": "MX",
@@ -220,11 +220,11 @@
    },
    {
     "code": "TH",
-    "count": 13891
+    "count": 13892
    },
    {
     "code": "CR",
-    "count": 12082
+    "count": 12083
    },
    {
     "code": "BR",
@@ -232,7 +232,7 @@
    },
    {
     "code": "PE",
-    "count": 9154
+    "count": 9155
    }
   ]
  },
