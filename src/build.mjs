@@ -200,6 +200,23 @@ function signupBox() {
 </aside>`;
 }
 
+// Lille tilmeldingsboks, der vises lige efter dagens gætteleg og efter fuglequizzen.
+// Skjult fra start – app.js/fuglequiz.js viser den, når legen er slut.
+function inlineSignup(id, lede) {
+  if (!SIGNUP_URL) return '';
+  return `<aside class="news-inline" id="${id}" hidden>
+  <h2>Få en ny fugl på mail hver morgen</h2>
+  <p>${esc(lede)}</p>
+  <form class="signup-form news-form" data-url="${esc(SIGNUP_URL)}">
+    <input type="email" name="email" required placeholder="Din mailadresse" autocomplete="email" aria-label="Din mailadresse">
+    <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+    <button type="submit" class="btn primary">Tilmeld</button>
+  </form>
+  <p class="signup-msg" aria-live="polite"></p>
+  <p class="news-note">Gratis, og du kan altid afmelde dig. Vi gemmer kun din mailadresse. Se <a href="${url('privatliv/')}">privatliv</a>.</p>
+</aside>`;
+}
+
 const TEXT_PARTS = [['kendetegn', 'Kendetegn'], ['stemme', 'Stemme'], ['levested', 'Hvor lever den?'], ['foede', 'Hvad spiser den?'], ['i_danmark', 'I Danmark']];
 
 function aboutSection(d) {
@@ -728,6 +745,7 @@ function main() {
     const dayNo = Math.round((Date.parse(`${today}T12:00:00Z`) - Date.parse(`${SCHEDULE_START}T12:00:00Z`)) / 864e5) + 1;
     const kicker = `<p class="kicker">Dagens fugl · <time datetime="${today}">${esc(capFirst(longDate(today)))}</time></p>`;
     homeBody = quizSection(todayBird, today, dayNo)
+      + inlineSignup('tilmeld-dag', 'Dagens gætteleg kommer i din indbakke ca. kl. 7 – sammen med svaret fra i går.')
       + `<div id="reveal" data-locked data-nosnippet>`
       + v2().speciesArticle(homeDD(todayBird), { byKey, family, headingTag: 'h2', kicker: '', crumbs: false }).body
       + `<aside class="more wrap"><a class="button" href="${url(speciesUrl(todayBird))}">Fast link til ${esc(displayName(todayBird))}</a></aside>`
@@ -1173,6 +1191,7 @@ ${CF_BEACON ? `<li><strong>Cloudflare Web Analytics</strong> (Cloudflare Inc., U
     <p class="fq-nav"><button type="button" class="btn primary" id="fq-next" hidden>Næste</button></p>
   </div>
   <div class="fq-end" id="fq-end" hidden></div>
+  ${inlineSignup('tilmeld-quiz', 'Hver morgen ca. kl. 7 får du dagens fugl at gætte ud fra lyd og billede – og svaret fra i går.')}
   <noscript><p>Quizzen kræver JavaScript.</p></noscript>
   <p class="src">Fotos fra iNaturalist og lyde fra xeno-canto og Wikimedia Commons under Creative Commons-licenser. Fotograf eller optager og licens står ved hvert spørgsmål. Se <a href="${url('kreditering/')}">alle fotografer og optagere</a>.</p>
 </section>

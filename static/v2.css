@@ -543,3 +543,15 @@ body.v2s .cmp-intro .lead { margin: 0; font-size: 1.1rem; max-width: 64ch; }
 .cmp-test-res { margin: 12px 0 0 !important; font-weight: 600; min-height: 1.4em; }
 .cmp-test-res.no { color: #b4553f; }
 .cmp-test-next { margin-top: 8px; }
+
+/* Tilmelding lige efter dagens gætteleg og fuglequizzen */
+.news-inline { margin: 32px 0 0; padding: 24px; border-radius: 20px; background: var(--accent-soft); }
+.news-inline[hidden] { display: none; }
+.news-inline h2 { font-size: 1.35rem; margin: 0 0 6px; }
+.news-inline p { margin: 0; color: var(--muted); }
+.news-inline .news-form { margin-top: 14px; }
+.news-inline .hp { position: absolute; left: -9999px; }
+.news-inline .signup-msg { margin-top: 10px; color: var(--accent); font-weight: 500; }
+.news-inline .signup-msg:empty { display: none; }
+.news-inline .news-note { font-size: 0.82rem; margin-top: 12px; }
+.news-inline .news-note a { color: inherit; }

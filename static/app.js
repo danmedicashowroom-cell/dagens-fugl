@@ -452,6 +452,7 @@
     function render() {
       renderSteps(); renderStage(); renderOpts(); renderResult(); renderStats();
       if (reveal) { if (day.done) reveal.removeAttribute('data-locked'); else reveal.setAttribute('data-locked', ''); }
+      var signupDag = document.getElementById('tilmeld-dag'); if (signupDag) signupDag.hidden = !day.done;
     }
     function finish(won) {
       day.done = true; day.won = won;

@@ -411,6 +411,7 @@
       else if (navigator.clipboard) navigator.clipboard.writeText(txt + ' ' + u).then(function () { share.textContent = 'Kopieret – sæt ind hvor du vil'; });
     });
     bar.appendChild(again); bar.appendChild(share); bar.appendChild(nw); end.appendChild(bar);
+    var signupQuiz = $('tilmeld-quiz'); if (signupQuiz) signupQuiz.hidden = false;
     root.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }
 
@@ -419,6 +420,7 @@
     cfg = c; qs = build(c); qi = 0; score = 0; wrongs = [];
     if (!qs.length) { bestEl.textContent = 'Der er ingen spørgsmål med disse valg.'; return; }
     setup.hidden = true; end.hidden = true; play.hidden = false;
+    if ($('tilmeld-quiz')) $('tilmeld-quiz').hidden = true;
     show();
   }
   form.addEventListener('submit', function (e) {
