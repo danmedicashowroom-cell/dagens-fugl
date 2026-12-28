@@ -3,7 +3,7 @@
  "name": "Poecile atricapillus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:46:09.476Z",
- "gbifAt": "2026-12-20T23:10:08.919Z",
+ "gbifAt": "2026-12-28T02:04:00.129Z",
  "names": {
   "da": "Amerikansk Fyrremejse",
   "en": "Black-capped Chickadee",
@@ -229,11 +229,11 @@
    0,
    0
   ],
-  "worldTotal": 18606731,
+  "worldTotal": 18606735,
   "topCountries": [
    {
     "code": "US",
-    "count": 13180798
+    "count": 13180800
    },
    {
     "code": "CA",
@@ -269,7 +269,7 @@
    },
    {
     "code": "GB",
-    "count": 22
+    "count": 23
    },
    {
     "code": "LT",

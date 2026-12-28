@@ -3,7 +3,7 @@
  "name": "Pycnonotus jocosus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:02:45.072Z",
- "gbifAt": "2026-12-20T23:09:10.073Z",
+ "gbifAt": "2026-12-28T02:02:59.136Z",
  "names": {
   "da": "Rødøret Bulbul",
   "en": "Red-whiskered Bulbul",
@@ -189,15 +189,15 @@
    0,
    0
   ],
-  "worldTotal": 863957,
+  "worldTotal": 864026,
   "topCountries": [
    {
     "code": "IN",
-    "count": 608750
+    "count": 608751
    },
    {
     "code": "AU",
-    "count": 73095
+    "count": 73149
    },
    {
     "code": "HK",
@@ -225,7 +225,7 @@
    },
    {
     "code": "MU",
-    "count": 3885
+    "count": 3886
    },
    {
     "code": "BD",

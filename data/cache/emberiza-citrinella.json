@@ -3,7 +3,7 @@
  "name": "Emberiza citrinella",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:42.729Z",
- "gbifAt": "2026-12-20T23:08:00.030Z",
+ "gbifAt": "2026-12-28T02:01:52.463Z",
  "names": {
   "da": "Gulspurv",
   "en": "Yellowhammer",
@@ -214,58 +214,58 @@
  },
  "gbif": {
   "key": 2491534,
-  "dkTotal": 349349,
+  "dkTotal": 349495,
   "dkMonths": [
    20710,
    20661,
-   43320,
-   50032,
+   43326,
+   50036,
    55351,
    40877,
    34055,
-   16232,
+   16234,
    13002,
-   24922,
-   16878,
-   13229
+   24924,
+   16880,
+   13359
   ],
-  "worldTotal": 3725352,
+  "worldTotal": 3727279,
   "topCountries": [
    {
     "code": "SE",
-    "count": 864191
+    "count": 865004
    },
    {
     "code": "NO",
-    "count": 426188
+    "count": 426715
    },
    {
     "code": "DK",
-    "count": 349349
+    "count": 349495
    },
    {
     "code": "FI",
-    "count": 322242
+    "count": 322622
    },
    {
     "code": "FR",
-    "count": 292947
+    "count": 292945
    },
    {
     "code": "DE",
-    "count": 272804
+    "count": 272813
    },
    {
     "code": "NL",
-    "count": 260595
+    "count": 260615
    },
    {
     "code": "GB",
-    "count": 239941
+    "count": 239956
    },
    {
     "code": "CH",
-    "count": 163869
+    "count": 163870
    },
    {
     "code": "NZ",

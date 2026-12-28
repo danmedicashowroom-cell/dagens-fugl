@@ -3,7 +3,7 @@
  "name": "Dacelo novaeguineae",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:40:23.894Z",
- "gbifAt": "2026-12-20T23:09:34.926Z",
+ "gbifAt": "2026-12-28T02:03:27.160Z",
  "names": {
   "da": "Latterfugl",
   "en": "Laughing Kookaburra",
@@ -219,11 +219,11 @@
    0,
    1
   ],
-  "worldTotal": 1371875,
+  "worldTotal": 1371613,
   "topCountries": [
    {
     "code": "AU",
-    "count": 1370356
+    "count": 1370089
    },
    {
     "code": "NZ",
@@ -231,7 +231,7 @@
    },
    {
     "code": "BE",
-    "count": 173
+    "count": 174
    },
    {
     "code": "NL",

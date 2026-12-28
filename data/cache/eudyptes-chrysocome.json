@@ -3,7 +3,7 @@
  "name": "Eudyptes chrysocome",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:42:33.985Z",
- "gbifAt": "2026-12-20T23:09:49.786Z",
+ "gbifAt": "2026-12-28T02:03:38.725Z",
  "names": {
   "da": "Springpingvin",
   "en": "Southern Rockhopper Penguin",
@@ -159,11 +159,11 @@
    0,
    0
   ],
-  "worldTotal": 5783,
+  "worldTotal": 5797,
   "topCountries": [
    {
     "code": "FK",
-    "count": 3353
+    "count": 3355
    },
    {
     "code": "AR",
@@ -179,18 +179,18 @@
    },
    {
     "code": "AU",
-    "count": 216
+    "count": 220
    },
    {
     "code": "NZ",
-    "count": 129
-   },
-   {
-    "code": "HM",
-    "count": 101
+    "count": 130
    },
    {
     "code": "TF",
+    "count": 102
+   },
+   {
+    "code": "HM",
     "count": 101
    },
    {

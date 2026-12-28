@@ -3,7 +3,7 @@
  "name": "Aptenodytes patagonicus",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:42:01.481Z",
- "gbifAt": "2026-12-20T23:09:45.395Z",
+ "gbifAt": "2026-12-28T02:03:36.432Z",
  "names": {
   "da": "Kongepingvin",
   "en": "King Penguin",
@@ -199,7 +199,7 @@
    0,
    0
   ],
-  "worldTotal": 202099,
+  "worldTotal": 202110,
   "topCountries": [
    {
     "code": "HM",
@@ -211,11 +211,11 @@
    },
    {
     "code": "GS",
-    "count": 8627
+    "count": 8630
    },
    {
     "code": "AU",
-    "count": 5958
+    "count": 5959
    },
    {
     "code": "ZA",
@@ -227,7 +227,7 @@
    },
    {
     "code": "FK",
-    "count": 3586
+    "count": 3588
    },
    {
     "code": "AR",

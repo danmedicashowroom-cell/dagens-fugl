@@ -3,7 +3,7 @@
  "name": "Emberiza calandra",
  "region": "dk",
  "fetchedAt": "2026-11-28T04:41:37.137Z",
- "gbifAt": "2026-12-20T23:07:59.402Z",
+ "gbifAt": "2026-12-28T02:01:51.826Z",
  "names": {
   "da": "Bomlærke",
   "en": "Corn Bunting",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 7634625,
-  "dkTotal": 83542,
+  "dkTotal": 83562,
   "dkMonths": [
    5669,
    5104,
@@ -196,14 +196,14 @@
    2856,
    1058,
    2333,
-   3373,
-   3333
+   3374,
+   3352
   ],
-  "worldTotal": 1186996,
+  "worldTotal": 1187114,
   "topCountries": [
    {
     "code": "ES",
-    "count": 369408
+    "count": 369455
    },
    {
     "code": "FR",
@@ -211,15 +211,15 @@
    },
    {
     "code": "PT",
-    "count": 130331
+    "count": 130333
    },
    {
     "code": "DK",
-    "count": 83542
+    "count": 83562
    },
    {
     "code": "GB",
-    "count": 68813
+    "count": 68817
    },
    {
     "code": "BG",
@@ -227,15 +227,15 @@
    },
    {
     "code": "DE",
-    "count": 28765
+    "count": 28769
    },
    {
     "code": "TR",
-    "count": 27717
+    "count": 27718
    },
    {
     "code": "GR",
-    "count": 25346
+    "count": 25347
    },
    {
     "code": "CH",
@@ -247,7 +247,7 @@
    },
    {
     "code": "SE",
-    "count": 21230
+    "count": 21248
    }
   ]
  },

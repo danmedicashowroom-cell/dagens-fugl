@@ -3,7 +3,7 @@
  "name": "Ardea goliath",
  "region": "verden",
  "fetchedAt": "2026-11-29T02:59:35.336Z",
- "gbifAt": "2026-12-20T23:08:48.344Z",
+ "gbifAt": "2026-12-28T02:02:37.711Z",
  "names": {
   "da": "Goliathejre",
   "en": "Goliath Heron",
@@ -189,11 +189,11 @@
    0,
    0
   ],
-  "worldTotal": 82975,
+  "worldTotal": 82983,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 55104
+    "count": 55106
    },
    {
     "code": "KE",
@@ -201,7 +201,7 @@
    },
    {
     "code": "BW",
-    "count": 4040
+    "count": 4041
    },
    {
     "code": "UG",

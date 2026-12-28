@@ -3,7 +3,7 @@
  "name": "Gypaetus barbatus",
  "region": "verden",
  "fetchedAt": "2026-11-28T04:41:53.110Z",
- "gbifAt": "2026-12-20T23:08:00.959Z",
+ "gbifAt": "2026-12-28T02:01:53.989Z",
  "names": {
   "da": "Lammegrib",
   "en": "Bearded vulture",
@@ -199,11 +199,11 @@
    0,
    0
   ],
-  "worldTotal": 105953,
+  "worldTotal": 105958,
   "topCountries": [
    {
     "code": "FR",
-    "count": 30797
+    "count": 30795
    },
    {
     "code": "AT",
@@ -211,7 +211,7 @@
    },
    {
     "code": "ES",
-    "count": 17439
+    "count": 17440
    },
    {
     "code": "IN",
@@ -247,7 +247,7 @@
    },
    {
     "code": "RU",
-    "count": 1657
+    "count": 1658
    }
   ]
  },

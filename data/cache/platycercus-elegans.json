@@ -3,7 +3,7 @@
  "name": "Platycercus elegans",
  "region": "verden",
  "fetchedAt": "2026-11-29T03:41:38.029Z",
- "gbifAt": "2026-12-20T23:09:43.826Z",
+ "gbifAt": "2026-12-28T02:03:34.827Z",
  "names": {
   "da": "Pennants Parakit",
   "en": "Crimson Rosella",
@@ -219,11 +219,11 @@
    0,
    1
   ],
-  "worldTotal": 955481,
+  "worldTotal": 955536,
   "topCountries": [
    {
     "code": "AU",
-    "count": 952092
+    "count": 952140
    },
    {
     "code": "NF",
@@ -239,7 +239,7 @@
    },
    {
     "code": "BE",
-    "count": 77
+    "count": 78
    },
    {
     "code": "US",
@@ -259,7 +259,7 @@
    },
    {
     "code": "GB",
-    "count": 12
+    "count": 14
    },
    {
     "code": "PT",
