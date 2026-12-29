@@ -3,7 +3,7 @@
  "name": "Zonotrichia capensis",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:10:00.664Z",
- "gbifAt": "2026-12-21T23:09:24.608Z",
+ "gbifAt": "2026-12-29T04:12:47.711Z",
  "names": {
   "da": "Morgenværling",
   "en": null,
@@ -219,15 +219,15 @@
    0,
    0
   ],
-  "worldTotal": 1380138,
+  "worldTotal": 1380128,
   "topCountries": [
    {
     "code": "AR",
-    "count": 279256
+    "count": 279258
    },
    {
     "code": "CO",
-    "count": 255005
+    "count": 255000
    },
    {
     "code": "CL",
@@ -239,7 +239,7 @@
    },
    {
     "code": "CR",
-    "count": 142132
+    "count": 142134
    },
    {
     "code": "EC",
@@ -247,7 +247,7 @@
    },
    {
     "code": "PE",
-    "count": 88108
+    "count": 88105
    },
    {
     "code": "UY",
@@ -267,7 +267,7 @@
    },
    {
     "code": "PA",
-    "count": 11590
+    "count": 11584
    }
   ]
  },

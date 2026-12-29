@@ -3,7 +3,7 @@
  "name": "Milvago chimachima",
  "region": "verden",
  "fetchedAt": "2026-11-30T04:08:58.459Z",
- "gbifAt": "2026-12-21T23:09:13.256Z",
+ "gbifAt": "2026-12-29T04:12:37.651Z",
  "names": {
   "da": "Lys caracara",
   "en": "Yellow-headed Caracara",
@@ -209,11 +209,11 @@
    0,
    0
   ],
-  "worldTotal": 16747,
+  "worldTotal": 16965,
   "topCountries": [
    {
     "code": "CO",
-    "count": 14661
+    "count": 14876
    },
    {
     "code": "BR",
@@ -245,7 +245,7 @@
    },
    {
     "code": "GF",
-    "count": 52
+    "count": 55
    },
    {
     "code": "PE",

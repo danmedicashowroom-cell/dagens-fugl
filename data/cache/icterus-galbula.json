@@ -3,7 +3,7 @@
  "name": "Icterus galbula",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:20:03.404Z",
- "gbifAt": "2026-12-21T23:08:04.193Z",
+ "gbifAt": "2026-12-29T04:11:31.274Z",
  "names": {
   "da": "Baltimoretrupial",
   "en": "Baltimore Oriole",
@@ -229,7 +229,7 @@
    0,
    0
   ],
-  "worldTotal": 4143615,
+  "worldTotal": 4143657,
   "topCountries": [
    {
     "code": "US",
@@ -241,7 +241,7 @@
    },
    {
     "code": "CR",
-    "count": 143920
+    "count": 143921
    },
    {
     "code": "GT",
@@ -273,11 +273,11 @@
    },
    {
     "code": "CO",
-    "count": 7447
+    "count": 7487
    },
    {
     "code": "SE",
-    "count": 1899
+    "count": 1900
    }
   ]
  },

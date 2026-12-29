@@ -3,7 +3,7 @@
  "name": "Histrionicus histrionicus",
  "region": "verden",
  "fetchedAt": "2026-11-30T03:23:24.098Z",
- "gbifAt": "2026-12-21T23:08:29.529Z",
+ "gbifAt": "2026-12-29T04:11:53.566Z",
  "names": {
   "da": "Strømand",
   "en": "Harlequin Duck",
@@ -229,7 +229,7 @@
    0,
    1
   ],
-  "worldTotal": 397051,
+  "worldTotal": 397049,
   "topCountries": [
    {
     "code": "US",
@@ -237,11 +237,11 @@
    },
    {
     "code": "CA",
-    "count": 124408
+    "count": 124407
    },
    {
     "code": "IS",
-    "count": 15289
+    "count": 15288
    },
    {
     "code": "JP",

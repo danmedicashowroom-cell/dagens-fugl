@@ -3,7 +3,7 @@
  "name": "Leucophaeus atricilla",
  "region": "dk",
  "fetchedAt": "2026-11-30T03:23:11.377Z",
- "gbifAt": "2026-12-21T23:08:28.270Z",
+ "gbifAt": "2026-12-29T04:11:52.473Z",
  "names": {
   "da": "Lattermåge",
   "en": "Laughing Gull",
@@ -229,7 +229,7 @@
    1,
    59
   ],
-  "worldTotal": 2887470,
+  "worldTotal": 2887489,
   "topCountries": [
    {
     "code": "US",
@@ -257,7 +257,7 @@
    },
    {
     "code": "CO",
-    "count": 12275
+    "count": 12285
    },
    {
     "code": "CU",
@@ -277,7 +277,7 @@
    },
    {
     "code": "BQ",
-    "count": 5132
+    "count": 5133
    }
   ]
  },
