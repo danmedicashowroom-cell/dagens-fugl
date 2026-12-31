@@ -3,7 +3,7 @@
  "name": "Cettia cetti",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:44:13.209Z",
- "gbifAt": "2026-12-23T23:09:10.449Z",
+ "gbifAt": "2026-12-31T02:30:58.487Z",
  "names": {
   "da": "Cettisanger",
   "en": null,
@@ -189,15 +189,15 @@
    36,
    0
   ],
-  "worldTotal": 1655395,
+  "worldTotal": 1655579,
   "topCountries": [
    {
     "code": "ES",
-    "count": 634253
+    "count": 634268
    },
    {
     "code": "FR",
-    "count": 262919
+    "count": 262926
    },
    {
     "code": "GB",
@@ -205,11 +205,11 @@
    },
    {
     "code": "NL",
-    "count": 161789
+    "count": 161944
    },
    {
     "code": "PT",
-    "count": 109567
+    "count": 109568
    },
    {
     "code": "BE",
@@ -221,7 +221,7 @@
    },
    {
     "code": "IL",
-    "count": 33557
+    "count": 33559
    },
    {
     "code": "TR",
@@ -229,15 +229,15 @@
    },
    {
     "code": "GR",
-    "count": 23614
+    "count": 23615
    },
    {
     "code": "CY",
-    "count": 8170
+    "count": 8171
    },
    {
     "code": "MA",
-    "count": 4117
+    "count": 4118
    }
   ]
  },

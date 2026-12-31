@@ -3,7 +3,7 @@
  "name": "Accipiter gentilis",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:43:24.190Z",
- "gbifAt": "2026-12-24T02:26:35.261Z",
+ "gbifAt": "2026-12-31T02:31:34.238Z",
  "names": {
   "da": "Duehøg",
   "en": null,
@@ -224,11 +224,11 @@
    51,
    37
   ],
-  "worldTotal": 274481,
+  "worldTotal": 274166,
   "topCountries": [
    {
     "code": "NO",
-    "count": 67235
+    "count": 66918
    },
    {
     "code": "US",
@@ -248,7 +248,7 @@
    },
    {
     "code": "SE",
-    "count": 20628
+    "count": 20629
    },
    {
     "code": "ES",
@@ -264,7 +264,7 @@
    },
    {
     "code": "RU",
-    "count": 5634
+    "count": 5635
    },
    {
     "code": "GB",

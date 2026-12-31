@@ -3,7 +3,7 @@
  "name": "Emberiza pusilla",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:44:38.925Z",
- "gbifAt": "2026-12-24T02:26:40.854Z",
+ "gbifAt": "2026-12-31T02:31:43.950Z",
  "names": {
   "da": "Dværgværling",
   "en": "Little Bunting",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2491544,
-  "dkTotal": 1183,
+  "dkTotal": 1187,
   "dkMonths": [
    34,
    1,
@@ -197,9 +197,9 @@
    158,
    580,
    231,
-   98
+   102
   ],
-  "worldTotal": 89320,
+  "worldTotal": 89344,
   "topCountries": [
    {
     "code": "CN",
@@ -207,15 +207,15 @@
    },
    {
     "code": "TW",
-    "count": 11796
+    "count": 11797
    },
    {
     "code": "SE",
-    "count": 9268
+    "count": 9274
    },
    {
     "code": "NL",
-    "count": 8894
+    "count": 8902
    },
    {
     "code": "HK",
@@ -231,7 +231,7 @@
    },
    {
     "code": "FI",
-    "count": 3684
+    "count": 3689
    },
    {
     "code": "RU",

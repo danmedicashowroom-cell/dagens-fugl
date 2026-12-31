@@ -3,7 +3,7 @@
  "name": "Actitis macularius",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:46:45.451Z",
- "gbifAt": "2026-12-23T23:08:14.583Z",
+ "gbifAt": "2026-12-31T02:29:40.724Z",
  "names": {
   "da": "Plettet mudderklire",
   "en": null,
@@ -229,11 +229,11 @@
    0,
    0
   ],
-  "worldTotal": 3289937,
+  "worldTotal": 3289962,
   "topCountries": [
    {
     "code": "US",
-    "count": 2288958
+    "count": 2288959
    },
    {
     "code": "CA",
@@ -245,7 +245,7 @@
    },
    {
     "code": "CR",
-    "count": 76716
+    "count": 76723
    },
    {
     "code": "CO",

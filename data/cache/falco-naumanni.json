@@ -3,7 +3,7 @@
  "name": "Falco naumanni",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:42:34.191Z",
- "gbifAt": "2026-12-23T23:08:58.420Z",
+ "gbifAt": "2026-12-31T02:30:46.134Z",
  "names": {
   "da": "Lille Tårnfalk",
   "en": "Lesser Kestrel",
@@ -194,13 +194,13 @@
  },
  "gbif": {
   "key": 9584698,
-  "dkTotal": 95,
+  "dkTotal": 96,
   "dkMonths": [
    0,
    0,
    0,
    0,
-   91,
+   92,
    1,
    1,
    1,
@@ -209,7 +209,7 @@
    0,
    0
   ],
-  "worldTotal": 224257,
+  "worldTotal": 224260,
   "topCountries": [
    {
     "code": "ES",
@@ -229,7 +229,7 @@
    },
    {
     "code": "IL",
-    "count": 7705
+    "count": 7706
    },
    {
     "code": "GR",

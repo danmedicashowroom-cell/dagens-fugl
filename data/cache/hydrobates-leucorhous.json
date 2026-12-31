@@ -3,7 +3,7 @@
  "name": "Hydrobates leucorhous",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:43:08.599Z",
- "gbifAt": "2026-12-24T02:26:31.365Z",
+ "gbifAt": "2026-12-31T02:31:32.931Z",
  "names": {
   "da": "Stor stormsvale",
   "en": "Leach’s Storm Petrel",
@@ -164,7 +164,7 @@
  },
  "gbif": {
   "key": 2482012,
-  "dkTotal": 2184,
+  "dkTotal": 2187,
   "dkMonths": [
    21,
    3,
@@ -174,12 +174,12 @@
    4,
    5,
    6,
-   960,
+   963,
    892,
    207,
    75
   ],
-  "worldTotal": 86889,
+  "worldTotal": 86897,
   "topCountries": [
    {
     "code": "US",
@@ -195,7 +195,7 @@
    },
    {
     "code": "SE",
-    "count": 4760
+    "count": 4759
    },
    {
     "code": "MX",
@@ -203,7 +203,7 @@
    },
    {
     "code": "DK",
-    "count": 2184
+    "count": 2187
    },
    {
     "code": "ES",
@@ -215,7 +215,7 @@
    },
    {
     "code": "NL",
-    "count": 1395
+    "count": 1400
    },
    {
     "code": "FR",

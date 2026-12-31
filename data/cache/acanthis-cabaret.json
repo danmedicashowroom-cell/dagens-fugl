@@ -3,7 +3,7 @@
  "name": "Acanthis cabaret",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:44:22.964Z",
- "gbifAt": "2026-12-24T02:26:39.572Z",
+ "gbifAt": "2026-12-31T02:31:41.819Z",
  "names": {
   "da": "Lille gråsisken",
   "en": null,
@@ -15,7 +15,7 @@
  "photos": null,
  "gbif": {
   "key": 8732478,
-  "dkTotal": 32774,
+  "dkTotal": 32776,
   "dkMonths": [
    968,
    887,
@@ -28,17 +28,17 @@
    1285,
    1578,
    874,
-   519
+   521
   ],
-  "worldTotal": 263481,
+  "worldTotal": 264226,
   "topCountries": [
    {
     "code": "NO",
-    "count": 63953
+    "count": 63959
    },
    {
     "code": "SE",
-    "count": 61749
+    "count": 62445
    },
    {
     "code": "GB",
@@ -46,7 +46,7 @@
    },
    {
     "code": "DK",
-    "count": 32774
+    "count": 32776
    },
    {
     "code": "CH",
@@ -54,7 +54,7 @@
    },
    {
     "code": "NL",
-    "count": 11230
+    "count": 11271
    },
    {
     "code": "IE",

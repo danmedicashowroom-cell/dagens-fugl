@@ -3,7 +3,7 @@
  "name": "Charadrius morinellus",
  "region": "dk",
  "fetchedAt": "2026-12-02T17:43:56.568Z",
- "gbifAt": "2026-12-24T02:26:37.231Z",
+ "gbifAt": "2026-12-31T02:31:38.378Z",
  "names": {
   "da": "Pomeransfugl",
   "en": "Eurasian Dotterel",
@@ -204,13 +204,13 @@
  },
  "gbif": {
   "key": 2480281,
-  "dkTotal": 8807,
+  "dkTotal": 8808,
   "dkMonths": [
    0,
    0,
    0,
    902,
-   7016,
+   7017,
    73,
    26,
    331,
@@ -219,23 +219,23 @@
    0,
    0
   ],
-  "worldTotal": 89556,
+  "worldTotal": 89583,
   "topCountries": [
    {
     "code": "SE",
-    "count": 27887
+    "count": 27890
    },
    {
     "code": "NL",
-    "count": 18820
+    "count": 18837
    },
    {
     "code": "NO",
-    "count": 11170
+    "count": 11174
    },
    {
     "code": "DK",
-    "count": 8807
+    "count": 8808
    },
    {
     "code": "FR",
@@ -251,7 +251,7 @@
    },
    {
     "code": "FI",
-    "count": 3145
+    "count": 3152
    },
    {
     "code": "BE",

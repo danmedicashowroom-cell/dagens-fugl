@@ -3,7 +3,7 @@
  "name": "Calidris fuscicollis",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:47:45.532Z",
- "gbifAt": "2026-12-23T23:08:23.339Z",
+ "gbifAt": "2026-12-31T02:29:47.108Z",
  "names": {
   "da": "Hvidrygget ryle",
   "en": "White-rumped Sandpiper",
@@ -123,7 +123,7 @@
  },
  "gbif": {
   "key": 2481756,
-  "dkTotal": 352,
+  "dkTotal": 353,
   "dkMonths": [
    0,
    0,
@@ -131,14 +131,14 @@
    1,
    57,
    13,
-   193,
+   194,
    84,
    1,
    2,
    0,
    0
   ],
-  "worldTotal": 296511,
+  "worldTotal": 296536,
   "topCountries": [
    {
     "code": "US",
@@ -166,7 +166,7 @@
    },
    {
     "code": "NL",
-    "count": 2955
+    "count": 2977
    },
    {
     "code": "GB",
@@ -178,7 +178,7 @@
    },
    {
     "code": "SE",
-    "count": 1914
+    "count": 1915
    },
    {
     "code": "FK",

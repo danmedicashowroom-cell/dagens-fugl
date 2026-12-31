@@ -3,7 +3,7 @@
  "name": "Acrocephalus agricola",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:43:40.081Z",
- "gbifAt": "2026-12-23T23:09:07.536Z",
+ "gbifAt": "2026-12-31T02:30:55.575Z",
  "names": {
   "da": "Lille Rørsanger",
   "en": null,
@@ -209,7 +209,7 @@
    0,
    0
   ],
-  "worldTotal": 27658,
+  "worldTotal": 27665,
   "topCountries": [
    {
     "code": "IN",
@@ -244,12 +244,12 @@
     "count": 388
    },
    {
-    "code": "CN",
-    "count": 347
+    "code": "NL",
+    "count": 350
    },
    {
-    "code": "NL",
-    "count": 343
+    "code": "CN",
+    "count": 347
    },
    {
     "code": "AM",

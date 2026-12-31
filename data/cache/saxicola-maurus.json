@@ -3,7 +3,7 @@
  "name": "Saxicola maurus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:46:37.552Z",
- "gbifAt": "2026-12-23T23:09:30.455Z",
+ "gbifAt": "2026-12-31T02:31:18.480Z",
  "names": {
   "da": "Sibirisk Bynkefugl",
   "en": "Siberian Stonechat",
@@ -199,11 +199,11 @@
    81,
    4
   ],
-  "worldTotal": 184729,
+  "worldTotal": 184869,
   "topCountries": [
    {
     "code": "IN",
-    "count": 114311
+    "count": 114315
    },
    {
     "code": "RU",
@@ -219,19 +219,19 @@
    },
    {
     "code": "SE",
-    "count": 4741
+    "count": 4757
    },
    {
     "code": "CN",
     "count": 3948
    },
    {
-    "code": "AE",
-    "count": 2767
+    "code": "NL",
+    "count": 2832
    },
    {
-    "code": "NL",
-    "count": 2720
+    "code": "AE",
+    "count": 2767
    },
    {
     "code": "TW",

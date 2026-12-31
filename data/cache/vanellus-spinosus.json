@@ -3,7 +3,7 @@
  "name": "Vanellus spinosus",
  "region": "verden",
  "fetchedAt": "2026-12-02T18:08:01.227Z",
- "gbifAt": "2026-12-24T02:27:08.667Z",
+ "gbifAt": "2026-12-31T02:32:13.724Z",
  "names": {
   "da": "Sporevibe",
   "en": "Spur-winged Lapwing",
@@ -168,11 +168,11 @@
    0,
    0
   ],
-  "worldTotal": 199357,
+  "worldTotal": 199383,
   "topCountries": [
    {
     "code": "IL",
-    "count": 101479
+    "count": 101483
    },
    {
     "code": "KE",
@@ -180,7 +180,7 @@
    },
    {
     "code": "GM",
-    "count": 9797
+    "count": 9800
    },
    {
     "code": "TR",
@@ -192,11 +192,11 @@
    },
    {
     "code": "SN",
-    "count": 7102
+    "count": 7104
    },
    {
     "code": "CY",
-    "count": 7061
+    "count": 7063
    },
    {
     "code": "UG",
@@ -212,11 +212,11 @@
    },
    {
     "code": "GR",
-    "count": 3327
+    "count": 3328
    },
    {
     "code": "NG",
-    "count": 3283
+    "count": 3285
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Buteo rufinus",
  "region": "dk",
  "fetchedAt": "2026-12-01T11:42:28.248Z",
- "gbifAt": "2026-12-23T23:08:57.864Z",
+ "gbifAt": "2026-12-31T02:30:45.613Z",
  "names": {
   "da": "Ørnevåge",
   "en": "Long-legged Buzzard",
@@ -229,11 +229,11 @@
    20,
    2
   ],
-  "worldTotal": 127462,
+  "worldTotal": 127482,
   "topCountries": [
    {
     "code": "IL",
-    "count": 22861
+    "count": 22873
    },
    {
     "code": "TR",
@@ -245,7 +245,7 @@
    },
    {
     "code": "MA",
-    "count": 6079
+    "count": 6081
    },
    {
     "code": "GR",
@@ -265,7 +265,7 @@
    },
    {
     "code": "CY",
-    "count": 4153
+    "count": 4154
    },
    {
     "code": "GE",

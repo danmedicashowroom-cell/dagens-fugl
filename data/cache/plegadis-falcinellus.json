@@ -3,7 +3,7 @@
  "name": "Plegadis falcinellus",
  "region": "dk",
  "fetchedAt": "2026-12-01T10:50:24.763Z",
- "gbifAt": "2026-12-23T23:08:45.644Z",
+ "gbifAt": "2026-12-31T02:30:25.221Z",
  "names": {
   "da": "Sort Ibis",
   "en": "Glossy Ibis",
@@ -194,7 +194,7 @@
  },
  "gbif": {
   "key": 2480773,
-  "dkTotal": 2197,
+  "dkTotal": 2199,
   "dkMonths": [
    3,
    1,
@@ -205,11 +205,11 @@
    138,
    70,
    352,
-   203,
+   205,
    216,
    52
   ],
-  "worldTotal": 1369897,
+  "worldTotal": 1370005,
   "topCountries": [
    {
     "code": "US",
@@ -217,7 +217,7 @@
    },
    {
     "code": "ES",
-    "count": 147244
+    "count": 147277
    },
    {
     "code": "IN",
@@ -225,7 +225,7 @@
    },
    {
     "code": "AU",
-    "count": 74475
+    "count": 74474
    },
    {
     "code": "ZA",
@@ -233,19 +233,19 @@
    },
    {
     "code": "FR",
-    "count": 45670
+    "count": 45672
    },
    {
     "code": "PT",
-    "count": 40954
+    "count": 40955
    },
    {
     "code": "IL",
-    "count": 40743
+    "count": 40744
    },
    {
     "code": "NL",
-    "count": 25716
+    "count": 25761
    },
    {
     "code": "GB",
