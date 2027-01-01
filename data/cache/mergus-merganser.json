@@ -3,7 +3,7 @@
  "name": "Mergus merganser",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:35.747Z",
- "gbifAt": "2026-12-25T02:26:46.686Z",
+ "gbifAt": "2027-01-01T02:39:39.408Z",
  "names": {
   "da": "Stor skallesluger",
   "en": "Common Merganser",
@@ -214,22 +214,22 @@
  },
  "gbif": {
   "key": 9537647,
-  "dkTotal": 243275,
+  "dkTotal": 243586,
   "dkMonths": [
-   53156,
-   47769,
-   48588,
-   20610,
+   53155,
+   47771,
+   48595,
+   20613,
    8751,
    3651,
    2484,
    2546,
    3287,
-   5188,
-   17047,
-   30001
+   5190,
+   17053,
+   30293
   ],
-  "worldTotal": 5567439,
+  "worldTotal": 5570497,
   "topCountries": [
    {
     "code": "US",
@@ -241,31 +241,31 @@
    },
    {
     "code": "SE",
-    "count": 868332
+    "count": 868980
    },
    {
     "code": "DK",
-    "count": 243275
+    "count": 243586
    },
    {
     "code": "NL",
-    "count": 230593
+    "count": 231414
    },
    {
     "code": "NO",
-    "count": 222285
+    "count": 222540
    },
    {
     "code": "GB",
-    "count": 155093
+    "count": 155095
    },
    {
     "code": "DE",
-    "count": 88830
+    "count": 88895
    },
    {
     "code": "FI",
-    "count": 83686
+    "count": 84616
    },
    {
     "code": "EE",
@@ -273,11 +273,11 @@
    },
    {
     "code": "FR",
-    "count": 43364
+    "count": 43374
    },
    {
     "code": "CH",
-    "count": 41888
+    "count": 41897
    }
   ]
  },

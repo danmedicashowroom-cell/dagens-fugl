@@ -3,7 +3,7 @@
  "name": "Burhinus oedicnemus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:34.581Z",
- "gbifAt": "2026-12-25T02:27:27.647Z",
+ "gbifAt": "2027-01-01T02:40:22.307Z",
  "names": {
   "da": "Triel",
   "en": "Eurasian Stone-curlew",
@@ -163,7 +163,7 @@
  },
  "gbif": {
   "key": 2482100,
-  "dkTotal": 697,
+  "dkTotal": 698,
   "dkMonths": [
    1,
    0,
@@ -172,13 +172,13 @@
    176,
    31,
    108,
-   118,
+   119,
    5,
    4,
    4,
    0
   ],
-  "worldTotal": 223503,
+  "worldTotal": 223518,
   "topCountries": [
    {
     "code": "FR",
@@ -186,7 +186,7 @@
    },
    {
     "code": "ES",
-    "count": 70082
+    "count": 70085
    },
    {
     "code": "IL",
@@ -202,15 +202,15 @@
    },
    {
     "code": "NL",
-    "count": 3782
+    "count": 3786
    },
    {
     "code": "GR",
-    "count": 3388
+    "count": 3389
    },
    {
     "code": "MA",
-    "count": 3266
+    "count": 3267
    },
    {
     "code": "IT",
@@ -226,7 +226,7 @@
    },
    {
     "code": "TR",
-    "count": 1703
+    "count": 1708
    }
   ]
  },

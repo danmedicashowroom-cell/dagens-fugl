@@ -3,7 +3,7 @@
  "name": "Calidris minuta",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:14.217Z",
- "gbifAt": "2026-12-25T02:27:34.195Z",
+ "gbifAt": "2027-01-01T02:40:26.702Z",
  "names": {
   "da": "Dværgryle",
   "en": "Little Stint",
@@ -124,7 +124,7 @@
  },
  "gbif": {
   "key": 2481749,
-  "dkTotal": 34398,
+  "dkTotal": 34406,
   "dkMonths": [
    3,
    1,
@@ -132,26 +132,26 @@
    48,
    3425,
    588,
-   6648,
-   13141,
-   10418,
+   6649,
+   13147,
+   10419,
    86,
    25,
    0
   ],
-  "worldTotal": 597995,
+  "worldTotal": 598069,
   "topCountries": [
    {
     "code": "SE",
-    "count": 99105
+    "count": 99123
    },
    {
     "code": "ES",
-    "count": 53064
+    "count": 53067
    },
    {
     "code": "ZA",
-    "count": 48904
+    "count": 48907
    },
    {
     "code": "IN",
@@ -159,11 +159,11 @@
    },
    {
     "code": "NO",
-    "count": 35780
+    "count": 35785
    },
    {
     "code": "DK",
-    "count": 34398
+    "count": 34406
    },
    {
     "code": "FR",
@@ -175,7 +175,7 @@
    },
    {
     "code": "IL",
-    "count": 27193
+    "count": 27194
    },
    {
     "code": "AE",
@@ -187,7 +187,7 @@
    },
    {
     "code": "FI",
-    "count": 13694
+    "count": 13698
    }
   ]
  },

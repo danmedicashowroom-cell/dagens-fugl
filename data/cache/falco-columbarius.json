@@ -3,7 +3,7 @@
  "name": "Falco columbarius",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:30.928Z",
- "gbifAt": "2026-12-25T02:27:19.878Z",
+ "gbifAt": "2027-01-01T02:40:13.148Z",
  "names": {
   "da": "Dværgfalk",
   "en": "Merlin",
@@ -204,22 +204,22 @@
  },
  "gbif": {
   "key": 9813242,
-  "dkTotal": 81405,
+  "dkTotal": 81417,
   "dkMonths": [
    1446,
    1224,
    2408,
    19609,
-   15948,
+   15950,
    368,
    90,
    2226,
-   18841,
-   16288,
-   1905,
-   1037
+   18842,
+   16292,
+   1906,
+   1041
   ],
-  "worldTotal": 1908409,
+  "worldTotal": 1908712,
   "topCountries": [
    {
     "code": "US",
@@ -231,15 +231,15 @@
    },
    {
     "code": "SE",
-    "count": 149326
+    "count": 149369
    },
    {
     "code": "DK",
-    "count": 81405
+    "count": 81417
    },
    {
     "code": "NO",
-    "count": 53754
+    "count": 53769
    },
    {
     "code": "GB",
@@ -247,15 +247,15 @@
    },
    {
     "code": "FR",
-    "count": 27715
+    "count": 27716
    },
    {
     "code": "ES",
-    "count": 17317
+    "count": 17318
    },
    {
     "code": "NL",
-    "count": 16967
+    "count": 17024
    },
    {
     "code": "BE",
@@ -263,7 +263,7 @@
    },
    {
     "code": "FI",
-    "count": 13386
+    "count": 13552
    },
    {
     "code": "MX",

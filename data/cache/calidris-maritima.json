@@ -3,7 +3,7 @@
  "name": "Calidris maritima",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:31.725Z",
- "gbifAt": "2026-12-25T02:27:36.331Z",
+ "gbifAt": "2027-01-01T02:40:30.465Z",
  "names": {
   "da": "Sortgrå ryle",
   "en": "Purple Sandpiper",
@@ -194,10 +194,10 @@
  },
  "gbif": {
   "key": 2481743,
-  "dkTotal": 21393,
+  "dkTotal": 21412,
   "dkMonths": [
-   4339,
-   3197,
+   4340,
+   3199,
    1622,
    597,
    354,
@@ -205,11 +205,11 @@
    12,
    243,
    1125,
-   5001,
+   5002,
    2891,
-   1989
+   2004
   ],
-  "worldTotal": 399079,
+  "worldTotal": 399500,
   "topCountries": [
    {
     "code": "US",
@@ -217,15 +217,15 @@
    },
    {
     "code": "NL",
-    "count": 72111
+    "count": 72314
    },
    {
     "code": "SE",
-    "count": 67955
+    "count": 68029
    },
    {
     "code": "NO",
-    "count": 49572
+    "count": 49660
    },
    {
     "code": "GB",
@@ -233,7 +233,7 @@
    },
    {
     "code": "DK",
-    "count": 21393
+    "count": 21412
    },
    {
     "code": "CA",
@@ -245,15 +245,15 @@
    },
    {
     "code": "IS",
-    "count": 12425
+    "count": 12430
    },
    {
     "code": "FR",
-    "count": 6469
+    "count": 6472
    },
    {
     "code": "DE",
-    "count": 4368
+    "count": 4369
    },
    {
     "code": "BE",

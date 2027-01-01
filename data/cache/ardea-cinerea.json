@@ -3,7 +3,7 @@
  "name": "Ardea cinerea",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:08.063Z",
- "gbifAt": "2026-12-25T02:27:02.388Z",
+ "gbifAt": "2027-01-01T02:39:55.758Z",
  "names": {
   "da": "Fiskehejre",
   "en": "Grey Heron",
@@ -184,54 +184,54 @@
  },
  "gbif": {
   "key": 9797180,
-  "dkTotal": 638573,
+  "dkTotal": 638983,
   "dkMonths": [
-   55939,
-   43752,
-   55983,
-   65335,
+   55942,
+   43753,
+   55987,
+   65336,
    60542,
-   46283,
-   55343,
-   62077,
-   56723,
-   53905,
-   42827,
-   39798
+   46285,
+   55340,
+   62079,
+   56726,
+   53911,
+   42835,
+   40181
   ],
-  "worldTotal": 8177620,
+  "worldTotal": 8182009,
   "topCountries": [
    {
     "code": "NL",
-    "count": 1159865
+    "count": 1162044
    },
    {
     "code": "SE",
-    "count": 894088
+    "count": 894455
    },
    {
     "code": "GB",
-    "count": 831501
+    "count": 831505
    },
    {
     "code": "FR",
-    "count": 663697
+    "count": 663733
    },
    {
     "code": "DK",
-    "count": 638573
+    "count": 638983
    },
    {
     "code": "ES",
-    "count": 506786
+    "count": 506850
    },
    {
     "code": "DE",
-    "count": 440675
+    "count": 440791
    },
    {
     "code": "NO",
-    "count": 398856
+    "count": 399412
    },
    {
     "code": "BE",
@@ -247,7 +247,7 @@
    },
    {
     "code": "ZA",
-    "count": 227215
+    "count": 227219
    }
   ]
  },

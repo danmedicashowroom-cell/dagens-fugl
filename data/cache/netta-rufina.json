@@ -3,7 +3,7 @@
  "name": "Netta rufina",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:19.088Z",
- "gbifAt": "2026-12-25T02:26:35.046Z",
+ "gbifAt": "2027-01-01T02:39:28.831Z",
  "names": {
   "da": "Rødhovedet and",
   "en": "Red-crested Pochard",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2498180,
-  "dkTotal": 9643,
+  "dkTotal": 9661,
   "dkMonths": [
    451,
    993,
@@ -193,33 +193,33 @@
    1428,
    1000,
    623,
-   567,
-   383,
-   560,
+   581,
+   386,
+   561,
    436,
    269
   ],
-  "worldTotal": 452550,
+  "worldTotal": 452794,
   "topCountries": [
    {
     "code": "NL",
-    "count": 90545
+    "count": 90734
    },
    {
     "code": "ES",
-    "count": 75804
+    "count": 75810
    },
    {
     "code": "FR",
-    "count": 66022
+    "count": 66025
    },
    {
     "code": "CH",
-    "count": 34365
+    "count": 34369
    },
    {
     "code": "DE",
-    "count": 31230
+    "count": 31242
    },
    {
     "code": "GB",
@@ -231,15 +231,15 @@
    },
    {
     "code": "SE",
-    "count": 10949
+    "count": 10950
    },
    {
     "code": "AT",
-    "count": 10210
+    "count": 10215
    },
    {
     "code": "DK",
-    "count": 9643
+    "count": 9661
    },
    {
     "code": "PT",

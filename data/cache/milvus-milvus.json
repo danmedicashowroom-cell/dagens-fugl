@@ -3,7 +3,7 @@
  "name": "Milvus milvus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:50.720Z",
- "gbifAt": "2026-12-25T02:27:08.533Z",
+ "gbifAt": "2027-01-01T02:40:02.310Z",
  "names": {
   "da": "Rød glente",
   "en": "Red Kite",
@@ -214,54 +214,54 @@
  },
  "gbif": {
   "key": 5229168,
-  "dkTotal": 307903,
+  "dkTotal": 308242,
   "dkMonths": [
    15299,
    15976,
    43072,
    51165,
-   39889,
+   39888,
    26236,
    18414,
-   14465,
-   24719,
-   30927,
-   15793,
-   11557
+   14467,
+   24721,
+   30932,
+   15796,
+   11885
   ],
-  "worldTotal": 2310324,
+  "worldTotal": 2311079,
   "topCountries": [
    {
     "code": "SE",
-    "count": 474936
+    "count": 475123
    },
    {
     "code": "GB",
-    "count": 334719
+    "count": 334720
    },
    {
     "code": "ES",
-    "count": 311116
+    "count": 311176
    },
    {
     "code": "DK",
-    "count": 307903
+    "count": 308242
    },
    {
     "code": "DE",
-    "count": 277259
+    "count": 277278
    },
    {
     "code": "FR",
-    "count": 263962
+    "count": 263984
    },
    {
     "code": "CH",
-    "count": 183987
+    "count": 184007
    },
    {
     "code": "NL",
-    "count": 41714
+    "count": 41795
    },
    {
     "code": "PT",
@@ -277,7 +277,7 @@
    },
    {
     "code": "AT",
-    "count": 11830
+    "count": 11833
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Aythya nyroca",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:08:40.992Z",
- "gbifAt": "2026-12-25T02:26:39.492Z",
+ "gbifAt": "2027-01-01T02:39:30.954Z",
  "names": {
   "da": "Hvidøjet And",
   "en": "Ferruginous Duck",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 2498259,
-  "dkTotal": 2487,
+  "dkTotal": 2493,
   "dkMonths": [
    202,
    133,
@@ -182,18 +182,18 @@
    58,
    221,
    337,
-   568,
-   215,
+   573,
+   216,
    100,
    256,
    262,
    31
   ],
-  "worldTotal": 164110,
+  "worldTotal": 164138,
   "topCountries": [
    {
     "code": "NL",
-    "count": 19079
+    "count": 19089
    },
    {
     "code": "IN",
@@ -201,7 +201,7 @@
    },
    {
     "code": "ES",
-    "count": 15968
+    "count": 15970
    },
    {
     "code": "IL",
@@ -233,7 +233,7 @@
    },
    {
     "code": "GR",
-    "count": 4012
+    "count": 4016
    },
    {
     "code": "DE",

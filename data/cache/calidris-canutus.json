@@ -3,7 +3,7 @@
  "name": "Calidris canutus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:02.357Z",
- "gbifAt": "2026-12-25T02:27:33.032Z",
+ "gbifAt": "2027-01-01T02:40:25.645Z",
  "names": {
   "da": "Islandsk ryle",
   "en": "Red Knot",
@@ -184,7 +184,7 @@
  },
  "gbif": {
   "key": 2481765,
-  "dkTotal": 85101,
+  "dkTotal": 85124,
   "dkMonths": [
    1727,
    1397,
@@ -192,14 +192,14 @@
    1923,
    5014,
    1534,
-   15896,
-   32132,
-   16411,
-   4824,
+   15899,
+   32142,
+   16413,
+   4825,
    1736,
-   953
+   960
   ],
-  "worldTotal": 755001,
+  "worldTotal": 755195,
   "topCountries": [
    {
     "code": "US",
@@ -207,11 +207,11 @@
    },
    {
     "code": "SE",
-    "count": 140708
+    "count": 140748
    },
    {
     "code": "DK",
-    "count": 85101
+    "count": 85124
    },
    {
     "code": "GB",
@@ -219,7 +219,7 @@
    },
    {
     "code": "NO",
-    "count": 50876
+    "count": 50889
    },
    {
     "code": "AU",
@@ -231,11 +231,11 @@
    },
    {
     "code": "NL",
-    "count": 27447
+    "count": 27516
    },
    {
     "code": "FR",
-    "count": 21644
+    "count": 21645
    },
    {
     "code": "ES",

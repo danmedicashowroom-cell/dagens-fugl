@@ -3,7 +3,7 @@
  "name": "Branta canadensis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:06:57.921Z",
- "gbifAt": "2026-12-25T02:26:26.699Z",
+ "gbifAt": "2027-01-01T02:39:19.741Z",
  "names": {
   "da": "Canadagås",
   "en": "Canada Goose",
@@ -214,26 +214,26 @@
  },
  "gbif": {
   "key": 5232437,
-  "dkTotal": 114651,
+  "dkTotal": 114745,
   "dkMonths": [
-   19915,
-   13341,
+   19916,
+   13345,
    9412,
-   3380,
+   3381,
    5231,
    9004,
    4944,
-   11530,
+   11531,
    9854,
-   6212,
-   9890,
-   11928
+   6213,
+   9892,
+   12012
   ],
-  "worldTotal": 25294551,
+  "worldTotal": 25296068,
   "topCountries": [
    {
     "code": "US",
-    "count": 18662919
+    "count": 18662920
    },
    {
     "code": "CA",
@@ -241,35 +241,35 @@
    },
    {
     "code": "SE",
-    "count": 884524
+    "count": 884880
    },
    {
     "code": "GB",
-    "count": 798148
+    "count": 798150
    },
    {
     "code": "BE",
-    "count": 409355
+    "count": 409661
    },
    {
     "code": "NL",
-    "count": 375642
+    "count": 376030
    },
    {
     "code": "NO",
-    "count": 174104
+    "count": 174290
    },
    {
     "code": "DE",
-    "count": 140019
+    "count": 140053
    },
    {
     "code": "DK",
-    "count": 114651
+    "count": 114745
    },
    {
     "code": "FR",
-    "count": 66212
+    "count": 66213
    },
    {
     "code": "NZ",
@@ -277,7 +277,7 @@
    },
    {
     "code": "FI",
-    "count": 33991
+    "count": 34138
    }
   ]
  },

@@ -3,7 +3,7 @@
  "name": "Tachybaptus ruficollis",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:10:22.513Z",
- "gbifAt": "2026-12-25T02:26:51.806Z",
+ "gbifAt": "2027-01-01T02:39:45.400Z",
  "names": {
   "da": "Lille lappedykker",
   "en": "Little Grebe",
@@ -194,46 +194,46 @@
  },
  "gbif": {
   "key": 2482048,
-  "dkTotal": 203471,
+  "dkTotal": 203642,
   "dkMonths": [
    24840,
    17316,
-   18173,
-   17594,
-   12704,
+   18175,
+   17595,
+   12703,
    9370,
    13257,
-   20752,
+   20753,
    20155,
-   19496,
-   14994,
-   14766
+   19500,
+   14998,
+   14926
   ],
-  "worldTotal": 3209414,
+  "worldTotal": 3210637,
   "topCountries": [
    {
     "code": "GB",
-    "count": 396755
+    "count": 396756
    },
    {
     "code": "NL",
-    "count": 368071
+    "count": 368828
    },
    {
     "code": "ES",
-    "count": 266639
+    "count": 266658
    },
    {
     "code": "SE",
-    "count": 249330
+    "count": 249472
    },
    {
     "code": "FR",
-    "count": 224822
+    "count": 224832
    },
    {
     "code": "DK",
-    "count": 203471
+    "count": 203642
    },
    {
     "code": "IN",
@@ -241,7 +241,7 @@
    },
    {
     "code": "ZA",
-    "count": 185987
+    "count": 185988
    },
    {
     "code": "BE",
@@ -253,7 +253,7 @@
    },
    {
     "code": "DE",
-    "count": 118108
+    "count": 118121
    },
    {
     "code": "CN",

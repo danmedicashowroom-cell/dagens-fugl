@@ -3,7 +3,7 @@
  "name": "Calidris melanotos",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:59:53.813Z",
- "gbifAt": "2026-12-25T02:27:38.453Z",
+ "gbifAt": "2027-01-01T02:40:33.290Z",
  "names": {
   "da": "Stribet ryle",
   "en": "Pectoral Sandpiper",
@@ -204,7 +204,7 @@
  },
  "gbif": {
   "key": 2481744,
-  "dkTotal": 1652,
+  "dkTotal": 1654,
   "dkMonths": [
    1,
    0,
@@ -212,14 +212,14 @@
    65,
    333,
    96,
-   559,
+   561,
    380,
    138,
    79,
    0,
    0
   ],
-  "worldTotal": 789061,
+  "worldTotal": 789101,
   "topCountries": [
    {
     "code": "US",
@@ -231,11 +231,11 @@
    },
    {
     "code": "NL",
-    "count": 13904
+    "count": 13935
    },
    {
     "code": "SE",
-    "count": 10671
+    "count": 10677
    },
    {
     "code": "AU",

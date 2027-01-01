@@ -3,7 +3,7 @@
  "name": "Buteo buteo",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:56:37.966Z",
- "gbifAt": "2026-12-25T02:27:13.670Z",
+ "gbifAt": "2027-01-01T02:40:07.514Z",
  "names": {
   "da": "Musvåge",
   "en": "Common Buzzard",
@@ -214,42 +214,42 @@
  },
  "gbif": {
   "key": 2480537,
-  "dkTotal": 869864,
+  "dkTotal": 870610,
   "dkMonths": [
-   94656,
-   86553,
-   121049,
-   105342,
+   94657,
+   86555,
+   121061,
+   105346,
    72202,
-   41301,
+   41303,
    33778,
-   43449,
-   65061,
-   86213,
-   59853,
-   60299
+   43450,
+   65068,
+   86231,
+   59858,
+   60993
   ],
-  "worldTotal": 8089495,
+  "worldTotal": 8094912,
   "topCountries": [
    {
     "code": "NL",
-    "count": 1514260
+    "count": 1517501
    },
    {
     "code": "SE",
-    "count": 1228248
+    "count": 1228945
    },
    {
     "code": "DK",
-    "count": 869864
+    "count": 870610
    },
    {
     "code": "FR",
-    "count": 771760
+    "count": 771859
    },
    {
     "code": "GB",
-    "count": 767924
+    "count": 767935
    },
    {
     "code": "BE",
@@ -257,23 +257,23 @@
    },
    {
     "code": "DE",
-    "count": 522469
+    "count": 522579
    },
    {
     "code": "ES",
-    "count": 423012
+    "count": 423042
    },
    {
     "code": "NO",
-    "count": 165293
+    "count": 165563
    },
    {
     "code": "PT",
-    "count": 159965
+    "count": 159966
    },
    {
     "code": "CH",
-    "count": 145057
+    "count": 145069
    },
    {
     "code": "IT",

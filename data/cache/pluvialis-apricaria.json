@@ -3,7 +3,7 @@
  "name": "Pluvialis apricaria",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:58:45.710Z",
- "gbifAt": "2026-12-25T02:27:28.920Z",
+ "gbifAt": "2027-01-01T02:40:23.504Z",
  "names": {
   "da": "Hjejle",
   "en": "European Golden Plover",
@@ -174,34 +174,34 @@
  },
  "gbif": {
   "key": 2480332,
-  "dkTotal": 193811,
+  "dkTotal": 193868,
   "dkMonths": [
    3445,
    4531,
-   11666,
-   19180,
+   11667,
+   19183,
    9773,
    1381,
-   14341,
-   42005,
-   33343,
-   33917,
-   15445,
-   4677
+   14344,
+   42011,
+   33345,
+   33920,
+   15446,
+   4715
   ],
-  "worldTotal": 1124989,
+  "worldTotal": 1125645,
   "topCountries": [
    {
     "code": "SE",
-    "count": 312046
+    "count": 312148
    },
    {
     "code": "DK",
-    "count": 193811
+    "count": 193868
    },
    {
     "code": "NO",
-    "count": 155018
+    "count": 155066
    },
    {
     "code": "GB",
@@ -209,11 +209,11 @@
    },
    {
     "code": "NL",
-    "count": 97061
+    "count": 97375
    },
    {
     "code": "FR",
-    "count": 50602
+    "count": 50605
    },
    {
     "code": "IS",
@@ -221,11 +221,11 @@
    },
    {
     "code": "ES",
-    "count": 27535
+    "count": 27543
    },
    {
     "code": "FI",
-    "count": 25237
+    "count": 25360
    },
    {
     "code": "BE",
@@ -233,7 +233,7 @@
    },
    {
     "code": "DE",
-    "count": 13420
+    "count": 13421
    },
    {
     "code": "EE",

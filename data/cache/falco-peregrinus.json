@@ -3,7 +3,7 @@
  "name": "Falco peregrinus",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:57:42.244Z",
- "gbifAt": "2026-12-25T02:27:21.802Z",
+ "gbifAt": "2027-01-01T02:40:14.897Z",
  "names": {
   "da": "Vandrefalk",
   "en": "Peregrine Falcon",
@@ -214,22 +214,22 @@
  },
  "gbif": {
   "key": 2481047,
-  "dkTotal": 130095,
+  "dkTotal": 130146,
   "dkMonths": [
    11232,
    10431,
    13528,
-   16690,
-   9445,
+   16691,
+   9447,
    2803,
    2896,
    7287,
    16567,
    20630,
-   10548,
-   7877
+   10550,
+   7923
   ],
-  "worldTotal": 2702560,
+  "worldTotal": 2703366,
   "topCountries": [
    {
     "code": "US",
@@ -237,11 +237,11 @@
    },
    {
     "code": "SE",
-    "count": 225110
+    "count": 225203
    },
    {
     "code": "NL",
-    "count": 209303
+    "count": 209878
    },
    {
     "code": "CA",
@@ -249,23 +249,23 @@
    },
    {
     "code": "DK",
-    "count": 130095
+    "count": 130146
    },
    {
     "code": "FR",
-    "count": 117804
+    "count": 117808
    },
    {
     "code": "GB",
-    "count": 115201
+    "count": 115202
    },
    {
     "code": "NO",
-    "count": 88317
+    "count": 88377
    },
    {
     "code": "ES",
-    "count": 86771
+    "count": 86775
    },
    {
     "code": "AU",
@@ -277,7 +277,7 @@
    },
    {
     "code": "DE",
-    "count": 32947
+    "count": 32950
    }
   ]
  },

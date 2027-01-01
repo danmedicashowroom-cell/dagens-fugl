@@ -3,7 +3,7 @@
  "name": "Aix galericulata",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:07:33.470Z",
- "gbifAt": "2026-12-25T02:26:30.722Z",
+ "gbifAt": "2027-01-01T02:39:23.211Z",
  "names": {
   "da": "Mandarinand",
   "en": "Mandarin Duck",
@@ -214,11 +214,11 @@
  },
  "gbif": {
   "key": 2498388,
-  "dkTotal": 3918,
+  "dkTotal": 3926,
   "dkMonths": [
    1113,
    614,
-   381,
+   382,
    287,
    202,
    120,
@@ -227,9 +227,9 @@
    88,
    250,
    254,
-   487
+   494
   ],
-  "worldTotal": 290887,
+  "worldTotal": 291011,
   "topCountries": [
    {
     "code": "GB",
@@ -237,19 +237,19 @@
    },
    {
     "code": "BE",
-    "count": 33911
+    "count": 33948
    },
    {
     "code": "NL",
-    "count": 32600
+    "count": 32635
    },
    {
     "code": "DE",
-    "count": 27511
+    "count": 27527
    },
    {
     "code": "SE",
-    "count": 22684
+    "count": 22691
    },
    {
     "code": "JP",
@@ -273,11 +273,11 @@
    },
    {
     "code": "NO",
-    "count": 7506
+    "count": 7527
    },
    {
     "code": "DK",
-    "count": 3918
+    "count": 3926
    }
   ]
  },

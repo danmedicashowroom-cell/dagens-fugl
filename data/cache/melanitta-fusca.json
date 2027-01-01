@@ -3,7 +3,7 @@
  "name": "Melanitta fusca",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:09:07.464Z",
- "gbifAt": "2026-12-25T02:26:42.326Z",
+ "gbifAt": "2027-01-01T02:39:36.412Z",
  "names": {
   "da": "Fløjlsand",
   "en": "Velvet Scoter",
@@ -214,7 +214,7 @@
  },
  "gbif": {
   "key": 2498238,
-  "dkTotal": 88036,
+  "dkTotal": 88135,
   "dkMonths": [
    9138,
    7777,
@@ -223,25 +223,25 @@
    5130,
    1406,
    3498,
-   4588,
+   4589,
    9058,
    14338,
    10650,
-   5861
+   5959
   ],
-  "worldTotal": 651194,
+  "worldTotal": 652568,
   "topCountries": [
    {
     "code": "SE",
-    "count": 237301
+    "count": 237447
    },
    {
     "code": "NO",
-    "count": 177602
+    "count": 177985
    },
    {
     "code": "DK",
-    "count": 88036
+    "count": 88135
    },
    {
     "code": "US",
@@ -249,11 +249,11 @@
    },
    {
     "code": "NL",
-    "count": 19949
+    "count": 20133
    },
    {
     "code": "FI",
-    "count": 16913
+    "count": 17463
    },
    {
     "code": "GB",
@@ -265,11 +265,11 @@
    },
    {
     "code": "DE",
-    "count": 13427
+    "count": 13432
    },
    {
     "code": "FR",
-    "count": 8359
+    "count": 8363
    },
    {
     "code": "PL",

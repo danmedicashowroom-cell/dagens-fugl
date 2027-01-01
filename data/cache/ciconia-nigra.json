@@ -3,7 +3,7 @@
  "name": "Ciconia nigra",
  "region": "dk",
  "fetchedAt": "2026-11-26T04:55:26.482Z",
- "gbifAt": "2026-12-25T02:27:04.115Z",
+ "gbifAt": "2027-01-01T02:39:57.529Z",
  "names": {
   "da": "Sort stork",
   "en": "Black Stork",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 2481909,
-  "dkTotal": 2503,
+  "dkTotal": 2521,
   "dkMonths": [
    1,
    0,
@@ -182,14 +182,14 @@
    186,
    439,
    408,
-   381,
-   900,
+   383,
+   916,
    167,
    2,
    0,
    1
   ],
-  "worldTotal": 412846,
+  "worldTotal": 412968,
   "topCountries": [
    {
     "code": "FR",
@@ -197,19 +197,19 @@
    },
    {
     "code": "ES",
-    "count": 42403
+    "count": 42415
    },
    {
     "code": "IL",
-    "count": 29091
+    "count": 29094
    },
    {
     "code": "NL",
-    "count": 26806
+    "count": 26879
    },
    {
     "code": "TR",
-    "count": 21178
+    "count": 21182
    },
    {
     "code": "SA",
@@ -229,11 +229,11 @@
    },
    {
     "code": "PL",
-    "count": 12022
+    "count": 12023
    },
    {
     "code": "IN",
-    "count": 11045
+    "count": 11047
    },
    {
     "code": "ET",
