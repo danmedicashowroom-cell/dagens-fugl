@@ -3,7 +3,7 @@
  "name": "Thalasseus sandvicensis",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:12.276Z",
- "gbifAt": "2026-12-26T02:14:03.483Z",
+ "gbifAt": "2027-01-02T02:38:11.822Z",
  "names": {
   "da": "Splitterne",
   "en": "Sandwich Tern",
@@ -133,34 +133,34 @@
  },
  "gbif": {
   "key": 2481240,
-  "dkTotal": 171406,
+  "dkTotal": 171445,
   "dkMonths": [
    54,
    49,
    4957,
    22616,
-   23795,
-   27850,
-   27840,
-   30992,
-   26206,
+   23799,
+   27853,
+   27855,
+   31001,
+   26212,
    6713,
    231,
-   26
+   28
   ],
-  "worldTotal": 1242964,
+  "worldTotal": 1243222,
   "topCountries": [
    {
     "code": "US",
-    "count": 252924
+    "count": 252950
    },
    {
     "code": "DK",
-    "count": 171406
+    "count": 171445
    },
    {
     "code": "SE",
-    "count": 151121
+    "count": 151145
    },
    {
     "code": "GB",
@@ -168,23 +168,23 @@
    },
    {
     "code": "ES",
-    "count": 100632
+    "count": 100647
    },
    {
     "code": "NL",
-    "count": 83569
+    "count": 83626
    },
    {
     "code": "FR",
-    "count": 70792
+    "count": 70815
    },
    {
     "code": "PT",
-    "count": 38891
+    "count": 38894
    },
    {
     "code": "ZA",
-    "count": 27394
+    "count": 27396
    },
    {
     "code": "DE",
@@ -192,7 +192,7 @@
    },
    {
     "code": "MX",
-    "count": 16878
+    "count": 16879
    },
    {
     "code": "BE",

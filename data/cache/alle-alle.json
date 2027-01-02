@@ -3,7 +3,7 @@
  "name": "Alle alle",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:08.512Z",
- "gbifAt": "2026-12-26T02:14:09.414Z",
+ "gbifAt": "2027-01-02T02:38:21.273Z",
  "names": {
   "da": "Søkonge",
   "en": "Little Auk",
@@ -153,10 +153,10 @@
  },
  "gbif": {
   "key": 2481299,
-  "dkTotal": 10698,
+  "dkTotal": 10737,
   "dkMonths": [
    1063,
-   862,
+   863,
    288,
    32,
    13,
@@ -166,29 +166,29 @@
    38,
    3043,
    4191,
-   1108
+   1146
   ],
-  "worldTotal": 128144,
+  "worldTotal": 128239,
   "topCountries": [
    {
     "code": "NO",
-    "count": 29285
+    "count": 29306
    },
    {
     "code": "US",
-    "count": 22044
+    "count": 22047
    },
    {
     "code": "SE",
-    "count": 16212
+    "count": 16210
    },
    {
     "code": "CA",
-    "count": 15379
+    "count": 15382
    },
    {
     "code": "DK",
-    "count": 10698
+    "count": 10737
    },
    {
     "code": "SJ",
@@ -196,11 +196,11 @@
    },
    {
     "code": "GB",
-    "count": 8482
+    "count": 8483
    },
    {
     "code": "NL",
-    "count": 6779
+    "count": 6803
    },
    {
     "code": "GL",
@@ -208,15 +208,15 @@
    },
    {
     "code": "BE",
-    "count": 648
+    "count": 649
    },
    {
     "code": "FR",
-    "count": 639
+    "count": 642
    },
    {
     "code": "IS",
-    "count": 621
+    "count": 622
    }
   ]
  },

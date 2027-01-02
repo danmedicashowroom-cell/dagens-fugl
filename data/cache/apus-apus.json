@@ -3,7 +3,7 @@
  "name": "Apus apus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:14:00.733Z",
- "gbifAt": "2026-12-26T02:14:24.348Z",
+ "gbifAt": "2027-01-02T02:38:34.291Z",
  "names": {
   "da": "Mursejler",
   "en": "Common Swift",
@@ -204,58 +204,58 @@
  },
  "gbif": {
   "key": 5228676,
-  "dkTotal": 190604,
+  "dkTotal": 190631,
   "dkMonths": [
    1,
    0,
    9,
    462,
-   52236,
-   47702,
-   44268,
-   33945,
-   11786,
-   125,
+   52243,
+   47706,
+   44277,
+   33950,
+   11787,
+   126,
    22,
    2
   ],
-  "worldTotal": 3311215,
+  "worldTotal": 3311812,
   "topCountries": [
    {
     "code": "GB",
-    "count": 494169
+    "count": 494171
    },
    {
     "code": "SE",
-    "count": 480384
+    "count": 480422
    },
    {
     "code": "ES",
-    "count": 355112
+    "count": 355113
    },
    {
     "code": "FR",
-    "count": 331627
+    "count": 331643
    },
    {
     "code": "NL",
-    "count": 310682
+    "count": 310912
    },
    {
     "code": "DK",
-    "count": 190604
+    "count": 190631
    },
    {
     "code": "DE",
-    "count": 181753
+    "count": 181757
    },
    {
     "code": "NO",
-    "count": 153025
+    "count": 153038
    },
    {
     "code": "FI",
-    "count": 109199
+    "count": 109432
    },
    {
     "code": "CH",
@@ -267,7 +267,7 @@
    },
    {
     "code": "PT",
-    "count": 84967
+    "count": 84970
    }
   ]
  },

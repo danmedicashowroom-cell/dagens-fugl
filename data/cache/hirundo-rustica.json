@@ -3,7 +3,7 @@
  "name": "Hirundo rustica",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:00.273Z",
- "gbifAt": "2026-12-26T02:14:53.444Z",
+ "gbifAt": "2027-01-02T02:39:00.546Z",
  "names": {
   "da": "Landsvale",
   "en": "Barn Swallow",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9515886,
-  "dkTotal": 444727,
+  "dkTotal": 444771,
   "dkMonths": [
    8,
    1,
    320,
-   64716,
-   107705,
-   61416,
-   59372,
-   76795,
-   71006,
+   64719,
+   107710,
+   61418,
+   59382,
+   76809,
+   71013,
    2649,
-   648,
-   1
+   650,
+   2
   ],
-  "worldTotal": 17003179,
+  "worldTotal": 17004599,
   "topCountries": [
    {
     "code": "US",
-    "count": 7152147
+    "count": 7152194
    },
    {
     "code": "ES",
-    "count": 1373942
+    "count": 1373958
    },
    {
     "code": "CA",
-    "count": 948474
+    "count": 948529
    },
    {
     "code": "SE",
-    "count": 774948
+    "count": 775024
    },
    {
     "code": "GB",
-    "count": 681470
+    "count": 681475
    },
    {
     "code": "FR",
-    "count": 612329
+    "count": 612371
    },
    {
     "code": "FI",
-    "count": 454550
+    "count": 455007
    },
    {
     "code": "DK",
-    "count": 444727
+    "count": 444771
    },
    {
     "code": "NL",
-    "count": 417890
+    "count": 418219
    },
    {
     "code": "ZA",
-    "count": 360896
+    "count": 360908
    },
    {
     "code": "NO",
-    "count": 356740
+    "count": 356796
    },
    {
     "code": "TW",
-    "count": 314608
+    "count": 314616
    }
   ]
  },

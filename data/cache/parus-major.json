@@ -3,7 +3,7 @@
  "name": "Parus major",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:57:52.702Z",
- "gbifAt": "2026-12-26T02:14:44.569Z",
+ "gbifAt": "2027-01-02T02:38:53.872Z",
  "names": {
   "da": "Musvit",
   "en": "Great tit",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 9705453,
-  "dkTotal": 586843,
+  "dkTotal": 587802,
   "dkMonths": [
-   65351,
-   60327,
-   78562,
-   76051,
-   59222,
-   36342,
-   24437,
-   26887,
-   34366,
-   45894,
-   39443,
-   39888
+   65364,
+   60331,
+   78575,
+   76060,
+   59229,
+   36356,
+   24445,
+   26891,
+   34373,
+   45902,
+   39449,
+   40754
   ],
-  "worldTotal": 15047853,
+  "worldTotal": 15056459,
   "topCountries": [
    {
     "code": "SE",
-    "count": 2134464
+    "count": 2136043
    },
    {
     "code": "FI",
-    "count": 2015157
+    "count": 2016247
    },
    {
     "code": "FR",
-    "count": 1833228
+    "count": 1833262
    },
    {
     "code": "NL",
-    "count": 1437252
+    "count": 1439342
    },
    {
     "code": "GB",
-    "count": 1329478
+    "count": 1329589
    },
    {
     "code": "NO",
-    "count": 964731
+    "count": 966002
    },
    {
     "code": "DE",
-    "count": 943002
+    "count": 943285
    },
    {
     "code": "ES",
-    "count": 908501
+    "count": 908476
    },
    {
     "code": "DK",
-    "count": 586843
+    "count": 587802
    },
    {
     "code": "PL",
-    "count": 530092
+    "count": 530156
    },
    {
     "code": "CH",
-    "count": 350402
+    "count": 350474
    },
    {
     "code": "BE",
-    "count": 345267
+    "count": 345276
    }
   ]
  },

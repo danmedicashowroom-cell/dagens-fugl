@@ -3,7 +3,7 @@
  "name": "Cepphus grylle",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:12:02.732Z",
- "gbifAt": "2026-12-26T02:14:08.946Z",
+ "gbifAt": "2027-01-02T02:38:20.428Z",
  "names": {
   "da": "Tejst",
   "en": "Black Guillemot",
@@ -183,7 +183,7 @@
  },
  "gbif": {
   "key": 2481312,
-  "dkTotal": 34607,
+  "dkTotal": 34632,
   "dkMonths": [
    1699,
    1652,
@@ -191,58 +191,58 @@
    3563,
    5571,
    2220,
-   2831,
-   3024,
+   2832,
+   3026,
    3015,
    4213,
    3032,
-   1319
+   1341
   ],
-  "worldTotal": 665612,
+  "worldTotal": 666019,
   "topCountries": [
    {
     "code": "SE",
-    "count": 138921
+    "count": 138981
    },
    {
     "code": "CA",
-    "count": 136975
+    "count": 137018
    },
    {
     "code": "NO",
-    "count": 100566
+    "count": 100707
    },
    {
     "code": "US",
-    "count": 93219
+    "count": 93227
    },
    {
     "code": "GB",
-    "count": 37992
+    "count": 37995
    },
    {
     "code": "FI",
-    "count": 37690
+    "count": 37803
    },
    {
     "code": "DK",
-    "count": 34607
+    "count": 34632
    },
    {
     "code": "IS",
-    "count": 26098
+    "count": 26101
    },
    {
     "code": "SJ",
-    "count": 14932
+    "count": 14933
    },
    {
     "code": "IE",
-    "count": 11733
+    "count": 11738
    },
    {
     "code": "NL",
-    "count": 11580
+    "count": 11582
    },
    {
     "code": "IM",

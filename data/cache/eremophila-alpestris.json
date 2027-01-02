@@ -3,7 +3,7 @@
  "name": "Eremophila alpestris",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:58:48.773Z",
- "gbifAt": "2026-12-26T02:14:52.297Z",
+ "gbifAt": "2027-01-02T02:38:59.055Z",
  "names": {
   "da": "Bjerglærke",
   "en": "Horned Lark",
@@ -214,50 +214,50 @@
  },
  "gbif": {
   "key": 9415596,
-  "dkTotal": 20030,
+  "dkTotal": 20058,
   "dkMonths": [
    2162,
    1769,
    1350,
    1483,
-   546,
+   547,
    20,
-   12,
+   13,
    1,
    509,
-   8156,
-   2687,
-   1324
+   8157,
+   2709,
+   1327
   ],
-  "worldTotal": 1851044,
+  "worldTotal": 1851303,
   "topCountries": [
    {
     "code": "US",
-    "count": 1433574
+    "count": 1433630
    },
    {
     "code": "CA",
-    "count": 260107
+    "count": 260131
    },
    {
     "code": "SE",
-    "count": 31474
+    "count": 31490
    },
    {
     "code": "NL",
-    "count": 26422
+    "count": 26522
    },
    {
     "code": "DK",
-    "count": 20030
+    "count": 20058
    },
    {
     "code": "NO",
-    "count": 14507
+    "count": 14515
    },
    {
     "code": "MX",
-    "count": 10999
+    "count": 11000
    },
    {
     "code": "IN",
@@ -265,15 +265,15 @@
    },
    {
     "code": "GB",
-    "count": 6149
+    "count": 6153
    },
    {
     "code": "MN",
-    "count": 5655
+    "count": 5648
    },
    {
     "code": "RU",
-    "count": 5600
+    "count": 5601
    },
    {
     "code": "DE",

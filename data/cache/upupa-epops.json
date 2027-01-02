@@ -3,7 +3,7 @@
  "name": "Upupa epops",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:55:25.819Z",
- "gbifAt": "2026-12-26T02:14:29.228Z",
+ "gbifAt": "2027-01-02T02:38:37.641Z",
  "names": {
   "da": "Hærfugl",
   "en": "Eurasian Hoopoe",
@@ -194,66 +194,66 @@
  },
  "gbif": {
   "key": 2498415,
-  "dkTotal": 2751,
+  "dkTotal": 2755,
   "dkMonths": [
    141,
    204,
    161,
-   802,
+   805,
    394,
    82,
    19,
    52,
    141,
    381,
-   222,
+   223,
    146
   ],
-  "worldTotal": 1294452,
+  "worldTotal": 1294739,
   "topCountries": [
    {
     "code": "ES",
-    "count": 332223
+    "count": 332298
    },
    {
     "code": "FR",
-    "count": 191242
+    "count": 191257
    },
    {
     "code": "IN",
-    "count": 162404
+    "count": 162431
    },
    {
     "code": "PT",
-    "count": 97529
+    "count": 97547
    },
    {
     "code": "IL",
-    "count": 58663
+    "count": 58675
    },
    {
     "code": "ZA",
-    "count": 36530
+    "count": 36535
    },
    {
     "code": "CN",
-    "count": 33046
+    "count": 33057
    },
    {
     "code": "AE",
-    "count": 30626
+    "count": 30628
    },
    {
     "code": "TR",
-    "count": 22746
+    "count": 22757
    },
    {
     "code": "TH",
-    "count": 20666
+    "count": 20678
    },
    {
     "code": "GR",
-    "count": 19978
+    "count": 19982
    },
    {
     "code": "TW",

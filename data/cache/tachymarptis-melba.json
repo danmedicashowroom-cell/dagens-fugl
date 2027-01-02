@@ -3,7 +3,7 @@
  "name": "Tachymarptis melba",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:14:08.984Z",
- "gbifAt": "2026-12-26T02:14:25.008Z",
+ "gbifAt": "2027-01-02T02:38:35.136Z",
  "names": {
   "da": "Alpesejler",
   "en": "Alpine Swift",
@@ -199,23 +199,23 @@
    49,
    0
   ],
-  "worldTotal": 279215,
+  "worldTotal": 279238,
   "topCountries": [
    {
     "code": "ES",
-    "count": 62854
+    "count": 62855
    },
    {
     "code": "ZA",
-    "count": 45750
+    "count": 45753
    },
    {
     "code": "FR",
-    "count": 38030
+    "count": 38033
    },
    {
     "code": "TR",
-    "count": 18300
+    "count": 18309
    },
    {
     "code": "IL",
@@ -231,7 +231,7 @@
    },
    {
     "code": "CH",
-    "count": 10707
+    "count": 10708
    },
    {
     "code": "IT",
@@ -247,7 +247,7 @@
    },
    {
     "code": "HR",
-    "count": 2842
+    "count": 2841
    }
   ]
  },

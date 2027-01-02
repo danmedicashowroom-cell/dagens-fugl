@@ -3,7 +3,7 @@
  "name": "Coloeus monedula",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:58.108Z",
- "gbifAt": "2026-12-26T02:14:37.486Z",
+ "gbifAt": "2027-01-02T02:38:47.250Z",
  "names": {
   "da": "Allike",
   "en": "Western Jackdaw",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 6100954,
-  "dkTotal": 350646,
+  "dkTotal": 351112,
   "dkMonths": [
-   36634,
-   31875,
-   48727,
-   40138,
-   34290,
+   36639,
+   31876,
+   48730,
+   40139,
+   34293,
    20194,
-   12709,
-   14901,
-   21062,
-   38065,
-   28310,
-   23658
+   12712,
+   14903,
+   21063,
+   38070,
+   28318,
+   24092
   ],
-  "worldTotal": 5209944,
+  "worldTotal": 5213548,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1283326
+    "count": 1283413
    },
    {
     "code": "SE",
-    "count": 875902
+    "count": 876655
    },
    {
     "code": "NL",
-    "count": 736659
+    "count": 737795
    },
    {
     "code": "DK",
-    "count": 350646
+    "count": 351112
    },
    {
     "code": "FR",
-    "count": 339116
+    "count": 339162
    },
    {
     "code": "BE",
-    "count": 230215
+    "count": 230218
    },
    {
     "code": "NO",
-    "count": 206753
+    "count": 206994
    },
    {
     "code": "FI",
-    "count": 204382
+    "count": 204833
    },
    {
     "code": "DE",
-    "count": 201401
+    "count": 201446
    },
    {
     "code": "ES",
-    "count": 182489
+    "count": 182544
    },
    {
     "code": "IE",
-    "count": 71588
+    "count": 71594
    },
    {
     "code": "PL",
-    "count": 67363
+    "count": 67403
    }
   ]
  },

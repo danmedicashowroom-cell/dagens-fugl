@@ -3,7 +3,7 @@
  "name": "Phylloscopus trochilus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:26.281Z",
- "gbifAt": "2026-12-26T02:14:57.510Z",
+ "gbifAt": "2027-01-02T02:39:04.639Z",
  "names": {
   "da": "Løvsanger",
   "en": "Willow Warbler",
@@ -214,42 +214,42 @@
  },
  "gbif": {
   "key": 2493052,
-  "dkTotal": 233793,
+  "dkTotal": 233817,
   "dkMonths": [
    0,
    3,
    8,
-   53163,
-   89297,
-   38531,
-   13262,
-   25162,
-   13576,
+   53164,
+   89308,
+   38534,
+   13266,
+   25165,
+   13578,
    658,
    24,
    4
   ],
-  "worldTotal": 5322654,
+  "worldTotal": 5323746,
   "topCountries": [
    {
     "code": "SE",
-    "count": 1696236
+    "count": 1696470
    },
    {
     "code": "FI",
-    "count": 1122729
+    "count": 1123109
    },
    {
     "code": "NO",
-    "count": 407949
+    "count": 408049
    },
    {
     "code": "ES",
-    "count": 341609
+    "count": 341610
    },
    {
     "code": "NL",
-    "count": 336482
+    "count": 336669
    },
    {
     "code": "GB",
@@ -257,15 +257,15 @@
    },
    {
     "code": "DK",
-    "count": 233793
+    "count": 233817
    },
    {
     "code": "FR",
-    "count": 180884
+    "count": 180895
    },
    {
     "code": "DE",
-    "count": 85858
+    "count": 85866
    },
    {
     "code": "BE",
@@ -273,11 +273,11 @@
    },
    {
     "code": "PL",
-    "count": 62636
+    "count": 62638
    },
    {
     "code": "ZA",
-    "count": 52010
+    "count": 52011
    }
   ]
  },

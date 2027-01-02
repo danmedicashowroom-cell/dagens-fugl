@@ -3,7 +3,7 @@
  "name": "Lanius minor",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:56:19.329Z",
- "gbifAt": "2026-12-26T02:14:33.974Z",
+ "gbifAt": "2027-01-02T02:38:42.708Z",
  "names": {
   "da": "Rosenbrystet tornskade",
   "en": "Lesser Grey Shrike",
@@ -189,11 +189,11 @@
    0,
    0
   ],
-  "worldTotal": 104804,
+  "worldTotal": 104833,
   "topCountries": [
    {
     "code": "ZA",
-    "count": 28089
+    "count": 28096
    },
    {
     "code": "TR",
@@ -201,15 +201,15 @@
    },
    {
     "code": "NA",
-    "count": 6141
+    "count": 6142
    },
    {
     "code": "SE",
-    "count": 5602
+    "count": 5603
    },
    {
     "code": "GR",
-    "count": 5358
+    "count": 5359
    },
    {
     "code": "IL",
@@ -229,15 +229,15 @@
    },
    {
     "code": "HU",
-    "count": 3073
+    "count": 3074
    },
    {
     "code": "NL",
-    "count": 2991
+    "count": 2992
    },
    {
     "code": "RO",
-    "count": 2603
+    "count": 2604
    }
   ]
  },

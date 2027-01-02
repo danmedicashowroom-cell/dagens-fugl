@@ -3,7 +3,7 @@
  "name": "Hydrocoloeus minutus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:58.603Z",
- "gbifAt": "2026-12-26T02:13:54.758Z",
+ "gbifAt": "2027-01-02T02:38:03.404Z",
  "names": {
   "da": "Dværgmåge",
   "en": "Little Gull",
@@ -123,7 +123,7 @@
  },
  "gbif": {
   "key": 6065841,
-  "dkTotal": 59478,
+  "dkTotal": 59485,
   "dkMonths": [
    2585,
    832,
@@ -131,34 +131,34 @@
    4724,
    9816,
    2501,
-   3838,
-   6272,
+   3840,
+   6273,
    8404,
-   11884,
+   11885,
    6102,
-   1752
+   1755
   ],
-  "worldTotal": 518262,
+  "worldTotal": 518522,
   "topCountries": [
    {
     "code": "SE",
-    "count": 197236
+    "count": 197250
    },
    {
     "code": "DK",
-    "count": 59478
+    "count": 59485
    },
    {
     "code": "GB",
-    "count": 39729
+    "count": 39731
    },
    {
     "code": "FI",
-    "count": 26597
+    "count": 26737
    },
    {
     "code": "NL",
-    "count": 26391
+    "count": 26474
    },
    {
     "code": "FR",
@@ -170,19 +170,19 @@
    },
    {
     "code": "US",
-    "count": 20744
+    "count": 20747
    },
    {
     "code": "CA",
-    "count": 18035
+    "count": 18037
    },
    {
     "code": "NO",
-    "count": 13283
+    "count": 13285
    },
    {
     "code": "DE",
-    "count": 12278
+    "count": 12277
    },
    {
     "code": "EE",

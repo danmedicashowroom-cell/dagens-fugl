@@ -3,7 +3,7 @@
  "name": "Alca torda",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:57.104Z",
- "gbifAt": "2026-12-26T02:14:08.473Z",
+ "gbifAt": "2027-01-02T02:38:19.604Z",
  "names": {
   "da": "Alk",
   "en": "Razorbill",
@@ -174,7 +174,7 @@
  },
  "gbif": {
   "key": 8277073,
-  "dkTotal": 64865,
+  "dkTotal": 65499,
   "dkMonths": [
    5311,
    3218,
@@ -185,55 +185,55 @@
    2481,
    2458,
    3719,
-   13268,
-   14142,
-   8686
+   13270,
+   14145,
+   9315
   ],
-  "worldTotal": 728727,
+  "worldTotal": 729784,
   "topCountries": [
    {
     "code": "GB",
-    "count": 145693
+    "count": 145706
    },
    {
     "code": "SE",
-    "count": 133213
+    "count": 133262
    },
    {
     "code": "US",
-    "count": 98937
+    "count": 98960
    },
    {
     "code": "NO",
-    "count": 70489
+    "count": 70553
    },
    {
     "code": "DK",
-    "count": 64865
+    "count": 65499
    },
    {
     "code": "CA",
-    "count": 53152
+    "count": 53158
    },
    {
     "code": "FI",
-    "count": 32807
+    "count": 32953
    },
    {
     "code": "NL",
-    "count": 24995
+    "count": 25103
    },
    {
     "code": "FR",
-    "count": 16981
+    "count": 16988
    },
    {
     "code": "IE",
-    "count": 14725
+    "count": 14727
    },
    {
     "code": "ES",
-    "count": 13785
+    "count": 13786
    },
    {
     "code": "BE",

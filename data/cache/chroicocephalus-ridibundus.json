@@ -3,7 +3,7 @@
  "name": "Chroicocephalus ridibundus",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:09:53.099Z",
- "gbifAt": "2026-12-26T02:13:54.311Z",
+ "gbifAt": "2027-01-02T02:38:03.017Z",
  "names": {
   "da": "Hættemåge",
   "en": "Black-headed Gull",
@@ -214,70 +214,70 @@
  },
  "gbif": {
   "key": 6065824,
-  "dkTotal": 749813,
+  "dkTotal": 750325,
   "dkMonths": [
-   65276,
+   65278,
    53266,
-   98274,
-   72433,
-   62013,
-   81245,
-   60363,
-   58735,
-   49561,
-   53403,
-   46258,
-   48551
+   98281,
+   72435,
+   62017,
+   81248,
+   60378,
+   58741,
+   49571,
+   53410,
+   46266,
+   48999
   ],
-  "worldTotal": 7215334,
+  "worldTotal": 7219830,
   "topCountries": [
    {
     "code": "GB",
-    "count": 1296140
+    "count": 1296285
    },
    {
     "code": "SE",
-    "count": 984328
+    "count": 984583
    },
    {
     "code": "NL",
-    "count": 905801
+    "count": 907784
    },
    {
     "code": "DK",
-    "count": 749813
+    "count": 750325
    },
    {
     "code": "FI",
-    "count": 496939
+    "count": 497648
    },
    {
     "code": "FR",
-    "count": 472786
+    "count": 472894
    },
    {
     "code": "ES",
-    "count": 354794
+    "count": 354873
    },
    {
     "code": "NO",
-    "count": 314865
+    "count": 315013
    },
    {
     "code": "BE",
-    "count": 236702
+    "count": 236711
    },
    {
     "code": "DE",
-    "count": 232302
+    "count": 232391
    },
    {
     "code": "PL",
-    "count": 157359
+    "count": 157391
    },
    {
     "code": "PT",
-    "count": 111814
+    "count": 111831
    }
   ]
  },

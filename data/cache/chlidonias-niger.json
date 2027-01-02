@@ -3,7 +3,7 @@
  "name": "Chlidonias niger",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:11:40.229Z",
- "gbifAt": "2026-12-26T02:14:06.234Z",
+ "gbifAt": "2027-01-02T02:38:14.773Z",
  "names": {
   "da": "Sortterne",
   "en": "Black Tern",
@@ -214,46 +214,46 @@
  },
  "gbif": {
   "key": 2481119,
-  "dkTotal": 26121,
+  "dkTotal": 26126,
   "dkMonths": [
    0,
    0,
    1,
    815,
-   8445,
+   8448,
    3424,
    5505,
-   7349,
-   375,
+   7350,
+   376,
    86,
    23,
    0
   ],
-  "worldTotal": 751421,
+  "worldTotal": 751662,
   "topCountries": [
    {
     "code": "US",
-    "count": 294687
+    "count": 294716
    },
    {
     "code": "CA",
-    "count": 96466
+    "count": 96472
    },
    {
     "code": "SE",
-    "count": 93285
+    "count": 93297
    },
    {
     "code": "NL",
-    "count": 65351
+    "count": 65522
    },
    {
     "code": "FR",
-    "count": 26946
+    "count": 26947
    },
    {
     "code": "DK",
-    "count": 26121
+    "count": 26126
    },
    {
     "code": "GB",
@@ -269,7 +269,7 @@
    },
    {
     "code": "PL",
-    "count": 12471
+    "count": 12472
    },
    {
     "code": "DE",
@@ -277,7 +277,7 @@
    },
    {
     "code": "RU",
-    "count": 8823
+    "count": 8827
    }
   ]
  },

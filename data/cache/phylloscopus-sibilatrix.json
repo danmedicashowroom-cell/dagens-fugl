@@ -3,7 +3,7 @@
  "name": "Phylloscopus sibilatrix",
  "region": "dk",
  "fetchedAt": "2026-11-27T04:59:18.843Z",
- "gbifAt": "2026-12-26T02:14:56.959Z",
+ "gbifAt": "2027-01-02T02:39:02.123Z",
  "names": {
   "da": "Skovsanger",
   "en": "Wood Warbler",
@@ -169,19 +169,19 @@
    0,
    1
   ],
-  "worldTotal": 543521,
+  "worldTotal": 543688,
   "topCountries": [
    {
     "code": "SE",
-    "count": 221078
+    "count": 221109
    },
    {
     "code": "FI",
-    "count": 51640
+    "count": 51724
    },
    {
     "code": "FR",
-    "count": 39147
+    "count": 39151
    },
    {
     "code": "DK",
@@ -189,19 +189,19 @@
    },
    {
     "code": "NO",
-    "count": 23263
+    "count": 23264
    },
    {
     "code": "GB",
-    "count": 21036
+    "count": 21037
    },
    {
     "code": "RU",
-    "count": 19659
+    "count": 19663
    },
    {
     "code": "DE",
-    "count": 17332
+    "count": 17334
    },
    {
     "code": "EE",
@@ -217,7 +217,7 @@
    },
    {
     "code": "NL",
-    "count": 9165
+    "count": 9195
    }
   ]
  },
